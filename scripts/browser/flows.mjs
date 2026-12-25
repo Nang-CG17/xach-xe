@@ -284,3 +284,81 @@ export async function passportFlow({ page, check }) {
     again.replace(/\n+/g, ', '),
   )
 }
+
+const swipeAll = async (page, pattern) => {
+  for (const c of pattern) await page.tap(c === '1' ? 'Thích' : 'Bỏ qua', main)
+}
+
+const typeName = async (page, name) => {
+  await page.eval('document.querySelector("main form input").focus(); document.activeElement.select()')
+  await page.call('Input.insertText', { text: name })
+}
+
+const seesText = (page, text, timeout = 20_000) =>
+  page.waitFor(`document.querySelector("main").innerText.includes(${JSON.stringify(text)})`, timeout)
+
+/** Chơi chung: hai người trên hai máy riêng, qua máy chủ thật. Khách tải lại giữa chừng. Phòng nào cũng phải ra cùng lịch trình. */
+export async function roomFlow({ browser, page, url, check }) {
+  await page.tap('Chơi chung', { within: 'nav' })
+  await page.tap('Mở phòng', main)
+  await page.waitFor('document.querySelector("main form input")')
+  await typeName(page, 'Ớt')
+  await page.tap('Ngày mai', { within: 'form' })
+  await page.tap('Mở phòng', { within: 'form' })
+  await seesText(page, 'Mời cả nhóm vô')
+  await page.eval('navigator.share = undefined; navigator.clipboard.writeText = async (t) => { window.__link = t }')
+  await page.tap('Chép link', main)
+  await page.waitFor('window.__link')
+  const link = await page.eval('window.__link')
+  check('link phòng đúng dạng', link.startsWith(`${url}#/p/1_`), `${link.length} ký tự`)
+
+  const guest = await browser.newPage({ isolated: true })
+  await guest.goto(link, 1500)
+  await seesText(guest, 'Ớt rủ bạn')
+  await typeName(guest, 'Lan')
+  await guest.tap('Vào quẹt', main)
+  await seesText(guest, 'Thẻ 1 trên')
+  await seesText(page, 'Đã vào: Lan')
+  check('chủ phòng thấy khách vào', true)
+  const deck = await guest.eval('Number(document.querySelector("main [role=status]").innerText.split(" trên ")[1])')
+  await swipeAll(guest, '101')
+  await guest.reload(1500)
+  await seesText(guest, 'Thẻ 4 trên')
+  check('khách tải lại giữa chừng không mất phiếu', true)
+  await swipeAll(guest, '0'.repeat(deck - 3))
+  await page.tap('Bắt đầu quẹt', main)
+  await swipeAll(page, `1${'0'.repeat(deck - 1)}`)
+  await seesText(page, 'Ai cũng quẹt xong rồi')
+  await page.tap('Coi kết quả', main)
+  await seesText(guest, 'Cả 2 người thích')
+  check('hai máy cùng thấy chỗ ai cũng thích', (await page.text()).includes('Cả 2 người thích'))
+  await page.tap('Chốt ', main)
+  await seesText(guest, 'Chốt! Đi')
+  await seesText(page, 'Chốt! Đi')
+  const list = 'document.querySelector("main ol").innerText'
+  check('chốt xong cả nhóm cùng lịch trình', (await page.eval(list)) === (await guest.eval(list)))
+  await page.shot('.work/shots/smoke-phong.png')
+  check('máy khách không có lỗi', guest.errors.length === 0, guest.errors.join(' | ').slice(0, 300))
+}
+
+/** Mất mạng: chuyền một máy cho nhau, chơi trọn một ván. */
+export async function passPhoneFlow({ page, check }) {
+  await page.tap('Chơi chung', { within: 'nav' })
+  await page.tap('Chuyền một máy', main)
+  await page.waitFor('document.querySelector("main form input")')
+  await typeName(page, 'Ba')
+  await page.tap('Ngày mai', { within: 'form' })
+  await page.tap('Bắt đầu quẹt', { within: 'form' })
+  await seesText(page, 'Ba quẹt nè')
+  const deck = await page.eval('Number(document.querySelector("main [role=status]").innerText.split(" trên ")[1])')
+  await swipeAll(page, `10${'1'.repeat(deck - 2)}`)
+  await typeName(page, 'Mẹ')
+  await page.tap('Tới lượt người kế', main)
+  await seesText(page, 'Mẹ quẹt nè')
+  await swipeAll(page, `01${'0'.repeat(deck - 2)}`)
+  await page.tap('Đủ người rồi', main)
+  await seesText(page, 'Chưa có chỗ ai cũng thích')
+  await page.tap('Chốt ', main)
+  await seesText(page, 'Chốt! Đi')
+  check('mất mạng vẫn chuyền máy chơi trọn ván', true)
+}

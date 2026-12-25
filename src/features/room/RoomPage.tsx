@@ -1,10 +1,94 @@
-import { ComingSoon } from '../../ui/ComingSoon'
+import { ChevronRight, Smartphone, UsersRound } from 'lucide-react'
+import { Link, useNavigate } from 'react-router-dom'
+import { useNow } from '../../lib/clock'
+import { fmtDay, fmtTime } from '../../lib/time'
+import { Button } from '../../ui/Button'
+import { PageSkeleton } from '../../ui/PageSkeleton'
+import { finalCode, hasVoted, isHost, isOld, myBallot, type Room } from './room'
+import { useRooms } from './rooms'
+import { useRoomsReady } from './useRoomsReady'
 
+const STEPS = [
+  'Chọn hôm nào đi, rảnh bao lâu.',
+  'Mỗi người quẹt 10 chỗ, không ai thấy ai chọn gì.',
+  'Chỗ nào ai cũng thích thì đi.',
+]
+
+/** Trang chính của Chơi chung: mở phòng, chuyền máy, và các phòng đang chơi dở. */
 export default function RoomPage() {
+  const navigate = useNavigate()
+  const now = useNow()
+  const ready = useRoomsReady()
+  const rooms = useRooms((s) => s.rooms).filter((r) => !isOld(r, now))
+  if (!ready) return <PageSkeleton />
   return (
-    <ComingSoon
-      title="Chơi chung"
-      body="Mở phòng, gửi link cho cả nhóm, mỗi người quẹt một máy, chỗ nào ai cũng thích thì đi."
-    />
+    <div className="space-y-6">
+      <header>
+        <h1 className="text-h1 font-bold text-balance">Đi đâu cũng được hả?</h1>
+        <p className="mt-1 text-ink-soft">Để cả nhóm cùng quẹt, khỏi ai phải nói "tuỳ".</p>
+      </header>
+
+      {rooms.length > 0 ? (
+        <section aria-labelledby="dang-choi" className="space-y-3">
+          <h2 id="dang-choi" className="text-title font-semibold">
+            Đang chơi
+          </h2>
+          <ul className="space-y-3">
+            {rooms.map((r) => (
+              <li key={r.info.id}>
+                <Link
+                  to={`/phong/${r.info.id}`}
+                  className="press flex min-h-12 items-center gap-3 rounded-card border-2 border-line-strong bg-surface p-4"
+                >
+                  <span className="min-w-0 flex-1">
+                    <span className="block text-lead font-semibold">
+                      {r.local ? 'Chuyền máy' : isHost(r) ? 'Phòng của bạn' : `Phòng của ${r.info.hostName}`}
+                    </span>
+                    <span className="block text-ink-soft tabular-nums">
+                      {fmtDay(r.info.ask.start, now)}, {fmtTime(r.info.ask.start)}. {stage(r)}
+                    </span>
+                  </span>
+                  <ChevronRight size={24} aria-hidden="true" className="shrink-0 text-ink-soft" />
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ) : null}
+
+      <ol className="space-y-3 rounded-card border border-line bg-surface p-4">
+        {STEPS.map((text, i) => (
+          <li key={text} className="flex gap-3">
+            <span
+              aria-hidden="true"
+              className="flex size-7 shrink-0 items-center justify-center rounded-full bg-sun font-semibold text-on-sun"
+            >
+              {i + 1}
+            </span>
+            {text}
+          </li>
+        ))}
+      </ol>
+
+      <div className="space-y-2">
+        <Button onClick={() => navigate('/choi-chung/mo')}>
+          <UsersRound size={24} aria-hidden="true" />
+          Mở phòng, mỗi người một máy
+        </Button>
+        <Button variant="secondary" className="w-full" onClick={() => navigate('/choi-chung/chuyen-may')}>
+          <Smartphone size={20} aria-hidden="true" />
+          Chuyền một máy cho nhau
+        </Button>
+        <p className="text-ink-soft">Ngồi cạnh nhau mà mạng yếu thì chuyền máy là gọn nhất.</p>
+      </div>
+    </div>
   )
+}
+
+function stage(r: Room): string {
+  if (finalCode(r)) return 'Chốt rồi'
+  const mine = myBallot(r)
+  if (!mine || !hasVoted(r, mine)) return `Đang quẹt ${mine?.seen ?? 0}/${r.info.deck.length}`
+  const done = r.ballots.filter((b) => hasVoted(r, b)).length
+  return `${done} người quẹt xong`
 }

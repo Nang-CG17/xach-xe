@@ -1,0 +1,72 @@
+import { useEffect, useRef, useState } from 'react'
+import { type Channel, openChannel } from './channel'
+import { ROOM_VERSION, readBallots, writeBallots } from './protocol'
+import { type Room, receive } from './room'
+import { useRooms } from './rooms'
+import { seal, unseal } from './seal'
+
+/** connecting: đang thử, chưa tới mức phải lo. down: quá 8 giây chưa nối được máy chủ nào. off: phòng không dùng mạng. */
+export type LinkState = 'off' | 'connecting' | 'up' | 'down'
+
+const PATIENCE = 8000
+
+/** Giữ phòng đồng bộ với các máy khác chừng nào trang còn mở. */
+export function useRoomLink(room: Room): { state: LinkState; retry: () => void } {
+  const edit = useRooms((s) => s.edit)
+  const channel = useRef<Channel | null>(null)
+  const [up, setUp] = useState(false)
+  const [late, setLate] = useState(false)
+  const { info, me, local, ballots } = room
+  const { id, key } = info
+
+  // biome-ignore lint/correctness/useExhaustiveDependencies: phần cố định của phòng không đổi, chỉ nối lại khi sang phòng khác
+  useEffect(() => {
+    if (local) return
+    const line = openChannel({
+      topic: `xachxe/${ROOM_VERSION}/${id}`,
+      me,
+      onLinks: (n) => setUp(n > 0),
+      onMessage: (_, payload) => {
+        void unseal(payload, key, id).then((text) => {
+          const got = readBallots(text, info.deck)
+          if (got.length > 0) edit(id, (r) => receive(r, got))
+        })
+      },
+    })
+    channel.current = line
+    const wake = () => {
+      if (document.visibilityState === 'visible') line.wake()
+    }
+    document.addEventListener('visibilitychange', wake)
+    window.addEventListener('online', wake)
+    return () => {
+      document.removeEventListener('visibilitychange', wake)
+      window.removeEventListener('online', wake)
+      line.close()
+      channel.current = null
+      setUp(false)
+    }
+  }, [id, key, me, local, edit])
+
+  useEffect(() => {
+    if (local) return
+    let alive = true
+    void seal(writeBallots(ballots, info.deck), key, id).then((sealed) => {
+      if (alive) channel.current?.send(sealed)
+    })
+    return () => {
+      alive = false
+    }
+  }, [ballots, info.deck, key, id, local])
+
+  useEffect(() => {
+    if (up || local) return
+    const timer = setTimeout(() => setLate(true), PATIENCE)
+    return () => {
+      clearTimeout(timer)
+      setLate(false)
+    }
+  }, [up, local])
+
+  return { state: local ? 'off' : up ? 'up' : late ? 'down' : 'connecting', retry: () => channel.current?.wake() }
+}

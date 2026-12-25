@@ -1,5 +1,5 @@
 import { ChevronDown, Dices } from 'lucide-react'
-import { useState } from 'react'
+import { type ReactNode, useState } from 'react'
 import { VIBE_LABEL } from '../../engine'
 import { getNow, useNow } from '../../lib/clock'
 import type { DayOption } from '../../lib/time'
@@ -49,16 +49,34 @@ interface Props {
   resume: boolean
   /** Kho địa điểm còn đang tải thì chưa bốc được. */
   disabled: boolean
+  /** Rủ cả nhóm nên bỏ lựa chọn đi một mình. */
+  group?: boolean
+  /** Chữ trên nút chính. */
+  action?: string
+  /** Phần điền thêm, nằm trên cùng. */
+  children?: ReactNode
   onSubmit: (ask: Ask) => void
 }
 
 /** Chọn vài thứ rồi bốc. Mọi mục đều có sẵn mặc định nên bấm ngay cũng được. */
-export function QuickForm({ spans, days, brief = false, last, resume, disabled, onSubmit }: Props) {
+export function QuickForm({
+  spans,
+  days,
+  brief = false,
+  last,
+  resume,
+  disabled,
+  group = false,
+  action = 'Bốc kèo',
+  children,
+  onSubmit,
+}: Props) {
   const now = useNow()
   const [q, setQ] = useState(() => {
     if (resume && last) return resumeQuick(getNow(), last, days)
     const span = spans && !(last && spans.includes(last.span)) ? spans[0] : last?.span
-    return initialQuick(getNow(), span ? { span, who: last?.who ?? 'doi' } : null)
+    const who = group && (!last || last.who === 'solo') ? 'ban' : (last?.who ?? 'doi')
+    return initialQuick(getNow(), { span: span ?? 'half', who })
   })
   const spanChoices = spans ? SPANS.filter((s) => spans.includes(s.value)) : SPANS
   const set = (patch: Partial<Quick>) => setQ((old) => ({ ...old, ...patch }))
@@ -73,6 +91,7 @@ export function QuickForm({ spans, days, brief = false, last, resume, disabled, 
         if (!disabled) onSubmit(toAsk(q, getNow(), days))
       }}
     >
+      {children}
       <ChoiceGroup legend="Rảnh bao lâu?" choices={spanChoices} value={q.span} onChange={(span) => set({ span })} />
       <ChoiceGroup
         legend="Đi lúc nào?"
@@ -84,7 +103,13 @@ export function QuickForm({ spans, days, brief = false, last, resume, disabled, 
       {needsPart(q, now, days) ? (
         <ChoiceGroup legend="Buổi nào?" choices={PARTS} value={q.part} onChange={(part) => set({ part })} columns={3} />
       ) : null}
-      <ChoiceGroup legend="Đi với ai?" choices={WHOS} value={q.who} onChange={(who) => set({ who })} />
+      <ChoiceGroup
+        legend="Đi với ai?"
+        choices={group ? WHOS.filter((w) => w.value !== 'solo') : WHOS}
+        value={q.who}
+        onChange={(who) => set({ who })}
+        columns={group ? 3 : 2}
+      />
 
       {brief ? null : (
         <details
@@ -127,7 +152,7 @@ export function QuickForm({ spans, days, brief = false, last, resume, disabled, 
       <div className="sticky bottom-nav -mx-4 bg-bg px-4 py-3">
         <Button type="submit" disabled={disabled}>
           <Dices size={24} aria-hidden="true" />
-          Bốc kèo
+          {action}
         </Button>
       </div>
     </form>

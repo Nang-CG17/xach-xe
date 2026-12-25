@@ -19,11 +19,11 @@ const MAX_MINUTES = 5 * 24 * 60
 
 export type SharedKeo = Pick<Keo, 'id' | 'kind' | 'stops' | 'start' | 'end'>
 
-const checksum = (body: string) => (hashString(body) % 36 ** 3).toString(36).padStart(3, '0')
+export const checksum = (body: string) => (hashString(body) % 36 ** 3).toString(36).padStart(3, '0')
 
-const to36 = (n: number) => Math.round(n).toString(36)
+export const to36 = (n: number) => Math.round(n).toString(36)
 
-function from36(s: string | undefined, max: number): number | null {
+export function from36(s: string | undefined, max: number): number | null {
   if (!s || !/^[0-9a-z]{1,8}$/.test(s)) return null
   const n = Number.parseInt(s, 36)
   return n <= max ? n : null

@@ -4,7 +4,7 @@
 import { spawn } from 'node:child_process'
 import { mkdirSync } from 'node:fs'
 import { launch } from './cdp.mjs'
-import { exploreFlow, keoFlow, offlineFlow, passportFlow } from './flows.mjs'
+import { exploreFlow, keoFlow, offlineFlow, passPhoneFlow, passportFlow, roomFlow } from './flows.mjs'
 
 const local = process.argv[2] === '--local'
 const url = local ? 'http://localhost:4174/' : (process.argv[2] ?? 'https://nang-cg17.github.io/xach-xe/')
@@ -34,6 +34,7 @@ try {
   }
   const saved = await keoFlow({ browser, page, url, check })
   await exploreFlow({ page, check })
+  await roomFlow({ browser, page, url, check })
 
   const fonts = await page.eval(
     'document.fonts.ready.then((f) => [...f].filter((x) => x.family.includes("Be Vietnam Pro") && x.status === "loaded").length)',
@@ -66,6 +67,7 @@ try {
   await offlineFlow({ page, saved, check })
   // Vẫn đang mất mạng: hộ chiếu và sao lưu không được cần tới mạng.
   await passportFlow({ page, check })
+  await passPhoneFlow({ page, check })
   await page.shot('.work/shots/smoke-mat-mang.png')
   check('console không có lỗi', page.errors.length === 0, page.errors.join(' | ').slice(0, 300))
 } catch (e) {

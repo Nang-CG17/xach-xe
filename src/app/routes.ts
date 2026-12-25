@@ -32,5 +32,10 @@ export const PAGES: { path: string; page: LazyExoticComponent<ComponentType> }[]
   { path: '/dong-dau/keo/:id/:start', page: lazy(() => import('../features/passport/StampPage')) },
   { path: '/dau/:id', page: lazy(() => import('../features/passport/VisitPage')) },
   { path: '/lich-trinh/:id/:start', page: lazy(() => import('../features/itinerary/ItineraryPage')) },
+  { path: '/choi-chung/mo', page: lazy(() => import('../features/room/NewRoomPage')) },
+  { path: '/choi-chung/chuyen-may', page: lazy(() => import('../features/room/NewRoomPage')) },
+  { path: '/p/:code', page: lazy(() => import('../features/room/JoinPage')) },
+  { path: '/phong/:id', page: lazy(() => import('../features/room/PlayPage')) },
+  { path: '/phieu/:code', page: lazy(() => import('../features/room/VotePage')) },
   { path: '/k/:code', page: lazy(() => import('../features/itinerary/SharedKeoPage')) },
 ]

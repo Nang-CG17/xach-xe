@@ -237,22 +237,27 @@ Cách ghi: `[x]` xong và đã kiểm tra, `[~]` đang làm, `[ ]` chưa làm.
 
 **Cổng giai đoạn 5: qua (26/12/2026, xem commit "Hộ chiếu: không mất dấu...").**
 - Soát độc lập ra 22 lỗi, nặng nhất là năm đường mất dữ liệu: hai tab đè nhau, tải lại giữa chừng, lưu lúc ảnh chưa thu xong, nhập file lúc hết chỗ, báo xong khi chưa ghi được. Đã sửa và dựng lại từng ca trên Chrome (`hết chỗ` là giả lập).
-- Test đơn vị, typecheck, Biome, build, kiểm tra dữ liệu, quét riêng tư, bài thử trình duyệt trên bản build đều đạt. Link thật chạy lại sau khi đẩy.
+- Test đơn vị, typecheck, Biome, build, kiểm tra dữ liệu, quét riêng tư, bài thử trình duyệt trên bản build đều đạt. Link thật (commit `115c8e9`) đạt 39 mục.
 - Chưa thử được: camera thật, ảnh HEIC, bàn phím ảo, bản đồ nơi đã đi bằng ngón tay thật.
 
 ### Giai đoạn 6: Chơi chung (chỉ bắt đầu khi giai đoạn 5 đã qua cổng)
-- [ ] 6.1 Giao thức là hàm thuần có test: link phòng có phiên bản và đoạn kiểm tra, ảnh chụp phiếu của từng người, gộp phiếu (tới trễ, tới hai lần, sai thứ tự đều ra một kết quả), tính chỗ cả nhóm thích, phiếu bằng link
-- [ ] 6.2 Mã hoá bằng khoá nằm trong link (WebCrypto, không thêm thư viện); tin sai khoá hoặc hỏng thì bỏ qua. Chỉ gửi biệt danh, tên khu xuất phát, bộ bài và phiếu, không gửi toạ độ, hộ chiếu hay danh sách riêng
-- [ ] 6.3 Client MQTT tự viết: mã hoá gói tin có test, nối hai máy chủ cùng lúc, tự nối lại, giữ kết nối, tin giữ lại cho người vào sau; quá 8 giây chưa nối được thì báo
-- [ ] 6.4 Phòng lưu trên máy: tải lại không mất phiếu, phòng cũ tự dọn
-- [ ] 6.5 Tạo phòng (chọn nhanh, biệt danh), mời bằng link và QR, vào phòng
-- [ ] 6.6 Quẹt thẻ: kéo theo ngón tay, có nút Thích và Bỏ qua, dùng được bằng bàn phím, lùi lại một thẻ
-- [ ] 6.7 Ai xong rồi (không lộ chọn gì), kết quả, chủ phòng chốt thì cả nhóm nhận cùng lịch trình
-- [ ] 6.8 Chuyền máy: chơi trọn trên một điện thoại, không cần mạng
-- [ ] 6.9 Phiếu bằng link và QR khi không nối được
+- [x] 6.1 Giao thức là hàm thuần có test: link phòng có phiên bản và đoạn kiểm tra, ảnh chụp phiếu của từng người, gộp phiếu (tới trễ, tới hai lần, sai thứ tự đều ra một kết quả), tính chỗ cả nhóm thích, phiếu bằng link
+- [x] 6.2 Mã hoá bằng khoá nằm trong link (WebCrypto, không thêm thư viện); tin sai khoá hoặc hỏng thì bỏ qua. Chỉ gửi biệt danh, tên khu xuất phát, bộ bài và phiếu, không gửi toạ độ, hộ chiếu hay danh sách riêng
+- [x] 6.3 Client MQTT tự viết: mã hoá gói tin có test, nối hai máy chủ cùng lúc, tự nối lại, giữ kết nối, tin giữ lại cho người vào sau; quá 8 giây chưa nối được thì báo
+- [x] 6.4 Phòng lưu trên máy: tải lại không mất phiếu, phòng cũ tự dọn
+- [x] 6.5 Tạo phòng (chọn nhanh, biệt danh), mời bằng link và QR, vào phòng
+- [x] 6.6 Quẹt thẻ: kéo theo ngón tay, có nút Thích và Bỏ qua, dùng được bằng bàn phím, lùi lại một thẻ
+- [x] 6.7 Ai xong rồi (không lộ chọn gì), kết quả, chủ phòng chốt thì cả nhóm nhận cùng lịch trình
+- [x] 6.8 Chuyền máy: chơi trọn trên một điện thoại, không cần mạng
+- [x] 6.9 Phiếu bằng link và QR khi không nối được
 - [ ] 6.10 Luồng hai người trên hai hồ sơ Chrome riêng, tải lại giữa chừng, vào muộn, chặn MQTT; soát màn hình; cổng giai đoạn 6
 
 ### Quyết định đã thêm hoặc đổi so với plan
+- **Phòng chơi chung không có máy chủ riêng.** Link mời chứa trọn phòng (mã phòng, khoá, tên chủ phòng, giờ đi, 10 thẻ), khoá nằm sau dấu `#` nên không gửi lên đâu. Phiếu mã hoá AES-GCM rồi mới đẩy qua MQTT. Code ở `src/features/room/`, không phải `src/room/` như plan ghi lúc đầu.
+- **Mỗi máy gửi kèm mọi phiếu nó biết,** không chỉ phiếu mình, và gửi lại khi có người mới. Lý do: EMQX nhiều khi không giữ tin cho người vào sau, HiveMQ thì giữ đủ. Vì vậy dùng MQTT 5, tin giữ lại tự hết hạn sau 3 ngày. Người trong phòng đọc được phiếu của nhau nếu cố tình soi máy; giao diện thì giấu tới khi có kết quả.
+- **Chủ phòng tự mở kết quả** khi có từ hai người quẹt xong, app không tự mở vì không biết còn ai sắp vào. Chốt rồi vẫn đổi chỗ khác được.
+- **Bộ bài chỉ gồm chỗ ghép được lịch trình,** bỏ chỗ tự thêm vì máy khác không có. Khách không cần chọn khu.
+- **Phòng lưu riêng ở `xachxe-rooms`,** không vào file sao lưu, tự dọn sau giờ đi hai ngày.
 - **Kho người dùng ghi theo kiểu "đọc bản mới nhất, đổi, ghi lại" trong một giao dịch** (`src/store/user.ts`). Đổi danh sách thì đưa hàm vào `update((d) => ...)`, đừng đưa mảng tính sẵn: mảng đó có thể cũ hơn thứ tab khác vừa lưu. Các tab báo nhau qua `BroadcastChannel`.
 - **Một chỗ một ngày chỉ một dấu.** Đóng lại thì app chỉ tới dấu cũ để sửa. Xoá hay sửa dấu thì điểm thử thách của tuần đó tính lại.
 - **Nhập file:** thêm ảnh, ghi phần chữ, rồi mới bỏ ảnh cũ. Hỏng ở bước nào thì dữ liệu cũ còn nguyên, đổi lại lúc nhập cần chỗ trống cho cả hai bộ ảnh.

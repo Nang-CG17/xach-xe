@@ -4,6 +4,7 @@ import { PageSkeleton } from '../ui/PageSkeleton'
 import { BottomNav } from './BottomNav'
 import { ErrorBoundary } from './ErrorBoundary'
 import { OfflineBar } from './OfflineBar'
+import { SaveWarning } from './SaveWarning'
 
 /** Khung chung: dải báo mất mạng, nội dung trang, thanh điều hướng dưới. */
 export function Layout() {
@@ -11,6 +12,7 @@ export function Layout() {
   return (
     <div className="min-h-dvh pt-safe">
       <OfflineBar />
+      <SaveWarning />
       <main className="mx-auto w-full max-w-app px-4 pt-6 pb-nav">
         {/* key theo đường dẫn: một trang hỏng thì sang trang khác vẫn dùng được. */}
         <ErrorBoundary key={pathname}>

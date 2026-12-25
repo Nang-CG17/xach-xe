@@ -188,6 +188,15 @@ Cách ghi: `[x]` xong và đã kiểm tra, `[~]` đang làm, `[ ]` chưa làm.
 - [x] 2.5 Trang `#/lab` chỉ có ở bản dev, đã mở ở khổ 375×812 với dữ liệu thật
 - [~] 2.6 Đọc tay 20 bộ kèo trên dữ liệu đã xác minh, sửa 6 lỗi (xem dưới), mô phỏng 500 yêu cầu qua. Còn cổng giai đoạn 2
 
+### Giai đoạn 3: Bốc kèo và trang lịch trình (việc kế tiếp, bắt đầu từ 3.1)
+- [ ] 3.1 `src/store/`: zustand cộng `idb-keyval`, có số phiên bản và hàm chuyển đổi, bọc `try/catch`. Lưu nơi ở, giao diện sáng tối, kèo đang mở, kèo đã chốt, lượt đổi. Test phần chuyển đổi và lúc máy không cho lưu
+- [ ] 3.2 Màn hình chọn khu lần đầu và mục tương ứng trong Cài đặt (chọn trong `AREAS` hoặc dùng vị trí hiện tại, chỉ lưu trên máy)
+- [ ] 3.3 Màn hình chọn nhanh: rảnh bao lâu, đi lúc nào, đi với ai, tâm trạng, ngân sách, câu gõ tự do. Có mặc định hợp lý. Tham số dev `?now=` và `?wx=`
+- [ ] 3.4 Ba thẻ kèo: lật thẻ, thời tiết điền sau, giá bằng `fmtKeoCost`, lý do, bộ đếm 3 lượt đổi, đủ trạng thái rỗng, đang tải, lỗi, mất mạng
+- [ ] 3.5 Trang lịch trình: các chặng, chỉ đường Google Maps theo tên và địa chỉ, đồ nên mang, ghi chú xe máy, chỗ ngủ lại, nhắc ăn dọc đường khi kèo không có quán. Bản đồ Leaflet tải lười
+- [ ] 3.6 Chia sẻ: link nén có tiền tố phiên bản, mã QR. Mở được ở máy khác, link hỏng thì báo rõ
+- [ ] 3.7 Soát từng màn hình bằng `/soat-man-hinh`, thử 8 tình huống ở mục giai đoạn 3, thêm luồng này vào `scripts/browser/smoke.mjs`, rồi cổng giai đoạn 3
+
 ### Quyết định đã thêm hoặc đổi so với plan
 - **Script dữ liệu viết bằng `.ts`,** Node 24 chạy thẳng, dùng chung kiểu với app. Thứ tự: `data/raw` → luật gộp → `data/patches` → `data/geo.json` → `public/data`. Muốn sửa dữ liệu thì thêm file vá, không sửa file thô.
 - **Photon thay Nominatim:** cùng dữ liệu OpenStreetMap, tìm theo khung quanh toạ độ ước lượng nên khớp hơn nhiều.

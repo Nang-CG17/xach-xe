@@ -104,11 +104,13 @@ describe(`mô phỏng ${N} yêu cầu trên dữ liệu thật`, () => {
     const bad: string[] = []
     for (const { c, keos } of results.slice(0, 120)) {
       const seen = keos.map((k) => k.id)
+      // Không phụ thuộc lần đổi nên chỉ tính một lần, máy CI chậm hơn máy thường vài lần.
+      const total = suggest(c.ask, c.ctx, 99).length
       for (let salt = 1; salt <= 3; salt++) {
         const next = suggest(c.ask, { ...c.ctx, seen: [...seen] }, 3, salt).map((k) => k.id)
         // Bốc hết sạch mọi kèo có thể ra thì đành quay lại cái cũ.
-        const exhausted = suggest(c.ask, c.ctx, 99).length <= new Set(seen).size
-        if (!exhausted && next.some((id) => seen.includes(id)) && suggest(c.ask, c.ctx, 99).length >= seen.length + 3) {
+        const exhausted = total <= new Set(seen).size
+        if (!exhausted && next.some((id) => seen.includes(id)) && total >= seen.length + 3) {
           bad.push(`${c.name}: lần đổi ${salt} lặp lại dù còn kèo mới`)
         }
         if (!exhausted && next.every((id) => seen.slice(-3).includes(id)))

@@ -3,7 +3,7 @@ import { type Ctx, suggest, VIBE_LABEL } from '../../engine'
 import { type Catalog, loadCatalog } from '../../lib/catalog'
 import { loadWeather } from '../../lib/forecast'
 import { AREAS } from '../../lib/geo'
-import { fmtCost, fmtDayShort, fmtDuration, fmtKm, fmtMinutes, fmtTime } from '../../lib/time'
+import { fmtDayShort, fmtDuration, fmtKeoCost, fmtKm, fmtMinutes, fmtTime } from '../../lib/time'
 import { describe, type WeatherData } from '../../lib/weather'
 import type { Ask, Keo, Span, Vibe, Who } from '../../types'
 import { fakeWeather, parseLocal, toLocal } from './fake'
@@ -159,7 +159,7 @@ function KeoDump({ keo, catalog }: { keo: Keo; catalog: Catalog }) {
       </p>
       <p>
         {fmtDayShort(keo.start)} {fmtTime(keo.start)} tới {fmtTime(keo.end)} · {fmtKm(keo.km)} · trên xe{' '}
-        {fmtMinutes(keo.rideMin)} · {fmtCost(keo.cost)} · {keo.weather ? describe(keo.weather) : 'chưa có dự báo'}
+        {fmtMinutes(keo.rideMin)} · {fmtKeoCost(keo)} · {keo.weather ? describe(keo.weather) : 'chưa có dự báo'}
       </p>
       <ol className="my-2 list-decimal pl-5">
         {keo.stops.map((s) => {

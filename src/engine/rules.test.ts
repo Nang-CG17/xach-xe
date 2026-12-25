@@ -2,7 +2,7 @@ import { describe, expect, test } from 'vitest'
 import { HOUR, hourOf } from '../lib/time'
 import type { Place } from '../types'
 import { suggest } from './index'
-import { overBudget } from './score'
+import { countUnpriced, overBudget, sumCost } from './score'
 import { at, HOME, makeAsk, makeCtx, makeDest, makePlace } from './testkit'
 
 const near = (id: string, over: Partial<Place> = {}): Place =>
@@ -27,6 +27,40 @@ describe('leo núi', () => {
     const k = trip([beach, hike], 'day', 10)
     expect(k?.stops.map((s) => s.placeId)).toEqual(['bien'])
   })
+})
+
+test('leo núi xong đã quá trưa thì đi ăn trước, dù bãi biển gần hơn', () => {
+  const short = { ...hike, dur: 3 }
+  const lunch = near('quan', { cat: 'food', best: ['trua', 'toi'], open: [9, 21], dur: 1, lat: 10.42, lng: 107.12 })
+  const sea = near('bien-chieu', { best: ['chieu'], dur: 2.5, lat: 10.351 })
+  const sea2 = near('bien-toi', { best: ['chieu'], dur: 2.5, lat: 10.352 })
+  const stops = trip([short, lunch, sea, sea2], 'day', 8.5)?.stops.map((s) => s.placeId)
+  expect(stops?.slice(0, 2)).toEqual(['leo', 'quan'])
+})
+
+test('quán chỉ bán tối và chưa rõ giờ vẫn được xếp vào bữa tối', () => {
+  const hotpot = near('lau', { cat: 'food', best: ['toi'], open: null, dur: 1 })
+  const s = trip([beach, near('ho'), hotpot], 'overnight', 7)?.stops.find((x) => x.placeId === 'lau')
+  expect(hourOf(s?.arrive ?? 0)).toBeGreaterThanOrEqual(18)
+})
+
+test('chơi xong sớm thì về, không ngồi đợi nhiều tiếng chỉ để ăn tối', () => {
+  const close = { lat: HOME.lat + 0.15, lng: HOME.lng }
+  const hotpot = near('lau', { ...close, cat: 'food', best: ['toi'], open: null, dur: 1 })
+  const temple = near('chua', { ...close, best: ['sang'], open: [6, 17], dur: 2 })
+  const dest = { ...makeDest('nui'), ...close, km: 20, rideH: 0.7 }
+  const plan = (start: number) =>
+    suggest(makeAsk({ span: 'day', start: at(start) }), makeCtx({ places: [temple, hotpot], dests: [dest] }))
+      .find((k) => k.destId === 'nui')
+      ?.stops.map((s) => s.placeId)
+  expect(plan(7)).toEqual(['chua'])
+  expect(plan(14)).toEqual(['chua', 'lau'])
+})
+
+test('tới nơi gần trưa thì vào chỗ có mái che luôn, không ngồi đợi tới 14 giờ', () => {
+  const museum = near('bao-tang', { cat: 'culture', indoor: true, best: ['sang', 'chieu'], open: [7, 18], dur: 1 })
+  const s = trip([museum], 'day', 9.5)?.stops[0]
+  expect(hourOf(s?.arrive ?? 0)).toBeLessThan(13)
 })
 
 describe('cắm trại', () => {
@@ -54,4 +88,14 @@ test('ngân sách tính cho cả kèo', () => {
   expect(overBudget([50, 100], 300)).toBe(0)
   expect(overBudget(null, 300)).toBe(0)
   expect(overBudget([300, 500], null)).toBe(0)
+})
+
+test('có quán chưa rõ giá thì không được ghi là miễn phí', () => {
+  const free = makePlace('cong-vien', { cost: [0, 0] })
+  const paid = makePlace('ve', { cost: [30, 50] })
+  const unknown = makePlace('quan', { cost: null })
+  expect(sumCost([free, free])).toEqual([0, 0])
+  expect(sumCost([free, unknown])).toBeNull()
+  expect(sumCost([free, paid, unknown])).toEqual([30, 50])
+  expect(countUnpriced([free, paid, unknown])).toBe(1)
 })

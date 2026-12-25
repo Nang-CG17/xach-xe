@@ -1,0 +1,184 @@
+{
+ "date": "2026-12-26",
+ "note": "Chỗ ăn cho Trị An và Hòn Sơn, tự mở nguồn",
+ "addPlaces": [
+  {
+   "tags": [
+    "cá chuỗi ngọc",
+    "lẩu măng chua",
+    "view hồ"
+   ],
+   "region": "near",
+   "hours": "08:00-17:00, thứ 7 và CN tới 18:00",
+   "open": [
+    8,
+    17
+   ],
+   "closedDays": [],
+   "cost": null,
+   "indoor": "mixed",
+   "who": [
+    "doi",
+    "ban",
+    "gia-dinh"
+   ],
+   "months": null,
+   "geo": "approx",
+   "closed": null,
+   "dur": 1.5,
+   "best": [
+    "trua",
+    "chieu"
+   ],
+   "cat": "food",
+   "id": "dai-loc-quan-tri-an",
+   "name": "Đại Lộc Quán (hồ Trị An)",
+   "area": "Vĩnh Cửu",
+   "dest": "tri-an-ma-da",
+   "address": "1513 ĐT767, phường Trị An (Vĩnh Cửu cũ)",
+   "lat": 11.1,
+   "lng": 107.04,
+   "_coord": "ước lượng theo khu Vĩnh An",
+   "desc": "Quán cá nước ngọt bên hồ Trị An, món được gọi nhiều là lẩu măng chua cá chuỗi ngọc, một con có thể chia làm hai món nướng và lẩu.",
+   "tips": "Hay phải chờ món 30-40 phút, cuối tuần nên gọi đặt trước. Cá tính theo ký, hỏi giá trước khi chọn.",
+   "vibes": [
+    "an-uong",
+    "ngam-canh"
+   ],
+   "src": "https://dongnaireview.vn/topAZ/quan-lau-o-tri-an",
+   "srcDate": "2026-10",
+   "_evidence": [
+    {
+     "url": "https://dongnaireview.vn/topAZ/quan-lau-o-tri-an",
+     "date": "2026-10",
+     "says": "1513 ĐT767, Trị An, 4,6/5 từ 738 đánh giá, mở 8-17h, cuối tuần tới 18h"
+    }
+   ],
+   "_unconfirmed": [
+    "cost",
+    "lat",
+    "lng",
+    "một nguồn tổng hợp từ đánh giá"
+   ]
+  },
+  {
+   "tags": [
+    "nhà bè",
+    "cá chuỗi ngọc",
+    "cá lăng"
+   ],
+   "region": "near",
+   "hours": "08:00-20:00 hằng ngày",
+   "open": [
+    8,
+    20
+   ],
+   "closedDays": [],
+   "cost": null,
+   "indoor": "mixed",
+   "who": [
+    "doi",
+    "ban",
+    "gia-dinh"
+   ],
+   "months": null,
+   "geo": "approx",
+   "closed": null,
+   "dur": 1.5,
+   "best": [
+    "trua",
+    "chieu"
+   ],
+   "cat": "food",
+   "id": "lang-be-dai-tho-tri-an",
+   "name": "Làng bè Đại Thọ",
+   "area": "Vĩnh Cửu",
+   "dest": "tri-an-ma-da",
+   "address": "Hẻm 16 đường số 3, phường Trị An (Vĩnh Cửu cũ)",
+   "lat": 11.105,
+   "lng": 107.045,
+   "_coord": "ước lượng theo khu Vĩnh An",
+   "desc": "Ăn cá trên nhà bè nổi giữa hồ Trị An, có thuyền đón từ bờ. Hay được gọi là lẩu măng chua cá chuỗi ngọc và lẩu cá lăng.",
+   "tips": "Gọi trước để hỏi thuyền đón và cỡ cá. Bè có lúc lắc, dễ say sóng thì cân nhắc; đi với trẻ nhỏ nhớ hỏi áo phao.",
+   "vibes": [
+    "an-uong",
+    "ngam-canh",
+    "kham-pha"
+   ],
+   "src": "https://dongnaireview.vn/topAZ/quan-lau-o-tri-an",
+   "srcDate": "2026-10",
+   "_evidence": [
+    {
+     "url": "https://dongnaireview.vn/topAZ/quan-lau-o-tri-an",
+     "date": "2026-10",
+     "says": "Hẻm 16 đường số 3, Trị An, 4,4/5 từ 298 đánh giá, mở 8-20h, có thuyền đưa ra bè"
+    }
+   ],
+   "_unconfirmed": [
+    "cost",
+    "lat",
+    "lng",
+    "một nguồn tổng hợp từ đánh giá"
+   ]
+  },
+  {
+   "tags": [
+    "hải sản",
+    "quán bình dân"
+   ],
+   "region": "far",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "indoor": "mixed",
+   "who": [
+    "doi",
+    "ban",
+    "gia-dinh"
+   ],
+   "months": null,
+   "geo": "approx",
+   "closed": null,
+   "dur": 1.5,
+   "best": [
+    "trua",
+    "toi"
+   ],
+   "cat": "food",
+   "id": "quan-hai-san-bai-nha-hon-son",
+   "name": "Quán hải sản khu Bãi Nhà",
+   "area": "Kiên Hải",
+   "dest": "hon-son",
+   "address": "Khu Bãi Nhà, xã Lại Sơn (Hòn Sơn)",
+   "lat": 9.8066893,
+   "lng": 104.6362718,
+   "_coord": "lấy điểm đình thần Lại Sơn, cùng ở khu Bãi Nhà",
+   "desc": "Khu gần cầu cảng tập trung quán hải sản bình dân và chợ hải sản nhỏ của đảo, đi dọc rồi chọn quán ưng mắt.",
+   "tips": "Có thể mua hải sản tươi ở chợ rồi nhờ quán nấu. Hỏi giá theo ký trước khi gọi.",
+   "vibes": [
+    "an-uong",
+    "kham-pha"
+   ],
+   "src": "https://nucuoimekong.com/nen-di-hon-son-hay-nam-du-so-sanh-chi-tiet",
+   "srcDate": "2025-06",
+   "_evidence": [
+    {
+     "url": "https://nucuoimekong.com/nen-di-hon-son-hay-nam-du-so-sanh-chi-tiet",
+     "date": "2025-06",
+     "says": "Ăn uống tập trung quanh Bãi Nhà, Bãi Bàng, chủ yếu quán hải sản bình dân, chợ hải sản nhỏ"
+    },
+    {
+     "url": "https://nucuoimekong.com/dac-san-hon-son",
+     "date": "2025-07",
+     "says": "Mua hải sản ở chợ rồi đưa quán chế biến"
+    }
+   ],
+   "_unconfirmed": [
+    "hours",
+    "cost",
+    "là một khu nhiều quán, không phải một quán cụ thể"
+   ]
+  }
+ ]
+}

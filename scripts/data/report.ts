@@ -2,6 +2,7 @@
 import { writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import type { Place } from '../../src/types.ts'
+import { KNOWN_GAPS } from './check.ts'
 import { loadPatches, ROOT } from './load.ts'
 import type { Catalog } from './patch.ts'
 
@@ -49,6 +50,10 @@ Chưa ai tới tận nơi hay gọi điện cho chỗ nào. Giờ và giá là t
 | Nguồn từ năm 2025 | ${count((p) => !!p.srcDate && p.srcDate >= '2025')} |
 
 Thiếu giờ hoặc giá thì app ghi rõ là chưa chắc, không tự đoán.
+
+## Vùng còn thiếu
+
+${list(Object.entries(KNOWN_GAPS).map(([id, g]) => `${names.get(id) ?? id}: ${[g.few, g.noFood].filter(Boolean).join('; ')}.`))}
 
 ## Nguồn cũ hơn năm 2025
 

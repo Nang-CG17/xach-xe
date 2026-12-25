@@ -4,7 +4,7 @@ File này do `npm run data` tự viết, đừng sửa tay. Bản dữ liệu ng
 
 ## Có gì
 
-- 412 địa điểm: 200 trong TP.HCM, 105 đi về trong ngày, 107 đi qua đêm.
+- 439 địa điểm: 200 trong TP.HCM, 122 đi về trong ngày, 117 đi qua đêm.
 - 39 vùng, trong đó 33 vùng chạy xe máy tới được.
 - 18 sự kiện, 5 cái ngày còn là dự kiến.
 
@@ -22,13 +22,18 @@ Chưa ai tới tận nơi hay gọi điện cho chỗ nào. Giờ và giá là t
 | Mục | Có số liệu |
 | --- | --- |
 | Toạ độ đã đối chiếu, trong TP.HCM | 170/200 (85%) |
-| Toạ độ đã đối chiếu, tất cả | 281/412 (68%) |
-| Giờ mở cửa | 264/412 (64%) |
-| Giá | 293/412 (71%) |
-| Ngày nghỉ trong tuần | 182/412 (44%) |
-| Nguồn từ năm 2025 | 403/412 (98%) |
+| Toạ độ đã đối chiếu, tất cả | 290/439 (66%) |
+| Giờ mở cửa | 278/439 (63%) |
+| Giá | 300/439 (68%) |
+| Ngày nghỉ trong tuần | 189/439 (43%) |
+| Nguồn từ năm 2025 | 430/439 (98%) |
 
 Thiếu giờ hoặc giá thì app ghi rõ là chưa chắc, không tự đoán.
+
+## Vùng còn thiếu
+
+- Hồ Dầu Tiếng - Núi Cậu: chưa quán nào có nguồn từ năm 2025, bản đồ OpenStreetMap chỉ có danh sách nhập từ nhiều năm trước. Nhớ ăn ở thị trấn Dầu Tiếng hoặc mang theo.
+- Tà Đùng: chỉ tìm được ba chỗ đủ nguồn: điểm ngắm hồ, bến thuyền và nhà hàng Topview.
 
 ## Nguồn cũ hơn năm 2025
 

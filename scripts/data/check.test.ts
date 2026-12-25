@@ -101,6 +101,29 @@ describe('checkCatalog', () => {
     }
     const out = checkCatalog({ places: [], destinations: [d], events: [] }, boundaries, { strict: true })
     expect(out).toHaveLength(3)
+    // Vùng đã khai trong KNOWN_GAPS chỉ được bỏ qua đúng mục đã khai.
+    const known = checkCatalog({ places: [], destinations: [{ ...d, id: 'ta-dung' }], events: [] }, boundaries, {
+      strict: true,
+    })
+    expect(known.some((x) => x.includes('chỉ có 0 chỗ'))).toBe(false)
+    expect(known.some((x) => x.includes('không có chỗ ăn'))).toBe(true)
+  })
+
+  test('vùng đã bù đủ mà còn khai thiếu thì nhắc xoá', () => {
+    const places = ['a', 'b', 'c', 'd'].map((id) => ({ ...good, id, dest: 'ta-dung', cat: 'food' as const }))
+    const d = {
+      id: 'ta-dung',
+      name: 'Tà Đùng',
+      region: 'far' as const,
+      lat: good.lat,
+      lng: good.lng,
+      km: 280,
+      rideH: 7,
+    }
+    const rest = { desc: 'Hồ.', months: null, motoNote: 'Chưa xác nhận.', stayNote: 'Có.', access: 'moto' as const }
+    const dest = { ...d, ...rest, motoSrc: [], checkedAt: null }
+    const out = checkCatalog({ places, destinations: [dest], events: [] }, boundaries, { strict: true })
+    expect(out.some((x) => x.includes('KNOWN_GAPS'))).toBe(true)
   })
 
   test('sự kiện có ngày cuối trước ngày đầu thì báo', () => {

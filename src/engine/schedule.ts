@@ -17,7 +17,11 @@ const SLOT_HOUR: Record<Slot, number> = {
 
 const SLOT_SEQ: Slot[] = ['sang-som', 'sang', 'trua', 'chieu', 'hoang-hon', 'toi', 'khuya']
 const LUNCH = 11.75
-const DINNER = 18.25
+// Trùng với giờ buổi tối bắt đầu, để quán chỉ bán tối mà chưa rõ giờ không bị coi là chưa mở.
+const DINNER = 18.5
+
+/** Chơi xong mà phải đợi lâu hơn mức này mới tới bữa tối thì thôi, về ăn sau. */
+const MAX_WAIT_H = 2
 
 export interface Leg {
   from: number
@@ -36,6 +40,11 @@ export interface Schedule {
   rideMin: number
 }
 
+/** Chỗ có mái che đi sáng hay chiều đều được thì ghé luôn giữa trưa, khỏi đợi tới đầu giờ chiều. */
+function midday(p: Place, at: number, from: number): number {
+  return p.indoor !== false && p.best.includes('sang') && p.best.includes('chieu') ? from : at
+}
+
 /** Giờ muốn có mặt ở một chỗ, trong khung [from, to]. */
 function targetTime(p: Place, meal: number | null, { from, to }: Leg): number {
   const day = startOfDay(from)
@@ -46,7 +55,7 @@ function targetTime(p: Place, meal: number | null, { from, to }: Leg): number {
   for (const slot of SLOT_SEQ) {
     if (!slots.includes(slot)) continue
     const at = atHour(day, SLOT_HOUR[slot])
-    if (at + HOUR <= to && at + 2.5 * HOUR >= from) return Math.max(at, from)
+    if (at + HOUR <= to && at + 2.5 * HOUR >= from) return midday(p, Math.max(at, from), from)
   }
   return from
 }
@@ -81,6 +90,9 @@ export function schedule(items: Place[], leg: Leg): Schedule {
       // Leo núi đi trước nhất: tránh nắng trưa và còn đủ giờ xuống.
       const hike = Number(isHike(b.p)) - Number(isHike(a.p))
       if (hike !== 0 && a.p.cat !== 'food' && b.p.cat !== 'food') return hike
+      // Đã tới bữa thì ăn trước, đừng để chỗ chơi gần hơn chen vào rồi mất bữa.
+      const due = (w: { p: Place; at: number }) => Number(meals.has(w.p.id) && w.at <= out.end)
+      if (due(a) !== due(b) && !isHike(a.p) && !isHike(b.p)) return due(b) - due(a)
       const lateA = Math.max(a.at, out.end) > soonest + HOUR / 2 ? 1 : 0
       const lateB = Math.max(b.at, out.end) > soonest + HOUR / 2 ? 1 : 0
       return lateA - lateB || (lateA ? a.at - b.at : roadKm(cur, a.p) - roadKm(cur, b.p))
@@ -134,5 +146,19 @@ export function scheduleWithSpares(items: Place[], spares: Place[], leg: Leg, ma
     const shifted = next.stops.some((x) => Math.abs(x.arrive - (was.get(x.placeId) ?? x.arrive)) > HOUR / 2)
     if (!shifted) best = next
   }
+  const last = best.places.at(-1)
+  // Đi qua đêm thì đã có chỗ nghỉ, đợi tới tối không sao.
+  if (!leg.day && last?.cat === 'food' && best.stops.length > 1 && waitBeforeLast(best) > MAX_WAIT_H * HOUR) {
+    const drop = (p: Place) => p.id !== last.id
+    return scheduleWithSpares(items.filter(drop), spares.filter(drop), leg, max)
+  }
   return best
+}
+
+/** Thời gian ngồi không trước chặng cuối, đã trừ lúc chạy xe. */
+function waitBeforeLast({ stops, places }: Schedule): number {
+  const [a, b] = stops.slice(-2)
+  const [from, to] = places.slice(-2)
+  if (!a || !b || !from || !to) return 0
+  return b.arrive - a.arrive - a.stay * HOUR - rideMinutes(roadKm(from, to)) * 60_000
 }

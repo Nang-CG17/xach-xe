@@ -94,6 +94,7 @@ function singleStop(p: Place, ask: Ask, P: Prep): Keo {
     km: km * 2,
     rideMin: min * 2,
     cost: p.cost,
+    unpriced: p.cost ? 0 : 1,
     weather: briefAt(P.ctx.weather, p, arrive, end),
     reasons: [],
     score: 0,

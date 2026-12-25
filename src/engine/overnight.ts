@@ -4,7 +4,7 @@ import { briefAt } from '../lib/weather'
 import type { Ask, Destination, Keo, Place } from '../types'
 import type { Prep } from './context'
 import { rankPlaces, scheduleWithSpares } from './schedule'
-import { overBudget, type Reason, sumCost, topReasons } from './score'
+import { countUnpriced, overBudget, type Reason, sumCost, topReasons } from './score'
 import { destScore, highlights, rideFrom, tripWeather } from './trip'
 
 /** Chạy xa hơn mức này thì hai ngày là quá gấp. */
@@ -94,6 +94,7 @@ export function buildOvernight(d: Destination, ask: Ask, P: Prep): Keo | null {
     km: ride.km * 2 + s1.km + s2.km,
     rideMin: Math.round(ride.hours * 120) + s1.rideMin + s2.rideMin,
     cost,
+    unpriced: countUnpriced([...s1.places, ...s2.places]),
     weather,
     reasons: topReasons(reasons),
     score,

@@ -6,7 +6,7 @@ import { briefAt } from '../lib/weather'
 import type { Ask, Destination, Home, Keo, WeatherBrief } from '../types'
 import type { Prep } from './context'
 import { rankPlaces, scheduleWithSpares } from './schedule'
-import { overBudget, RAINY, type Reason, type Scored, sumCost, topReasons } from './score'
+import { countUnpriced, overBudget, RAINY, type Reason, type Scored, sumCost, topReasons } from './score'
 
 export interface Ride {
   km: number
@@ -127,6 +127,7 @@ export function buildTrip(d: Destination, ask: Ask, P: Prep): Keo | null {
     km: ride.km * 2 + sch.km,
     rideMin: Math.round(ride.hours * 120) + sch.rideMin,
     cost,
+    unpriced: countUnpriced(sch.places),
     weather,
     reasons: topReasons(reasons),
     score,

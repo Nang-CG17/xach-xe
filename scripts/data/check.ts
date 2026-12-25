@@ -19,6 +19,14 @@ const PHONE = /(?<!\d)(?:(?:\+84|0)[ .]?\d{2,3}[ .]?\d{3}[ .]?\d{2,4}|1[89]00[ .
 const MAX_KM_OUTSIDE = { hcm: 0.3, near: 1, far: 1.5 }
 const MAX_KM_FROM_DEST = 65
 const MIN_PLACES_PER_DEST = 4
+/** Vùng chưa đạt mức tối thiểu và lý do. In ra trong data/BAO-CAO.md. Bù đủ rồi thì phải xoá dòng này. */
+export const KNOWN_GAPS: Record<string, { few?: string; noFood?: string }> = {
+  'ho-dau-tieng': {
+    noFood:
+      'chưa quán nào có nguồn từ năm 2025, bản đồ OpenStreetMap chỉ có danh sách nhập từ nhiều năm trước. Nhớ ăn ở thị trấn Dầu Tiếng hoặc mang theo',
+  },
+  'ta-dung': { few: 'chỉ tìm được ba chỗ đủ nguồn: điểm ngắm hồ, bến thuyền và nhà hàng Topview' },
+}
 /** Loại dễ đóng cửa nhất, bắt buộc có nguồn từ năm này trở đi. */
 const BUSINESS = ['cafe', 'food', 'activity']
 const FRESH_YEAR = 2025
@@ -114,8 +122,12 @@ function checkDestination(d: Destination, places: Place[], opt: CheckOptions): s
   if (d.region === 'far' && !d.stayNote) bad.push('vùng qua đêm thiếu stayNote')
   if (opt.strict) {
     const open = places.filter((p) => p.dest === d.id && p.closed === null)
-    if (open.length < MIN_PLACES_PER_DEST) bad.push(`chỉ có ${open.length} chỗ`)
-    if (!open.some((p) => p.cat === 'food')) bad.push('không có chỗ ăn')
+    const gap = KNOWN_GAPS[d.id]
+    const few = open.length < MIN_PLACES_PER_DEST
+    const noFood = !open.some((p) => p.cat === 'food')
+    if (few && !gap?.few) bad.push(`chỉ có ${open.length} chỗ`)
+    if (noFood && !gap?.noFood) bad.push('không có chỗ ăn')
+    if ((gap?.few && !few) || (gap?.noFood && !noFood)) bad.push('đã bù đủ, xoá dòng trong KNOWN_GAPS')
     if (d.motoSrc.length === 0 && !d.motoNote?.toLowerCase().includes('chưa xác nhận')) {
       bad.push('motoNote không có nguồn mà cũng không ghi "chưa xác nhận"')
     }

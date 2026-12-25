@@ -4,7 +4,7 @@ import { HOUR, hourOf } from '../lib/time'
 import { briefAt } from '../lib/weather'
 import type { Ask, Cat, Keo, LatLng, Place, Stop } from '../types'
 import type { Prep } from './context'
-import { overBudget, type Scored, scorePlace, sumCost, topReasons } from './score'
+import { countUnpriced, overBudget, type Scored, scorePlace, sumCost, topReasons } from './score'
 
 export type CitySpan = 'short' | 'half' | 'day'
 
@@ -139,6 +139,7 @@ export function buildCity(anchor: Place, anchorScore: Scored, ask: Ask, P: Prep,
     km: km + backKm,
     rideMin: rideMin + backMin,
     cost,
+    unpriced: countUnpriced(chosen),
     weather: briefAt(P.ctx.weather, anchor, ask.start, end),
     reasons: topReasons(anchorScore.reasons),
     score,

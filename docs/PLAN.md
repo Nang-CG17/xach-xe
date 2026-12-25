@@ -167,18 +167,18 @@ Cách ghi: `[x]` xong và đã kiểm tra, `[~]` đang làm, `[ ]` chưa làm.
 - Nhìn ảnh ở 375 và 320, cả sáng và tối.
 - Chưa thử được: điện thoại thật, cài ra màn hình chính.
 
-### Giai đoạn 1: Kho dữ liệu (đang làm: 1.7, chờ hai lô chỗ mới)
+### Giai đoạn 1: Kho dữ liệu
 - [x] 1.1 Mở rộng schema: `access` cho vùng đến, `closedDays`, `geo`, `checkedAt`, `closed` cho địa điểm, định dạng sự kiện. Sửa `data/SCHEMA.md` và `src/types.ts` cùng lúc
 - [x] 1.2 `scripts/data/merge.ts` và `rules.ts`: 436 còn 418 chỗ, 40 vùng. Gộp 5 file thô, gộp mã trùng và cặp gần trùng, gộp vùng trùng, đánh dấu "tiện đường". Phần gộp là hàm thuần, có test
 - [x] 1.3 Lô thử m1 (24 chỗ): tự mở 6 nguồn, khớp cả 6. Thử một lô 25 chỗ với subagent, tự đối chiếu nguồn, chỉnh lại đề bài rồi mới chạy hàng loạt
 - [x] 1.4 Xác minh nhóm bắt buộc: khoảng 35 cơ sở kinh doanh nội thành, 112 chỗ qua đêm, các chỗ bị đánh dấu ở file đi trong ngày
 - [x] 1.5 Xác minh ghi chú đường xe máy của cả 40 vùng, kèm `access`
 - [x] 1.6 Các chỗ còn lại: toạ độ, giờ mở cửa, ngày nghỉ. Đủ 20 lô
-- [~] 1.7 Bổ sung chỗ ăn, cà phê, vùng thiếu, quận ngoài trung tâm, cắm trại
+- [x] 1.7 Bổ sung chỗ ăn, cà phê, vùng thiếu, quận ngoài trung tâm, cắm trại. Kho còn 439 chỗ, 39 vùng. Hai vùng chưa đạt mức tối thiểu, khai ở `KNOWN_GAPS` trong `scripts/data/check.ts`: Hồ Dầu Tiếng chưa có chỗ ăn, Tà Đùng chỉ có 3 chỗ. Đã thử tìm web, OpenStreetMap và ô tìm kiếm của các trang du lịch mà không đủ bằng chứng
 - [x] 1.8 Sự kiện đầu năm và mùa Tết 2027: 18 cái, 5 cái ngày còn là dự kiến
 - [x] 1.9 Toạ độ: Photon, số nhà trên OpenStreetMap (Overpass), điểm chốt tay ở `data/geo-fixed.json`, rồi kiểm đúng quận huyện cũ. Nội thành đối chiếu được 170/200 (85%)
-- [x] 1.10 `check.ts` chạy trong CI, xuất `public/data/*.json` và `data/BAO-CAO.md` (tự sinh), `links.ts` mở thử link nguồn: 0 link chết, 391/402 trang nhắc đúng tên
-- [~] 1.11 Rút ngẫu nhiên 30 chỗ tự đối chiếu nguồn: 29 khớp, 1 lệch giá (công viên sinh thái Hóc Môn, đã sửa). Còn cổng kiểm tra giai đoạn 1
+- [x] 1.10 `check.ts` chạy trong CI, xuất `public/data/*.json` và `data/BAO-CAO.md` (tự sinh), `links.ts` mở thử link nguồn: 0 link chết, 447 trang nhắc đúng tên, 10 trang không thấy tên (4 cái là PDF)
+- [~] 1.11 Rút ngẫu nhiên 30 chỗ tự đối chiếu nguồn: 29 khớp, 1 lệch giá (công viên sinh thái Hóc Môn, đã sửa). Rút thêm 10 chỗ ở các lô bổ sung: khớp cả 10. Còn cổng kiểm tra giai đoạn 1
 
 ### Giai đoạn 2: Bộ máy gợi ý (làm xen với giai đoạn 1)
 - [x] 2.1 Tách `src/engine/`, vá 5 lỗ hổng ở mục 1.1, thêm sự kiện và ngày nghỉ
@@ -196,6 +196,10 @@ Cách ghi: `[x]` xong và đã kiểm tra, `[~]` đang làm, `[ ]` chưa làm.
 - **Chỗ không chắc còn mở:** cơ sở kinh doanh chỉ giữ khi có ít nhất hai nguồn và nguồn mới nhất từ 05/2025, còn lại bỏ. Bằng chứng nằm trong trường `_evidence` của file vá.
 - **Bỏ vùng Cam Ranh:** Bình Ba, Bình Hưng nằm trong khu bảo vệ căn cứ quân sự, tỉnh yêu cầu dừng du lịch từ 06/2026.
 - **Luật gợi ý thêm sau khi đọc tay:** leo núi đi đầu ngày, đủ thời gian và xong trước 16 giờ; cắm trại chỉ có trong chuyến ngủ lại; sau 23 giờ không rủ ra công viên; ngân sách tính cho cả kèo; đi xa mà trống buổi sáng thì lấp thêm chỗ; "vận động" chỉ tính chỗ có gắn nhãn đó, không tính workshop.
+- **Thêm luật xếp lịch:** tới bữa thì ăn trước, dù chỗ chơi khác gần hơn; đi về trong ngày không ngồi đợi quá 2 tiếng chỉ để ăn tối; chỗ có mái che được ghé giữa trưa.
+- **Giá kèo:** có chỗ chưa rõ giá thì ghi "chưa tính N chỗ", không bao giờ ghi "Miễn phí". Trường `unpriced` của `Keo`.
+- **Chỗ mới chỉ có một nguồn** (vài quán ở Trảng Bom, Long Khánh, Nhơn Trạch, Trị An, Cổ Thạch) vẫn giữ vì nguồn từ 2025-2026, ghi rõ ở `_unconfirmed`. Quán có nguồn mới nhất trước 05/2025 thì bỏ.
+- **Vùng chưa có chỗ ăn hoặc chưa rõ quán** thì trang lịch trình (giai đoạn 3) phải nhắc người dùng ăn dọc đường.
 - **Toạ độ nhà** gửi đi hỏi thời tiết làm tròn 0,1 độ (cỡ 11 km).
 - **Biome thay cho ESLint + Prettier.** `typescript-eslint` chỉ hỗ trợ TypeScript dưới 6.1, dự án dùng 7.1. Biome là một gói, bắt được lỗi dùng hook sai.
 - **Màu:** nhận nguyên bảng ở `docs/DESIGN.md`. Sáng, tối hoặc theo máy, đổi được trong Cài đặt (`data-theme` trên thẻ `html`). Sáu loại địa điểm phân biệt bằng icon và nhãn, không có màu riêng. Xưng "mình" và "bạn". Phông 400, 500, 600, 700. Không dùng rung.

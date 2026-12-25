@@ -1,0 +1,650 @@
+{
+ "date": "2026-12-26",
+ "note": "Địa điểm bổ sung (lô a3)",
+ "addPlaces": [
+  {
+   "id": "topview-ta-dung",
+   "name": "Tà Đùng Topview (Nhà chú Đông)",
+   "cat": "food",
+   "tags": [
+    "ngắm hồ",
+    "săn ảnh",
+    "đồi cao"
+   ],
+   "area": "Đắk Glong",
+   "region": "far",
+   "dest": "ta-dung",
+   "address": "Thôn 3, xã Đắk Som, Đắk Glong",
+   "lat": 11.9462,
+   "lng": 107.9858,
+   "desc": "Nhà hàng kiêm cà phê, chỗ nghỉ trên đỉnh đồi, ngồi là thấy cả lòng hồ Tà Đùng với các đảo nhỏ. Món hay được nhắc là gà nướng cơm lam và cá lăng.",
+   "hours": null,
+   "open": null,
+   "best": [
+    "sang",
+    "chieu",
+    "hoang-hon"
+   ],
+   "dur": 1.5,
+   "cost": [
+    50,
+    150
+   ],
+   "indoor": "mixed",
+   "vibes": [
+    "ngam-canh",
+    "thien-nhien",
+    "song-ao"
+   ],
+   "who": [
+    "solo",
+    "doi",
+    "ban",
+    "gia-dinh"
+   ],
+   "months": null,
+   "tips": "Đường QL28 nhiều đèo dốc, kiểm tra phanh và tránh chạy tối. Vé vào thường gồm một phần nước.",
+   "src": "https://haidangtravel.com/cam-nang-du-lich/topview-ta-dung-co-gi-choi-gia-ve-kinh-nghiem",
+   "closedDays": null,
+   "srcDate": "2026-07",
+   "_evidence": [
+    {
+     "url": "https://haidangtravel.com/cam-nang-du-lich/topview-ta-dung-co-gi-choi-gia-ve-kinh-nghiem",
+     "date": "2026-07",
+     "says": "Điểm ngắm hồ trên đồi ở Đắk Som, có cà phê, ăn uống, lưu trú; vé gồm một phần nước."
+    },
+    {
+     "url": "https://dulichcheckin.com/khu-du-lich-ta-dung/",
+     "date": "2026-01",
+     "says": "Vé khoảng 50 nghìn gồm một phần nước hoặc trừ vào tiền ăn."
+    }
+   ],
+   "_unconfirmed": [
+    "cost",
+    "hours"
+   ],
+   "_coord": "ước lượng theo đường"
+  },
+  {
+   "id": "bang-lang-quan-nam-cat-tien",
+   "name": "Bằng Lăng Quán",
+   "cat": "food",
+   "tags": [
+    "cá lăng",
+    "rau rừng",
+    "món quê"
+   ],
+   "area": "Tân Phú (Đồng Nai)",
+   "region": "far",
+   "dest": "nam-cat-tien",
+   "address": "349 Phú Lâm, Nam Cát Tiên, Tân Phú",
+   "lat": 11.4115,
+   "lng": 107.4291,
+   "desc": "Quán rộng, thoáng gần vườn quốc gia, chuyên món sông suối như cá lăng nấu măng chua, cá chép chiên giòn và rau rừng.",
+   "hours": null,
+   "open": null,
+   "best": [
+    "trua",
+    "toi"
+   ],
+   "dur": 1,
+   "cost": null,
+   "indoor": "mixed",
+   "vibes": [
+    "an-uong",
+    "thien-nhien"
+   ],
+   "who": [
+    "solo",
+    "doi",
+    "ban",
+    "gia-dinh"
+   ],
+   "months": null,
+   "tips": "Quán có chỗ để xe, tiện ghé ăn trước hoặc sau khi vào vườn.",
+   "src": "https://nhatrangenjoy.com/nhung-diem-an-uong-noi-bat-danh-cho-du-khach-o-nam-cat-tien/",
+   "closedDays": null,
+   "srcDate": "2025-12",
+   "_evidence": [
+    {
+     "url": "https://nhatrangenjoy.com/nhung-diem-an-uong-noi-bat-danh-cho-du-khach-o-nam-cat-tien/",
+     "date": "2025-12",
+     "says": "Quán ở 349 Phú Lâm, rộng, có chỗ đậu xe, món cá lăng, cá chép, rau rừng."
+    },
+    {
+     "url": "https://successluggage.com/kham-pha-am-thuc-nam-cat-tien-goi-y-nhung-diem-an-uong-hap-dan.html",
+     "date": "2025-08",
+     "says": "Quán gần vườn quốc gia, nổi bật rau rừng, cá lăng măng chua."
+    }
+   ],
+   "_unconfirmed": [
+    "hours",
+    "cost"
+   ],
+   "_coord": "ước lượng theo đường"
+  },
+  {
+   "id": "hai-san-mai-trinh-la-gi",
+   "name": "Hải sản Mai Trinh",
+   "cat": "food",
+   "tags": [
+    "hải sản",
+    "bình dân",
+    "sát biển"
+   ],
+   "area": "La Gi",
+   "region": "far",
+   "dest": "la-gi",
+   "address": "Khu du lịch Đồi Dương, đường Cách Mạng Tháng Tám, La Gi",
+   "lat": 10.6705,
+   "lng": 107.7907,
+   "desc": "Quán hải sản giá mềm ngay mặt biển Đồi Dương, sân rộng, ăn xong xuống tắm biển được.",
+   "hours": "07:00-23:30",
+   "open": [
+    7,
+    23.5
+   ],
+   "best": [
+    "trua",
+    "hoang-hon",
+    "toi"
+   ],
+   "dur": 1.5,
+   "cost": null,
+   "indoor": "mixed",
+   "vibes": [
+    "an-uong",
+    "ngam-canh"
+   ],
+   "who": [
+    "doi",
+    "ban",
+    "gia-dinh"
+   ],
+   "months": null,
+   "tips": "Hỏi giá theo ký trước khi gọi món.",
+   "src": "https://dulichhaisonviet.com/tin-tuc-du-lich/quan-an-hai-san-ngon-o-lagi",
+   "closedDays": null,
+   "srcDate": "2025",
+   "_evidence": [
+    {
+     "url": "https://dulichhaisonviet.com/tin-tuc-du-lich/quan-an-hai-san-ngon-o-lagi",
+     "date": "2025",
+     "says": "Mai Trinh ngay biển Đồi Dương, giá bình dân, mở 7:00-23:30, bãi xe lớn."
+    },
+    {
+     "url": "https://ticotravel.com.vn/quan-an-lagi/",
+     "date": "2025-05",
+     "says": "Bài cập nhật 2025 liệt kê quán Mai Trinh."
+    }
+   ],
+   "_unconfirmed": [
+    "cost",
+    "hours"
+   ],
+   "_coord": "khớp"
+  },
+  {
+   "id": "nha-hang-vuon-lan-lien-huong",
+   "name": "Nhà hàng Vườn Lan",
+   "cat": "food",
+   "tags": [
+    "hải sản",
+    "sân vườn",
+    "đặc sản"
+   ],
+   "area": "Tuy Phong",
+   "region": "far",
+   "dest": "co-thach",
+   "address": "Đường Võ Thị Sáu, xã Liên Hương, Tuy Phong",
+   "lat": 11.2152,
+   "lng": 108.7227,
+   "desc": "Nhà hàng sân vườn ở Liên Hương, chuyên hải sản tươi và món đặc sản địa phương.",
+   "hours": "09:00-22:00",
+   "open": [
+    9,
+    22
+   ],
+   "best": [
+    "trua",
+    "toi"
+   ],
+   "dur": 1.5,
+   "cost": null,
+   "indoor": "mixed",
+   "vibes": [
+    "an-uong"
+   ],
+   "who": [
+    "doi",
+    "ban",
+    "gia-dinh"
+   ],
+   "months": null,
+   "tips": "Từ bãi đá Cổ Thạch chạy về trung tâm Liên Hương để ăn trưa hoặc tối.",
+   "src": "https://lienhuong.vn/kham-pha-6-quan-an-ngon-view-dep-tai-lien-huong/",
+   "closedDays": null,
+   "srcDate": "2026-05",
+   "_evidence": [
+    {
+     "url": "https://lienhuong.vn/kham-pha-6-quan-an-ngon-view-dep-tai-lien-huong/",
+     "date": "2026-05",
+     "says": "Vườn Lan ở Võ Thị Sáu (mã 6P8F+33Q), mở 9:00-22:00, hải sản tươi."
+    }
+   ],
+   "_unconfirmed": [
+    "cost",
+    "hours"
+   ],
+   "_coord": "khớp"
+  },
+  {
+   "id": "ca-phe-tung-da-lat",
+   "name": "Cà phê Tùng",
+   "cat": "cafe",
+   "tags": [
+    "lâu năm",
+    "hoài cổ",
+    "nhạc trịnh"
+   ],
+   "area": "Đà Lạt",
+   "region": "far",
+   "dest": "da-lat",
+   "address": "6 Khu Hòa Bình, Đà Lạt",
+   "lat": 11.9434,
+   "lng": 108.4361,
+   "desc": "Quán cà phê hơn nửa thế kỷ giữa khu Hòa Bình, bàn ghế cũ, nhạc xưa, hợp ngồi chậm nhìn Đà Lạt kiểu ngày trước.",
+   "hours": "07:00-21:30",
+   "open": [
+    7,
+    21.5
+   ],
+   "best": [
+    "sang",
+    "toi"
+   ],
+   "dur": 1,
+   "cost": [
+    25,
+    50
+   ],
+   "indoor": true,
+   "vibes": [
+    "yen-tinh",
+    "chill",
+    "van-hoa"
+   ],
+   "who": [
+    "solo",
+    "doi",
+    "ban"
+   ],
+   "months": null,
+   "tips": "Gần chợ Đà Lạt, khu trung tâm đông nên tìm chỗ gửi xe máy quanh chợ.",
+   "src": "https://hoaxuongrong.vn/cafe-da-lat/",
+   "closedDays": null,
+   "srcDate": "2026-08",
+   "_evidence": [
+    {
+     "url": "https://hoaxuongrong.vn/cafe-da-lat/",
+     "date": "2026-08",
+     "says": "Cafe Tùng, 6 Khu Hòa Bình, 7:00-21:30, 25-50 nghìn."
+    }
+   ],
+   "_unconfirmed": [],
+   "_coord": "ước lượng theo đường"
+  },
+  {
+   "id": "me-linh-coffee-garden",
+   "name": "Mê Linh Coffee Garden",
+   "cat": "cafe",
+   "tags": [
+    "view hồ",
+    "đồi cà phê",
+    "ngắm cảnh"
+   ],
+   "area": "Đà Lạt",
+   "region": "far",
+   "dest": "da-lat",
+   "address": "Tổ 20, thôn 4, xã Tà Nung, Đà Lạt",
+   "lat": 11.9001,
+   "lng": 108.3467,
+   "desc": "Quán gỗ giữa vườn cà phê ở Tà Nung, nhìn ra đồi núi và mặt hồ, có pha cà phê chồn.",
+   "hours": "08:00-17:00",
+   "open": [
+    8,
+    17
+   ],
+   "best": [
+    "sang",
+    "chieu"
+   ],
+   "dur": 1.5,
+   "cost": [
+    30,
+    110
+   ],
+   "indoor": "mixed",
+   "vibes": [
+    "ngam-canh",
+    "thien-nhien",
+    "chill"
+   ],
+   "who": [
+    "solo",
+    "doi",
+    "ban",
+    "gia-dinh"
+   ],
+   "months": null,
+   "tips": "Cách trung tâm khoảng 20 km, qua đèo Tà Nung: chạy chậm, tránh ngày mưa sương dày.",
+   "src": "https://dulichcaonguyen.com/review-me-linh-coffee-garden-da-lat-2026-view-ho-cuc-pham/",
+   "closedDays": [],
+   "srcDate": "2026-07",
+   "_evidence": [
+    {
+     "url": "https://dulichcaonguyen.com/review-me-linh-coffee-garden-da-lat-2026-view-ho-cuc-pham/",
+     "date": "2026-07",
+     "says": "Địa chỉ thôn 4 Tà Nung, 8h-17h, cà phê đen 30 nghìn."
+    },
+    {
+     "url": "https://latour.vn/tin-tuc/review-me-linh-coffee-garden-da-lat-2026-view-ho-cuc-dinh-1630.html",
+     "date": "2026-03",
+     "says": "Mở 8h-17h hằng ngày, đồ uống tới 110 nghìn."
+    }
+   ],
+   "_unconfirmed": [],
+   "_coord": "khớp"
+  },
+  {
+   "id": "sunset-chill-coffee-bao-loc",
+   "name": "Sunset Chill Coffee",
+   "cat": "cafe",
+   "tags": [
+    "hoàng hôn",
+    "lưng đồi",
+    "ngắm mây"
+   ],
+   "area": "Bảo Lộc",
+   "region": "far",
+   "dest": "bao-loc",
+   "address": "Hẻm 963 Trần Phú, khu Đồi Gió, Bảo Lộc",
+   "lat": 11.5429,
+   "lng": 107.8106,
+   "desc": "Quán rộng nằm lưng chừng đồi, chiều ngắm mặt trời lặn trên thành phố và các dãy đồi.",
+   "hours": "06:30-22:00",
+   "open": [
+    6.5,
+    22
+   ],
+   "best": [
+    "chieu",
+    "hoang-hon"
+   ],
+   "dur": 1.5,
+   "cost": [
+    28,
+    45
+   ],
+   "indoor": "mixed",
+   "vibes": [
+    "ngam-canh",
+    "chill",
+    "lang-man"
+   ],
+   "who": [
+    "doi",
+    "ban",
+    "solo"
+   ],
+   "months": null,
+   "tips": "Đường vào là hẻm lên đồi, mưa trơn thì đi chậm.",
+   "src": "https://mia.vn/cam-nang-du-lich/tan-huong-thien-nhien-bao-loc-tuoi-mat-tai-sunset-chill-coffee-6327",
+   "closedDays": [],
+   "srcDate": "2026-07",
+   "_evidence": [
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/tan-huong-thien-nhien-bao-loc-tuoi-mat-tai-sunset-chill-coffee-6327",
+     "date": "2026-07",
+     "says": "Hẻm 963 Trần Phú, 6:30-22:00 hằng ngày, 28-45 nghìn."
+    },
+    {
+     "url": "https://emaland.vn/tin-tuc/top-3-nhung-quan-ca-phe-nen-den-o-bao-loc/",
+     "date": "2025-06",
+     "says": "Quán lưng đồi ngắm hoàng hôn, giá vừa phải."
+    }
+   ],
+   "_unconfirmed": [],
+   "_coord": "ước lượng theo đường"
+  },
+  {
+   "id": "cafe-o-cap-vung-tau",
+   "name": "Cafe Ô Cấp",
+   "cat": "cafe",
+   "tags": [
+    "view biển",
+    "cây xanh",
+    "lâu năm"
+   ],
+   "area": "Vũng Tàu",
+   "region": "near",
+   "dest": "vung-tau",
+   "address": "80 Hạ Long, Vũng Tàu",
+   "lat": 10.3324,
+   "lng": 107.0734,
+   "desc": "Quán quen ven đường Hạ Long, nhiều cây, có lối đá dẫn xuống sát biển.",
+   "hours": "06:00-23:00",
+   "open": [
+    6,
+    23
+   ],
+   "best": [
+    "sang",
+    "hoang-hon",
+    "toi"
+   ],
+   "dur": 1.5,
+   "cost": null,
+   "indoor": false,
+   "vibes": [
+    "ngam-canh",
+    "chill"
+   ],
+   "who": [
+    "solo",
+    "doi",
+    "ban",
+    "gia-dinh"
+   ],
+   "months": null,
+   "tips": "Nên đi ngày nắng ráo, chỗ ngồi chủ yếu ngoài trời.",
+   "src": "https://mia.vn/cam-nang-du-lich/top-ca-phe-vung-tau-19529",
+   "closedDays": null,
+   "srcDate": "2026-04",
+   "_evidence": [
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/top-ca-phe-vung-tau-19529",
+     "date": "2026-04",
+     "says": "80 Hạ Long, mở 6:00-23:00, nhiều cây, lối xuống biển."
+    }
+   ],
+   "_unconfirmed": [
+    "cost"
+   ],
+   "_coord": "khớp"
+  },
+  {
+   "id": "soho-coffee-vung-tau",
+   "name": "SOHO Coffee Vũng Tàu",
+   "cat": "cafe",
+   "tags": [
+    "view biển",
+    "hoàng hôn",
+    "bánh ngọt"
+   ],
+   "area": "Vũng Tàu",
+   "region": "near",
+   "dest": "vung-tau",
+   "address": "66 Hạ Long, Vũng Tàu",
+   "lat": 10.3411,
+   "lng": 107.0737,
+   "desc": "Quán nhiều tầng tông hồng trắng, cửa kính và ban công nhìn thẳng ra biển, có bánh ngọt ăn kèm.",
+   "hours": "07:00-23:00",
+   "open": [
+    7,
+    23
+   ],
+   "best": [
+    "chieu",
+    "hoang-hon",
+    "toi"
+   ],
+   "dur": 1.5,
+   "cost": null,
+   "indoor": true,
+   "vibes": [
+    "ngam-canh",
+    "song-ao",
+    "lang-man"
+   ],
+   "who": [
+    "doi",
+    "ban",
+    "solo"
+   ],
+   "months": null,
+   "tips": "Lên tầng trên để nhìn biển thoáng nhất.",
+   "src": "https://mia.vn/cam-nang-du-lich/top-ca-phe-vung-tau-19529",
+   "closedDays": null,
+   "srcDate": "2026-04",
+   "_evidence": [
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/top-ca-phe-vung-tau-19529",
+     "date": "2026-04",
+     "says": "66 Hạ Long, 7:00-23:00, tầng thượng nhìn ra biển."
+    },
+    {
+     "url": "https://www.greensm.com/vn-vi/news/cafe-view-bien-vung-tau",
+     "date": "2025-03",
+     "says": "SOHO trệt và hai lầu, cà phê và bánh, view biển."
+    }
+   ],
+   "_unconfirmed": [
+    "cost"
+   ],
+   "_coord": "ước lượng theo đường"
+  },
+  {
+   "id": "sunset-on-the-beach-mui-ne",
+   "name": "Sunset On The Beach",
+   "cat": "cafe",
+   "tags": [
+    "view biển",
+    "ăn sáng",
+    "mèo"
+   ],
+   "area": "Phan Thiết",
+   "region": "far",
+   "dest": "mui-ne",
+   "address": "167 Nguyễn Đình Chiểu, Mũi Né",
+   "lat": 10.9529,
+   "lng": 108.2148,
+   "desc": "Quán nhỏ kiêm đồ ăn ở Hàm Tiến, chủ quán nhiệt tình, có tầng lầu nhìn biển và góc làm đồ thủ công.",
+   "hours": "06:30-22:30",
+   "open": [
+    6.5,
+    22.5
+   ],
+   "best": [
+    "sang",
+    "hoang-hon"
+   ],
+   "dur": 1.5,
+   "cost": null,
+   "indoor": "mixed",
+   "vibes": [
+    "chill",
+    "ngam-canh"
+   ],
+   "who": [
+    "solo",
+    "doi",
+    "ban",
+    "gia-dinh"
+   ],
+   "months": null,
+   "tips": "Quán đã dời sang phía đối diện đường so với chỗ cũ, bản đồ có thể còn chỉ vị trí cũ.",
+   "src": "https://mia.vn/cam-nang-du-lich/sunset-on-the-beach-21369",
+   "closedDays": null,
+   "srcDate": "2026-08",
+   "_evidence": [
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/sunset-on-the-beach-21369",
+     "date": "2026-08",
+     "says": "167 Nguyễn Đình Chiểu, 6:30-22:30; cuối 2025 dời sang bên kia đường."
+    }
+   ],
+   "_unconfirmed": [
+    "cost"
+   ],
+   "_coord": "ước lượng theo đường"
+  },
+  {
+   "id": "soho-coffee-mui-ne",
+   "name": "SOHO Coffee Mũi Né",
+   "cat": "cafe",
+   "tags": [
+    "view biển",
+    "làng chài",
+    "nhiều tầng"
+   ],
+   "area": "Phan Thiết",
+   "region": "far",
+   "dest": "mui-ne",
+   "address": "180-182 Huỳnh Thúc Kháng, Mũi Né",
+   "lat": 10.9449,
+   "lng": 108.2715,
+   "desc": "Quán nhiều tầng gần làng chài, ngồi trên cao nhìn thuyền thúng và tàu cá neo ngoài khơi.",
+   "hours": "06:30-22:30",
+   "open": [
+    6.5,
+    22.5
+   ],
+   "best": [
+    "sang",
+    "chieu",
+    "hoang-hon"
+   ],
+   "dur": 1,
+   "cost": null,
+   "indoor": "mixed",
+   "vibes": [
+    "ngam-canh",
+    "song-ao",
+    "chill"
+   ],
+   "who": [
+    "solo",
+    "doi",
+    "ban",
+    "gia-dinh"
+   ],
+   "months": null,
+   "tips": "Ghé sau khi dạo làng chài Mũi Né.",
+   "src": "https://mia.vn/cam-nang-du-lich/quan-cafe-mui-ne-21321",
+   "closedDays": null,
+   "srcDate": "2026-08",
+   "_evidence": [
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/quan-cafe-mui-ne-21321",
+     "date": "2026-08",
+     "says": "180-182 Huỳnh Thúc Kháng, 6:30-22:30, nhiều tầng nhìn biển."
+    }
+   ],
+   "_unconfirmed": [
+    "cost"
+   ],
+   "_coord": "ước lượng theo đường"
+  }
+ ]
+}

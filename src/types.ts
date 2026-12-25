@@ -156,7 +156,10 @@ export interface Keo {
   km: number
   /** Tổng thời gian ngồi trên xe (phút). */
   rideMin: number
+  /** Tổng giá những chỗ đã biết. Null khi chưa biết giá chỗ nào đáng kể. */
   cost: [number, number] | null
+  /** Số chỗ chưa rõ giá nên chưa tính vào cost. */
+  unpriced: number
   weather: WeatherBrief | null
   reasons: string[]
   score: number

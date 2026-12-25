@@ -9,6 +9,7 @@ import {
   type LucideIcon,
   MapPin,
   Navigation,
+  Pencil,
   TriangleAlert,
   Umbrella,
   Wallet,
@@ -164,6 +165,16 @@ export default function PlacePage() {
             <Navigation size={20} aria-hidden="true" />
             Chỉ đường<span className="sr-only"> bằng Google Maps</span>
           </ButtonLink>
+        ) : null}
+        {p.custom ? (
+          <Button
+            variant="secondary"
+            className="col-span-2"
+            onClick={() => navigate(`/sua-cho/${encodeURIComponent(id)}`)}
+          >
+            <Pencil size={20} aria-hidden="true" />
+            Sửa hoặc xoá chỗ này
+          </Button>
         ) : null}
         <Button
           variant="secondary"

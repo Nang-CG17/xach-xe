@@ -4,7 +4,7 @@
 import { spawn } from 'node:child_process'
 import { mkdirSync } from 'node:fs'
 import { launch } from './cdp.mjs'
-import { keoFlow, offlineFlow } from './flows.mjs'
+import { exploreFlow, keoFlow, offlineFlow } from './flows.mjs'
 
 const local = process.argv[2] === '--local'
 const url = local ? 'http://localhost:4174/' : (process.argv[2] ?? 'https://nang-cg17.github.io/xach-xe/')
@@ -33,6 +33,7 @@ try {
     check(`trang ${tab}`, !wide, wide ? 'có cuộn ngang' : await page.eval('document.querySelector("h1").innerText'))
   }
   const saved = await keoFlow({ browser, page, url, check })
+  await exploreFlow({ page, check })
 
   const fonts = await page.eval(
     'document.fonts.ready.then((f) => [...f].filter((x) => x.family.includes("Be Vietnam Pro") && x.status === "loaded").length)',

@@ -137,6 +137,36 @@ export async function launch() {
         await call('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] })
         await sleep(250)
       },
+      /** Chạm vào phần tử đầu tiên khớp bộ chọn và đang nằm gọn trong màn hình. */
+      async tapAt(selector) {
+        const pos = await page.eval(`(() => {
+          for (const e of document.querySelectorAll(${JSON.stringify(selector)})) {
+            const r = e.getBoundingClientRect()
+            const [x, y] = [r.x + r.width / 2, r.y + r.height / 2]
+            if (e.contains(document.elementFromPoint(x, y))) return { x, y }
+          }
+          return null
+        })()`)
+        if (!pos) throw new Error(`Không chạm được vào ${selector}`)
+        await call('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [pos] })
+        await call('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] })
+        await sleep(250)
+      },
+      /** Gõ vào ô có nhãn này, thay cho chữ đang có. */
+      async fill(label, text) {
+        const focus = `(() => {
+          const want = ${JSON.stringify(label)}
+          const el = [...document.querySelectorAll('input')].find((e) => e.getAttribute('aria-label') === want || [...(e.labels ?? [])].some((l) => l.innerText.trim() === want))
+          el?.focus()
+          el?.select()
+          return Boolean(el)
+        })()`
+        await page.waitFor(focus, 5000).catch(() => {
+          throw new Error(`Không thấy ô "${label}"`)
+        })
+        await call('Input.insertText', { text })
+        await sleep(300)
+      },
       offline: (on) =>
         call('Network.emulateNetworkConditions', {
           offline: on,

@@ -264,6 +264,17 @@
   color: var(--c-bg);
   font: 600 1rem / 1 var(--font-sans);
 }
+/* Một chỗ đứng riêng: chấm cam. Cụm thì vòng đen có số. */
+.map-spot > span {
+  width: 24px;
+  height: 24px;
+  border-color: var(--c-on-brand);
+  background: var(--c-brand);
+}
+.map-on > span {
+  outline: 4px solid var(--c-ink);
+  outline-offset: 2px;
+}
 .map-line {
   stroke: var(--c-brand);
   stroke-width: 4;

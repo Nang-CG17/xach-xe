@@ -31,7 +31,7 @@ export function Sheet({ title, onClose, children, footer }: Props) {
       onClick={(e) => {
         if (e.target === e.currentTarget) onClose()
       }}
-      className="sheet-in m-0 mx-auto mt-auto max-h-[88dvh] w-full max-w-app overflow-hidden rounded-t-sheet bg-bg p-0 text-ink backdrop:bg-ink/60 open:flex"
+      className="sheet-in m-0 mx-auto mt-auto max-h-[88dvh] w-full max-w-app overflow-hidden rounded-t-sheet bg-bg p-0 text-ink backdrop:bg-on-sun/70 open:flex"
     >
       <div className="flex min-h-0 w-full flex-col">
         <div className="flex items-center justify-between gap-4 py-2 pr-2 pl-4">

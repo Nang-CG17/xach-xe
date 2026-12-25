@@ -1,6 +1,8 @@
 import { UserPlus } from 'lucide-react'
 import { useState } from 'react'
 import { fmtDayShort, fmtTime } from '../../lib/time'
+import { useCatalog } from '../../store/catalog'
+import { useUser } from '../../store/user'
 import type { Keo } from '../../types'
 import { Button } from '../../ui/Button'
 import { focusOnShow } from '../../ui/focus'
@@ -11,7 +13,12 @@ import { shareUrl } from './shared'
 /** Rủ người khác đi cùng: quét mã khi ngồi cạnh nhau, gửi link khi ở xa. */
 export function ShareKeo({ keo }: { keo: Keo }) {
   const [state, setState] = useState<'idle' | 'open' | 'closed'>('idle')
+  const spots = useCatalog((s) => s.spots)
+  const custom = useUser((s) => s.data.custom)
+  // Máy khác chỉ có kho chung, không có chỗ tự thêm (kể cả chỗ đã xoá mà kèo cũ còn nhắc tới).
+  const own = keo.stops.some((x) => !spots.has(x.placeId) || custom.some((p) => p.id === x.placeId))
   const url = shareUrl(keo, window.location)
+  if (own) return <p className="text-ink-soft">Kèo này có chỗ bạn tự thêm, máy khác không có nên chưa gửi link được.</p>
   if (!url) return null
   if (state !== 'open') {
     return (

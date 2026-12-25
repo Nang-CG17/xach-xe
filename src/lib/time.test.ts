@@ -41,7 +41,7 @@ describe('chữ hiển thị theo docs/DESIGN.md', () => {
     expect([0.75, 2, 2.25].map(fmtDuration)).toEqual(['45 phút', '2 tiếng', '2 tiếng 15 phút'])
   })
   test('quãng đường', () => {
-    expect([0.8, 4.25, 95.4].map(fmtKm)).toEqual(['800 m', '4,3 km', '95 km'])
+    expect([0.8, 3.02, 4.25, 95.4].map(fmtKm)).toEqual(['800 m', '3 km', '4,3 km', '95 km'])
   })
   test('tiền: miễn phí khác với chưa rõ giá', () => {
     expect(fmtCost(null)).toBe('Chưa rõ giá')

@@ -1,6 +1,9 @@
-import { Heart, Search, SlidersHorizontal, X } from 'lucide-react'
-import { useDeferredValue, useState } from 'react'
+import { Heart, List, Map as MapIcon, Plus, Search, SlidersHorizontal, X } from 'lucide-react'
+import { lazy, Suspense, useDeferredValue, useState } from 'react'
+import { Link } from 'react-router-dom'
 import { useNow } from '../../lib/clock'
+import { HCM_CENTER } from '../../lib/geo'
+import { useOnline } from '../../lib/useOnline'
 import { useCatalog } from '../../store/catalog'
 import { useUser } from '../../store/user'
 import { Button } from '../../ui/Button'
@@ -11,6 +14,8 @@ import { countFilters, explore, type Filter } from './filter'
 import { activeFilters } from './labels'
 import { PlaceCard } from './PlaceCard'
 import { useExplore } from './state'
+
+const PlacesMap = lazy(() => import('./PlacesMap'))
 
 /** Toàn bộ chỗ chơi: tìm, lọc, lưu lại. */
 export default function ExplorePage() {
@@ -26,6 +31,9 @@ export default function ExplorePage() {
   const set = useExplore((s) => s.set)
   const limit = useExplore((s) => s.limit)
   const more = useExplore((s) => s.more)
+  const view = useExplore((s) => s.view)
+  const setView = useExplore((s) => s.setView)
+  const online = useOnline()
   const [filtering, setFiltering] = useState(false)
   // Gõ nhanh thì chữ hiện ngay, danh sách theo sau một nhịp.
   const settled = useDeferredValue(filter)
@@ -39,7 +47,17 @@ export default function ExplorePage() {
 
   return (
     <div className="space-y-4">
-      <h1 className="text-h1 font-bold">Khám phá</h1>
+      <div className="flex items-center justify-between gap-2">
+        <h1 className="whitespace-nowrap text-h1 font-bold">Khám phá</h1>
+        <Button
+          variant="secondary"
+          className="whitespace-nowrap"
+          onClick={() => setView(view === 'map' ? 'list' : 'map')}
+        >
+          {view === 'map' ? <List size={20} aria-hidden="true" /> : <MapIcon size={20} aria-hidden="true" />}
+          {view === 'map' ? 'Danh sách' : 'Bản đồ'}
+        </Button>
+      </div>
       <div className="relative">
         <Search size={20} aria-hidden="true" className="pointer-events-none absolute top-3.5 left-3 text-ink-soft" />
         <input
@@ -103,22 +121,49 @@ export default function ExplorePage() {
       ) : null}
       {items.length > 0 ? (
         <>
-          <p role="status" className="text-ink-soft tabular-nums">
-            {items.length} chỗ, {settled.text.trim() ? 'khớp nhất' : home ? 'gần bạn nhất' : 'gần trung tâm nhất'} đứng
-            trước
-          </p>
-          <ul className="space-y-3">
-            {items.slice(0, limit).map((item) => (
-              <li key={item.place.id} className="lazy-row">
-                <PlaceCard item={item} now={now} showKm={home !== null} />
-              </li>
-            ))}
-          </ul>
-          {items.length > limit ? (
-            <Button ref={(el) => whenNear(el, more)} variant="secondary" className="w-full" onClick={more}>
-              Xem thêm
-            </Button>
-          ) : null}
+          <div className="flex items-center justify-between gap-4">
+            <p role="status" className="text-ink-soft tabular-nums">
+              {items.length} chỗ{view === 'map' ? '' : settled.text.trim() ? ', khớp nhất trước' : ', gần nhất trước'}
+            </p>
+            <Link
+              to="/them-cho"
+              className="press inline-flex min-h-12 shrink-0 items-center gap-1 font-semibold text-brand-deep"
+            >
+              <Plus size={20} aria-hidden="true" />
+              Thêm chỗ
+            </Link>
+          </div>
+          {view === 'map' ? (
+            <>
+              {online ? null : <p>Mất mạng thì bản đồ chỉ có những phần đã xem. Danh sách thì vẫn đủ.</p>}
+              <Suspense fallback={<div className="skeleton-delay h-[62dvh] min-h-80 rounded-card bg-line" />}>
+                <PlacesMap
+                  items={items}
+                  center={home ?? HCM_CENTER}
+                  sig={JSON.stringify(settled)}
+                  filtered={settled.text.trim() !== '' || countFilters(settled) > 0}
+                  now={now}
+                  showKm={home !== null}
+                />
+              </Suspense>
+              <p className="text-ink-soft">Vị trí là ước chừng. Muốn tới đúng chỗ thì bấm chỉ đường.</p>
+            </>
+          ) : (
+            <>
+              <ul className="space-y-3">
+                {items.slice(0, limit).map((item) => (
+                  <li key={item.place.id} className="lazy-row">
+                    <PlaceCard item={item} now={now} showKm={home !== null} />
+                  </li>
+                ))}
+              </ul>
+              {items.length > limit ? (
+                <Button ref={(el) => whenNear(el, more)} variant="secondary" className="w-full" onClick={more}>
+                  Xem thêm
+                </Button>
+              ) : null}
+            </>
+          )}
         </>
       ) : (
         <Nothing filter={settled} />

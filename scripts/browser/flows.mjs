@@ -93,3 +93,82 @@ export async function offlineFlow({ page, saved, check }) {
   await page.waitFor('document.querySelectorAll("main article").length > 0')
   check('mất mạng vẫn bốc được', (await titles(page)).length === 3)
 }
+
+const names = (page) => page.eval('[...document.querySelectorAll("main li a .font-semibold")].map((e) => e.innerText)')
+const summary = (page) => page.eval('document.querySelector("main [role=status]")?.innerText ?? ""')
+
+/** Khám phá: tìm không dấu, lọc, xem một chỗ, muốn đi, ẩn rồi hoàn tác, bản đồ, tự thêm chỗ rồi bốc kèo ra chỗ đó. */
+export async function exploreFlow({ page, check }) {
+  await page.tap('Khám phá', { within: 'nav' })
+  await page.waitFor('document.querySelectorAll("main li a").length > 20')
+  await page.fill('Tìm chỗ chơi', 'ca phe yen tinh')
+  const kinds = await page.eval('[...document.querySelectorAll("main li a")].slice(0, 8).map((a) => a.innerText)')
+  check('tìm "ca phe yen tinh" ra quán cà phê', kinds.length > 4 && kinds.every((t) => t.includes('Cà phê ·')))
+
+  await page.tap('Xoá chữ đang tìm', main)
+  await page.tap('Lọc', main)
+  await page.tap('Văn hóa', { within: 'dialog' })
+  await page.tap('Trong 10 km', { within: 'dialog' })
+  await page.tap('Xem ', { within: 'dialog' })
+  check(
+    'lọc theo loại và tầm xa',
+    (await page.eval('document.querySelectorAll("dialog").length')) === 0,
+    await summary(page),
+  )
+  const [pick] = await names(page)
+  await page.tap(pick, main)
+  await page.waitFor('location.hash.startsWith("#/cho/")')
+  await page.shot('.work/shots/smoke-cho.png')
+  await page.tap('Muốn đi', main)
+  await page.tap('Bốc kèo quanh chỗ này', main)
+  await page.tap('Bốc kèo', { within: 'form' })
+  await page.waitFor('document.querySelector("main article")')
+  check(
+    `bốc kèo quanh ${pick}`,
+    (await page.eval('document.querySelector("main article ol").innerText')).includes(pick),
+  )
+  await page.tap('Quay lại', main)
+  await page.tap('Đừng rủ mình tới đây nữa', main)
+  await page.tap('Hoàn tác', main)
+  check(
+    'hoàn tác ẩn thì vẫn còn muốn đi',
+    await page.eval('document.querySelector("main button[aria-pressed=true]") !== null'),
+  )
+  await page.tap('Đừng rủ mình tới đây nữa', main)
+  await page.tap('Quay lại', main)
+  await page.waitFor('document.querySelectorAll("main li a").length > 0')
+  check('chỗ đã ẩn không còn trong danh sách', !(await names(page)).includes(pick))
+
+  await page.tap('Bản đồ', main)
+  await page.waitFor('document.querySelectorAll(".map-pin").length > 1')
+  await page.waitFor('[...document.querySelectorAll(".leaflet-tile")].some((t) => t.naturalWidth > 0)')
+  for (let i = 0; i < 6 && !(await page.eval('document.querySelector(".map-spot") !== null')); i++) {
+    await page.tapAt('.map-pin')
+    await page.sleep(700)
+  }
+  await page.tapAt('.map-spot')
+  await page.waitFor('document.querySelector("main .leaflet-container ~ div a")')
+  check('chạm một chấm trên bản đồ ra thẻ', true)
+  await page.shot('.work/shots/smoke-ban-do.png')
+  await page.tap('Danh sách', main)
+
+  await page.tap('Thêm chỗ', main)
+  await page.tap('Thêm chỗ này', main)
+  check('thiếu tên thì nhắc ngay tại ô', (await page.text()).includes('Đặt tên cho chỗ này'))
+  await page.fill('Tên chỗ', 'Quán thử của mình')
+  await page.eval(`(() => {
+    const s = document.querySelector('#khu')
+    Object.getOwnPropertyDescriptor(HTMLSelectElement.prototype, 'value').set.call(s, 'Quận 4')
+    s.dispatchEvent(new Event('change', { bubbles: true }))
+  })()`)
+  await page.tap('Thêm chỗ này', main)
+  await page.waitFor('location.hash.startsWith("#/cho/rieng-")')
+  await page.tap('Bốc kèo quanh chỗ này', main)
+  await page.tap('Bốc kèo', { within: 'form' })
+  await page.waitFor('document.querySelector("main article")')
+  check(
+    'bốc kèo ra được chỗ tự thêm',
+    (await page.eval('document.querySelector("main article ol").innerText')).includes('Quán thử của mình'),
+  )
+  await page.shot('.work/shots/smoke-cho-rieng.png')
+}

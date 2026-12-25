@@ -1,12 +1,21 @@
 import { useStore } from 'zustand'
 import { createStore } from 'zustand/vanilla'
+import type { LatLng } from '../../types'
 import { type Filter, NO_FILTER } from './filter'
 
 const PAGE = 40
+/** Đổi điều kiện lọc thì mọi thứ đang xem dở bắt đầu lại. */
+const FRESH = { limit: PAGE, picked: [], camera: null }
 
 interface ExploreState {
   filter: Filter
   view: 'list' | 'map'
+  /** Bản đồ đang nhìn vào đâu, null là chưa mở lần nào hoặc vừa đổi điều kiện lọc. */
+  camera: { center: LatLng; zoom: number } | null
+  setCamera: (camera: ExploreState['camera']) => void
+  /** Những chỗ đang hiện thẻ trên bản đồ. */
+  picked: string[]
+  pick: (ids: string[]) => void
   /** Đang vẽ bao nhiêu thẻ. Cuộn gần hết thì vẽ thêm, quay lại vẫn còn đủ để về đúng chỗ. */
   limit: number
   more: () => void
@@ -20,11 +29,15 @@ interface ExploreState {
 const exploreStore = createStore<ExploreState>()((set) => ({
   filter: NO_FILTER,
   view: 'list',
+  camera: null,
+  setCamera: (camera) => set({ camera }),
+  picked: [],
+  pick: (picked) => set({ picked }),
   limit: PAGE,
   more: () => set((s) => ({ limit: s.limit + PAGE })),
-  set: (patch) => set((s) => ({ filter: { ...s.filter, ...patch }, limit: PAGE })),
+  set: (patch) => set((s) => ({ filter: { ...s.filter, ...patch }, ...FRESH })),
   setView: (view) => set({ view }),
-  reset: () => set({ filter: NO_FILTER, limit: PAGE }),
+  reset: () => set({ filter: NO_FILTER, ...FRESH }),
 }))
 
 export function useExplore<T>(selector: (s: ExploreState) => T): T {

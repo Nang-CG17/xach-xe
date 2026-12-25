@@ -212,12 +212,12 @@ Cách ghi: `[x]` xong và đã kiểm tra, `[~]` đang làm, `[ ]` chưa làm.
 - Chưa thử được: điện thoại thật (nút trong tầm ngón cái, đọc dưới nắng, bàn phím ảo, bảng chia sẻ của máy).
 
 ### Giai đoạn 4: Khám phá
-- [ ] 4.1 Bộ lọc và tìm kiếm là hàm thuần có test: tìm không dấu, lọc theo loại, khu vực, tầm xa, trong nhà hay ngoài trời, đang mở cửa; sắp theo độ khớp rồi tới khoảng cách
-- [ ] 4.2 Kho trên máy lên phiên bản mới có hàm chuyển đổi: muốn đi, đã ẩn, chỗ tự thêm. Bộ gợi ý nhận cả ba, test được ưu tiên kèm lý do và không bao giờ hiện chỗ đã ẩn
-- [ ] 4.3 Màn hình danh sách: ô tìm, bộ lọc, thẻ địa điểm, cuộn mượt với hơn 400 chỗ, trạng thái không có kết quả
-- [ ] 4.4 Trang chi tiết một chỗ: giờ mở, giá, mẹo, nguồn và ngày kiểm tra, chỉ đường, muốn đi, ẩn (có hoàn tác), "bốc kèo quanh chỗ này"
-- [ ] 4.5 Bản đồ toàn kho, tải lười, gom điểm khi thu nhỏ (không thêm thư viện), chạm vào ra thẻ địa điểm
-- [ ] 4.6 Tự thêm chỗ riêng, sửa, xoá; chỉ lưu trên máy; bốc kèo ra được
+- [x] 4.1 Bộ lọc và tìm kiếm là hàm thuần có test: tìm không dấu, lọc theo loại, khu vực, tầm xa, trong nhà hay ngoài trời, đang mở cửa; sắp theo độ khớp rồi tới khoảng cách
+- [x] 4.2 Kho trên máy lên phiên bản mới có hàm chuyển đổi: muốn đi, đã ẩn, chỗ tự thêm. Bộ gợi ý nhận cả ba, test được ưu tiên kèm lý do và không bao giờ hiện chỗ đã ẩn
+- [x] 4.3 Màn hình danh sách: ô tìm, bộ lọc, thẻ địa điểm, cuộn mượt với hơn 400 chỗ, trạng thái không có kết quả
+- [x] 4.4 Trang chi tiết một chỗ: giờ mở, giá, mẹo, nguồn và ngày kiểm tra, chỉ đường, muốn đi, ẩn (có hoàn tác), "bốc kèo quanh chỗ này"
+- [x] 4.5 Bản đồ toàn kho, tải lười, gom điểm khi thu nhỏ (không thêm thư viện), chạm vào ra thẻ địa điểm
+- [x] 4.6 Tự thêm chỗ riêng, sửa, xoá; chỉ lưu trên máy; bốc kèo ra được
 - [ ] 4.7 Thêm luồng vào `scripts/browser/flows.mjs`, soát màn hình, cổng giai đoạn 4
 
 ### Quyết định đã thêm hoặc đổi so với plan

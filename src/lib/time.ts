@@ -101,7 +101,7 @@ export function fmtK(k: number): string {
 
 /** Giá cả kèo. Còn chỗ chưa rõ giá thì nói rõ là chưa tính. */
 export function fmtKeoCost({ cost, unpriced }: { cost: [number, number] | null; unpriced: number }): string {
-  return cost && unpriced > 0 ? `${fmtCost(cost)}, chưa tính ${unpriced} chỗ` : fmtCost(cost)
+  return cost && unpriced > 0 ? `${fmtCost(cost)}, còn ${unpriced} chỗ chưa rõ giá` : fmtCost(cost)
 }
 
 /** Miễn phí chỉ khi biết chắc là [0, 0]; chưa rõ giá là chuyện khác. */

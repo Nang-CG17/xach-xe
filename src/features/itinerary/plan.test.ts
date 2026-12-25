@@ -72,6 +72,12 @@ describe('đồ nên mang', () => {
   })
 })
 
+test('"thử thách" không phải là thác nước nên không nhắc đồ bơi', () => {
+  const hill = new Map([['nui', makePlace('nui', { tags: ['leo núi', 'thử thách'] })]])
+  const stops = [{ placeId: 'nui', arrive: at(8), stay: 3 }]
+  expect(packing(keo({ stops }), hill, sky(0, 3)).join()).not.toMatch(/Đồ bơi/)
+})
+
 test('tách chặng theo ngày', () => {
   const s = (day: 1 | 2) => ({ placeId: 'cafe', arrive: at(9), stay: 1, day })
   expect(byDay([s(1), s(1), s(2)]).map((d) => [d.day, d.stops.length])).toEqual([
@@ -85,8 +91,8 @@ test('kèo sắp tới là kèo gần nhất chưa xong, bỏ qua kèo đã qua'
   const past = keo({ id: 'past', start: at(8, 20), end: at(12, 20) })
   const soon = keo({ id: 'soon' })
   const later = keo({ id: 'later', start: at(8, 27), end: at(12, 27) })
-  expect(upcoming([plan(later), plan(past), plan(soon)], at(7))?.id).toBe('soon')
-  expect(upcoming([plan(past)], at(7))).toBeNull()
+  expect(upcoming([plan(later), plan(past), plan(soon)], at(7)).map((k) => k.id)).toEqual(['soon', 'later'])
+  expect(upcoming([plan(past)], at(7))).toEqual([])
 })
 
 test('khoảng trống giữa hai chặng đã trừ giờ chạy xe', () => {

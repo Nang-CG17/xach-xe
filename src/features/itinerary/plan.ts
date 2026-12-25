@@ -7,7 +7,7 @@ import type { Keo, SavedKeo, Stop, WeatherBrief } from '../../types'
 
 type Spots = ReadonlyMap<string, Spot>
 
-const SWIM = /bãi tắm|tắm biển|tắm suối|hồ bơi|thác|công viên nước/
+const SWIM = /bãi tắm|tắm biển|tắm suối|hồ bơi|thác(?!h)|công viên nước/
 
 /** Đồ nên mang theo đúng kèo này, thứ quan trọng đứng trước. */
 export function packing(keo: Keo, spots: Spots, weather: WeatherBrief | null): string[] {
@@ -60,10 +60,10 @@ export const planPath = (keo: Keo): string => `/lich-trinh/${encodeURIComponent(
 
 export const isSame = (a: Keo, b: Keo): boolean => a.id === b.id && a.start === b.start
 
-/** Kèo đã chốt gần nhất mà chưa đi xong. */
-export function upcoming(plans: SavedKeo[], now: number): Keo | null {
+/** Các kèo đã chốt mà chưa đi xong, gần nhất đứng trước. */
+export function upcoming(plans: SavedKeo[], now: number): Keo[] {
   const left = plans.filter((p) => p.status === 'planned' && p.keo.end > now).map((p) => p.keo)
-  return left.sort((a, b) => a.start - b.start)[0] ?? null
+  return left.sort((a, b) => a.start - b.start)
 }
 
 /** Số tiếng trống trước một chặng, đã trừ thời gian chạy xe từ chỗ trước. */

@@ -1,6 +1,6 @@
 import { describe, expect, test } from 'vitest'
 import { fmtDayShort, fmtTime } from '../../lib/time'
-import { initialQuick, needsPart, pickedWhen, type Quick, toAsk, whenOptions } from './quick'
+import { initialQuick, needsPart, pickedWhen, type Quick, resumeQuick, toAsk, whenOptions } from './quick'
 
 // 24/12/2026 là Thứ 5.
 const at = (d: number, h: number, m = 0) => new Date(2026, 11, d, h, m).getTime()
@@ -52,4 +52,28 @@ describe('đổi lựa chọn thành yêu cầu', () => {
       who: 'gia-dinh',
     })
   })
+})
+
+test('quay lại sửa lựa chọn thì mọi thứ còn nguyên, kể cả giờ đi', () => {
+  const now = at(24, 12)
+  const picks: Quick[] = [
+    {
+      ...initialQuick(now, null),
+      when: `d:${at(26, 0)}`,
+      part: 'afternoon',
+      text: 'cà phê yên tĩnh',
+      moods: ['chill'],
+    },
+    { ...initialQuick(now, null), when: 'tonight', budget: 200 },
+    { ...initialQuick(now, null), span: 'day', when: `d:${at(27, 0)}` },
+    initialQuick(now, null),
+  ]
+  for (const q of picks) {
+    const ask = toAsk(q, now)
+    const later = now + 5 * 60_000
+    const back = resumeQuick(later, ask)
+    expect(back).toMatchObject({ moods: q.moods, budget: q.budget, text: q.text, span: q.span })
+    expect(pickedWhen(back, later)).toBe(pickedWhen(q, now))
+    if (needsPart(q, now)) expect(back.part).toBe(q.part)
+  }
 })

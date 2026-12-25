@@ -52,7 +52,7 @@ describe('chữ hiển thị theo docs/DESIGN.md', () => {
     expect(fmtCost([400, 1200])).toBe('400k đến 1,2 triệu')
     expect(fmtCost([1000, 1500])).toBe('1 đến 1,5 triệu')
     expect(fmtKeoCost({ cost: [30, 50], unpriced: 0 })).toBe('30 đến 50k')
-    expect(fmtKeoCost({ cost: [30, 50], unpriced: 2 })).toBe('30 đến 50k, chưa tính 2 chỗ')
+    expect(fmtKeoCost({ cost: [30, 50], unpriced: 2 })).toBe('30 đến 50k, còn 2 chỗ chưa rõ giá')
     expect(fmtKeoCost({ cost: null, unpriced: 1 })).toBe('Chưa rõ giá')
   })
   test('ngày', () => {

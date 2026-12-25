@@ -5,12 +5,13 @@ import { useCatalog } from '../../store/catalog'
 import type { Round } from '../../store/data'
 import { useUser } from '../../store/user'
 import { useWeather } from '../../store/weather'
-import type { Ask } from '../../types'
+import type { Ask, Home } from '../../types'
 import { CatalogError } from '../../ui/CatalogError'
+import { focusOnShow } from '../../ui/focus'
 import { PageSkeleton } from '../../ui/PageSkeleton'
 import { HomePicker } from '../home/HomePicker'
 import { isSame, planPath, upcoming } from '../itinerary/plan'
-import { NextPlan } from './NextPlan'
+import { NextPlans } from './NextPlans'
 import { QuickForm } from './QuickForm'
 import { RoundView } from './RoundView'
 import { drawRound, isStale, reroll, sameAsk } from './round'
@@ -28,14 +29,24 @@ export default function KeoPage() {
   const navigate = useNavigate()
   const [choosing, setChoosing] = useState(false)
   const [flip, setFlip] = useState(false)
+  /** Vừa bấm để tới màn hình chọn, cần đưa tiêu điểm theo. */
+  const [moved, setMoved] = useState(false)
 
   if (!ready) return <PageSkeleton />
+  const pickHome = (next: Home) => {
+    update({ home: next })
+    setMoved(true)
+    window.scrollTo(0, 0)
+  }
   if (!home) {
     return (
       <div className="space-y-4">
         <h1 className="text-h1 font-bold text-balance">Bạn xuất phát từ khu nào?</h1>
-        <p className="text-ink-soft">Để mình tính đường chạy xe. Chỉ lưu trên máy bạn, đổi lúc nào cũng được.</p>
-        <HomePicker current={null} onPick={(next) => update({ home: next })} />
+        <p>Xách Xe chọn giùm bạn 3 kèo đi chơi cuối tuần, kèm lịch trình, thời tiết và đường đi.</p>
+        <p className="text-ink-soft">
+          Cần biết khu để tính đường chạy xe. Chỉ lưu trên máy bạn, đổi lúc nào cũng được.
+        </p>
+        <HomePicker current={null} onPick={pickHome} />
       </div>
     )
   }
@@ -43,7 +54,6 @@ export default function KeoPage() {
   const ctx = catalog
     ? { ...catalog, home, weather: weather.data, visits: [], wishlist: [], hidden: [], now: getNow() }
     : null
-  const next = upcoming(plans, now)
   // Chốt một kèo là xong lượt đó. Bỏ kèo đã chốt thì ba thẻ cũ hiện lại.
   const settled = round?.keos.some((k) => plans.some((p) => isSame(p.keo, k)))
   const active = round && !settled && !isStale(round, now) ? round : null
@@ -70,7 +80,11 @@ export default function KeoPage() {
         onReroll={() => {
           if (ctx) show(reroll(active, ctx))
         }}
-        onChange={() => setChoosing(true)}
+        onChange={() => {
+          setChoosing(true)
+          setMoved(true)
+          window.scrollTo(0, 0)
+        }}
         onPick={(keo) => {
           update({ plans: [{ keo, savedAt: getNow(), status: 'planned' }, ...plans] })
           navigate(planPath(keo))
@@ -81,10 +95,12 @@ export default function KeoPage() {
 
   return (
     <div className="space-y-6">
-      <h1 className="text-h1 font-bold text-balance">Cuối tuần đi đâu?</h1>
-      {next ? <NextPlan keo={next} now={now} /> : null}
+      <h1 ref={moved ? focusOnShow : undefined} tabIndex={-1} className="text-h1 font-bold text-balance outline-none">
+        Cuối tuần đi đâu?
+      </h1>
+      <NextPlans keos={upcoming(plans, now)} now={now} />
       {status === 'error' ? <CatalogError /> : null}
-      <QuickForm last={round?.ask ?? null} disabled={!catalog} onSubmit={draw} />
+      <QuickForm last={round?.ask ?? null} resume={active !== null} disabled={!catalog} onSubmit={draw} />
     </div>
   )
 }

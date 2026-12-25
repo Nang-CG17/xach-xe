@@ -5,6 +5,7 @@ import { applyTheme } from '../../store/theme'
 import { useUser } from '../../store/user'
 import { Button } from '../../ui/Button'
 import { type Choice, ChoiceGroup } from '../../ui/ChoiceGroup'
+import { focusOnShow } from '../../ui/focus'
 import { HomePicker } from '../home/HomePicker'
 import { Credits } from './Credits'
 
@@ -20,6 +21,7 @@ export default function SettingsPage() {
   const theme = useUser((s) => s.data.theme)
   const update = useUser((s) => s.update)
   const [picking, setPicking] = useState(false)
+  const [picked, setPicked] = useState(false)
 
   return (
     <div className="space-y-8">
@@ -27,23 +29,31 @@ export default function SettingsPage() {
 
       <section aria-labelledby="khu" className="space-y-3">
         <h2 id="khu" className="text-title font-semibold">
-          Khu mình ở
+          Khu bạn ở
         </h2>
         <p className="text-ink-soft">Để tính đường và giờ chạy xe. Chỉ lưu trên máy bạn.</p>
         {ready && !picking ? (
           <div className="flex items-center justify-between gap-4 rounded-card border border-line bg-surface p-4">
             <p className="text-lead font-semibold">{home?.label ?? 'Chưa chọn khu'}</p>
-            <Button variant="secondary" className="shrink-0" onClick={() => setPicking(true)}>
+            <Button
+              ref={picked ? focusOnShow : undefined}
+              variant="secondary"
+              className="shrink-0"
+              onClick={() => setPicking(true)}
+            >
               {home ? 'Đổi khu' : 'Chọn khu'}
             </Button>
           </div>
         ) : null}
         {picking ? (
           <HomePicker
+            autoFocus
             current={home}
             onPick={(next) => {
-              update({ home: next })
+              // Kèo đang mở tính đường từ khu cũ, đổi khu thì bốc lại.
+              update(next.label === home?.label ? { home: next } : { home: next, round: null })
               setPicking(false)
+              setPicked(true)
             }}
           />
         ) : null}

@@ -17,8 +17,13 @@ export function drawRound(ask: Ask, ctx: RoundCtx): Round {
 export function reroll(round: Round, ctx: RoundCtx): Round {
   if (round.left <= 0) return round
   const keos = suggest(round.ask, { ...ctx, seen: round.seen }, 3, REROLLS - round.left + 1)
+  // Hết kèo mới thì giữ ba kèo đang có và khoá luôn, không để bấm hoài mà chẳng đổi gì.
+  if (keos.every((k) => round.seen.includes(k.id))) return { ...round, left: 0 }
   return { ...round, keos, seen: [...new Set([...round.seen, ...keos.map((k) => k.id)])], left: round.left - 1 }
 }
+
+/** Khoá vì quanh đây hết kèo mới, chứ chưa dùng đủ lượt đổi. */
+export const ranOut = (round: Round): boolean => round.left === 0 && round.seen.length < 3 * (REROLLS + 1)
 
 const HALF_HOUR = HOUR / 2
 
@@ -42,3 +47,18 @@ export function reasonsFor(keo: Keo, weather: WeatherBrief | null): string[] {
   const same = weather !== null && keo.weather !== null && Math.abs(weather.rainP - keo.weather.rainP) <= 15
   return keo.reasons.filter((r) => same || !/mưa|nắng/.test(r))
 }
+
+/**
+ * Một lý do cho mỗi thẻ thu gọn, chọn cái giúp phân biệt ba kèo với nhau.
+ * Trời đẹp thì thẻ nào cũng ghi sẵn ở dòng thời tiết nên không lặp lại.
+ */
+export function headlines(lists: string[][]): (string | null)[] {
+  const all = lists.flat()
+  return lists.map((list) => {
+    const fresh = list.filter((r) => !r.startsWith('Trời'))
+    return fresh.find((r) => all.filter((x) => x === r).length === 1) ?? fresh[0] ?? null
+  })
+}
+
+/** Lời nhắc chứ không phải điểm cộng, nên không gắn dấu tích xanh. */
+export const isCaution = (reason: string): boolean => reason.startsWith('Đường xa')

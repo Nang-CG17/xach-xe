@@ -1,6 +1,6 @@
 import 'leaflet/dist/leaflet.css'
 import { Browser, divIcon } from 'leaflet'
-import { AttributionControl, MapContainer, Marker, Polyline, TileLayer } from 'react-leaflet'
+import { AttributionControl, MapContainer, Marker, Polyline, TileLayer, ZoomControl } from 'react-leaflet'
 import { TILES } from '../../lib/tiles'
 import type { LatLng } from '../../types'
 
@@ -28,9 +28,11 @@ export default function KeoMap({ points }: Props) {
       dragging={!Browser.mobile}
       scrollWheelZoom={false}
       attributionControl={false}
+      zoomControl={false}
       className="isolate h-72 rounded-card border border-line"
     >
       <TileLayer {...TILES} />
+      <ZoomControl zoomInTitle="Phóng to" zoomOutTitle="Thu nhỏ" />
       <AttributionControl prefix={false} />
       <Polyline positions={line} className="map-line" />
       {points.map((p) => (

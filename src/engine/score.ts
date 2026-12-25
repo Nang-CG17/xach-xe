@@ -30,7 +30,7 @@ const MOOD_CAT: Partial<Record<Vibe, Cat[]>> = {
 }
 
 export const VIBE_LABEL: Record<Vibe, string> = {
-  chill: 'chill',
+  chill: 'thư giãn',
   'lang-man': 'lãng mạn',
   'van-dong': 'vận động',
   'kham-pha': 'khám phá',
@@ -44,14 +44,23 @@ export const VIBE_LABEL: Record<Vibe, string> = {
   'ngam-canh': 'ngắm cảnh',
 }
 
+/** Độ nặng của lý do "đang có sự kiện". */
+export const EVENT_W = 13
+
 /** Một phần điểm: cộng trừ bao nhiêu và lý do nói cho người dùng, nếu đáng nói. */
 type Part = [delta: number, reason?: Reason]
+
+const SPECIAL: Slot[] = ['sang-som', 'hoang-hon', 'toi', 'khuya']
 
 function slotPart(p: Place, arrive: number): Part {
   if (p.best.length === 0) return [0]
   const slot = slotOf(arrive)
   const d = Math.min(...p.best.map((b) => slotDistance(b, slot)))
-  if (d === 0) return [14, { w: 9, text: `Đẹp nhất ${SLOT_LABEL[slot]}` }]
+  // Bình minh, hoàng hôn, buổi tối mới đáng khoe. "Hợp buổi sáng" thì chỗ nào cũng hợp, chỉ nói khi hết chuyện.
+  const special = SPECIAL.includes(slot) && p.cat !== 'food'
+  if (d === 0) {
+    return [14, special ? { w: 9, text: `Đẹp nhất ${SLOT_LABEL[slot]}` } : { w: 2, text: `Hợp đi ${SLOT_LABEL[slot]}` }]
+  }
   return [d === 1 ? 4 : -6 - d * 2]
 }
 
@@ -88,9 +97,14 @@ function weatherPart(p: Place, arrive: number, w: WeatherBrief | null): Part {
 }
 
 function moodPart(p: Place, moods: Vibe[]): Part {
-  if (moods.length === 0) return [0]
+  const kind = p.vibes
+    .slice(0, 2)
+    .map((v) => VIBE_LABEL[v])
+    .join(', ')
+  const plain = (w: number): Reason | undefined => (kind ? { w, text: `Hợp kiểu ${kind}` } : undefined)
+  if (moods.length === 0) return [0, plain(5)]
   const hit = moods.filter((m) => p.vibes.includes(m) || MOOD_CAT[m]?.includes(p.cat))
-  if (hit.length === 0) return [-14]
+  if (hit.length === 0) return [-14, plain(1)]
   const text = `Hợp tâm trạng: ${hit.map((v) => VIBE_LABEL[v]).join(', ')}`
   return [Math.min(34, hit.length * 16), { w: 8, text }]
 }
@@ -120,7 +134,7 @@ function budgetPart(p: Place, budget: number | null): Part {
 
 function historyPart(p: Place, P: Prep): Part {
   const v = P.visited.get(p.id)
-  if (!v) return [0, p.custom ? undefined : { w: 2, text: 'Bạn chưa tới lần nào' }]
+  if (!v) return [0, p.custom || P.visited.size === 0 ? undefined : { w: 2, text: 'Bạn chưa tới lần nào' }]
   const days = (P.ctx.now - v.lastAt) / DAY
   if (v.lastRating >= 4 && days > REVISIT_DAYS) return [-8, { w: 3, text: 'Chỗ quen bạn từng chấm cao' }]
   // Đi rồi mà chưa tới lúc quay lại, hoặc không ưng: gần như không bao giờ hiện nữa.
@@ -160,7 +174,7 @@ export function scorePlace(
     [qs, qs >= 20 ? { w: 12, text: 'Khớp với điều bạn gõ' } : undefined],
   ]
   if (P.wish.has(p.id)) parts.push([22, { w: 11, text: 'Bạn đã lưu muốn đi' }])
-  if (event) parts.push([26, { w: 13, text: eventReason(event.end, arrive) }])
+  if (event) parts.push([26, { w: EVENT_W, text: eventReason(event.end, arrive) }])
   // Không rõ giờ mở cửa thì vẫn gợi ý, nhưng nhường chỗ đã biết giờ.
   if (!hoursFor(p).sure) parts.push([-5])
   if (distance) {
@@ -184,7 +198,7 @@ function eventReason(end: string, arrive: number): string {
   return `Chỉ có tới ${d}/${m}`
 }
 
-export function topReasons(reasons: Reason[], n = 3): string[] {
+export function topReasons(reasons: Reason[], n = 5): string[] {
   const sorted = [...reasons].sort((a, b) => b.w - a.w).map((r) => r.text)
   return [...new Set(sorted)].slice(0, n)
 }

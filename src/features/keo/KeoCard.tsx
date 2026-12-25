@@ -1,10 +1,10 @@
-import { Bike, Check, Dices, Wallet } from 'lucide-react'
+import { Bike, Check, Dices, TriangleAlert, Wallet } from 'lucide-react'
 import { useEffect, useRef } from 'react'
 import { fmtAbout, fmtKeoCost, fmtKm, fmtMinutes } from '../../lib/time'
 import type { Spot } from '../../store/catalog'
 import type { Keo, WeatherBrief } from '../../types'
 import { CATS } from '../../ui/cat'
-import { reasonsFor } from './round'
+import { isCaution } from './round'
 import { WeatherLine } from './WeatherLine'
 
 interface Props {
@@ -12,6 +12,9 @@ interface Props {
   spots: ReadonlyMap<string, Spot>
   weather: WeatherBrief | null
   weatherLoading: boolean
+  reasons: string[]
+  /** Lý do hiện lúc thẻ thu gọn. */
+  headline: string | null
   open: boolean
   onOpen: () => void
   /** Thứ tự lật, null là hiện luôn không lật. */
@@ -19,8 +22,7 @@ interface Props {
 }
 
 /** Một kèo. Thu gọn thì đủ để so ba thẻ với nhau, chạm vào mới mở lịch trình. */
-export function KeoCard({ keo, spots, weather, weatherLoading, open, onOpen, flip }: Props) {
-  const reasons = reasonsFor(keo, weather).slice(0, 2)
+export function KeoCard({ keo, spots, weather, weatherLoading, reasons, headline, open, onOpen, flip }: Props) {
   const box = useRef<HTMLLIElement>(null)
 
   // Mở thẻ này thì thẻ kia đóng lại, nội dung dồn lên: kéo thẻ đang mở về đúng tầm mắt.
@@ -53,14 +55,11 @@ export function KeoCard({ keo, spots, weather, weatherLoading, open, onOpen, fli
               <>
                 <span className="mt-2 flex flex-wrap gap-x-4 gap-y-1 font-normal tabular-nums">
                   <WeatherLine weather={weather} loading={weatherLoading} />
+                  {/* Đi xa thì quãng đường đã nằm ở dòng trên. */}
+                  <span>{keo.kind === 'city' ? fmtKm(keo.km) : `ngồi xe ${fmtMinutes(keo.rideMin)}`}</span>
                   <span>{fmtKeoCost(keo)}</span>
                 </span>
-                {reasons[0] ? (
-                  <span className="mt-1 flex items-start gap-2 font-normal">
-                    <Check size={20} aria-hidden="true" className="mt-0.5 shrink-0 text-ok" />
-                    {reasons[0]}
-                  </span>
-                ) : null}
+                {headline ? <ReasonLine text={headline} /> : null}
               </>
             )}
           </button>
@@ -72,7 +71,7 @@ export function KeoCard({ keo, spots, weather, weatherLoading, open, onOpen, fli
               <WeatherLine weather={weather} loading={weatherLoading} advice />
               <p className="flex items-start gap-2">
                 <Bike size={20} aria-hidden="true" className="mt-0.5 shrink-0" />
-                {fmtKm(keo.km)}, ngồi xe {fmtMinutes(keo.rideMin)}
+                Cả đi lẫn về {fmtKm(keo.km)}, ngồi xe {fmtMinutes(keo.rideMin)}
               </p>
               <p className="flex items-start gap-2">
                 <Wallet size={20} aria-hidden="true" className="mt-0.5 shrink-0" />
@@ -80,11 +79,10 @@ export function KeoCard({ keo, spots, weather, weatherLoading, open, onOpen, fli
               </p>
             </div>
             {reasons.length > 0 ? (
-              <ul className="space-y-1 border-t border-line pt-4">
-                {reasons.map((r) => (
-                  <li key={r} className="flex items-start gap-2">
-                    <Check size={20} aria-hidden="true" className="mt-0.5 shrink-0 text-ok" />
-                    {r}
+              <ul className="border-t border-line pt-3">
+                {reasons.slice(0, 3).map((r) => (
+                  <li key={r}>
+                    <ReasonLine text={r} />
                   </li>
                 ))}
               </ul>
@@ -93,6 +91,17 @@ export function KeoCard({ keo, spots, weather, weatherLoading, open, onOpen, fli
         ) : null}
       </article>
     </li>
+  )
+}
+
+function ReasonLine({ text }: { text: string }) {
+  const caution = isCaution(text)
+  const Icon = caution ? TriangleAlert : Check
+  return (
+    <span className="mt-1 flex items-start gap-2 font-normal">
+      <Icon size={20} aria-hidden="true" className={`mt-0.5 shrink-0 ${caution ? 'text-warn' : 'text-ok'}`} />
+      {text}
+    </span>
   )
 }
 

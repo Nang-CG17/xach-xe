@@ -109,5 +109,6 @@ export const HIGH_UV = 8
 /** Một câu mô tả thời tiết để hiện lên thẻ kèo. */
 export function describe(w: WeatherBrief): string {
   const t = w.tempMin === w.tempMax ? `${w.tempMax}°` : `${w.tempMin} đến ${w.tempMax}°`
-  return w.rainP >= 20 ? `${t}, mưa ${w.rainP}%` : `${t}, khô ráo`
+  if (w.rainP >= 20) return `${t}, mưa ${w.rainP}%`
+  return w.tempMax >= 35 ? `${t}, nắng gắt` : `${t}, khô ráo`
 }

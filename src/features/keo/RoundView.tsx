@@ -10,6 +10,7 @@ import type { Round } from '../../store/data'
 import type { Keo } from '../../types'
 import { Button } from '../../ui/Button'
 import { KeoCard } from './KeoCard'
+import { headlines, ranOut, reasonsFor } from './round'
 
 interface Props {
   round: Round
@@ -42,6 +43,12 @@ export function RoundView({ round, weather, flip, onReroll, onChange, onPick }: 
     const at = k.destId ? dests.get(k.destId) : spots.get(k.id.slice(2))
     return at ? briefFor(k, at, weather.data) : null
   }
+
+  const shown = keos.map((k) => {
+    const brief = weatherOf(k)
+    return { k, weather: brief, reasons: reasonsFor(k, brief) }
+  })
+  const heads = headlines(shown.map((x) => x.reasons))
 
   if (keos.length === 0) {
     return (
@@ -79,12 +86,14 @@ export function RoundView({ round, weather, flip, onReroll, onChange, onPick }: 
       ) : null}
 
       <ul className="space-y-3">
-        {keos.map((k, i) => (
+        {shown.map(({ k, weather: brief, reasons }, i) => (
           <KeoCard
             key={k.id}
             keo={k}
             spots={spots}
-            weather={weatherOf(k)}
+            weather={brief}
+            reasons={reasons}
+            headline={heads[i] ?? null}
             weatherLoading={weather.status === 'loading'}
             open={k.id === openId}
             onOpen={() => setOpenId(k.id === openId ? null : k.id)}
@@ -96,10 +105,14 @@ export function RoundView({ round, weather, flip, onReroll, onChange, onPick }: 
       <div className="space-y-2">
         <Button variant="secondary" className="w-full" onClick={onReroll} disabled={left === 0}>
           <RefreshCw size={20} aria-hidden="true" />
-          {left > 0 ? `Đổi kèo (còn ${left} lần)` : 'Hết lượt đổi kèo'}
+          {left > 0 ? `Đổi kèo (còn ${left} lần)` : ranOut(round) ? 'Hết kèo mới rồi' : 'Hết lượt đổi kèo'}
         </Button>
         {left === 0 ? (
-          <p className="text-ink-soft">Đổi đủ 3 lần rồi. Chọn một trong mấy kèo này đi, kèo nào cũng đáng.</p>
+          <p className="text-ink-soft">
+            {ranOut(round)
+              ? 'Giờ này quanh đây chỉ còn vậy thôi. Đi luôn, hoặc đổi lựa chọn để có thêm kèo.'
+              : 'Đổi đủ 3 lần rồi. Chọn một trong mấy kèo này đi, kèo nào cũng đáng.'}
+          </p>
         ) : null}
         <Button variant="secondary" className="w-full" onClick={onChange}>
           Đổi lựa chọn

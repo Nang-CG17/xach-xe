@@ -50,6 +50,21 @@ export function initialQuick(now: number, last: { span: Span; who: Who } | null)
   return { span, when, part: 'morning', who: last?.who ?? 'doi', moods: [], budget: null, text: '' }
 }
 
+/** Quay lại sửa lựa chọn: điền sẵn đúng những gì đã chọn, kể cả giờ đi. */
+export function resumeQuick(now: number, last: Ask): Quick {
+  const { start, ...rest } = last
+  let best: Quick = { ...rest, when: 'now', part: 'morning' }
+  let gap = Number.POSITIVE_INFINITY
+  for (const { value } of whenOptions(last.span, now)) {
+    for (const part of ['morning', 'afternoon', 'evening'] as const) {
+      const q = { ...rest, when: value, part }
+      const d = Math.abs(toAsk(q, now).start - start)
+      if (d < gap) [best, gap] = [q, d]
+    }
+  }
+  return best
+}
+
 export function toAsk(q: Quick, now: number): Ask {
   const when = pickedWhen(q, now)
   const [day, part]: [number, PartOfDay] =

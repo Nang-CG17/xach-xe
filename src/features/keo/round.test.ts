@@ -3,7 +3,7 @@ import { expect, test } from 'vitest'
 import { briefFor } from '../../engine'
 import { fakeWeather } from '../../lib/fakeWeather'
 import type { Ask, DataFile, Destination, Home, Place, PlaceEvent } from '../../types'
-import { drawRound, isStale, REROLLS, reasonsFor, reroll, sameAsk } from './round'
+import { drawRound, headlines, isStale, REROLLS, ranOut, reasonsFor, reroll, sameAsk } from './round'
 
 const load = <T>(name: string): T[] =>
   (JSON.parse(readFileSync(`public/data/${name}.json`, 'utf8')) as DataFile<T>).items
@@ -73,4 +73,24 @@ test('dự báo đã đổi thì không nói lý do thời tiết cũ', () => {
   expect(reasonsFor(k, k.weather)).toHaveLength(2)
   expect(reasonsFor(k, { ...k.weather, rainP: 10 })).toEqual(['Gần nhà, chỉ 3 km'])
   expect(reasonsFor(k, null)).toEqual(['Gần nhà, chỉ 3 km'])
+})
+
+test('hết kèo mới thì khoá luôn chứ không trừ dần từng lượt', () => {
+  const few = { ...ctx, events: [], places: places.filter((p) => p.region === 'hcm' && p.cat === 'cafe').slice(0, 2) }
+  const round = drawRound(ask, few)
+  const next = reroll(round, few)
+  expect(next.keos).toEqual(round.keos)
+  expect(next.left).toBe(0)
+  expect(ranOut(next)).toBe(true)
+  expect(ranOut(round)).toBe(false)
+})
+
+test('mỗi thẻ thu gọn nêu lý do khác hai thẻ kia, không lặp chuyện trời đẹp', () => {
+  expect(
+    headlines([
+      ['Trời đẹp, mưa chỉ 5%', 'Hợp đi buổi sáng', 'Gần nhà, chỉ 3 km'],
+      ['Hợp đi buổi sáng', 'Hợp kiểu yên tĩnh'],
+      ['Trời đẹp, mưa chỉ 5%'],
+    ]),
+  ).toEqual(['Gần nhà, chỉ 3 km', 'Hợp kiểu yên tĩnh', null])
 })

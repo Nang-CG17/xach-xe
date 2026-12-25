@@ -6,7 +6,7 @@ import type { Ask, Span, Vibe, Who } from '../../types'
 import { Button } from '../../ui/Button'
 import { ChoiceGroup } from '../../ui/ChoiceGroup'
 import { MultiChoice } from '../../ui/MultiChoice'
-import { initialQuick, needsPart, pickedWhen, type Quick, toAsk, whenOptions } from './quick'
+import { initialQuick, needsPart, pickedWhen, type Quick, resumeQuick, toAsk, whenOptions } from './quick'
 
 const SPANS: { value: Span; label: string }[] = [
   { value: 'short', label: 'Vài tiếng' },
@@ -27,9 +27,9 @@ const PARTS: { value: Quick['part']; label: string }[] = [
 ]
 const BUDGETS = [
   { value: '', label: 'Sao cũng được' },
-  { value: '100', label: 'Tới 100k' },
-  { value: '200', label: 'Tới 200k' },
-  { value: '500', label: 'Tới 500k' },
+  { value: '100', label: 'Dưới 100k' },
+  { value: '200', label: 'Dưới 200k' },
+  { value: '500', label: 'Dưới 500k' },
 ]
 const MOODS = (Object.keys(VIBE_LABEL) as Vibe[]).map((value) => {
   const label = VIBE_LABEL[value]
@@ -38,18 +38,21 @@ const MOODS = (Object.keys(VIBE_LABEL) as Vibe[]).map((value) => {
 
 interface Props {
   last: Ask | null
+  /** Đang sửa lượt vừa bốc: giữ nguyên mọi lựa chọn. */
+  resume: boolean
   /** Kho địa điểm còn đang tải thì chưa bốc được. */
   disabled: boolean
   onSubmit: (ask: Ask) => void
 }
 
 /** Chọn vài thứ rồi bốc. Mọi mục đều có sẵn mặc định nên bấm ngay cũng được. */
-export function QuickForm({ last, disabled, onSubmit }: Props) {
+export function QuickForm({ last, resume, disabled, onSubmit }: Props) {
   const now = useNow()
-  const [q, setQ] = useState(() => initialQuick(getNow(), last))
+  const [q, setQ] = useState(() => (resume && last ? resumeQuick(getNow(), last) : initialQuick(getNow(), last)))
   const set = (patch: Partial<Quick>) => setQ((old) => ({ ...old, ...patch }))
   const extras = q.moods.length + (q.budget === null ? 0 : 1) + (q.text.trim() ? 1 : 0)
 
+  const [startOpen] = useState(extras > 0)
   return (
     <form
       className="space-y-6"
@@ -71,7 +74,14 @@ export function QuickForm({ last, disabled, onSubmit }: Props) {
       ) : null}
       <ChoiceGroup legend="Đi với ai?" choices={WHOS} value={q.who} onChange={(who) => set({ who })} />
 
-      <details className="group">
+      <details
+        className="group scroll-mt-4"
+        open={startOpen}
+        onToggle={(e) => {
+          // Mở ra thì kéo lên đầu màn hình, không thì nội dung nằm khuất dưới nút Bốc kèo.
+          if (e.currentTarget.open && !startOpen) e.currentTarget.scrollIntoView()
+        }}
+      >
         <summary className="press flex min-h-12 cursor-pointer list-none items-center justify-between font-semibold [&::-webkit-details-marker]:hidden">
           Kén thêm chút{extras > 0 ? ` (đã chọn ${extras})` : ''}
           <ChevronDown size={24} aria-hidden="true" className="group-open:rotate-180" />

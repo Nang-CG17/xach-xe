@@ -204,6 +204,15 @@ Cách ghi: `[x]` xong và đã kiểm tra, `[~]` đang làm, `[ ]` chưa làm.
 - [x] 3.6 Chia sẻ: link nén có tiền tố phiên bản, mã QR. Mở được ở máy khác, link hỏng thì báo rõ
 - [ ] 3.7 Soát từng màn hình bằng `/soat-man-hinh`, thử 8 tình huống ở mục giai đoạn 3, thêm luồng này vào `scripts/browser/smoke.mjs`, rồi cổng giai đoạn 3
 
+### Giai đoạn 4: Khám phá (chỉ bắt đầu khi giai đoạn 3 đã qua cổng)
+- [ ] 4.1 Bộ lọc và tìm kiếm là hàm thuần có test: tìm không dấu, lọc theo loại, khu vực, tầm xa, trong nhà hay ngoài trời, đang mở cửa; sắp theo độ khớp rồi tới khoảng cách
+- [ ] 4.2 Kho trên máy lên phiên bản mới có hàm chuyển đổi: muốn đi, đã ẩn, chỗ tự thêm. Bộ gợi ý nhận cả ba, test được ưu tiên kèm lý do và không bao giờ hiện chỗ đã ẩn
+- [ ] 4.3 Màn hình danh sách: ô tìm, bộ lọc, thẻ địa điểm, cuộn mượt với hơn 400 chỗ, trạng thái không có kết quả
+- [ ] 4.4 Trang chi tiết một chỗ: giờ mở, giá, mẹo, nguồn và ngày kiểm tra, chỉ đường, muốn đi, ẩn (có hoàn tác), "bốc kèo quanh chỗ này"
+- [ ] 4.5 Bản đồ toàn kho, tải lười, gom điểm khi thu nhỏ (không thêm thư viện), chạm vào ra thẻ địa điểm
+- [ ] 4.6 Tự thêm chỗ riêng, sửa, xoá; chỉ lưu trên máy; bốc kèo ra được
+- [ ] 4.7 Thêm luồng vào `scripts/browser/flows.mjs`, soát màn hình, cổng giai đoạn 4
+
 ### Quyết định đã thêm hoặc đổi so với plan
 - **Script dữ liệu viết bằng `.ts`,** Node 24 chạy thẳng, dùng chung kiểu với app. Thứ tự: `data/raw` → luật gộp → `data/patches` → `data/geo.json` → `public/data`. Muốn sửa dữ liệu thì thêm file vá, không sửa file thô.
 - **Photon thay Nominatim:** cùng dữ liệu OpenStreetMap, tìm theo khung quanh toạ độ ước lượng nên khớp hơn nhiều.
@@ -216,6 +225,9 @@ Cách ghi: `[x]` xong và đã kiểm tra, `[~]` đang làm, `[ ]` chưa làm.
 - **Kèo cụt:** đi nửa ngày mà chơi dưới 3 tiếng, cả ngày dưới 5 tiếng thì bị trừ điểm; chỗ ghép được cách tới 5 km. Đo 840 kèo nửa ngày: kèo một chỗ từ 31 còn 8, chơi dưới 2,5 tiếng từ 59 còn 18.
 - **Nền bản đồ đổi từ CARTO sang OpenStreetMap:** ngày 26/12/2026 ô bản đồ CARTO chỉ còn hiện chữ "API KEY REQUIRED", mà lấy key là phải tạo tài khoản. Dùng `tile.openstreetmap.org`, khai ở `src/lib/tiles.ts`: chỉ tải ô đang xem, không tải trước, luôn ghi công. Không có bản tối nên đảo màu bằng CSS.
 - **Chỉ đường:** Google Maps trên trình duyệt điện thoại nhận tối đa 3 điểm giữa, nên mỗi link tối đa 4 chỗ và chuyến hai ngày tách theo ngày. Câu tìm bỏ phần chú thích và lời tả đường trong địa chỉ.
+- **Lý do trên thẻ thu gọn** chọn cái không trùng với hai thẻ kia, bỏ "đẹp nhất buổi sáng" vì chỗ nào cũng vậy; lý do của một chỗ (giờ đẹp, mái che) không đem nói cho cả vùng.
+- **Đổi khu thì bỏ lượt đang bốc** vì quãng đường tính từ khu cũ. Bấm "Đổi lựa chọn" thì giữ nguyên mọi thứ đã chọn. Hết kèo mới thì khoá nút đổi luôn.
+- **Bỏ qua khi soát giao diện:** nút ở trang link hỏng nằm gần đầu trang (trang chỉ có hai dòng chữ), mẹo trong dữ liệu ghi giờ kiểu "11h" (vẫn dễ hiểu), không nhắc khi chốt hai kèo trùng giờ.
 - **Nắng gắt cũng né như mưa to:** trời từ 35° mà 10:00-15:30 thì không ghép thêm chỗ ngoài trời, mưa từ 70% cũng vậy (`isHarsh` trong `src/engine/score.ts`). Đo trên 576 kèo lúc 37°: chặng phơi nắng giữa trưa từ 13 còn 0, kèo một chặng từ 20 lên 24.
 - **Trời tối thì loại hẳn chỗ vắng chỉ hợp ban ngày** (đường Rừng Sác, vườn mai...), không chỉ trừ điểm: khâu chọn 3 kèo khác nhau phạt trùng chỗ tới 200 điểm nên điểm trừ nào cũng có thể bị vượt. Đổi lại vùng ngoại thành lúc khuya có khi chỉ ra 2 kèo.
 - **Sự kiện chỉ ghi giờ bằng chữ** ("chủ yếu buổi tối") phải có thêm `open` dạng số, không thì bị xếp vào ban ngày.
@@ -238,6 +250,8 @@ Mỗi vòng: người A nghe, B gửi tin giữ lại, C vào sau đọc tin. Ch
 - Lượt thử đầu tiên trước đó cả hai đều hỏng (một báo lỗi kết nối, một quá 8 giây). Vậy phải nối song song hai máy chủ và tự nối lại, đúng như mục 1.4.
 
 ### Bẫy đã gặp
+- **Đặt tên biến `--spacing-nav` trong `@theme` là Tailwind tự sinh `pb-nav`, `bottom-nav`** và đè lên utility cùng tên của mình, làm mất phần chừa vùng an toàn: trên iPhone nút chính bị che. Giờ dùng `--nav-height` đặt ở `:root`. Thử bằng `Emulation.setSafeAreaInsetsOverride` của Chrome.
+- **Một Chrome mở nhiều tab** thì tab nằm sau không nhận chạm và kịch bản đứng luôn. Chạy song song thì mỗi kịch bản một Chrome.
 - **`page.waitFor` trong `cdp.mjs`** từng luôn báo "chờ quá lâu" khi biểu thức trả về phần tử DOM do React dựng (không chép ra ngoài được). Đã ép về đúng/sai.
 - **`window.scrollTo` của Chrome mới trả về Promise.** Viết `useEffect(() => window.scrollTo(0, 0))` là sập cả trang, mà TypeScript không báo. Effect luôn viết có ngoặc nhọn. Chỉ lộ ra khi mở app thật.
 - Tailwind 4: `--color-*: initial` phải đứng TRƯỚC khối khai báo token màu. Đứng sau là mất hết màu mà build vẫn sạch, nhìn ảnh chụp mới thấy.

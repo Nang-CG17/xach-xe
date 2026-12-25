@@ -67,12 +67,12 @@ export function buildOvernight(d: Destination, ask: Ask, P: Prep): Keo | null {
   const stops = [...s1.stops, ...s2.stops]
   if (stops.length < 2) return null
 
-  const reasons: Reason[] = highlights(others.slice(0, 2))
+  const reasons: Reason[] = highlights(others.filter((r) => s1.places.includes(r.p) || s2.places.includes(r.p)))
   const leave = s2.stops.length > 0 ? s2.end : day2End
   const weather = briefAt(P.ctx.weather, d, arrive, leave)
   const top = others.slice(0, 4)
   const mean = top.reduce((a, r) => a + r.s.score, 0) / top.length
-  let score = mean + destScore(d, ride, arrive, P, reasons) + tripWeather(weather, reasons)
+  let score = mean + destScore(d, arrive, P, reasons) + tripWeather(weather, reasons)
   if (d.region === 'near') score -= 6
   const cost = sumCost([...s1.places, ...s2.places])
   score += overBudget(cost, ask.budget ?? P.q.budget)
@@ -87,7 +87,7 @@ export function buildOvernight(d: Destination, ask: Ask, P: Prep): Keo | null {
     kind: 'overnight',
     destId: d.id,
     title: d.name,
-    subtitle: `2 ngày 1 đêm · ${Math.round(ride.km)} km`,
+    subtitle: `2 ngày 1 đêm, cách khoảng ${Math.round(ride.km)} km`,
     stops,
     start: ask.start,
     end: leave + ride.hours * HOUR,

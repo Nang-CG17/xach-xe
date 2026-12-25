@@ -20,9 +20,9 @@ export function WeatherLine({ weather, loading, advice = false }: Props) {
     <span className={`flex items-start gap-2 ${wet ? 'font-semibold text-rain' : ''}`}>
       <Icon size={20} aria-hidden="true" className="mt-0.5 shrink-0" />
       <span>
-        {text}
+        {advice && weather ? `Lúc đi chơi: ${text}` : text}
         {advice && wet ? '. Nhớ mang áo mưa' : ''}
-        {advice && hot ? '. Nắng gắt, nhớ che chắn' : ''}
+        {advice && hot ? '. Nhớ che nắng' : ''}
       </span>
     </span>
   )

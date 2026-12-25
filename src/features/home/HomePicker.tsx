@@ -3,6 +3,7 @@ import { useState } from 'react'
 import { AREAS } from '../../lib/geo'
 import type { Home } from '../../types'
 import { Button } from '../../ui/Button'
+import { focusOnShow } from '../../ui/focus'
 import { homeFromPosition } from './locate'
 
 type Status = 'idle' | 'locating' | 'denied' | 'far'
@@ -17,10 +18,12 @@ const MESSAGE: Record<Status, string> = {
 interface Props {
   current: Home | null
   onPick: (home: Home) => void
+  /** Vừa bấm nút để mở danh sách này thì đưa tiêu điểm vào đây. */
+  autoFocus?: boolean
 }
 
 /** Chọn khu mình ở để tính quãng đường. Chỉ lưu trên máy. */
-export function HomePicker({ current, onPick }: Props) {
+export function HomePicker({ current, onPick, autoFocus = false }: Props) {
   const [status, setStatus] = useState<Status>('idle')
 
   const locate = () => {
@@ -42,7 +45,13 @@ export function HomePicker({ current, onPick }: Props) {
 
   return (
     <div className="space-y-4">
-      <Button variant="secondary" className="w-full" onClick={locate} disabled={status === 'locating'}>
+      <Button
+        ref={autoFocus ? focusOnShow : undefined}
+        variant="secondary"
+        className="w-full"
+        onClick={locate}
+        disabled={status === 'locating'}
+      >
         <LocateFixed size={20} aria-hidden="true" />
         Dùng vị trí hiện tại
       </Button>

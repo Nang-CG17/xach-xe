@@ -38,6 +38,8 @@ export function KeoDetail({ keo, home, intro, actions }: Props) {
   const today = days.find(({ stops }) => stops.some((s) => startOfDay(s.arrive) === startOfDay(now))) ?? days[0]
   const routeOf = (stops: Keo['stops']) => directionsUrl(stops.flatMap((s) => spots.get(s.placeId) ?? []))
   const route = today ? routeOf(today.stops) : null
+  // Link chia sẻ không cho biết người gửi ở đâu nên kèo nhận được không có quãng đường.
+  const received = keo.km === 0
   const meals = missingMeals(keo, spots)
   const items = packing(keo, spots, weather)
   const points = keo.stops.flatMap((s, i) => {
@@ -56,18 +58,22 @@ export function KeoDetail({ keo, home, intro, actions }: Props) {
         <p className="text-lead font-semibold tabular-nums">
           {fmtDay(keo.start, now)}, xách xe đi lúc {fmtTime(keo.start)}
         </p>
+        {received ? <p>Giờ đi và giờ về tính từ chỗ người rủ. Bạn canh lại theo nhà mình nha.</p> : null}
         <div className="space-y-2 rounded-card border border-line bg-surface p-4 tabular-nums">
           <WeatherLine weather={weather} loading={status === 'loading'} advice />
-          {keo.km > 0 ? (
+          {received ? null : (
             <p className="flex items-start gap-2">
               <Bike size={20} aria-hidden="true" className="mt-0.5 shrink-0" />
-              {fmtKm(keo.km)}, ngồi xe {fmtMinutes(keo.rideMin)}
+              Cả đi lẫn về {fmtKm(keo.km)}, ngồi xe {fmtMinutes(keo.rideMin)}
             </p>
-          ) : null}
+          )}
           <p className="flex items-start gap-2">
             <Wallet size={20} aria-hidden="true" className="mt-0.5 shrink-0" />
-            {keo.cost && keo.cost[1] > 0 ? 'Mỗi người ' : ''}
-            {fmtKeoCost(keo)}
+            <span>
+              {keo.cost && keo.cost[1] > 0 ? 'Mỗi người ' : ''}
+              {fmtKeoCost(keo)}
+              {keo.kind === 'city' ? '' : keo.kind === 'trip' ? '. Chưa gồm xăng' : '. Chưa gồm xăng và tiền phòng'}
+            </span>
           </p>
         </div>
       </header>
@@ -117,14 +123,19 @@ export function KeoDetail({ keo, home, intro, actions }: Props) {
                 Chỉ đường cả ngày {day}
               </ButtonLink>
             ) : null}
-            {d === 0 && dest?.stayNote && keo.kind === 'overnight' ? (
+            {d === 0 && dest && keo.kind === 'overnight' ? (
               <Note icon={<BedDouble size={24} aria-hidden="true" />} title="Ngủ ở đâu">
-                <p>{dest.stayNote}</p>
+                <p>
+                  {dest.stayNote ??
+                    'Mình chưa có gợi ý chỗ ngủ vùng này. Bạn đặt phòng trước khi đi nha, nhất là cuối tuần và ngày lễ.'}
+                </p>
               </Note>
             ) : null}
           </div>
         ))}
-        <p className="font-semibold tabular-nums">Về tới nhà khoảng {fmtAbout(keo.end)}</p>
+        <p className="font-semibold tabular-nums">
+          {received ? 'Người rủ về tới nhà khoảng' : 'Về tới nhà khoảng'} {fmtAbout(keo.end)}
+        </p>
       </section>
 
       {items.length > 0 ? (
@@ -161,7 +172,7 @@ export function KeoDetail({ keo, home, intro, actions }: Props) {
         <div className="sticky bottom-nav z-10 -mx-4 bg-bg px-4 py-3">
           <ButtonLink href={route}>
             <Navigation size={24} aria-hidden="true" />
-            Chỉ đường bằng Google Maps
+            {days.length > 1 ? `Chỉ đường ngày ${today.day}` : 'Chỉ đường bằng Google Maps'}
           </ButtonLink>
         </div>
       ) : null}

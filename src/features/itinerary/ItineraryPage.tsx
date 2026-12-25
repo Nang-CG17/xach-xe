@@ -4,6 +4,7 @@ import { useCatalog } from '../../store/catalog'
 import { useUser } from '../../store/user'
 import { Button } from '../../ui/Button'
 import { CatalogError } from '../../ui/CatalogError'
+import { revealOnShow } from '../../ui/focus'
 import { PageSkeleton } from '../../ui/PageSkeleton'
 import { KeoDetail } from './KeoDetail'
 import { isSame } from './plan'
@@ -47,12 +48,14 @@ export default function ItineraryPage() {
           <ShareKeo keo={keo} />
           {asking ? (
             <div className="space-y-3 rounded-card border border-line bg-surface p-4">
-              <p>Bỏ kèo này khỏi máy nha? Bỏ rồi thì không lấy lại lịch trình được.</p>
+              <p ref={revealOnShow} tabIndex={-1} className="outline-none">
+                Bỏ kèo này khỏi máy nha? Bỏ rồi thì không lấy lại lịch trình được.
+              </p>
               <div className="grid grid-cols-2 gap-2">
                 <Button variant="secondary" onClick={() => setAsking(false)}>
                   Giữ lại
                 </Button>
-                <Button variant="secondary" className="text-danger" onClick={drop}>
+                <Button variant="danger" onClick={drop}>
                   Bỏ kèo
                 </Button>
               </div>

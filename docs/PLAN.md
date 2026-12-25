@@ -178,7 +178,7 @@ Cách ghi: `[x]` xong và đã kiểm tra, `[~]` đang làm, `[ ]` chưa làm.
 - [x] 1.8 Sự kiện đầu năm và mùa Tết 2027: 18 cái, 5 cái ngày còn là dự kiến
 - [x] 1.9 Toạ độ: Photon, số nhà trên OpenStreetMap (Overpass), điểm chốt tay ở `data/geo-fixed.json`, rồi kiểm đúng quận huyện cũ. Nội thành đối chiếu được 170/200 (85%)
 - [x] 1.10 `check.ts` chạy trong CI, xuất `public/data/*.json` và `data/BAO-CAO.md` (tự sinh), `links.ts` mở thử link nguồn: 0 link chết, 447 trang nhắc đúng tên, 10 trang không thấy tên (4 cái là PDF)
-- [~] 1.11 Rút ngẫu nhiên 30 chỗ tự đối chiếu nguồn: 29 khớp, 1 lệch giá (công viên sinh thái Hóc Môn, đã sửa). Rút thêm 10 chỗ ở các lô bổ sung: khớp cả 10. Còn cổng kiểm tra giai đoạn 1
+- [~] 1.11 Rút ngẫu nhiên 30 chỗ tự đối chiếu nguồn: 29 khớp, 1 lệch giá (công viên sinh thái Hóc Môn, đã sửa). Rút thêm 10 chỗ ở các lô bổ sung: khớp cả 10. Cổng giai đoạn 1 đã qua (xem dưới)
 
 ### Giai đoạn 2: Bộ máy gợi ý (làm xen với giai đoạn 1)
 - [x] 2.1 Tách `src/engine/`, vá 5 lỗ hổng ở mục 1.1, thêm sự kiện và ngày nghỉ
@@ -186,7 +186,14 @@ Cách ghi: `[x]` xong và đã kiểm tra, `[~]` đang làm, `[ ]` chưa làm.
 - [x] 2.3 `src/lib/weather.ts`: giới hạn thời gian chờ, hỏng thì trả "chưa có", có test
 - [x] 2.4 `src/lib/catalog.ts`: tải dữ liệu, lưu sẵn trên máy, mở được khi mất mạng
 - [x] 2.5 Trang `#/lab` chỉ có ở bản dev, đã mở ở khổ 375×812 với dữ liệu thật
-- [~] 2.6 Đọc tay 20 bộ kèo trên dữ liệu đã xác minh, sửa 6 lỗi (xem dưới), mô phỏng 500 yêu cầu qua. Còn cổng giai đoạn 2
+- [x] 2.6 Đọc tay 20 bộ kèo trên dữ liệu đủ, sửa các lỗi thấy được (xem phần quyết định), mô phỏng 500 yêu cầu qua. Cổng giai đoạn 2 đã qua
+
+**Cổng giai đoạn 1 và 2 (26/12/2026), commit `76910b8`:**
+- 120 test qua ở máy và ở CI, typecheck, lint, build, kiểm tra dữ liệu và riêng tư đều sạch.
+- Tiêu chí: 100% chỗ đúng quận hoặc tỉnh; nội thành đối chiếu được toạ độ 170/200 (85%); 195/195 quán xá có nguồn từ 2025; đường xe máy có nguồn hoặc ghi "chưa xác nhận". **Chưa đạt trọn một mục:** 37/39 vùng đủ 4 chỗ và 1 chỗ ăn, thiếu Hồ Dầu Tiếng và Tà Đùng (lý do ở 1.7).
+- `#/lab` ở 375×812: dự báo thật từ Open-Meteo, trời mưa, 23:30, ngủ lại, ngân sách 100k đều ra kèo hợp lý, không tràn ngang, console sạch.
+- Link thật: `smoke.mjs` đạt 11/11 mục, gồm mở lại khi mất mạng. Ba file dữ liệu trên Pages đúng 439, 39, 18 mục.
+- Chưa thử được: điện thoại thật. Chưa ai tới tận nơi hay gọi điện cho chỗ nào.
 
 ### Giai đoạn 3: Bốc kèo và trang lịch trình (việc kế tiếp, bắt đầu từ 3.1)
 - [ ] 3.1 `src/store/`: zustand cộng `idb-keyval`, có số phiên bản và hàm chuyển đổi, bọc `try/catch`. Lưu nơi ở, giao diện sáng tối, kèo đang mở, kèo đã chốt, lượt đổi. Test phần chuyển đổi và lúc máy không cho lưu
@@ -227,6 +234,7 @@ Mỗi vòng: người A nghe, B gửi tin giữ lại, C vào sau đọc tin. Ch
 - Khung trình duyệt trong app Claude KHÔNG chạy được service worker (báo "unknown error when fetching the script") dù bản build đúng. Muốn thử PWA, mất mạng hay hai người chơi thì dùng `scripts/browser/cdp.mjs` (Chrome headless, hồ sơ tạm, không thêm thư viện). Tuỳ chọn `isolated: true` mở một người dùng riêng.
 - Script chạy trong khung trình duyệt giới hạn 45 giây.
 - Photon chặn kết nối sau vài trăm câu hỏi, Overpass báo 429 khi hỏi dồn: gộp nhiều tên vào một câu hỏi, để nghỉ, đừng chạy song song.
+- Máy CI chậm hơn máy này khoảng 3 lần, test quá 5 giây là hỏng. Test mô phỏng nên tính mỗi thứ một lần.
 - Tìm kiếm web có hạn mức chung cho mọi subagent (1000 lượt mỗi session). Lần cập nhật hằng tuần nên ưu tiên mở lại link nguồn đã có.
 - Lệnh cắt mạng của DevTools có thể không áp lên service worker, nên mục mất mạng phải thử bằng cách tắt hẳn máy chủ (`--local`).
 

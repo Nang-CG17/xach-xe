@@ -167,20 +167,33 @@ Cách ghi: `[x]` xong và đã kiểm tra, `[~]` đang làm, `[ ]` chưa làm.
 - Nhìn ảnh ở 375 và 320, cả sáng và tối.
 - Chưa thử được: điện thoại thật, cài ra màn hình chính.
 
-### Giai đoạn 1: Kho dữ liệu (BƯỚC KẾ TIẾP: 1.1)
-- [ ] 1.1 Mở rộng schema: `access` cho vùng đến, `closedDays`, `geo`, `checkedAt`, `closed` cho địa điểm, định dạng sự kiện. Sửa `data/SCHEMA.md` và `src/types.ts` cùng lúc
-- [ ] 1.2 `scripts/data/merge.mjs`: gộp 5 file thô, gộp mã trùng và cặp gần trùng, gộp vùng trùng, đánh dấu "tiện đường". Phần gộp là hàm thuần, có test
-- [ ] 1.3 Thử một lô 25 chỗ với subagent, tự đối chiếu nguồn, chỉnh lại đề bài rồi mới chạy hàng loạt
-- [ ] 1.4 Xác minh nhóm bắt buộc: khoảng 35 cơ sở kinh doanh nội thành, 112 chỗ qua đêm, các chỗ bị đánh dấu ở file đi trong ngày
-- [ ] 1.5 Xác minh ghi chú đường xe máy của cả 40 vùng, kèm `access`
-- [ ] 1.6 Các chỗ còn lại: toạ độ, giờ mở cửa, ngày nghỉ
+### Giai đoạn 1: Kho dữ liệu (đang làm: 1.4 tới 1.6)
+- [x] 1.1 Mở rộng schema: `access` cho vùng đến, `closedDays`, `geo`, `checkedAt`, `closed` cho địa điểm, định dạng sự kiện. Sửa `data/SCHEMA.md` và `src/types.ts` cùng lúc
+- [x] 1.2 `scripts/data/merge.ts` và `rules.ts`: 436 còn 418 chỗ, 40 vùng. Gộp 5 file thô, gộp mã trùng và cặp gần trùng, gộp vùng trùng, đánh dấu "tiện đường". Phần gộp là hàm thuần, có test
+- [x] 1.3 Lô thử m1 (24 chỗ): tự mở 6 nguồn, khớp cả 6. Thử một lô 25 chỗ với subagent, tự đối chiếu nguồn, chỉnh lại đề bài rồi mới chạy hàng loạt
+- [~] 1.4 Xác minh nhóm bắt buộc: khoảng 35 cơ sở kinh doanh nội thành, 112 chỗ qua đêm, các chỗ bị đánh dấu ở file đi trong ngày
+- [x] 1.5 Xác minh ghi chú đường xe máy của cả 40 vùng, kèm `access`
+- [~] 1.6 Các chỗ còn lại: toạ độ, giờ mở cửa, ngày nghỉ
 - [ ] 1.7 Bổ sung chỗ ăn, cà phê, vùng thiếu, quận ngoài trung tâm, cắm trại
 - [ ] 1.8 Sự kiện đầu năm và mùa Tết 2027
-- [ ] 1.9 Toạ độ ba lớp: Nominatim, nguồn agent, kiểm tra tự động đúng quận hoặc tỉnh cũ
-- [ ] 1.10 `scripts/data/check.mjs` chạy trong CI, xuất `public/data/*.json` và `data/BAO-CAO.md`, script mở thử link nguồn
+- [~] 1.9 Toạ độ ba lớp: Photon, nguồn agent, kiểm tra tự động đúng quận hoặc tỉnh cũ
+- [~] 1.10 `scripts/data/check.ts` (đã viết) chạy trong CI, xuất `public/data/*.json` và `data/BAO-CAO.md`, script mở thử link nguồn
 - [ ] 1.11 Rút ngẫu nhiên 30 chỗ tự đối chiếu nguồn, rồi cổng kiểm tra giai đoạn 1
 
+### Giai đoạn 2: Bộ máy gợi ý (làm xen với giai đoạn 1)
+- [x] 2.1 Tách `src/engine/`, vá 5 lỗ hổng ở mục 1.1, thêm sự kiện và ngày nghỉ
+- [x] 2.2 Test cho `time`, `geo`, `query`, `hours`; mô phỏng 500 yêu cầu (mới chạy trên dữ liệu chưa xác minh)
+- [ ] 2.3 `src/lib/weather.ts`: giới hạn thời gian chờ, hỏng thì trả "chưa có", có test
+- [ ] 2.4 `src/lib/catalog.ts`: tải dữ liệu, lưu sẵn trên máy, mở được khi mất mạng
+- [ ] 2.5 Trang `#/lab` chỉ có ở bản dev
+- [ ] 2.6 Chạy lại mô phỏng trên dữ liệu đã xác minh, đọc tay 20 bộ kèo, rồi cổng giai đoạn 2
+
 ### Quyết định đã thêm hoặc đổi so với plan
+- **Script dữ liệu viết bằng `.ts`,** Node 24 chạy thẳng, dùng chung kiểu với app. Thứ tự: `data/raw` → luật gộp → `data/patches` → `data/geo.json` → `public/data`. Muốn sửa dữ liệu thì thêm file vá, không sửa file thô.
+- **Photon thay Nominatim:** cùng dữ liệu OpenStreetMap, tìm theo khung quanh toạ độ ước lượng nên khớp hơn nhiều.
+- **Ranh giới quận huyện cũ** lấy từ geoBoundaries (VNM ADM2 2020, CC BY 3.0 IGO). Phải ghi công trong trang cài đặt.
+- **Vùng:** Sa Đéc về `sa-dec`, phần còn lại của Đồng Tháp thành "Cao Lãnh - Đồng Tháp Mười", Nam Cát Tiên chỉ còn ở `nam-cat-tien`. Đảo (Côn Đảo, Phú Quốc, Phú Quý, Nam Du, Hòn Sơn) và Cam Ranh, Nha Trang không chạy xe thẳng tới được nên chỉ hiện khi gõ đúng tên.
+- **Chỗ không chắc còn mở:** cơ sở kinh doanh chỉ giữ khi có ít nhất hai nguồn và nguồn mới nhất từ 05/2025, còn lại bỏ. Bằng chứng nằm trong trường `_evidence` của file vá.
 - **Biome thay cho ESLint + Prettier.** `typescript-eslint` chỉ hỗ trợ TypeScript dưới 6.1, dự án dùng 7.1. Biome là một gói, bắt được lỗi dùng hook sai.
 - **Màu:** nhận nguyên bảng ở `docs/DESIGN.md`. Sáng, tối hoặc theo máy, đổi được trong Cài đặt (`data-theme` trên thẻ `html`). Sáu loại địa điểm phân biệt bằng icon và nhãn, không có màu riêng. Xưng "mình" và "bạn". Phông 400, 500, 600, 700. Không dùng rung.
 - **Cấu trúc thư mục:** `src/app` (khung, định tuyến), `src/features/{keo,explore,room,passport,settings}`, `src/ui` (thành phần chung), `src/lib` (hàm thuần chung), `src/engine` (giai đoạn 2).

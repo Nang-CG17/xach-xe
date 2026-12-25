@@ -1,0 +1,574 @@
+{
+ "date": "2026-12-26",
+ "note": "Xác minh đường xe máy (routes-far)",
+ "destinations": {
+  "da-lat": {
+   "motoNote": "Ra QL1 tới Dầu Giây rồi theo QL20 qua đèo Chuối, đèo Bảo Lộc, Di Linh, Đức Trọng. Đoạn cao tốc Liên Khương - Prenn cấm xe máy, nhìn biển mà đi đường dân sinh (lối vòng chưa xác nhận). Đèo Bảo Lộc đang sửa từng đợt, có lúc chạy một chiều; đèo Prenn vẫn thông nhưng đang gia cố sạt lở. Đi ban ngày, xem tin trước khi chạy, mang áo ấm và áo mưa.",
+   "access": "moto",
+   "km": 305,
+   "rideH": 8,
+   "motoSrc": [
+    "https://nguoiquansat.vn/tu-2025-ap-dung-hang-loat-quy-dinh-moi-ve-lai-xe-o-to-tren-cao-toc-158942.html",
+    "https://dantri.com.vn/thoi-su/xe-may-vo-tu-chay-nguoc-xuoi-tren-cao-toc-lien-khuong-prenn-20240830113222364.htm",
+    "https://www.vietnamplus.vn/lam-dong-khan-truong-khac-phuc-tinh-trang-xuong-cap-tren-deo-bao-loc-post1139660.vnp",
+    "https://dantri.com.vn/thoi-su/cam-xe-qua-deo-bao-loc-nhieu-khung-gio-de-sua-chua-diem-sat-lo-20260519152037302.htm",
+    "https://merperle.vn/vi/properties/merperle-dalat-hotel/articles/deo-prenn-da-lat"
+   ],
+   "_evidence": [
+    {
+     "url": "https://nguoiquansat.vn/tu-2025-ap-dung-hang-loat-quy-dinh-moi-ve-lai-xe-o-to-tren-cao-toc-158942.html",
+     "date": "2024-09",
+     "says": "Xe máy không được đi vào đường cao tốc (quy định chung, áp dụng cho mọi tuyến)."
+    },
+    {
+     "url": "https://dantri.com.vn/thoi-su/xe-may-vo-tu-chay-nguoc-xuoi-tren-cao-toc-lien-khuong-prenn-20240830113222364.htm",
+     "date": "2024-08",
+     "says": "Cao tốc Liên Khương - Prenn (QL20 từ Đức Trọng tới chân đèo Prenn) cắm biển cấm xe máy hai chiều; đường gom chưa liền."
+    },
+    {
+     "url": "https://www.vietnamplus.vn/lam-dong-khan-truong-khac-phuc-tinh-trang-xuong-cap-tren-deo-bao-loc-post1139660.vnp",
+     "date": "2026-10",
+     "says": "Đèo Bảo Lộc hư mặt đường, đang vá, xe được điều tiết luân phiên một chiều."
+    },
+    {
+     "url": "https://dantri.com.vn/thoi-su/cam-xe-qua-deo-bao-loc-nhieu-khung-gio-de-sua-chua-diem-sat-lo-20260519152037302.htm",
+     "date": "2026-05",
+     "says": "Đợt sửa sạt lở cấm đèo từng đợt 15 phút (20-25/5/2026)."
+    },
+    {
+     "url": "https://merperle.vn/vi/properties/merperle-dalat-hotel/articles/deo-prenn-da-lat",
+     "date": "2026-10",
+     "says": "Trang khách sạn: đèo Prenn thông hai chiều (kiểm tra 10/2026), đang gia cố mái taluy khoảng 4 tháng."
+    }
+   ],
+   "_unconfirmed": [
+    "Lối đi cho xe máy thay đoạn cao tốc Liên Khương - Prenn",
+    "Tình trạng đèo Bảo Lộc, Prenn đúng ngày đi"
+   ]
+  },
+  "bao-loc": {
+   "motoNote": "QL1 tới Dầu Giây rồi theo QL20 qua Định Quán, Madagui, đèo Chuối, đèo Bảo Lộc là tới; đừng vào cao tốc. Đèo Bảo Lộc cua gắt, nhiều xe tải, hay sương mù; năm 2026 sửa nhiều đợt, có lúc cấm theo giờ hoặc chạy một chiều, xem tin trước khi đi. Qua đèo ban ngày, đừng vượt ở cua khuất. Săn mây phải chạy lúc trời còn tối, nhớ kiểm tra đèn và thắng.",
+   "access": "moto",
+   "km": 190,
+   "rideH": 5,
+   "motoSrc": [
+    "https://nguoiquansat.vn/tu-2025-ap-dung-hang-loat-quy-dinh-moi-ve-lai-xe-o-to-tren-cao-toc-158942.html",
+    "https://www.vietnamplus.vn/lam-dong-khan-truong-khac-phuc-tinh-trang-xuong-cap-tren-deo-bao-loc-post1139660.vnp",
+    "https://dantri.com.vn/thoi-su/cam-xe-qua-deo-bao-loc-nhieu-khung-gio-de-sua-chua-diem-sat-lo-20260519152037302.htm"
+   ],
+   "_evidence": [
+    {
+     "url": "https://nguoiquansat.vn/tu-2025-ap-dung-hang-loat-quy-dinh-moi-ve-lai-xe-o-to-tren-cao-toc-158942.html",
+     "date": "2024-09",
+     "says": "Xe máy không được đi vào đường cao tốc (quy định chung, áp dụng cho mọi tuyến)."
+    },
+    {
+     "url": "https://www.vietnamplus.vn/lam-dong-khan-truong-khac-phuc-tinh-trang-xuong-cap-tren-deo-bao-loc-post1139660.vnp",
+     "date": "2026-10",
+     "says": "Đèo Bảo Lộc hư mặt đường, đang vá, xe được điều tiết luân phiên một chiều."
+    },
+    {
+     "url": "https://dantri.com.vn/thoi-su/cam-xe-qua-deo-bao-loc-nhieu-khung-gio-de-sua-chua-diem-sat-lo-20260519152037302.htm",
+     "date": "2026-05",
+     "says": "Đợt sửa sạt lở cấm đèo từng đợt 15 phút (20-25/5/2026)."
+    }
+   ],
+   "_unconfirmed": [
+    "Lịch sửa đèo tháng 12/2026"
+   ]
+  },
+  "ta-dung": {
+   "motoNote": "Đi QL13, QL14 qua Đồng Xoài tới Gia Nghĩa rồi rẽ QL28 khoảng 45 km. Đừng đi ngả Bảo Lộc - Di Linh: QL28 đoạn Phúc Thọ Lâm Hà (giáp Tà Đùng) sạt lún, cấm mọi xe từ 30/10/2026, dự kiến có đường tạm cuối tháng 12 nhưng chưa xác nhận đã thông. Đường núi vắng, đổ đầy xăng ở Gia Nghĩa và tránh chạy tối.",
+   "access": "moto",
+   "km": 280,
+   "rideH": 7.5,
+   "motoSrc": [
+    "https://vov.vn/xa-hoi/lam-dong-quoc-lo-28-sut-lun-nguy-co-dut-gay-cam-phuong-tien-luu-thong-post1345824.vov",
+    "https://baoxaydung.vn/lam-dong-du-kien-thong-tuyen-quoc-lo-28-doan-sat-lo-vao-cuoi-thang-12-192261208152226182.htm"
+   ],
+   "_evidence": [
+    {
+     "url": "https://vov.vn/xa-hoi/lam-dong-quoc-lo-28-sut-lun-nguy-co-dut-gay-cam-phuong-tien-luu-thong-post1345824.vov",
+     "date": "2026-10",
+     "says": "Cấm mọi phương tiện qua QL28 Km136+800 - 136+900 (Phúc Thọ Lâm Hà, giáp Tà Đùng) từ 30/10; vòng qua ĐT725 hoặc tỉnh lộ 4B - QL27."
+    },
+    {
+     "url": "https://baoxaydung.vn/lam-dong-du-kien-thong-tuyen-quoc-lo-28-doan-sat-lo-vao-cuoi-thang-12-192261208152226182.htm",
+     "date": "2026-12",
+     "says": "Dự kiến thông đường tạm cuối tháng 12; làm cầu cạn khoảng 6 tháng."
+    }
+   ],
+   "_unconfirmed": [
+    "QL28 Km136 đã thông đường tạm chưa",
+    "Khoảng cách Gia Nghĩa - Tà Đùng"
+   ],
+   "_conflicts": "Ghi chú cũ đề xuất hướng QL20 - Di Linh - QL28, hiện bị chặn."
+  },
+  "nam-cat-tien": {
+   "motoNote": "QL1 tới Dầu Giây, theo QL20 tới ngã ba Tà Lài (khoảng km 125) thì rẽ trái, chạy thêm chừng 24 km tới vườn. Gửi xe ở bến rồi qua phà sông Đồng Nai, xe riêng hình như không được đưa vào rừng. Đường không đèo nhưng QL20 đông xe tải, xe khách. Mùa mưa lối vào Bàu Sấu lầy, nhiều vắt.",
+   "access": "moto",
+   "km": 150,
+   "rideH": 4,
+   "motoSrc": [
+    "https://www.momo.vn/blog/kinh-nghiem-du-lich-vuon-quoc-gia-nam-cat-tien-c101dt783",
+    "https://en.wikivoyage.org/wiki/Cat_Tien_National_Park"
+   ],
+   "_evidence": [
+    {
+     "url": "https://www.momo.vn/blog/kinh-nghiem-du-lich-vuon-quoc-gia-nam-cat-tien-c101dt783",
+     "date": null,
+     "says": "QL20, ngã ba Tà Lài km 125, rẽ trái khoảng 24 km."
+    },
+    {
+     "url": "https://en.wikivoyage.org/wiki/Cat_Tien_National_Park",
+     "date": null,
+     "says": "Qua sông bằng phà khoảng 5 phút; xe máy riêng có vẻ không được vào vườn."
+    }
+   ],
+   "_unconfirmed": [
+    "Chỗ gửi xe ở bến phà",
+    "Quy định xe máy trong vườn"
+   ]
+  },
+  "mui-ne": {
+   "motoNote": "Cao tốc Dầu Giây - Phan Thiết cấm xe máy. Đi QL1 qua Dầu Giây, Xuân Lộc, Hàm Tân (nhanh, nhiều xe lớn), hoặc đẹp hơn: qua phà Cát Lái, QL51 tới Bà Rịa, rồi QL55 qua Bình Châu, La Gi và ĐT719 qua Kê Gà. Cũng đừng vào cao tốc Biên Hòa - Vũng Tàu. Đoạn ven biển gió tạt mạnh, mùa gió bấc cát bay, mang kính và khẩu trang.",
+   "access": "moto",
+   "km": 215,
+   "rideH": 5.5,
+   "motoSrc": [
+    "https://nguoiquansat.vn/tu-2025-ap-dung-hang-loat-quy-dinh-moi-ve-lai-xe-o-to-tren-cao-toc-158942.html",
+    "https://vnexpress.net/hai-ben-pha-lon-nhat-tp-hcm-tang-gia-ve-tu-28-10-5136370.html"
+   ],
+   "_evidence": [
+    {
+     "url": "https://nguoiquansat.vn/tu-2025-ap-dung-hang-loat-quy-dinh-moi-ve-lai-xe-o-to-tren-cao-toc-158942.html",
+     "date": "2024-09",
+     "says": "Xe máy không được đi vào đường cao tốc (quy định chung, áp dụng cho mọi tuyến)."
+    },
+    {
+     "url": "https://vnexpress.net/hai-ben-pha-lon-nhat-tp-hcm-tang-gia-ve-tu-28-10-5136370.html",
+     "date": "2026-10",
+     "says": "Phà Cát Lái vẫn chở xe máy."
+    }
+   ],
+   "_unconfirmed": [
+    "Tình trạng QL55, ĐT719"
+   ]
+  },
+  "la-gi": {
+   "motoNote": "Qua phà Cát Lái ra QL51 tới Bà Rịa, rẽ QL55 qua Xuyên Mộc, Bình Châu là tới La Gi; hoặc đi QL1 rồi rẽ xuống ở Hàm Tân. Các cao tốc Long Thành - Dầu Giây, Biên Hòa - Vũng Tàu, Dầu Giây - Phan Thiết đừng vào. Từ La Gi men ĐT719 tới hải đăng Kê Gà. QL55 có đoạn vắng, tối và có xe tải, hạn chế chạy đêm.",
+   "access": "moto",
+   "km": 160,
+   "rideH": 4,
+   "motoSrc": [
+    "https://nguoiquansat.vn/tu-2025-ap-dung-hang-loat-quy-dinh-moi-ve-lai-xe-o-to-tren-cao-toc-158942.html",
+    "https://vnexpress.net/hai-ben-pha-lon-nhat-tp-hcm-tang-gia-ve-tu-28-10-5136370.html"
+   ],
+   "_evidence": [
+    {
+     "url": "https://nguoiquansat.vn/tu-2025-ap-dung-hang-loat-quy-dinh-moi-ve-lai-xe-o-to-tren-cao-toc-158942.html",
+     "date": "2024-09",
+     "says": "Xe máy không được đi vào đường cao tốc (quy định chung, áp dụng cho mọi tuyến)."
+    },
+    {
+     "url": "https://vnexpress.net/hai-ben-pha-lon-nhat-tp-hcm-tang-gia-ve-tu-28-10-5136370.html",
+     "date": "2026-10",
+     "says": "Phà Cát Lái vẫn chở xe máy."
+    }
+   ],
+   "_unconfirmed": [
+    "Tình trạng QL55, ĐT719"
+   ]
+  },
+  "co-thach": {
+   "motoNote": "Theo QL1 qua Phan Thiết, Phan Rí tới Liên Hương rồi rẽ vào Bình Thạnh; không đi cao tốc. Đường dài khoảng 290 km, xuất phát thật sớm hoặc ngủ một đêm ở Mũi Né cho đỡ đuối. Vùng này nắng gắt, gió tạt ngang mạnh, nhớ mang áo khoác, kính và đủ nước.",
+   "access": "moto",
+   "km": 290,
+   "rideH": 7,
+   "motoSrc": [
+    "https://nguoiquansat.vn/tu-2025-ap-dung-hang-loat-quy-dinh-moi-ve-lai-xe-o-to-tren-cao-toc-158942.html"
+   ],
+   "_evidence": [
+    {
+     "url": "https://nguoiquansat.vn/tu-2025-ap-dung-hang-loat-quy-dinh-moi-ve-lai-xe-o-to-tren-cao-toc-158942.html",
+     "date": "2024-09",
+     "says": "Xe máy không được đi vào đường cao tốc (quy định chung, áp dụng cho mọi tuyến)."
+    }
+   ],
+   "_unconfirmed": [
+    "Lối rẽ và khoảng cách tới Bình Thạnh"
+   ]
+  },
+  "phan-rang": {
+   "motoNote": "Theo QL1 qua Phan Thiết, Tuy Phong, Cà Ná, khoảng 335 km, không đi cao tốc. Chạy một mạch cỡ 8 tiếng nắng gió; đi cuối tuần thì nên đi tàu tới ga Tháp Chàm hoặc xe giường nằm rồi thuê xe tại chỗ. Ra Vĩnh Hy theo ĐT702 ven biển, quanh co, gió mạnh. Đường vào Mũi Dinh nhiều cát, khó đi. Tháng 10-12 hay mưa bão.",
+   "access": "moto",
+   "km": 335,
+   "rideH": 8,
+   "motoSrc": [
+    "https://nguoiquansat.vn/tu-2025-ap-dung-hang-loat-quy-dinh-moi-ve-lai-xe-o-to-tren-cao-toc-158942.html"
+   ],
+   "_evidence": [
+    {
+     "url": "https://nguoiquansat.vn/tu-2025-ap-dung-hang-loat-quy-dinh-moi-ve-lai-xe-o-to-tren-cao-toc-158942.html",
+     "date": "2024-09",
+     "says": "Xe máy không được đi vào đường cao tốc (quy định chung, áp dụng cho mọi tuyến)."
+    }
+   ],
+   "_unconfirmed": [
+    "Hiện trạng ĐT702, đường Mũi Dinh"
+   ]
+  },
+  "cam-ranh": {
+   "motoNote": "Chạy xe từ Sài Gòn thì quá sức cho cuối tuần (khoảng 385 km theo QL1, không đi cao tốc); nên đi xe giường nằm, tàu hỏa hoặc bay tới Cam Ranh. Ra Bình Ba: đi từ cảng Ba Ngòi, tàu gỗ chở được xe máy, cano thì không. Ra Bình Hưng: đi thuyền từ Bãi Kinh, ở đó có bãi gửi xe. Lịch tàu thay đổi theo mùa và sóng, hỏi trước khi ra bến.",
+   "access": "transit",
+   "km": 385,
+   "rideH": 9,
+   "motoSrc": [
+    "https://nguoiquansat.vn/tu-2025-ap-dung-hang-loat-quy-dinh-moi-ve-lai-xe-o-to-tren-cao-toc-158942.html",
+    "https://cungphuot.info/kinh-nghiem-du-lich-dao-binh-hung-post18910.cp",
+    "https://thuexetulainhatrang.com/du-lich-dao-binh-ba/"
+   ],
+   "_evidence": [
+    {
+     "url": "https://nguoiquansat.vn/tu-2025-ap-dung-hang-loat-quy-dinh-moi-ve-lai-xe-o-to-tren-cao-toc-158942.html",
+     "date": "2024-09",
+     "says": "Xe máy không được đi vào đường cao tốc (quy định chung, áp dụng cho mọi tuyến)."
+    },
+    {
+     "url": "https://cungphuot.info/kinh-nghiem-du-lich-dao-binh-hung-post18910.cp",
+     "date": "2026-02",
+     "says": "Đi Bình Hưng từ Bãi Kinh khoảng 10 phút, có chỗ gửi xe."
+    },
+    {
+     "url": "https://thuexetulainhatrang.com/du-lich-dao-binh-ba/",
+     "date": "2026",
+     "says": "Tàu gỗ từ Ba Ngòi ra Bình Ba chở được xe máy, cano thì không."
+    }
+   ],
+   "_unconfirmed": [
+    "Lịch tàu, chỗ gửi xe ở cảng Ba Ngòi"
+   ]
+  },
+  "nha-trang": {
+   "motoNote": "Quá xa để chạy xe máy cuối tuần: hơn 400 km theo QL1, mất trên 10 tiếng, lại không được đi cao tốc. Đi tàu đêm từ ga Sài Gòn, xe giường nằm, hoặc bay tới Cam Ranh rồi thuê xe máy tại chỗ. Tháng 10-12 mưa bão, tàu ra đảo hay bị hoãn.",
+   "access": "transit",
+   "km": 435,
+   "rideH": 8.5,
+   "motoSrc": [
+    "https://nguoiquansat.vn/tu-2025-ap-dung-hang-loat-quy-dinh-moi-ve-lai-xe-o-to-tren-cao-toc-158942.html"
+   ],
+   "_evidence": [
+    {
+     "url": "https://nguoiquansat.vn/tu-2025-ap-dung-hang-loat-quy-dinh-moi-ve-lai-xe-o-to-tren-cao-toc-158942.html",
+     "date": "2024-09",
+     "says": "Xe máy không được đi vào đường cao tốc (quy định chung, áp dụng cho mọi tuyến)."
+    }
+   ],
+   "_unconfirmed": [
+    "Mùa hoãn tàu ra đảo"
+   ]
+  },
+  "phu-quy": {
+   "motoNote": "Chạy tới cảng Phan Thiết (khoảng 200 km theo QL1 hoặc ven biển, không đi cao tốc) rồi đi tàu cao tốc ra đảo. Cuối năm gió bấc, tàu nghỉ liên tục (tháng 11 và cuối tháng 12/2026 đều có đợt ngưng), dễ kẹt lại đảo. Kiểm tra lịch ngay trước ngày đi, chưa chắc có tàu thì đừng xuất phát.",
+   "access": "boat",
+   "km": 305,
+   "rideH": 7.5,
+   "motoSrc": [
+    "https://diphuquy.com/",
+    "https://www.sggp.org.vn/bien-dong-nhieu-tau-cao-toc-ra-dao-phu-quy-tam-ngung-hoat-dong-post883288.html",
+    "https://nguoiquansat.vn/tu-2025-ap-dung-hang-loat-quy-dinh-moi-ve-lai-xe-o-to-tren-cao-toc-158942.html"
+   ],
+   "_evidence": [
+    {
+     "url": "https://diphuquy.com/",
+     "date": "2026-12",
+     "says": "Trang lịch tàu đăng Superdong tạm ngưng (21-22/12, 24/12), Chấn Kha đổi giờ, hủy chuyến; gió bấc mạnh."
+    },
+    {
+     "url": "https://www.sggp.org.vn/bien-dong-nhieu-tau-cao-toc-ra-dao-phu-quy-tam-ngung-hoat-dong-post883288.html",
+     "date": "2026-11",
+     "says": "Biển động, hầu hết tàu Phan Thiết - Phú Quý tạm ngưng; thường gặp cuối năm."
+    },
+    {
+     "url": "https://nguoiquansat.vn/tu-2025-ap-dung-hang-loat-quy-dinh-moi-ve-lai-xe-o-to-tren-cao-toc-158942.html",
+     "date": "2024-09",
+     "says": "Xe máy không được đi vào đường cao tốc (quy định chung, áp dụng cho mọi tuyến)."
+    }
+   ],
+   "_unconfirmed": [
+    "Thời gian tàu chạy, chỗ gửi xe ở cảng",
+    "Lịch tàu đúng ngày đi"
+   ]
+  },
+  "can-tho": {
+   "motoNote": "Đi QL1 suốt tuyến: Tân An, Mỹ Tho, Cai Lậy, Cái Bè, qua cầu Mỹ Thuận cũ, Vĩnh Long rồi cầu Cần Thơ. Cao tốc TP.HCM - Trung Lương - Mỹ Thuận - Cần Thơ (cả cầu Mỹ Thuận 2) cấm xe máy, coi chừng rẽ nhầm ở các nút giao. Không đèo nhưng đông xe tải, xe khách, nhiều khu dân cư nên đi chậm.",
+   "access": "moto",
+   "km": 170,
+   "rideH": 4.5,
+   "motoSrc": [
+    "https://www.sggp.org.vn/xe-may-lien-tuc-chay-vao-tuyen-cao-toc-tphcm-trung-luong-my-thuan-can-tho-post847248.html",
+    "https://nguoiquansat.vn/tu-2025-ap-dung-hang-loat-quy-dinh-moi-ve-lai-xe-o-to-tren-cao-toc-158942.html"
+   ],
+   "_evidence": [
+    {
+     "url": "https://www.sggp.org.vn/xe-may-lien-tuc-chay-vao-tuyen-cao-toc-tphcm-trung-luong-my-thuan-can-tho-post847248.html",
+     "date": "2026-04",
+     "says": "Tuyến TP.HCM - Trung Lương - Mỹ Thuận - Cần Thơ cấm xe máy."
+    },
+    {
+     "url": "https://nguoiquansat.vn/tu-2025-ap-dung-hang-loat-quy-dinh-moi-ve-lai-xe-o-to-tren-cao-toc-158942.html",
+     "date": "2024-09",
+     "says": "Xe máy không được đi vào đường cao tốc (quy định chung, áp dụng cho mọi tuyến)."
+    }
+   ],
+   "_unconfirmed": [
+    "Cầu Mỹ Thuận 2 nằm trong đoạn cấm (suy từ việc thuộc cao tốc)"
+   ]
+  },
+  "dong-thap": {
+   "motoNote": "Theo QL1 qua Mỹ Tho, Cai Lậy tới An Thái Trung (An Hữu) rồi rẽ QL30 vào Cao Lãnh; đừng vào cao tốc. Đi Tràm Chim thì từ Cao Lãnh chạy thêm chừng 40 km lên Tam Nông (QL30, ĐT844); Tháp Mười nối với Cao Lãnh qua đường N2. Đường bằng, không đèo, nhưng ĐT844 có kế hoạch sửa từ cuối 2026 và mùa nước nổi có đoạn dễ ngập.",
+   "access": "moto",
+   "km": 145,
+   "rideH": 4,
+   "motoSrc": [
+    "https://www.sggp.org.vn/xe-may-lien-tuc-chay-vao-tuyen-cao-toc-tphcm-trung-luong-my-thuan-can-tho-post847248.html",
+    "https://en.wikipedia.org/wiki/National_Road_30_(Vietnam)",
+    "https://www.vietnamtourism.com/vi/vuon-quoc-gia-tram-chim-cam-nang-ay-u-ve-ong-thap-muoi",
+    "https://baodongthap.vn/dong-thap-khan-truong-sua-chua-cac-tuyen-quoc-lo-tinh-lo-a245453.html"
+   ],
+   "_evidence": [
+    {
+     "url": "https://www.sggp.org.vn/xe-may-lien-tuc-chay-vao-tuyen-cao-toc-tphcm-trung-luong-my-thuan-can-tho-post847248.html",
+     "date": "2026-04",
+     "says": "Tuyến TP.HCM - Trung Lương - Mỹ Thuận - Cần Thơ cấm xe máy."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/National_Road_30_(Vietnam)",
+     "date": null,
+     "says": "QL30 tách QL1, qua nút An Thái Trung, Cao Lãnh (giao N2), Tam Nông."
+    },
+    {
+     "url": "https://www.vietnamtourism.com/vi/vuon-quoc-gia-tram-chim-cam-nang-ay-u-ve-ong-thap-muoi",
+     "date": null,
+     "says": "Tràm Chim cách Cao Lãnh khoảng 40 km theo tỉnh lộ 844."
+    },
+    {
+     "url": "https://baodongthap.vn/dong-thap-khan-truong-sua-chua-cac-tuyen-quoc-lo-tinh-lo-a245453.html",
+     "date": "2026-09",
+     "says": "Kế hoạch sửa ĐT844 đoạn Trường Xuân - Tràm Chim và một số đoạn QL30."
+    }
+   ],
+   "stayNote": "Ngủ ở trung tâm Cao Lãnh cho tiện ăn uống và đi Gáo Giồng, Xẻo Quýt; muốn vào Tràm Chim từ sớm thì ngủ lại Tam Nông, gần vườn. Phổ biến: khách sạn nhỏ, nhà nghỉ, homestay; chỗ ở quanh Tràm Chim ít hơn nên đặt trước.",
+   "_unconfirmed": [
+    "Đoạn ngập mùa nước nổi",
+    "ĐT844 có đang thi công không",
+    "Đường từ Cao Lãnh đi Tháp Mười"
+   ]
+  },
+  "chau-doc": {
+   "motoNote": "QL1 tới cầu Mỹ Thuận cũ, rẽ QL80 qua Sa Đéc, qua cầu Vàm Cống rồi theo QL91 qua Long Xuyên lên Châu Đốc. Không đi cao tốc, kể cả Lộ Tẻ - Rạch Sỏi ngay chân cầu Vàm Cống (app để chế độ ô tô hay dẫn nhầm). Đường bằng nhưng đông, nhiều khu dân cư, tính 6-7 tiếng. Trà Sư cách Châu Đốc khoảng 30 km.",
+   "access": "moto",
+   "km": 245,
+   "rideH": 6.5,
+   "motoSrc": [
+    "https://www.sggp.org.vn/xe-may-lien-tuc-chay-vao-tuyen-cao-toc-tphcm-trung-luong-my-thuan-can-tho-post847248.html",
+    "https://congan.cantho.gov.vn/an-toan-giao-thong-phong-chay-chua-chay-va-cnch/canh-bao-nguy-co-tai-nan-giao-thong-khi-di-xe-may-vao-tuyen-duong-lo-te-rach-soi-7256.html",
+    "https://nhadautu.vn/cau-vam-cong-se-thong-xe-vao-cuoi-thang-5-d22709.html"
+   ],
+   "_evidence": [
+    {
+     "url": "https://www.sggp.org.vn/xe-may-lien-tuc-chay-vao-tuyen-cao-toc-tphcm-trung-luong-my-thuan-can-tho-post847248.html",
+     "date": "2026-04",
+     "says": "Tuyến TP.HCM - Trung Lương - Mỹ Thuận - Cần Thơ cấm xe máy."
+    },
+    {
+     "url": "https://congan.cantho.gov.vn/an-toan-giao-thong-phong-chay-chua-chay-va-cnch/canh-bao-nguy-co-tai-nan-giao-thong-khi-di-xe-may-vao-tuyen-duong-lo-te-rach-soi-7256.html",
+     "date": null,
+     "says": "Lộ Tẻ - Rạch Sỏi cấm xe máy; app để chế độ ô tô dễ dẫn nhầm vào."
+    },
+    {
+     "url": "https://nhadautu.vn/cau-vam-cong-se-thong-xe-vao-cuoi-thang-5-d22709.html",
+     "date": "2019",
+     "says": "Cầu Vàm Cống thiết kế có 2 làn xe máy."
+    }
+   ],
+   "_unconfirmed": [
+    "Xe máy qua cầu Vàm Cống (chỉ có nguồn thiết kế cũ)"
+   ]
+  },
+  "ha-tien": {
+   "motoNote": "QL1 tới cầu Mỹ Thuận cũ, rẽ QL80 qua Sa Đéc, cầu Vàm Cống, rồi tiếp tục theo QL80 tới Rạch Giá, Hà Tiên. Qua cầu nhớ đừng lên Lộ Tẻ - Rạch Sỏi, tuyến này cấm xe máy; chỉnh app sang chế độ xe máy. Hơn 300 km, nguyên một ngày chạy: nên ngủ lại Cần Thơ hay Châu Đốc, hoặc đi xe giường nằm đêm.",
+   "access": "moto",
+   "km": 330,
+   "rideH": 8.5,
+   "motoSrc": [
+    "https://congan.cantho.gov.vn/an-toan-giao-thong-phong-chay-chua-chay-va-cnch/canh-bao-nguy-co-tai-nan-giao-thong-khi-di-xe-may-vao-tuyen-duong-lo-te-rach-soi-7256.html",
+    "https://nhadautu.vn/cau-vam-cong-se-thong-xe-vao-cuoi-thang-5-d22709.html",
+    "https://www.sggp.org.vn/xe-may-lien-tuc-chay-vao-tuyen-cao-toc-tphcm-trung-luong-my-thuan-can-tho-post847248.html"
+   ],
+   "_evidence": [
+    {
+     "url": "https://congan.cantho.gov.vn/an-toan-giao-thong-phong-chay-chua-chay-va-cnch/canh-bao-nguy-co-tai-nan-giao-thong-khi-di-xe-may-vao-tuyen-duong-lo-te-rach-soi-7256.html",
+     "date": null,
+     "says": "Lộ Tẻ - Rạch Sỏi cấm xe máy; app để chế độ ô tô dễ dẫn nhầm vào."
+    },
+    {
+     "url": "https://nhadautu.vn/cau-vam-cong-se-thong-xe-vao-cuoi-thang-5-d22709.html",
+     "date": "2019",
+     "says": "Cầu Vàm Cống thiết kế có 2 làn xe máy."
+    },
+    {
+     "url": "https://www.sggp.org.vn/xe-may-lien-tuc-chay-vao-tuyen-cao-toc-tphcm-trung-luong-my-thuan-can-tho-post847248.html",
+     "date": "2026-04",
+     "says": "Tuyến TP.HCM - Trung Lương - Mỹ Thuận - Cần Thơ cấm xe máy."
+    }
+   ],
+   "_unconfirmed": [
+    "Xe máy qua cầu Vàm Cống (chỉ có nguồn thiết kế cũ)"
+   ]
+  },
+  "con-dao": {
+   "motoNote": "Không chạy xe máy tới được; đi cuối tuần thì bay cho chắc. Tàu từ TP.HCM và Vũng Tàu đang ngưng, theo đại lý vé thì tới 13/2/2027 mới chạy lại. Đường biển còn lại là từ Trần Đề (Sóc Trăng cũ), mùa gió cuối năm hay hủy chuyến, phải hỏi hãng trước. Ra đảo thuê xe máy, nhớ đổ đầy bình.",
+   "access": "boat",
+   "km": 280,
+   "rideH": 3,
+   "motoSrc": [
+    "https://baotintuc.vn/kinh-te/tam-dung-hoat-dong-tau-cao-toc-tuyen-vung-tau-di-con-dao-va-nguoc-lai-20260801113128537.htm",
+    "https://condao.express/lich-tau-vung-tau-con-dao/",
+    "https://condao.express/lich-tau-tp-ho-chi-minh-con-dao/",
+    "https://phuquocexpress.com/cang-tau-khach-con-dao"
+   ],
+   "_evidence": [
+    {
+     "url": "https://baotintuc.vn/kinh-te/tam-dung-hoat-dong-tau-cao-toc-tuyen-vung-tau-di-con-dao-va-nguoc-lai-20260801113128537.htm",
+     "date": "2026-08",
+     "says": "Tàu Vũng Tàu - Côn Đảo dừng từ 1/8/2026 tới khi có thông báo mới; Trần Đề vẫn chạy."
+    },
+    {
+     "url": "https://condao.express/lich-tau-vung-tau-con-dao/",
+     "date": null,
+     "says": "Đại lý vé: tuyến Vũng Tàu dừng tới hết 12/2/2027."
+    },
+    {
+     "url": "https://condao.express/lich-tau-tp-ho-chi-minh-con-dao/",
+     "date": "2026-07",
+     "says": "Đại lý vé: tuyến TP.HCM dừng từ 1/9/2026, chạy lại 13/2/2027."
+    },
+    {
+     "url": "https://phuquocexpress.com/cang-tau-khach-con-dao",
+     "date": "2026-12",
+     "says": "Vẫn có tàu Trần Đề - Côn Đảo, cập cảng Bến Đầm."
+    }
+   ],
+   "_unconfirmed": [
+    "Lịch tàu Trần Đề đúng ngày đi",
+    "Ngày chạy lại của tàu TP.HCM, Vũng Tàu (chỉ có nguồn đại lý)"
+   ],
+   "_conflicts": "Ghi chú cũ nói tàu Vũng Tàu mở lại từ tháng 2/2026; từ 8/2026 đã dừng lại."
+  },
+  "phu-quoc": {
+   "motoNote": "Đi cuối tuần thì nên bay rồi thuê xe trên đảo. Muốn mang xe máy thì chạy tới Hà Tiên (khoảng 330 km, gần trọn ngày) hoặc Rạch Giá rồi đi phà ra cảng Bãi Vòng; nhớ chọn phà chở được xe, và đừng đi cao tốc Lộ Tẻ - Rạch Sỏi. Biển động thì tàu phà ngưng chạy, xem lịch trước khi đi và chừa ngày dự phòng.",
+   "access": "boat",
+   "km": 375,
+   "rideH": 3,
+   "motoSrc": [
+    "https://mia.vn/cam-nang-du-lich/kinh-nghiem-di-pha-thanh-thoi-19129",
+    "https://congan.cantho.gov.vn/an-toan-giao-thong-phong-chay-chua-chay-va-cnch/canh-bao-nguy-co-tai-nan-giao-thong-khi-di-xe-may-vao-tuyen-duong-lo-te-rach-soi-7256.html"
+   ],
+   "_evidence": [
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/kinh-nghiem-di-pha-thanh-thoi-19129",
+     "date": "2026",
+     "says": "Phà Hà Tiên và Rạch Giá đi Phú Quốc chở xe máy, cập cảng Bãi Vòng; Hà Tiên khoảng 1,5-3 giờ."
+    },
+    {
+     "url": "https://congan.cantho.gov.vn/an-toan-giao-thong-phong-chay-chua-chay-va-cnch/canh-bao-nguy-co-tai-nan-giao-thong-khi-di-xe-may-vao-tuyen-duong-lo-te-rach-soi-7256.html",
+     "date": null,
+     "says": "Lộ Tẻ - Rạch Sỏi cấm xe máy; app để chế độ ô tô dễ dẫn nhầm vào."
+    }
+   ],
+   "_unconfirmed": [
+    "Lịch phà cuối tháng 12/2026",
+    "Tàu cao tốc có nhận xe máy không"
+   ]
+  },
+  "nam-du": {
+   "motoNote": "Không chạy xe thẳng tới được. Đi xe giường nằm tới Rạch Giá (hoặc chạy xe máy theo QL80, không vào Lộ Tẻ - Rạch Sỏi, rồi gửi xe ở bến) và đi tàu cao tốc khoảng 2,5 tiếng, thường đi buổi sáng nên đặt vé trước. Biển động thì tàu ngưng, có thể kẹt lại đảo; xem lịch sát ngày đi.",
+   "access": "boat",
+   "km": 325,
+   "rideH": 9,
+   "motoSrc": [
+    "https://congan.cantho.gov.vn/an-toan-giao-thong-phong-chay-chua-chay-va-cnch/canh-bao-nguy-co-tai-nan-giao-thong-khi-di-xe-may-vao-tuyen-duong-lo-te-rach-soi-7256.html",
+    "https://www.vietnamtourism.com/vi/transport/rach-gia-nam-du"
+   ],
+   "_evidence": [
+    {
+     "url": "https://congan.cantho.gov.vn/an-toan-giao-thong-phong-chay-chua-chay-va-cnch/canh-bao-nguy-co-tai-nan-giao-thong-khi-di-xe-may-vao-tuyen-duong-lo-te-rach-soi-7256.html",
+     "date": null,
+     "says": "Lộ Tẻ - Rạch Sỏi cấm xe máy; app để chế độ ô tô dễ dẫn nhầm vào."
+    },
+    {
+     "url": "https://www.vietnamtourism.com/vi/transport/rach-gia-nam-du",
+     "date": "2026",
+     "says": "Tàu Rạch Giá - Nam Du khoảng 2,5 giờ, mỗi chiều một chuyến, đi sớm."
+    }
+   ],
+   "_unconfirmed": [
+    "Lịch tàu cuối tháng 12/2026",
+    "Chỗ gửi xe ở bến Rạch Giá"
+   ]
+  },
+  "hon-son": {
+   "motoNote": "Không chạy xe thẳng tới được. Đi xe giường nằm tới Rạch Giá, hoặc chạy xe máy theo QL80 (không vào Lộ Tẻ - Rạch Sỏi) rồi gửi xe ở bến. Tàu cao tốc ra Hòn Sơn có vài hãng, nhiều chuyến đi buổi sáng; lịch đổi theo mùa và sóng nên gọi hãng trước. Ra đảo thuê xe máy chạy vòng quanh.",
+   "access": "boat",
+   "km": 295,
+   "rideH": 8,
+   "motoSrc": [
+    "https://congan.cantho.gov.vn/an-toan-giao-thong-phong-chay-chua-chay-va-cnch/canh-bao-nguy-co-tai-nan-giao-thong-khi-di-xe-may-vao-tuyen-duong-lo-te-rach-soi-7256.html",
+    "https://mia.vn/cam-nang-du-lich/ve-tau-di-hon-son-19760"
+   ],
+   "_evidence": [
+    {
+     "url": "https://congan.cantho.gov.vn/an-toan-giao-thong-phong-chay-chua-chay-va-cnch/canh-bao-nguy-co-tai-nan-giao-thong-khi-di-xe-may-vao-tuyen-duong-lo-te-rach-soi-7256.html",
+     "date": null,
+     "says": "Lộ Tẻ - Rạch Sỏi cấm xe máy; app để chế độ ô tô dễ dẫn nhầm vào."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/ve-tau-di-hon-son-19760",
+     "date": "2026",
+     "says": "Hòa Bình, Lightning68, Superdong chạy Rạch Giá - Hòn Sơn, chủ yếu buổi sáng."
+    }
+   ],
+   "_unconfirmed": [
+    "Lịch tàu cuối tháng 12/2026",
+    "Tàu khách thường còn chạy không",
+    "Gửi và thuê xe máy"
+   ]
+  },
+  "soc-trang": {
+   "motoNote": "Đi QL1 suốt tuyến: qua cầu Mỹ Thuận cũ, Vĩnh Long, cầu Cần Thơ rồi chạy tiếp tới Sóc Trăng; cao tốc cấm xe máy. Khoảng 230 km, không đèo nhưng đông xe tải và khu dân cư, tính 6 tiếng, nên ghép một đêm ở Cần Thơ. Chợ nổi Ngã Năm cách trung tâm Sóc Trăng chừng 60 km.",
+   "access": "moto",
+   "km": 230,
+   "rideH": 6,
+   "motoSrc": [
+    "https://www.sggp.org.vn/xe-may-lien-tuc-chay-vao-tuyen-cao-toc-tphcm-trung-luong-my-thuan-can-tho-post847248.html",
+    "https://nguoiquansat.vn/tu-2025-ap-dung-hang-loat-quy-dinh-moi-ve-lai-xe-o-to-tren-cao-toc-158942.html"
+   ],
+   "_evidence": [
+    {
+     "url": "https://www.sggp.org.vn/xe-may-lien-tuc-chay-vao-tuyen-cao-toc-tphcm-trung-luong-my-thuan-can-tho-post847248.html",
+     "date": "2026-04",
+     "says": "Tuyến TP.HCM - Trung Lương - Mỹ Thuận - Cần Thơ cấm xe máy."
+    },
+    {
+     "url": "https://nguoiquansat.vn/tu-2025-ap-dung-hang-loat-quy-dinh-moi-ve-lai-xe-o-to-tren-cao-toc-158942.html",
+     "date": "2024-09",
+     "says": "Xe máy không được đi vào đường cao tốc (quy định chung, áp dụng cho mọi tuyến)."
+    }
+   ],
+   "_unconfirmed": [
+    "Khoảng cách tới chợ nổi Ngã Năm"
+   ]
+  }
+ }
+}

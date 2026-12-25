@@ -1,0 +1,575 @@
+{
+ "date": "2026-12-26",
+ "note": "Xác minh địa điểm (lô m1)",
+ "places": {
+  "vertical-academy": {
+   "address": "36 đường số 1, An Khánh, Quận 2",
+   "hours": "08:00-22:00",
+   "open": [
+    8,
+    22
+   ],
+   "closedDays": [],
+   "cost": [
+    280,
+    280
+   ],
+   "name": "Vertical District (trước là Vertical Academy)",
+   "tips": "Phòng đã đổi tên thành Vertical District. Vé ngày người lớn 280k, sinh viên Việt Nam 200k; thuê trọn bộ đồ 50k.",
+   "src": "https://www.climbsea.com/gyms/vertical-district-ho-chi-minh-city",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.climbsea.com/gyms/vertical-district-ho-chi-minh-city",
+     "date": "2026-12",
+     "says": "Vertical District là tên mới của Vertical Academy, ở An Khánh, mở 8-22h hằng ngày; vé ngày 280k, giá kiểm ngày 16/12/2026"
+    },
+    {
+     "url": "https://verticaldistrict.vn/",
+     "date": null,
+     "says": "Trang chính thức ghi 36 đường số 1, An Khánh, Quận 2; phần liên hệ ghi thứ 2 đến CN 8-22h"
+    },
+    {
+     "url": "https://wanderlog.com/place/details/4432156/vertical-academy",
+     "date": "2026-11",
+     "says": "Có đánh giá gần nhất ngày 18/11/2026"
+    }
+   ],
+   "_conflicts": "Địa chỉ: trang chính thức ghi 36 đường số 1; Wanderlog ghi 1/36 Lương Định Của; nguồn cũ ghi 789D đường số 1. Đầu trang chính thức còn chữ mẫu (8-18h, nghỉ CN, địa chỉ ở Úc)."
+  },
+  "megabowl-bowling": {
+   "address": "Tầng 2 The CBD Premium Home, 125 Đồng Văn Cống, Quận 2",
+   "hours": "Thứ 2-5 12:30-22:30; thứ 6-CN 10:00-22:30",
+   "open": [
+    12.5,
+    22.5
+   ],
+   "closedDays": [],
+   "cost": [
+    70,
+    70
+   ],
+   "src": "https://megabowl.com.vn/",
+   "srcDate": "2026",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://megabowl.com.vn/",
+     "date": "2026",
+     "says": "Trang chính thức còn chạy (bản quyền 2026), ghi địa chỉ tầng 2 The CBD Premium Home, 125 Đồng Văn Cống; không ghi giờ, giá"
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/san-bowling-sai-gon-17911",
+     "date": "2025-02",
+     "says": "Thứ 2-5 12:30-22:30, thứ 6-CN 10:00-22:30, khoảng 70k một ván"
+    }
+   ],
+   "_conflicts": "Vài trang tổng hợp ghi giờ 11-22h hoặc 14-22h."
+  },
+  "ban-cung-tinh-vo": {
+   "address": "1108 Võ Văn Kiệt, Quận 5 (có lối vào hẻm 107 Trần Hưng Đạo)",
+   "hours": "Thứ 2-6 13:00-21:00; thứ 7, CN 09:00-21:00",
+   "open": [
+    13,
+    21
+   ],
+   "closedDays": [],
+   "cost": [
+    80,
+    80
+   ],
+   "tips": "Giá tham khảo 80k một giờ.",
+   "src": "https://www.greensm.com/vn-vi/news/ban-cung-o-sai-gon",
+   "srcDate": "2025-02",
+   "_status": "unsure",
+   "_evidence": [
+    {
+     "url": "https://www.bancungtinhvo.com/",
+     "date": "2025",
+     "says": "Trang chính thức: 1108 Võ Văn Kiệt, lối vào hẻm 107 Trần Hưng Đạo; T2-6 13-21h, T7-CN 9-21h; còn đăng khuyến mãi hè 2025"
+    },
+    {
+     "url": "https://www.greensm.com/vn-vi/news/ban-cung-o-sai-gon",
+     "date": "2025-02",
+     "says": "Cùng địa chỉ và giờ; 80k một giờ, 499k một tháng"
+    }
+   ],
+   "_conflicts": "Nhiều bài cũ ghi 1 Lão Tử hoặc 2A Trần Hòa (Quận 5); ưu tiên trang chính thức."
+  },
+  "ace-escape-room": {
+   "address": "285A Nguyễn Văn Đậu, Bình Thạnh",
+   "hours": "09:00-22:30",
+   "open": [
+    9,
+    22.5
+   ],
+   "closedDays": null,
+   "cost": [
+    150,
+    179
+   ],
+   "tips": "Nhắn hoặc gọi đặt lịch và chắc còn mở rồi hãy đi.",
+   "src": "https://www.greensm.com/vn-vi/news/escape-room-sai-gon",
+   "srcDate": "2025-05",
+   "_status": "unsure",
+   "_evidence": [
+    {
+     "url": "https://www.greensm.com/vn-vi/news/escape-room-sai-gon",
+     "date": "2025-05",
+     "says": "285A Nguyễn Văn Đậu, 9:00-22:30, 150-179k một người cho 60 phút"
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/top-escape-room-sai-gon-17510",
+     "date": "2025-01",
+     "says": "Cùng địa chỉ, giờ và giá"
+    }
+   ]
+  },
+  "master-escape": {
+   "address": "226 Trần Phú, Quận 5",
+   "hours": "Suất từ 09:00 đến 23:15; cuối tuần thêm suất 07:45",
+   "open": [
+    9,
+    23.25
+   ],
+   "closedDays": [],
+   "cost": [
+    169,
+    299
+   ],
+   "tips": "Đặt lịch trước. Trước 14h ngày thường 169k một người một tiếng, sau đó và cuối tuần 189k, lễ Tết 199k. Từ 10 tuổi, 10-13 tuổi cần người lớn đi cùng.",
+   "src": "https://jackfruitadventure.com/unique-escape-room-ho-chi-minh-city/",
+   "srcDate": "2026-08",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://masterescape.vn/",
+     "date": null,
+     "says": "Trang chính thức: 226 Trần Phú; suất đầu 9h, cuối 23h15, T7-CN thêm 7h45; giá 169-199k một tiếng, combo 2 tiếng 259-299k"
+    },
+    {
+     "url": "https://jackfruitadventure.com/unique-escape-room-ho-chi-minh-city/",
+     "date": "2026-08",
+     "says": "Bài cập nhật 20/08/2026 vẫn giới thiệu Master Escape ở Quận 5 với các khung giờ tương tự"
+    }
+   ]
+  },
+  "the-guild-boardgame-cafe": {
+   "address": "429 Hoà Hảo, Quận 10",
+   "hours": "09:00-23:00",
+   "open": [
+    9,
+    23
+   ],
+   "closedDays": null,
+   "cost": [
+    20,
+    269
+   ],
+   "tips": "Muốn chơi escape room thì gọi hoặc nhắn fanpage trước.",
+   "src": "https://mytour.vn/en/blog/bai-viet/top-10-boardgame-cafes-loved-by-young-people-in-ho-chi-minh-city-mytour.html",
+   "srcDate": "2026-12",
+   "_status": "unsure",
+   "_evidence": [
+    {
+     "url": "https://mytour.vn/en/blog/bai-viet/top-10-boardgame-cafes-loved-by-young-people-in-ho-chi-minh-city-mytour.html",
+     "date": "2026-12",
+     "says": "Bài tổng hợp cập nhật 1/12/2026: The Guild ở 429 Hoà Hảo, 9:00-23:00"
+    },
+    {
+     "url": "https://www.greensm.com/vn-vi/news/escape-room-sai-gon",
+     "date": "2025-05",
+     "says": "Phòng escape tại 429 Hoà Hảo: 189k một tiếng, 269k combo 2 tiếng"
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/quan-cafe-board-game-sai-gon-15469",
+     "date": "2024-05",
+     "says": "Quán board game, 9-23h, khoảng 20-40k"
+    }
+   ],
+   "_conflicts": "Một nguồn ghi đóng cửa lúc 00:00. Trang Wanderlog báo đóng vĩnh viễn là một quán trùng tên ở Indonesia, không liên quan."
+  },
+  "jump-arena-him-lam": {
+   "address": "Khuôn viên Vietopia, 02-04 đường số 9, KĐT Him Lam, Quận 7",
+   "hours": "Thứ 2-6 09:00-19:00; thứ 7, CN 09:00-21:00",
+   "open": [
+    9,
+    19
+   ],
+   "closedDays": [],
+   "cost": [
+    170,
+    210
+   ],
+   "tips": "Phải mang vớ chống trượt của khu.",
+   "src": "https://kiddogovn.com/activity/jump-arena-him-lam-3jf66",
+   "srcDate": "2026-07",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://jumparena.vn/pages/center-jump-arena-him-lam-q7",
+     "date": null,
+     "says": "Trang chính thức: 02-04 đường số 9, Him Lam; T2-6 9-19h, T7-CN 9-21h"
+    },
+    {
+     "url": "https://kiddogovn.com/activity/jump-arena-him-lam-3jf66",
+     "date": "2026-07",
+     "says": "Kiểm ngày 27/07/2026: cùng địa chỉ, giờ; vé 170-210k"
+    }
+   ]
+  },
+  "saigon-paddle-station-thanh-da": {
+   "address": "1017 Bình Quới, Bình Thạnh",
+   "hours": "06:00-18:30, nghỉ thứ 2",
+   "open": [
+    6,
+    18.5
+   ],
+   "closedDays": [
+    1
+   ],
+   "cost": [
+    160,
+    359
+   ],
+   "tips": "Nghỉ thứ 2. Thuê SUP 160k một giờ một ván (1-2 người); khoá 2 tiếng 359k một người; tour bình minh, hoàng hôn 489k một ván. Đặt trước.",
+   "src": "https://www.decathlon.vn/blog/cheo-sup-sai-gon/",
+   "srcDate": "2026-02",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.decathlon.vn/blog/cheo-sup-sai-gon/",
+     "date": "2026-02",
+     "says": "Bến 1 tại 1017 Bình Quới, mở 6:00-18:30, nghỉ thứ 2; 160k/giờ/ván, khoá 359k, tour 489k/ván"
+    },
+    {
+     "url": "https://vietnamisawesome.com/product/sunrise-stand-up-paddle-sup-on-saigon-river-tour/",
+     "date": null,
+     "says": "Tour bình minh xuất phát 1017 Bình Quới, từ 34 USD một người"
+    }
+   ],
+   "_conflicts": "Tour bán qua trang đặt chỗ (từ 34 USD) đắt hơn nhiều giá thuê tại bến. Có bến 2 ở 9A Trần Văn Trà, phường Tân Mỹ."
+  },
+  "fresh-home-lab-nen-thom": {
+   "address": "50A đường số 4, phường Hạnh Thông, Gò Vấp",
+   "hours": "09:00-21:00",
+   "open": [
+    9,
+    21
+   ],
+   "closedDays": null,
+   "cost": [
+    350,
+    400
+   ],
+   "area": "Gò Vấp",
+   "tips": "Địa chỉ cửa hàng hiện ghi ở Gò Vấp, không phải Nguyễn Công Trứ. Giá thường 400k (đợt hè 2026 còn 350k). Đặt trước.",
+   "src": "https://freshhomelab.com/blogs/su-kien/workshop-thu-cong-mua-he-2026-uu-dai-dac-biet-tu-fresh-home-lab",
+   "srcDate": "2026-06",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://freshhomelab.com/",
+     "date": "2026",
+     "says": "Trang chính thức ghi địa chỉ cửa hàng 50A đường số 4, P. Hạnh Thông"
+    },
+    {
+     "url": "https://freshhomelab.com/blogs/su-kien/workshop-thu-cong-mua-he-2026-uu-dai-dac-biet-tu-fresh-home-lab",
+     "date": "2026-06",
+     "says": "Ưu đãi 15/6-31/8/2026: vé 350k, giá thường 400k; địa chỉ 50A đường số 4"
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/top-dia-diem-workshop-lam-nen-thom-tphcm-19293",
+     "date": "2025-09",
+     "says": "50A đường số 4 (Gò Vấp), 09:00-21:00"
+    }
+   ],
+   "_conflicts": "Bài cũ ghi 158/17 Nguyễn Công Trứ (Quận 1) hoặc 1069 Phan Văn Trị; không thấy trên trang chính thức phần địa chỉ cửa hàng. Khung 6 suất mỗi ngày chưa xác nhận."
+  },
+  "lacaph-coffee-experiences": {
+   "address": "220A Nguyễn Công Trứ, Quận 1",
+   "hours": "07:30-19:30",
+   "open": [
+    7.5,
+    19.5
+   ],
+   "closedDays": [],
+   "cost": [
+    630,
+    860
+   ],
+   "tips": "Đặt lớp trước trên lacaph.com, giá khoảng 630-860k tuỳ lớp. Đừng nhầm với Lacàph Bar ở 151 Đồng Khởi.",
+   "src": "https://wanderlog.com/place/details/1122203/lac%C3%A0ph-coffee-experiences-space",
+   "srcDate": "2026-11",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://lacaph.com/",
+     "date": null,
+     "says": "Trang chính thức: không gian trải nghiệm ở 220A Nguyễn Công Trứ, mở cả tuần 07:30-19:30"
+    },
+    {
+     "url": "https://lacaph.com/vietnamese-coffee-experiences",
+     "date": null,
+     "says": "Các lớp ghi giá 630.000, 714.000 và 860.000 đồng"
+    },
+    {
+     "url": "https://wanderlog.com/place/details/1122203/lac%C3%A0ph-coffee-experiences-space",
+     "date": "2026-11",
+     "says": "Đánh giá gần nhất 17/11/2026, mở 7:30-19:30 mỗi ngày"
+    }
+   ]
+  },
+  "hoa-tuc-cooking-class": {
+   "address": "74 Hai Bà Trưng, Quận 1",
+   "hours": "Lớp 09:00 và 14:30",
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "tips": "Người lớn 37 USD, trẻ 6-12 tuổi 26 USD. Đặt trước.",
+   "src": "https://www.cookly.me/do/2637-3-hours-of-hands-on-cooking-class-with-hoa-tuc-cooking-class/in/ho-chi-minh-city",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.cookly.me/do/2637-3-hours-of-hands-on-cooking-class-with-hoa-tuc-cooking-class/in/ho-chi-minh-city",
+     "date": "2026-12",
+     "says": "74 Hai Bà Trưng; lớp 9:00 và 14:30, 3 tiếng; 37 USD; đánh giá mới nhất 9/12/2026"
+    }
+   ],
+   "_unconfirmed": [
+    "cost"
+   ]
+  },
+  "ho-boi-yet-kieu": {
+   "address": "1 Nguyễn Thị Minh Khai, Quận 1",
+   "hours": "Theo suất: T2-6 05:30-19:00; T7, CN 11:00-18:00",
+   "open": [
+    5.5,
+    19
+   ],
+   "closedDays": [],
+   "cost": [
+    35,
+    45
+   ],
+   "tips": "Người lớn khoảng 35k, cuối tuần thêm 5-10k. Giờ suất đổi theo lịch tập của vận động viên, xem bảng tại cổng.",
+   "src": "https://www.decathlon.vn/blog/ho-boi-yet-kieu/",
+   "srcDate": "2026-06",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.sggp.org.vn/diem-sang-cua-phong-trao-boi-cong-dong-post836253.html",
+     "date": "2026-01",
+     "says": "Hồ Yết Kiêu đông lớp bơi từ 5:30 sáng mỗi ngày"
+    },
+    {
+     "url": "https://www.decathlon.vn/blog/ho-boi-yet-kieu/",
+     "date": "2026-06",
+     "says": "Suất ngày thường 5:30-19:00, cuối tuần 11:00-18:00; người lớn 35k, cuối tuần thêm 5-10k"
+    }
+   ],
+   "_conflicts": "Bài 2024 của Vietnam Coracle ghi cuối tuần cũng có suất từ 5:30, ngày thường tới 19:30."
+  },
+  "infinity-racing-vincom-thao-dien": {
+   "address": "Tầng 5 Vincom Mega Mall Thảo Điền, 161 Võ Nguyên Giáp, Thủ Đức",
+   "hours": "T2-6 10:00-22:00; T7, CN 09:00-23:00",
+   "open": [
+    10,
+    22
+   ],
+   "closedDays": [],
+   "cost": [
+    270,
+    390
+   ],
+   "tips": "Người mới 270k trước 17h ngày thường, 330k buổi tối và cuối tuần; trẻ em từ 240k. Nên đặt trước buổi tối, cuối tuần.",
+   "src": "https://news.tuoitre.vn/vietnams-first-indoor-multi-level-go-kart-track-opens-in-ho-chi-minh-city-mall-103250531153634252.htm",
+   "srcDate": "2025-05",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://infinity.racing/",
+     "date": null,
+     "says": "Trang chính thức: 161 Võ Nguyên Giáp; T2-6 10-22h, T7-CN 9-23h; giá 240-390k một lượt"
+    },
+    {
+     "url": "https://news.tuoitre.vn/vietnams-first-indoor-multi-level-go-kart-track-opens-in-ho-chi-minh-city-mall-103250531153634252.htm",
+     "date": "2025-05",
+     "says": "Đường đua ở tầng 5 Vincom Mega Mall Thảo Điền"
+    }
+   ]
+  },
+  "tipsy-art": {
+   "address": "6B Nguyễn Cảnh Chân, Quận 1",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    440,
+    480
+   ],
+   "tips": "Mua vé từng buổi trên tipsyart.vn, khoảng 440-480k; xem kỹ địa điểm và giờ của buổi đã chọn.",
+   "src": "https://tipsyart.vn/collections/featured-events",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://tipsyart.vn/collections/featured-events",
+     "date": "2026-12",
+     "says": "Đang bán workshop Giáng sinh và các buổi vẽ 440-480k; địa chỉ 6B Nguyễn Cảnh Chân"
+    },
+    {
+     "url": "https://tipsyart.vn/",
+     "date": null,
+     "says": "Địa chỉ studio 6B Nguyễn Cảnh Chân, số 0914328844"
+    }
+   ],
+   "_unconfirmed": [
+    "hours",
+    "open"
+   ]
+  },
+  "khu-du-lich-binh-quoi-1": {
+   "address": "1147 Bình Quới, Bình Thạnh",
+   "hours": "Buffet thứ 7, CN 17:00-20:30",
+   "open": [
+    17,
+    20.5
+   ],
+   "closedDays": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "cost": [
+    439,
+    439
+   ],
+   "tips": "Buffet người lớn 439k, trẻ dưới 1m4 279k. Gọi đặt bàn, hỏi thêm nếu muốn đi tối thứ 6 hoặc ngày lễ. Phà Bình Quới đã dừng từ 29/11/2026, đừng tính đi đường phà.",
+   "src": "https://wandergo.vn/post/buffet-binh-quoi-1-gia-ve-gio/",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://binhquoi.vn/",
+     "date": null,
+     "says": "Trang chính thức: buffet Khẩn hoang Nam Bộ tại Bình Quới 1, 17g-20g30 thứ 7 và CN; 439k người lớn, 279k trẻ em"
+    },
+    {
+     "url": "https://wandergo.vn/post/buffet-binh-quoi-1-gia-ve-gio/",
+     "date": "2026-12",
+     "says": "Thứ 7, CN 17:00-20:30; 439k; hotline 0901 889 701"
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/co-gi-tai-khu-du-lich-binh-quoi-12468",
+     "date": "2025-10",
+     "says": "1147 Bình Quới; khu mở 09:00-22:30 mỗi ngày"
+    },
+    {
+     "url": "https://voh.com.vn/thoi-su/pha-binh-quoi-qua-song-sai-gon-dung-hoat-dong-60-giay-sang-ngay-29-11-2026-683110.html",
+     "date": "2026-11",
+     "says": "Phà Bình Quới dừng hoạt động từ 29/11/2026"
+    }
+   ],
+   "_conflicts": "closedDays chỉ tính buffet; khu vườn mở cả tuần theo mia. Nhiều trang cũ ghi 320-340k, có trang ghi thêm tối thứ 6."
+  },
+  "acoustic-bar": {
+   "address": "Lầu 1, 6E1 Ngô Thời Nhiệm, Quận 3",
+   "hours": "19:00-24:00",
+   "open": [
+    19,
+    24
+   ],
+   "closedDays": [],
+   "cost": [
+    70,
+    140
+   ],
+   "tips": "Cuối tuần đông, tới sớm.",
+   "src": "https://izitour.com/en/blog/best-live-music-saigon-ho-chi-minh",
+   "srcDate": "2026-01",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://izitour.com/en/blog/best-live-music-saigon-ho-chi-minh",
+     "date": "2026-01",
+     "says": "Lầu 1, 6E1 Ngô Thời Nhiệm; giá 70-140k; ghi giờ 15:00-12:00 (không rõ)"
+    },
+    {
+     "url": "https://mindtrip.ai/attraction/ho-chi-minh-city-vietnam/acoustic-bar-ngo-thoi-nhiem/at-YaMrhQOk",
+     "date": null,
+     "says": "Mở 19:00-00:00 cả tuần, số 0816 777 773"
+    }
+   ],
+   "_conflicts": "Giờ: izitour ghi 15:00-12:00; nguồn khác ghi nhạc từ 20:30 hoặc 21:15."
+  },
+  "pho-han-sky-garden": {
+   "address": "Đường Phạm Văn Nghị, khu Sky Garden, Phú Mỹ Hưng, Quận 7",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "src": "https://gogizip.vn/nha-hang-han-quoc-quan-7/",
+   "srcDate": "2026-11",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://gogizip.vn/nha-hang-han-quoc-quan-7/",
+     "date": "2026-11",
+     "says": "Quán nướng Hàn tại 93 Phạm Văn Nghị mở 11:00-23:00, trích đánh giá tháng 11/2026"
+    },
+    {
+     "url": "https://vnexpress.net/pho-seoul-o-sai-gon-4060840.html",
+     "date": "2020-02",
+     "says": "Khu người Hàn quanh Sky Garden, gồm đường Phạm Văn Nghị, biển hiệu tiếng Hàn, nhiều quán và siêu thị"
+    }
+   ],
+   "_unconfirmed": [
+    "hours",
+    "open",
+    "cost"
+   ]
+  },
+  "the-workshop-coffee": {
+   "address": "Lầu 2, 27 Ngô Đức Kế, Quận 1",
+   "hours": "08:00-20:30",
+   "open": [
+    8,
+    20.5
+   ],
+   "closedDays": [],
+   "cost": null,
+   "src": "https://vietnamspot.ru/en/blog/ho-chi-minh-cafes",
+   "srcDate": "2026-11",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://vietnamspot.ru/en/blog/ho-chi-minh-cafes",
+     "date": "2026-11",
+     "says": "Kiểm ngày 4/11/2026: lầu 2, 27 Ngô Đức Kế, 8:00-20:30; không có thang máy, giá cao hơn xung quanh"
+    },
+    {
+     "url": "https://freakingnomads.com/workspace/the-workshop-coffee",
+     "date": null,
+     "says": "Mở hằng ngày 8:00-20:30"
+    }
+   ],
+   "_conflicts": "Vài nguồn ghi đóng 21:00.",
+   "_unconfirmed": [
+    "cost"
+   ]
+  }
+ },
+ "drop": {
+  "dream-games-aeon-binh-tan": "không xác minh nổi còn mở (nguồn mới nhất: 2025-02). Giá: AEON (2024) ghi từ 35k cho 10 lượt ném, mia (2025) ghi 100-165k một ván.",
+  "tran-quan-brother-archery": "không xác minh nổi còn mở (nguồn mới nhất: 2025-02). Có nguồn ghi số 496 Trường Sa; giờ đóng cửa 20:45 hoặc 21:00.",
+  "vietgangz-glamping-long-phuoc": "không xác minh nổi còn mở (nguồn mới nhất: 2025-01). Vài nguồn ghi số 159 hoặc 989 đường số 5. Vietgangz Horse Club được ghi là cơ sở riêng ở 58 Tam Đa.",
+  "ho-boi-phu-tho": "không xác minh nổi còn mở (nguồn mới nhất: 2026-10). Blog vẫn đăng giờ, giá như đang mở; báo cho thấy hồ đã đóng cải tạo dài. Việc hồ 215A và CLB bơi lặn Phú Thọ là một chưa được trang nào nói thẳng.",
+  "khu-am-thuc-trung-son": "không có nguồn từ 2025 (mới nhất: null)",
+  "lusine-le-thanh-ton": "closed: Ô đặt bàn trên trang chính thức vẫn có tên Le Thanh Ton; một số trang đặt chỗ còn ghi giờ 7:30-21:30. Không rõ ngày đóng."
+ }
+}

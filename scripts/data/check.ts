@@ -13,7 +13,7 @@ const SLUG = /^[a-z0-9]+(-[a-z0-9]+)*$/
 const DATE = /^20\d\d-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])$/
 const SRC_DATE = /^20\d\d(-(0[1-9]|1[0-2]))?$/
 const LEAKS = /\bnull\b|undefined|NaN|\[object/
-const PHONE = /(?<!\d)0\d{2,3}[ .]?\d{3}[ .]?\d{3,4}(?!\d)/
+const PHONE = /(?<!\d)(?:(?:\+84|0)[ .]?\d{2,3}[ .]?\d{3}[ .]?\d{2,4}|1[89]00[ .]?\d{3,4}(?:[ .]?\d{2,4})?)(?!\d)/
 
 /** Lệch bao nhiêu km khỏi ranh giới thì coi là sai chỗ. Vùng biển đảo nới hơn vì đường bờ trong bản đồ đã rút gọn. */
 const MAX_KM_OUTSIDE = { hcm: 0.3, near: 1, far: 1.5 }

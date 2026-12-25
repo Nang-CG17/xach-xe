@@ -78,6 +78,7 @@ describe('checkCatalog', () => {
 
   test('không lộ null hay số điện thoại trong chữ', () => {
     expect(run({ tips: 'Gọi 0901 234 567 đặt bàn' })).toEqual([expect.stringContaining('số điện thoại')])
+    expect(run({ tips: 'Hotline 1900 636 808' })).toEqual([expect.stringContaining('số điện thoại')])
     expect(run({ tips: 'Giá null nghìn' })).toEqual([expect.stringContaining('null')])
   })
 

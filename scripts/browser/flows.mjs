@@ -227,6 +227,12 @@ export async function passportFlow({ page, check }) {
       `document.querySelectorAll("main form section")[${i}].querySelectorAll("input[type=radio]")[4].click()`,
     )
   }
+  await page.reload(1200)
+  await page.waitFor('document.querySelector("main form")')
+  check(
+    'tải lại giữa chừng vẫn còn sao đã chấm',
+    (await page.eval('document.querySelectorAll("main form input[type=radio]:checked").length')) === n,
+  )
   await page.upload('main form input[type=file]', resolve('.work/shots/smoke-cho.png'))
   await page.waitFor('document.querySelector("main form img")?.naturalWidth > 0')
   await page.shot('.work/shots/smoke-dong-dau.png')

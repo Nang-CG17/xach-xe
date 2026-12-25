@@ -1,4 +1,4 @@
-import { clear, createStore, del, entries, get, set, setMany } from 'idb-keyval'
+import { createStore, delMany, entries, get, keys, set, setMany } from 'idb-keyval'
 
 // Kho riêng cho ảnh: phần chữ được ghi lại sau mỗi lần bấm, không nên kéo theo cả đống ảnh.
 const store = createStore('xachxe-photos', 'photos')
@@ -47,10 +47,6 @@ export async function loadPhoto(id: string): Promise<Blob | null> {
   }
 }
 
-export async function dropPhoto(id: string): Promise<void> {
-  await del(id, store).catch(() => {})
-}
-
 const toDataUrl = (blob: Blob): Promise<string> =>
   new Promise((done, fail) => {
     const reader = new FileReader()
@@ -65,13 +61,39 @@ export async function dumpPhotos(): Promise<[string, string][]> {
   return Promise.all(all.map(async ([id, blob]): Promise<[string, string]> => [id, await toDataUrl(blob)]))
 }
 
-/** Thay toàn bộ ảnh trên máy bằng ảnh trong file sao lưu. */
-export async function restorePhotos(photos: [string, string][]): Promise<void> {
-  const blobs = await Promise.all(
-    photos.map(async ([id, url]): Promise<[string, Blob]> => [id, await (await fetch(url)).blob()]),
-  )
-  await clear(store)
-  await setMany(blobs, store)
+/** Đọc ảnh từ file sao lưu. Ảnh hỏng thì bỏ qua ảnh đó. */
+export async function parsePhotos(photos: [string, string][]): Promise<Map<string, Blob>> {
+  const out = new Map<string, Blob>()
+  for (const [id, url] of photos) {
+    try {
+      const blob = await (await fetch(url)).blob()
+      const bitmap = await createImageBitmap(blob)
+      bitmap.close()
+      out.set(id, blob)
+    } catch {
+      // Ảnh này không đọc được, các ảnh khác vẫn nhập.
+    }
+  }
+  return out
 }
 
-export const clearPhotos = (): Promise<void> => clear(store)
+/** Thêm nhiều ảnh, được hết hoặc không gì cả. Trả về mã những ảnh trước đó chưa có, null khi máy không cho lưu. */
+export async function addPhotos(photos: Map<string, Blob>): Promise<string[] | null> {
+  try {
+    const had = new Set(await keys<string>(store))
+    await setMany([...photos], store)
+    return [...photos.keys()].filter((id) => !had.has(id))
+  } catch {
+    return null
+  }
+}
+
+/** Bỏ những ảnh không còn dấu nào dùng. Hỏng thì chỉ tốn chỗ, không mất gì. */
+export async function keepOnly(ids: ReadonlySet<string>): Promise<void> {
+  const all = await keys<string>(store).catch(() => [])
+  await dropPhotos(all.filter((id) => !ids.has(id)))
+}
+
+export async function dropPhotos(ids: string[]): Promise<void> {
+  await delMany(ids, store).catch(() => {})
+}

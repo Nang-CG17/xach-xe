@@ -52,7 +52,6 @@ export default function CustomPage() {
 
 function CustomForm({ old }: { old: Place | null }) {
   const navigate = useNavigate()
-  const data = useUser((s) => s.data)
   const update = useUser((s) => s.update)
   const dests = useCatalog((s) => s.dests)
   const clean = old ? toDraft(old) : EMPTY_DRAFT
@@ -94,7 +93,7 @@ function CustomForm({ old }: { old: Place | null }) {
     const place = toPlace(d, old?.id ?? `rieng-${getNow().toString(36)}`, dests)
     if (!place) return setProblems({ where: 'Khu này không còn trong danh sách, chọn khu khác nha.' })
     writeSession(draftKey, null)
-    update(saveCustom(data, place))
+    update((x) => saveCustom(x, place))
     if (old) navigate(-1)
     else navigate(`/cho/${place.id}`, { replace: true })
   }
@@ -245,7 +244,7 @@ function CustomForm({ old }: { old: Place | null }) {
           yes="Xoá luôn"
           onYes={() => {
             writeSession(draftKey, null)
-            update(removeCustom(data, old.id))
+            update((x) => removeCustom(x, old.id))
             navigate('/kham-pha', { replace: true })
           }}
         />

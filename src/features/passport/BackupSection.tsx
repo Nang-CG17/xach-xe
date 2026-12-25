@@ -1,22 +1,32 @@
 import { Download, Upload } from 'lucide-react'
 import { useState } from 'react'
 import { getNow } from '../../lib/clock'
-import { emptyData } from '../../store/data'
-import { clearPhotos, dumpPhotos, restorePhotos } from '../../store/photos'
+import { emptyData, type UserData } from '../../store/data'
+import { addPhotos, dropPhotos, dumpPhotos, keepOnly, parsePhotos } from '../../store/photos'
 import { applyTheme } from '../../store/theme'
 import { userStore, useUser } from '../../store/user'
 import { Button } from '../../ui/Button'
 import { Confirm } from '../../ui/Confirm'
 import { revealOnShow } from '../../ui/focus'
-import { type Backup, backupName, readBackup, writeBackup } from './backup'
+import { backupName, matchPhotos, readBackup, writeBackup } from './backup'
 
-type Good = Extract<Backup, { ok: true }>
+interface Good {
+  data: UserData
+  photos: Map<string, Blob>
+  /** Số dấu và ảnh hỏng nên phải bỏ. */
+  lost: number
+}
 type Step = { at: 'idle'; message?: string; bad?: boolean } | { at: 'confirm-import'; file: Good }
 
 const WHY: Record<'bad' | 'newer', string> = {
   bad: 'File này không phải bản sao lưu của Xách Xe, hoặc bị hỏng rồi.',
   newer: 'File này do bản app mới hơn tạo ra. Mở app lúc có mạng để cập nhật rồi nhập lại nha.',
 }
+
+const NO_ROOM = 'Máy không cho lưu file này, chắc là hết chỗ. Mọi thứ đang có vẫn còn nguyên.'
+const NEWER_HERE =
+  'Dữ liệu trên máy này do bản app mới hơn lưu nên mình không dám thay. Tải lại trang lúc có mạng rồi nhập lại nha.'
+const CANT_WIPE = 'Chưa xoá được. Thử lại lần nữa xem.'
 
 /** Sao lưu ra file, nhập lại, xoá sạch. Không có server nên đây là cách duy nhất để đổi máy. */
 export function BackupSection() {
@@ -52,28 +62,34 @@ export function BackupSection() {
     file
       ? run(async () => {
           const got = readBackup(await file.text())
-          if (got.ok) setStep({ at: 'confirm-import', file: got })
-          else say(WHY[got.why], true)
+          if (!got.ok) return say(WHY[got.why], true)
+          const photos = await parsePhotos(got.photos)
+          const data = matchPhotos(got.data, new Set(photos.keys()))
+          setStep({ at: 'confirm-import', file: { data, photos, lost: got.lost + got.photos.length - photos.size } })
         }, WHY.bad)
       : undefined
 
   const importFile = (file: Good) =>
     run(async () => {
-      await restorePhotos(file.photos)
-      const { version: _version, ...rest } = file.data
-      userStore.getState().update(rest)
-      applyTheme(rest.theme)
-      say(`Đã nhập xong: ${rest.visits.length} dấu, ${file.photos.length} ảnh.`)
-    }, 'Máy không đủ chỗ để nhập file này. Dữ liệu chữ đang có vẫn còn nguyên.')
+      // Thêm ảnh mới, ghi phần chữ, rồi mới bỏ ảnh cũ: hỏng ở bước nào thì thứ đang có vẫn còn nguyên.
+      const added = await addPhotos(file.photos)
+      if (!added) return say(NO_ROOM, true)
+      if (!(await userStore.getState().replace(file.data))) {
+        await dropPhotos(added)
+        return say(userStore.getState().problem === 'newer' ? NEWER_HERE : NO_ROOM, true)
+      }
+      await keepOnly(new Set(file.photos.keys()))
+      applyTheme(file.data.theme)
+      say(`Đã nhập xong: ${file.data.visits.length} dấu, ${file.photos.size} ảnh.`)
+    }, NO_ROOM)
 
   const wipe = () =>
     run(async () => {
-      await clearPhotos()
-      const { version: _version, ...rest } = emptyData()
-      userStore.getState().update(rest)
-      applyTheme(rest.theme)
+      if (!(await userStore.getState().replace(emptyData(), true))) return say(CANT_WIPE, true)
+      await keepOnly(new Set())
+      applyTheme('auto')
       say('Đã xoá sạch.')
-    }, 'Chưa xoá được. Thử lại lần nữa xem.')
+    }, CANT_WIPE)
 
   return (
     <section aria-labelledby="sao-luu" className="space-y-3">
@@ -108,7 +124,7 @@ export function BackupSection() {
       </p>
       {step.at === 'confirm-import' ? (
         <Ask
-          text={`File có ${step.file.data.visits.length} dấu và ${step.file.photos.length} ảnh. Nhập vào thì mọi thứ đang có trên máy này bị thay hết.`}
+          text={`File có ${step.file.data.visits.length} dấu và ${step.file.photos.size} ảnh${step.file.lost > 0 ? `, bỏ qua ${step.file.lost} mục bị hỏng` : ''}. Nhập vào thì mọi thứ đang có trên máy này bị thay hết.`}
           yes="Nhập và thay"
           onYes={() => void importFile(step.file)}
           onNo={() => setStep({ at: 'idle' })}

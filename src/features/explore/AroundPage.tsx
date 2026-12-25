@@ -179,7 +179,7 @@ function Around({ spot, home, catalog }: { spot: Spot; home: Home; catalog: Cata
       <div className="sticky bottom-nav -mx-4 bg-bg px-4 py-3">
         <Button
           onClick={() => {
-            update({ plans: [{ keo, savedAt: getNow(), status: 'planned' }, ...data.plans] })
+            update((d) => ({ plans: [{ keo, savedAt: getNow(), status: 'planned' }, ...d.plans] }))
             navigate(planPath(keo), { replace: true })
           }}
         >

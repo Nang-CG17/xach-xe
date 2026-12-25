@@ -233,9 +233,29 @@ Cách ghi: `[x]` xong và đã kiểm tra, `[~]` đang làm, `[ ]` chưa làm.
 - [x] 5.4 Nhắc "đi chưa?" sau giờ kết thúc kèo; trả lời không đi thì thôi nhắc
 - [x] 5.5 Trang Hộ chiếu: cấp độ, thử thách tuần, huy hiệu, nhật ký, bản đồ nơi đã đi; sửa và xoá một dấu
 - [x] 5.6 Sao lưu: xuất, nhập, xoá sạch; xin trình duyệt giữ dữ liệu lâu dài
-- [ ] 5.7 Thêm luồng vào `flows.mjs`, thử `?now=` cho luật 2 sao và 45 ngày, soát màn hình, cổng giai đoạn 5
+- [x] 5.7 Thêm luồng vào `flows.mjs`, thử `?now=` cho luật 2 sao và 45 ngày, soát màn hình, cổng giai đoạn 5
+
+**Cổng giai đoạn 5: qua (26/12/2026, xem commit "Hộ chiếu: không mất dấu...").**
+- Soát độc lập ra 22 lỗi, nặng nhất là năm đường mất dữ liệu: hai tab đè nhau, tải lại giữa chừng, lưu lúc ảnh chưa thu xong, nhập file lúc hết chỗ, báo xong khi chưa ghi được. Đã sửa và dựng lại từng ca trên Chrome (`hết chỗ` là giả lập).
+- Test đơn vị, typecheck, Biome, build, kiểm tra dữ liệu, quét riêng tư, bài thử trình duyệt trên bản build đều đạt. Link thật chạy lại sau khi đẩy.
+- Chưa thử được: camera thật, ảnh HEIC, bàn phím ảo, bản đồ nơi đã đi bằng ngón tay thật.
+
+### Giai đoạn 6: Chơi chung (chỉ bắt đầu khi giai đoạn 5 đã qua cổng)
+- [ ] 6.1 Giao thức là hàm thuần có test: link phòng có phiên bản và đoạn kiểm tra, ảnh chụp phiếu của từng người, gộp phiếu (tới trễ, tới hai lần, sai thứ tự đều ra một kết quả), tính chỗ cả nhóm thích, phiếu bằng link
+- [ ] 6.2 Mã hoá bằng khoá nằm trong link (WebCrypto, không thêm thư viện); tin sai khoá hoặc hỏng thì bỏ qua. Chỉ gửi biệt danh, tên khu xuất phát, bộ bài và phiếu, không gửi toạ độ, hộ chiếu hay danh sách riêng
+- [ ] 6.3 Client MQTT tự viết: mã hoá gói tin có test, nối hai máy chủ cùng lúc, tự nối lại, giữ kết nối, tin giữ lại cho người vào sau; quá 8 giây chưa nối được thì báo
+- [ ] 6.4 Phòng lưu trên máy: tải lại không mất phiếu, phòng cũ tự dọn
+- [ ] 6.5 Tạo phòng (chọn nhanh, biệt danh), mời bằng link và QR, vào phòng
+- [ ] 6.6 Quẹt thẻ: kéo theo ngón tay, có nút Thích và Bỏ qua, dùng được bằng bàn phím, lùi lại một thẻ
+- [ ] 6.7 Ai xong rồi (không lộ chọn gì), kết quả, chủ phòng chốt thì cả nhóm nhận cùng lịch trình
+- [ ] 6.8 Chuyền máy: chơi trọn trên một điện thoại, không cần mạng
+- [ ] 6.9 Phiếu bằng link và QR khi không nối được
+- [ ] 6.10 Luồng hai người trên hai hồ sơ Chrome riêng, tải lại giữa chừng, vào muộn, chặn MQTT; soát màn hình; cổng giai đoạn 6
 
 ### Quyết định đã thêm hoặc đổi so với plan
+- **Kho người dùng ghi theo kiểu "đọc bản mới nhất, đổi, ghi lại" trong một giao dịch** (`src/store/user.ts`). Đổi danh sách thì đưa hàm vào `update((d) => ...)`, đừng đưa mảng tính sẵn: mảng đó có thể cũ hơn thứ tab khác vừa lưu. Các tab báo nhau qua `BroadcastChannel`.
+- **Một chỗ một ngày chỉ một dấu.** Đóng lại thì app chỉ tới dấu cũ để sửa. Xoá hay sửa dấu thì điểm thử thách của tuần đó tính lại.
+- **Nhập file:** thêm ảnh, ghi phần chữ, rồi mới bỏ ảnh cũ. Hỏng ở bước nào thì dữ liệu cũ còn nguyên, đổi lại lúc nhập cần chỗ trống cho cả hai bộ ảnh.
 - **Kho phiên bản 3:** `visits` (mỗi dấu kèm bản chụp tên, loại, toạ độ) và `challenges` (các tuần đã xong thử thách, ghi lúc đóng dấu để sau này đổi bộ thử thách không mất điểm cũ). Ảnh nằm ở kho riêng `xachxe-photos`, tối đa 1280px; vẽ lại qua canvas nên toạ độ chụp trong ảnh cũng bị bỏ.
 - **Nhập file sao lưu là thay hết,** có hỏi lại; không gộp hai máy. File của bản app mới hơn thì từ chối và nói rõ.
 - **Chỗ 5 sao sau 45 ngày** được rủ lại nhưng vẫn xếp sau chỗ mới. Chỗ 2 sao hoặc mới đi chỉ hiện khi gần hết chỗ khác.

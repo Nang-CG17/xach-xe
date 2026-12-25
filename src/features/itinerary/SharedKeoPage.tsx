@@ -45,7 +45,7 @@ export default function SharedKeoPage() {
 
   const saved = plans.some((p) => isSame(p.keo, keo))
   const save = () => {
-    if (!saved) update({ plans: [{ keo, savedAt: getNow(), status: 'planned' }, ...plans] })
+    if (!saved) update((d) => ({ plans: [{ keo, savedAt: getNow(), status: 'planned' }, ...d.plans] }))
     navigate(planPath(keo), { replace: true })
   }
 

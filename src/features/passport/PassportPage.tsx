@@ -2,7 +2,8 @@ import { Check, Flag, Stamp } from 'lucide-react'
 import { lazy, Suspense, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { useNow } from '../../lib/clock'
-import { fmtDayShort, weekKey } from '../../lib/time'
+import { readSession, writeSession } from '../../lib/session'
+import { fmtDayPast, weekKey } from '../../lib/time'
 import { useUser } from '../../store/user'
 import type { Visit } from '../../types'
 import { Button } from '../../ui/Button'
@@ -17,7 +18,10 @@ import { Photo } from './Photo'
 import { byTime } from './visit'
 
 const BeenMap = lazy(() => import('./BeenMap'))
+const FIRST = 6
 const PAGE = 20
+/** Đang mở bao nhiêu dòng nhật ký, để coi một dấu rồi quay lại không bị đóng bớt. */
+const OPEN = 'nhat-ky'
 
 /** Hộ chiếu: đã đi đâu, được gì, tuần này thử gì. */
 export default function PassportPage() {
@@ -26,7 +30,7 @@ export default function PassportPage() {
   const ready = useUser((s) => s.ready)
   const visits = useUser((s) => s.data.visits)
   const challenges = useUser((s) => s.data.challenges)
-  const [limit, setLimit] = useState(PAGE)
+  const [limit, setLimit] = useState(() => Number(readSession(OPEN)) || FIRST)
 
   if (!ready) return <PageSkeleton />
   const points = totalPoints(visits, challenges.length)
@@ -53,7 +57,7 @@ export default function PassportPage() {
           {points} điểm{level.left === null ? ', cấp cao nhất rồi đó' : `, còn ${level.left} điểm nữa lên cấp`}
         </p>
         <p className="text-ink-soft tabular-nums">
-          {visits.length > 0 ? `${visits.length} dấu ở ${places} chỗ` : 'Đi một chỗ mới được 10 điểm, đi xa được thêm.'}
+          {visits.length > 0 ? `${visits.length} dấu ở ${places} chỗ` : 'Mỗi chỗ mới được 10 điểm, đi xa được thêm.'}
         </p>
       </section>
 
@@ -95,11 +99,18 @@ export default function PassportPage() {
           <>
             <ul className="space-y-3">
               {diary.slice(0, limit).map((v) => (
-                <DiaryRow key={v.id} visit={v} />
+                <DiaryRow key={v.id} visit={v} now={now} />
               ))}
             </ul>
             {diary.length > limit ? (
-              <Button variant="secondary" className="w-full" onClick={() => setLimit(limit + PAGE)}>
+              <Button
+                variant="secondary"
+                className="w-full"
+                onClick={() => {
+                  writeSession(OPEN, limit + PAGE)
+                  setLimit(limit + PAGE)
+                }}
+              >
                 Xem thêm
               </Button>
             ) : null}
@@ -150,10 +161,10 @@ function Bar({ value, label }: { value: number; label: string }) {
   )
 }
 
-function DiaryRow({ visit: v }: { visit: Visit }) {
+function DiaryRow({ visit: v, now }: { visit: Visit; now: number }) {
   const Icon = CATS[v.place.cat].icon
   return (
-    <li>
+    <li data-row={v.id}>
       <Link
         to={`/dau/${encodeURIComponent(v.id)}`}
         className="press flex gap-3 rounded-card border border-line bg-surface p-4"
@@ -164,12 +175,12 @@ function DiaryRow({ visit: v }: { visit: Visit }) {
           <Icon size={24} aria-hidden="true" className="mt-0.5 shrink-0 text-brand-deep" />
         )}
         <span className="min-w-0 space-y-1">
-          <span className="block text-lead font-semibold">{v.place.name}</span>
+          <span className="block text-lead font-semibold wrap-anywhere">{v.place.name}</span>
           <span className="flex flex-wrap items-center gap-x-3 text-ink-soft tabular-nums">
             <StarRow value={v.rating} />
-            {fmtDayShort(v.at)}
+            {fmtDayPast(v.at, now)}
           </span>
-          {v.note ? <span className="line-clamp-2">{v.note}</span> : null}
+          {v.note ? <span className="line-clamp-2 wrap-anywhere">{v.note}</span> : null}
         </span>
       </Link>
     </li>

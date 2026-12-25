@@ -87,7 +87,7 @@ export default function KeoPage() {
             window.scrollTo(0, 0)
           }}
           onPick={(keo) => {
-            update({ plans: [{ keo, savedAt: getNow(), status: 'planned' }, ...plans] })
+            update((d) => ({ plans: [{ keo, savedAt: getNow(), status: 'planned' }, ...d.plans] }))
             navigate(planPath(keo))
           }}
         />

@@ -78,6 +78,12 @@ export function fmtDayShort(ms: number): string {
   return `${WEEKDAY[d.getDay()]}, ${d.getDate()}/${d.getMonth() + 1}`
 }
 
+/** Như trên, thêm năm khi khác năm nay. Dùng cho chuyện đã qua. */
+export function fmtDayPast(ms: number, now: number): string {
+  const year = new Date(ms).getFullYear()
+  return year === new Date(now).getFullYear() ? fmtDayShort(ms) : `${fmtDayShort(ms)}/${year}`
+}
+
 export function fmtDate(ms: number): string {
   const d = new Date(ms)
   return `${d.getDate()}/${d.getMonth() + 1}/${d.getFullYear()}`

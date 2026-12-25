@@ -6,8 +6,8 @@ import { userStore, useUser } from '../../store/user'
 export function WishButton({ id, name }: { id: string; name: string }) {
   const on = useUser((s) => s.data.wishlist.includes(id))
   const toggle = () => {
-    const { data, update } = userStore.getState()
-    update(toggleWish(data, id))
+    const { update } = userStore.getState()
+    update((d) => toggleWish(d, id))
   }
   return (
     <button

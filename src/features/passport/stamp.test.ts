@@ -4,7 +4,7 @@ import { DAY, weekKey } from '../../lib/time'
 import { emptyData, readData } from '../../store/data'
 import type { Keo } from '../../types'
 import { CHALLENGES, challengeOf } from './challenge'
-import { type Entry, stampAll, toConfirm } from './stamp'
+import { dateProblem, type Entry, editVisit, removeVisit, sameDay, stampAll, toConfirm } from './stamp'
 
 const now = at(20)
 const keo: Keo = {
@@ -24,6 +24,7 @@ const keo: Keo = {
   reasons: [],
   score: 0,
 }
+const all = () => true
 const entry = (id: string, over: Partial<Entry> = {}): Entry => ({
   place: makePlace(id),
   at: at(10),
@@ -70,8 +71,43 @@ test('lên cấp thì báo cấp mới', () => {
 
 test('chỉ hỏi "đi chưa" sau giờ về, và thôi hỏi sau một tháng', () => {
   const plans = [{ keo, savedAt: 1, status: 'planned' as const }]
-  expect(toConfirm(plans, keo.end - 1)).toEqual([])
-  expect(toConfirm(plans, keo.end)).toEqual([keo])
-  expect(toConfirm(plans, keo.end + 31 * DAY)).toEqual([])
-  expect(toConfirm([{ keo, savedAt: 1, status: 'skipped' }], keo.end)).toEqual([])
+  expect(toConfirm({ plans, visits: [] }, keo.end - 1, all)).toEqual([])
+  expect(toConfirm({ plans, visits: [] }, keo.end, all)).toEqual([keo])
+  expect(toConfirm({ plans, visits: [] }, keo.end + 31 * DAY, all)).toEqual([])
+  expect(toConfirm({ plans: [{ keo, savedAt: 1, status: 'skipped' }], visits: [] }, keo.end, all)).toEqual([])
+})
+
+test('kèo không còn gì để đóng dấu thì không hỏi: đã đóng riêng từng chỗ, hoặc chỗ đã bị gỡ', () => {
+  const plans = [{ keo, savedAt: 1, status: 'planned' as const }]
+  expect(toConfirm({ plans, visits: [makeVisit('a', { at: at(18) })] }, keo.end, all)).toEqual([])
+  expect(toConfirm({ plans, visits: [] }, keo.end, () => false)).toEqual([])
+})
+
+test('một chỗ một ngày một dấu', () => {
+  const visits = [makeVisit('a', { at: at(9) })]
+  expect(sameDay(visits, 'a', at(21))).toBe(visits[0])
+  expect(sameDay(visits, 'a', at(9) + DAY)).toBeUndefined()
+  expect(sameDay(visits, 'b', at(9))).toBeUndefined()
+})
+
+test('ngày tự chọn: chưa tới hoặc quá xưa thì báo, còn lại nhận', () => {
+  expect(dateProblem(now, now)).toBeNull()
+  expect(dateProblem(now + 120_000, now)).toContain('chưa tới')
+  expect(dateProblem(new Date(1026, 0, 1).getTime(), now)).toContain('xa quá')
+  expect(challengeOf(new Date(1026, 0, 1).getTime()).text).not.toBe('')
+})
+
+test('xoá dấu làm nên thử thách thì mất điểm thử thách, tuần cũ không giải thích được thì giữ', () => {
+  const week = CHALLENGES.map((_, i) => now + i * 7 * DAY).find((t) => challengeOf(t).id === 'cho-moi') ?? now
+  const { patch } = stampAll({ ...emptyData(), challenges: ['2020-W01'] }, [entry('a', { at: week })], week)
+  const [visit] = patch.visits
+  if (!visit) throw new Error('phải có dấu')
+  expect(removeVisit(patch, visit)).toEqual({ visits: [], challenges: ['2020-W01'] })
+})
+
+test('thêm ghi chú sau cũng xong được thử thách', () => {
+  const week = CHALLENGES.map((_, i) => now + i * 7 * DAY).find((t) => challengeOf(t).id === 'ghi-chu') ?? now
+  const visit = makeVisit('a', { at: week, note: '' })
+  const next = { ...visit, note: 'Ngồi gác hai mát rượi, nước ngon' }
+  expect(editVisit({ visits: [visit], challenges: [] }, next)).toEqual({ visits: [next], challenges: [weekKey(week)] })
 })

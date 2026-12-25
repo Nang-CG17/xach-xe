@@ -2,14 +2,18 @@ import { ChevronLeft } from 'lucide-react'
 import { useNavigate } from 'react-router-dom'
 
 /** Lùi một trang. Mở thẳng từ link nên không có gì để lùi thì về trang cho trước. */
-export function BackButton({ fallback }: { fallback: string }) {
+export function useBack(fallback: string): () => void {
   const navigate = useNavigate()
-  const back = () => {
+  return () => {
     const state: unknown = window.history.state
     const idx = typeof state === 'object' && state !== null && 'idx' in state ? Number(state.idx) : 0
     if (idx > 0) navigate(-1)
     else navigate(fallback, { replace: true })
   }
+}
+
+export function BackButton({ fallback }: { fallback: string }) {
+  const back = useBack(fallback)
   return (
     <button
       type="button"

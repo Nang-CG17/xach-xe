@@ -16,8 +16,13 @@ export function Stars({ legend, value, onChange, error }: Props) {
   const name = useId()
   return (
     <fieldset aria-describedby={error ? `${name}-loi` : undefined}>
-      <legend className="font-semibold">{legend}</legend>
-      <div className="-ml-3 flex items-center">
+      <legend className="font-semibold">
+        {legend}
+        <span aria-hidden="true" className="ml-2 text-ink-soft">
+          {WORDS[value - 1] ?? ''}
+        </span>
+      </legend>
+      <div className="-mx-2 flex max-w-72 justify-between">
         {WORDS.map((word, i) => (
           <label
             key={word}
@@ -37,9 +42,6 @@ export function Stars({ legend, value, onChange, error }: Props) {
             </span>
           </label>
         ))}
-        <span aria-hidden="true" className="ml-2 font-semibold">
-          {WORDS[value - 1] ?? ''}
-        </span>
       </div>
       {error ? (
         <p id={`${name}-loi`} className="text-danger">

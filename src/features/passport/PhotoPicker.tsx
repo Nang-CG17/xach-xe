@@ -6,26 +6,30 @@ import { useBlobUrl } from './Photo'
 interface Props {
   value: Blob | null
   onChange: (photo: Blob | null) => void
+  /** Đang thu nhỏ ảnh: lưu lúc này là mất ảnh. */
+  onBusy: (busy: boolean) => void
 }
 
 /** Chọn hoặc chụp một ảnh, thu nhỏ ngay tại máy. */
-export function PhotoPicker({ value, onChange }: Props) {
+export function PhotoPicker({ value, onChange, onBusy }: Props) {
   const [state, setState] = useState<'idle' | 'busy' | 'failed'>('idle')
   const url = useBlobUrl(value)
 
   const pick = async (file: File | undefined) => {
     if (!file) return
     setState('busy')
+    onBusy(true)
     const small = await shrink(file)
     setState(small ? 'idle' : 'failed')
     if (small) onChange(small)
+    onBusy(false)
   }
 
   if (value) {
     return (
       <div className="relative">
-        <div className="aspect-4/3 overflow-hidden rounded-control bg-line">
-          {url ? <img src={url} alt="Ảnh vừa chọn" className="size-full object-cover" /> : null}
+        <div className="aspect-square overflow-hidden rounded-control bg-line">
+          {url ? <img src={url} alt="Ảnh vừa chọn" className="size-full object-contain" /> : null}
         </div>
         <button
           type="button"

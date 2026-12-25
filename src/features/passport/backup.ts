@@ -14,7 +14,8 @@ export function writeBackup(data: UserData, photos: [string, string][], now: num
 }
 
 export type Backup =
-  | { ok: true; data: UserData; photos: [string, string][] }
+  /** lost: số dấu trong file bị hỏng nên phải bỏ. */
+  | { ok: true; data: UserData; photos: [string, string][]; lost: number }
   /** bad: không phải file sao lưu của app hoặc bị hỏng. newer: do bản app mới hơn tạo ra. */
   | { ok: false; why: 'bad' | 'newer' }
 
@@ -36,10 +37,15 @@ export function readBackup(text: string): Backup {
   const photos = Object.entries(isRecord(raw.photos) ? raw.photos : {}).filter(
     (x): x is [string, string] => known.has(x[0]) && typeof x[1] === 'string' && x[1].startsWith('data:image/'),
   )
-  // Dấu nói là có ảnh mà file không có ảnh thì bỏ cờ đó đi, để khỏi hiện khung trống.
-  const has = new Set(photos.map(([id]) => id))
-  return { ok: true, data: { ...data, visits: data.visits.map((v) => ({ ...v, hasPhoto: has.has(v.id) })) }, photos }
+  const lost = (Array.isArray(raw.data.visits) ? raw.data.visits.length : 0) - data.visits.length
+  return { ok: true, data: matchPhotos(data, new Set(photos.map(([id]) => id))), photos, lost }
 }
+
+/** Dấu nói là có ảnh mà không thấy ảnh thì bỏ cờ đó đi, để khỏi hiện khung trống. */
+export const matchPhotos = (data: UserData, has: ReadonlySet<string>): UserData => ({
+  ...data,
+  visits: data.visits.map((v) => ({ ...v, hasPhoto: has.has(v.id) })),
+})
 
 /** xach-xe-2026-12-26.json, theo ngày trên máy. */
 export function backupName(now: number): string {

@@ -24,7 +24,7 @@ export function Celebrate({ gain, names, photoLost }: Props) {
     void import('canvas-confetti').then(({ default: fire }) => {
       if (!alive) return
       stop = () => fire.reset()
-      void fire({ particleCount: 90, spread: 75, origin: { y: 0.35 }, ticks: 120, disableForReducedMotion: true })
+      void fire({ particleCount: 90, spread: 75, origin: { y: 0.35 }, ticks: 48, disableForReducedMotion: true })
     })
     return () => {
       alive = false
@@ -57,17 +57,17 @@ export function Celebrate({ gain, names, photoLost }: Props) {
           {gain.level ? (
             <Won icon={TrendingUp} title={`Lên cấp ${gain.level.rank}: ${gain.level.name}`} text="Đi nhiều có khác." />
           ) : null}
-          {gain.challenge ? <Won icon={Flag} title="Xong thử thách tuần này" text="Cộng thêm 20 điểm." /> : null}
+          {gain.challenge ? <Won icon={Flag} title="Xong thử thách tuần này" text="20 điểm, đã tính ở trên." /> : null}
           {gain.badges.map((b) => (
             <Won key={b.id} icon={b.icon} title={`Huy hiệu ${b.name}`} text={b.how} />
           ))}
         </ul>
       ) : null}
-      <div className="space-y-2">
+      <Button variant="secondary" className="w-full" onClick={() => navigate('/', { replace: true })}>
+        Bốc kèo tiếp
+      </Button>
+      <div className="sticky bottom-nav z-10 -mx-4 bg-bg px-4 py-3">
         <Button onClick={() => navigate('/ho-chieu', { replace: true })}>Xem hộ chiếu</Button>
-        <Button variant="secondary" className="w-full" onClick={() => navigate('/', { replace: true })}>
-          Bốc kèo tiếp
-        </Button>
       </div>
     </div>
   )

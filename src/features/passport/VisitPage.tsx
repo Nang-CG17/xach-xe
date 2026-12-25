@@ -1,11 +1,12 @@
 import { useState } from 'react'
 import { useNavigate, useParams } from 'react-router-dom'
-import { fmtDayShort, fmtTime } from '../../lib/time'
+import { getNow } from '../../lib/clock'
+import { fmtDayPast, fmtTime } from '../../lib/time'
 import { useCatalog } from '../../store/catalog'
-import { dropPhoto, savePhoto } from '../../store/photos'
+import { dropPhotos, savePhoto } from '../../store/photos'
 import { useUser } from '../../store/user'
 import type { Visit } from '../../types'
-import { BackButton } from '../../ui/BackButton'
+import { BackButton, useBack } from '../../ui/BackButton'
 import { Button } from '../../ui/Button'
 import { Confirm } from '../../ui/Confirm'
 import { CATS } from '../../ui/cat'
@@ -14,6 +15,8 @@ import { PageSkeleton } from '../../ui/PageSkeleton'
 import { Stars } from '../../ui/Stars'
 import { Photo } from './Photo'
 import { PhotoPicker } from './PhotoPicker'
+import { editVisit, removeVisit } from './stamp'
+import { type DraftRow, readDraft, writeDraft } from './stampDraft'
 
 /** Một dấu trong hộ chiếu: xem lại, sửa sao, ghi chú, ảnh, hoặc xoá. */
 export default function VisitPage() {
@@ -36,11 +39,15 @@ export default function VisitPage() {
 
 function VisitForm({ visit }: { visit: Visit }) {
   const navigate = useNavigate()
-  const visits = useUser((s) => s.data.visits)
+  const back = useBack('/ho-chieu')
   const update = useUser((s) => s.update)
   const inCatalog = useCatalog((s) => s.spots.has(visit.placeId))
-  const [rating, setRating] = useState(visit.rating)
-  const [note, setNote] = useState(visit.note)
+  const [draft] = useState(() => readDraft(visit.id).get(visit.id))
+  const [rating, setRating] = useState(draft?.rating ?? visit.rating)
+  const [note, setNote] = useState(draft?.note ?? visit.note)
+  const [busy, setBusy] = useState(false)
+  const keepDraft = (patch: Partial<DraftRow>) =>
+    writeDraft(visit.id, [{ id: visit.id, at: visit.at, went: true, rating, note, hadPhoto: false, ...patch }])
   const [photo, setPhoto] = useState<Blob | null>(null)
   const [keepPhoto, setKeepPhoto] = useState(visit.hasPhoto)
   const [problem, setProblem] = useState(false)
@@ -49,14 +56,16 @@ function VisitForm({ visit }: { visit: Visit }) {
 
   const save = async () => {
     if (photo && !(await savePhoto(visit.id, photo))) return setProblem(true)
-    if (!photo && !keepPhoto && visit.hasPhoto) await dropPhoto(visit.id)
+    if (!photo && !keepPhoto && visit.hasPhoto) await dropPhotos([visit.id])
+    writeDraft(visit.id, null)
     const next = { ...visit, rating, note: note.trim(), hasPhoto: photo !== null || keepPhoto }
-    update({ visits: visits.map((v) => (v.id === visit.id ? next : v)) })
-    navigate(-1)
+    update((d) => editVisit(d, next))
+    back()
   }
   const remove = () => {
-    void dropPhoto(visit.id)
-    update({ visits: visits.filter((v) => v.id !== visit.id) })
+    void dropPhotos([visit.id])
+    writeDraft(visit.id, null)
+    update((d) => removeVisit(d, visit))
     navigate('/ho-chieu', { replace: true })
   }
 
@@ -65,27 +74,40 @@ function VisitForm({ visit }: { visit: Visit }) {
       <header>
         <BackButton fallback="/ho-chieu" />
         <p className="text-ink-soft tabular-nums">
-          {CATS[visit.place.cat].label} · {visit.place.area} · {fmtDayShort(visit.at)}, {fmtTime(visit.at)}
+          {CATS[visit.place.cat].label} · {visit.place.area} · {fmtDayPast(visit.at, getNow())}, {fmtTime(visit.at)}
         </p>
         <h1 className="mt-1 text-h1 font-bold text-balance">{visit.place.name}</h1>
       </header>
       {keepPhoto && !photo ? (
         <div className="space-y-2">
-          <Photo id={visit.id} alt={`Ảnh ở ${visit.place.name}`} className="aspect-4/3 w-full" />
+          <Photo id={visit.id} alt={`Ảnh ở ${visit.place.name}`} whole className="aspect-square w-full" />
           <Button variant="secondary" className="w-full" onClick={() => setKeepPhoto(false)}>
             Bỏ hoặc đổi ảnh
           </Button>
         </div>
       ) : (
-        <PhotoPicker value={photo} onChange={setPhoto} />
+        <PhotoPicker value={photo} onChange={setPhoto} onBusy={setBusy} />
       )}
       {problem ? (
         <p role="alert" className="text-danger">
           Máy không cho lưu ảnh này. Thử dọn bớt bộ nhớ hoặc tắt chế độ ẩn danh.
         </p>
       ) : null}
-      <Stars legend="Bạn thấy sao?" value={rating} onChange={setRating} />
-      <NoteField value={note} onChange={setNote} />
+      <Stars
+        legend="Bạn thấy sao?"
+        value={rating}
+        onChange={(x) => {
+          setRating(x)
+          keepDraft({ rating: x })
+        }}
+      />
+      <NoteField
+        value={note}
+        onChange={(x) => {
+          setNote(x)
+          keepDraft({ note: x })
+        }}
+      />
       <div className="space-y-2">
         {inCatalog ? (
           <Button
@@ -105,7 +127,9 @@ function VisitForm({ visit }: { visit: Visit }) {
       </div>
       {changed ? (
         <div className="sticky bottom-nav z-10 -mx-4 bg-bg px-4 py-3">
-          <Button onClick={() => void save()}>Lưu thay đổi</Button>
+          <Button disabled={busy} onClick={() => void save()}>
+            {busy ? 'Chờ ảnh một chút' : 'Lưu thay đổi'}
+          </Button>
         </div>
       ) : null}
     </div>

@@ -20,7 +20,7 @@ import { useNavigate, useParams } from 'react-router-dom'
 import { useNow } from '../../lib/clock'
 import { HCM_CENTER, rideMinutes, roadKm } from '../../lib/geo'
 import { directionsUrl } from '../../lib/gmaps'
-import { fmtCost, fmtDayShort, fmtDuration, fmtKm, fmtMinutes } from '../../lib/time'
+import { fmtCost, fmtDayPast, fmtDuration, fmtKm, fmtMinutes } from '../../lib/time'
 import { useCatalog } from '../../store/catalog'
 import type { UserData } from '../../store/data'
 import { hide, toggleWish, unhide } from '../../store/personal'
@@ -92,7 +92,7 @@ export default function PlacePage() {
           variant="secondary"
           className="w-full"
           onClick={() => {
-            update(before ?? unhide(data, id))
+            update(before ?? ((d) => unhide(d, id)))
             setBefore(null)
           }}
         >
@@ -156,7 +156,7 @@ export default function PlacePage() {
 
       {been ? (
         <p className="flex flex-wrap items-center gap-x-3 font-semibold tabular-nums">
-          Bạn tới đây {fmtDayShort(been.at)}
+          Bạn tới đây {fmtDayPast(been.at, now)}
           <StarRow value={been.rating} />
         </p>
       ) : null}
@@ -165,7 +165,7 @@ export default function PlacePage() {
         <button
           type="button"
           aria-pressed={wished}
-          onClick={() => update(toggleWish(data, id))}
+          onClick={() => update((d) => toggleWish(d, id))}
           className={`press flex min-h-12 items-center justify-center gap-2 rounded-control border-2 px-4 font-semibold ${
             wished ? 'border-ink bg-ink text-bg' : 'border-line-strong bg-surface'
           }`}
@@ -202,7 +202,7 @@ export default function PlacePage() {
           className="col-span-2"
           onClick={() => {
             setBefore({ hidden: data.hidden, wishlist: data.wishlist, round: data.round })
-            update(hide(data, id))
+            update((d) => hide(d, id))
             window.scrollTo(0, 0)
           }}
         >

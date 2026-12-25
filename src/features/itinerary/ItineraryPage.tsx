@@ -8,6 +8,7 @@ import { CatalogError } from '../../ui/CatalogError'
 import { Confirm } from '../../ui/Confirm'
 import { PageSkeleton } from '../../ui/PageSkeleton'
 import { stampPath } from '../passport/ConfirmTrip'
+import { stampable } from '../passport/stamp'
 import { KeoDetail } from './KeoDetail'
 import { isSame } from './plan'
 import { ShareKeo } from './ShareKeo'
@@ -21,11 +22,14 @@ export default function ItineraryPage() {
   const plans = useUser((s) => s.data.plans)
   const update = useUser((s) => s.update)
   const status = useCatalog((s) => s.status)
+  const spots = useCatalog((s) => s.spots)
+  const visits = useUser((s) => s.data.visits)
   const now = useNow()
 
   if (!ready || status === 'loading') return <PageSkeleton />
   if (status === 'error') return <CatalogError />
-  const keo = plans.find((p) => p.keo.id === id && String(p.keo.start) === start)?.keo
+  const plan = plans.find((p) => p.keo.id === id && String(p.keo.start) === start)
+  const keo = plan?.keo
   if (!keo) {
     return (
       <div className="space-y-4">
@@ -36,8 +40,10 @@ export default function ItineraryPage() {
     )
   }
 
+  const canStamp = plan.status !== 'done' && stampable(keo, visits, (x) => spots.has(x)).length > 0
+
   const drop = () => {
-    update({ plans: plans.filter((p) => !isSame(p.keo, keo)) })
+    update((d) => ({ plans: d.plans.filter((p) => !isSame(p.keo, keo)) }))
     navigate('/', { replace: true })
   }
 
@@ -47,7 +53,13 @@ export default function ItineraryPage() {
       home={home}
       actions={
         <div className="space-y-3">
-          {keo.start <= now ? (
+          {plan.status === 'done' ? (
+            <p className="flex items-center gap-2 font-semibold">
+              <Stamp size={20} aria-hidden="true" />
+              Kèo này đóng dấu rồi
+            </p>
+          ) : null}
+          {canStamp && keo.start <= now ? (
             <Button variant="secondary" className="w-full" onClick={() => navigate(stampPath(keo))}>
               <Stamp size={20} aria-hidden="true" />
               Đóng dấu các chỗ đã ghé

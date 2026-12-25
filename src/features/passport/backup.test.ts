@@ -12,7 +12,7 @@ test('xuất rồi nhập lại thấy đủ, kể cả ảnh', () => {
     ['v-1', jpg],
     ['v-2', jpg],
   ]
-  expect(readBackup(writeBackup(data, photos, at(9)).join(''))).toEqual({ ok: true, data, photos })
+  expect(readBackup(writeBackup(data, photos, at(9)).join(''))).toEqual({ ok: true, data, photos, lost: 0 })
   expect(readBackup(writeBackup(emptyData(), [], at(9)).join(''))).toMatchObject({ ok: true, photos: [] })
 })
 

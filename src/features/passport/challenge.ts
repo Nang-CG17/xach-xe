@@ -71,7 +71,7 @@ function mostInADay(week: Visit[]): number {
 export function challengeOf(now: number): Challenge {
   // Cộng nửa ngày để đổi giờ mùa hè ở nơi khác không làm lệch số tuần.
   const week = Math.floor((weekStart(now) + 12 * HOUR) / (7 * DAY))
-  const c = CHALLENGES[(week * 7) % CHALLENGES.length]
+  const c = CHALLENGES[(((week * 7) % CHALLENGES.length) + CHALLENGES.length) % CHALLENGES.length]
   if (!c) throw new Error('Thiếu thử thách')
   return c
 }
@@ -84,4 +84,18 @@ export function isWeekDone(visits: Visit[], now: number): boolean {
     visits.filter((v) => weekKey(v.at) === key),
     visits.filter((v) => v.at < from),
   )
+}
+
+/**
+ * Các tuần đã xong thử thách sau khi thêm, sửa hay xoá dấu ở những thời điểm này. Tuần cũ mà luật bây giờ
+ * không giải thích được (bộ thử thách từng đổi) thì giữ nguyên.
+ */
+export function settleWeeks(done: string[], before: Visit[], after: Visit[], times: number[]): string[] {
+  let out = done
+  for (const [week, at] of new Map(times.map((t) => [weekKey(t), t]))) {
+    const now = isWeekDone(after, at)
+    if (now && !out.includes(week)) out = [...out, week]
+    else if (!now && isWeekDone(before, at)) out = out.filter((w) => w !== week)
+  }
+  return out
 }

@@ -174,6 +174,7 @@ export function scorePlace(
     [qs, qs >= 20 ? { w: 12, text: 'Khớp với điều bạn gõ' } : undefined],
   ]
   if (P.wish.has(p.id)) parts.push([22, { w: 11, text: 'Bạn đã lưu muốn đi' }])
+  else if (p.custom) parts.push([14, { w: 10, text: 'Chỗ bạn tự thêm' }])
   if (event) parts.push([26, { w: EVENT_W, text: eventReason(event.end, arrive) }])
   // Không rõ giờ mở cửa thì vẫn gợi ý, nhưng nhường chỗ đã biết giờ.
   if (!hoursFor(p).sure) parts.push([-5])

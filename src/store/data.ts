@@ -1,7 +1,7 @@
-import type { Ask, Home, Keo, SavedKeo } from '../types'
+import type { Ask, Home, Keo, Place, SavedKeo } from '../types'
 
 /** Tăng số này khi đổi cấu trúc, và thêm một bước vào MIGRATIONS. */
-export const DATA_VERSION = 1
+export const DATA_VERSION = 2
 
 export type Theme = 'auto' | 'light' | 'dark'
 
@@ -20,6 +20,12 @@ export interface UserData {
   theme: Theme
   round: Round | null
   plans: SavedKeo[]
+  /** Mã những chỗ muốn đi, mới lưu đứng trước. */
+  wishlist: string[]
+  /** Mã những chỗ không muốn thấy nữa. */
+  hidden: string[]
+  /** Chỗ người dùng tự thêm. */
+  custom: Place[]
 }
 
 export const emptyData = (): UserData => ({
@@ -28,12 +34,18 @@ export const emptyData = (): UserData => ({
   theme: 'auto',
   round: null,
   plans: [],
+  wishlist: [],
+  hidden: [],
+  custom: [],
 })
 
 type Raw = Record<string, unknown>
 
 /** Bước thứ i đổi dữ liệu từ phiên bản i lên i + 1. */
-const MIGRATIONS: Record<number, (raw: Raw) => Raw> = {}
+const MIGRATIONS: Record<number, (raw: Raw) => Raw> = {
+  // 2: thêm muốn đi, đã ẩn, chỗ tự thêm.
+  1: (raw) => ({ ...raw, wishlist: [], hidden: [], custom: [] }),
+}
 
 const isRaw = (x: unknown): x is Raw => typeof x === 'object' && x !== null && !Array.isArray(x)
 const isNum = (x: unknown): x is number => typeof x === 'number' && Number.isFinite(x)
@@ -70,6 +82,21 @@ function isRound(x: unknown): x is Round {
   )
 }
 
+const isCustom = (x: unknown): x is Place =>
+  isRaw(x) &&
+  x.custom === true &&
+  typeof x.id === 'string' &&
+  typeof x.name === 'string' &&
+  typeof x.cat === 'string' &&
+  typeof x.area === 'string' &&
+  isNum(x.lat) &&
+  isNum(x.lng) &&
+  isNum(x.dur) &&
+  [x.tags, x.best, x.vibes, x.who].every(Array.isArray)
+
+const list = <T>(x: unknown, ok: (v: unknown) => v is T): T[] => (Array.isArray(x) ? x.filter(ok) : [])
+const isText = (x: unknown): x is string => typeof x === 'string'
+
 const isPlan = (x: unknown): x is SavedKeo =>
   isRaw(x) && isKeo(x.keo) && isNum(x.savedAt) && ['planned', 'done', 'skipped'].includes(String(x.status))
 
@@ -88,6 +115,9 @@ export function readData(raw: unknown): UserData | null {
     home: isHome(data.home) ? data.home : null,
     theme: data.theme === 'light' || data.theme === 'dark' ? data.theme : 'auto',
     round: isRound(data.round) ? data.round : null,
-    plans: Array.isArray(data.plans) ? data.plans.filter(isPlan) : [],
+    plans: list(data.plans, isPlan),
+    wishlist: list(data.wishlist, isText),
+    hidden: list(data.hidden, isText),
+    custom: list(data.custom, isCustom),
   }
 }

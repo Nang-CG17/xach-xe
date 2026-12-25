@@ -1,6 +1,6 @@
 import { describe, expect, test } from 'vitest'
 import type { Place } from '../types'
-import { fold, matchesSearch, parseQuery, queryScore } from './query'
+import { fold, parseQuery, queryScore } from './query'
 
 const place = (over: Partial<Place>): Place => ({
   id: 'x',
@@ -73,12 +73,4 @@ test('queryScore: không gõ gì thì không cộng trừ', () => {
 test('queryScore: đúng tên thì hơn chỉ đúng mô tả', () => {
   const q = parseQuery('bida')
   expect(queryScore(place({ name: 'Bida Sài Gòn' }), q)).toBeGreaterThan(queryScore(place({ desc: 'có bida' }), q))
-})
-
-describe('matchesSearch', () => {
-  test('không dấu, đủ mọi từ', () => {
-    const p = place({ name: 'Cà phê Đỗ Phủ', desc: 'Góc yên tĩnh' })
-    expect(matchesSearch(p, 'ca phe yen tinh')).toBe(true)
-    expect(matchesSearch(p, 'ca phe on ao')).toBe(false)
-  })
 })

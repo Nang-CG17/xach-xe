@@ -202,9 +202,16 @@ Cách ghi: `[x]` xong và đã kiểm tra, `[~]` đang làm, `[ ]` chưa làm.
 - [x] 3.4 Ba thẻ kèo: lật thẻ, thời tiết điền sau, giá bằng `fmtKeoCost`, lý do, bộ đếm 3 lượt đổi, đủ trạng thái rỗng, đang tải, lỗi, mất mạng
 - [x] 3.5 Trang lịch trình: các chặng, chỉ đường Google Maps theo tên và địa chỉ, đồ nên mang, ghi chú xe máy, chỗ ngủ lại, nhắc ăn dọc đường khi kèo không có quán. Bản đồ Leaflet tải lười
 - [x] 3.6 Chia sẻ: link nén có tiền tố phiên bản, mã QR. Mở được ở máy khác, link hỏng thì báo rõ
-- [ ] 3.7 Soát từng màn hình bằng `/soat-man-hinh`, thử 8 tình huống ở mục giai đoạn 3, thêm luồng này vào `scripts/browser/smoke.mjs`, rồi cổng giai đoạn 3
+- [x] 3.7 Soát từng màn hình bằng `/soat-man-hinh`, thử 8 tình huống ở mục giai đoạn 3, thêm luồng này vào `scripts/browser/smoke.mjs`, rồi cổng giai đoạn 3
 
-### Giai đoạn 4: Khám phá (chỉ bắt đầu khi giai đoạn 3 đã qua cổng)
+**Cổng giai đoạn 3: qua ngày 26/12/2026** (commit `e0290c6`).
+- Logic: 175 test xanh (có mô phỏng bộ gợi ý), typecheck, lint, build, `check:data`, `check:privacy` sạch, CI xanh.
+- Giao diện: `smoke.mjs` đạt 21/21 mục trên link thật và bản build: bốc, đổi đủ 3 lần, chốt (2,7 giây khi máy bấm), bản đồ, chỉ đường, gửi link cho hồ sơ ẩn danh, link hỏng, mất mạng vẫn mở lịch trình và bốc được. Tám tình huống chạy trọn ở 375 và 320, sáng và tối. Subagent soát độc lập ra 19 mục, đã sửa 16.
+- Google Maps: giả lập điện thoại Android thì mở đúng chế độ xe máy, nhận cả nhiều điểm dừng, hiểu đúng tên và địa chỉ. **Bản web trên máy tính thì Google báo không hỗ trợ xe máy ở vùng này**: để giai đoạn 7 xử lý khi làm bố cục máy tính.
+- Mã QR: bộ đọc mã của macOS đọc đúng link.
+- Chưa thử được: điện thoại thật (nút trong tầm ngón cái, đọc dưới nắng, bàn phím ảo, bảng chia sẻ của máy).
+
+### Giai đoạn 4: Khám phá
 - [ ] 4.1 Bộ lọc và tìm kiếm là hàm thuần có test: tìm không dấu, lọc theo loại, khu vực, tầm xa, trong nhà hay ngoài trời, đang mở cửa; sắp theo độ khớp rồi tới khoảng cách
 - [ ] 4.2 Kho trên máy lên phiên bản mới có hàm chuyển đổi: muốn đi, đã ẩn, chỗ tự thêm. Bộ gợi ý nhận cả ba, test được ưu tiên kèm lý do và không bao giờ hiện chỗ đã ẩn
 - [ ] 4.3 Màn hình danh sách: ô tìm, bộ lọc, thẻ địa điểm, cuộn mượt với hơn 400 chỗ, trạng thái không có kết quả

@@ -13,6 +13,8 @@ export function fold(s: string): string {
 export interface QueryHints {
   /** Từ khoá còn lại sau khi bỏ từ đệm, đã bỏ dấu. */
   tokens: string[]
+  /** Như tokens nhưng bỏ luôn những từ đã hiểu thành ý muốn: "ca phe gan ho" chỉ còn "ho". */
+  plain: string[]
   vibes: Vibe[]
   cats: Cat[]
   slots: Slot[]
@@ -64,17 +66,25 @@ function addNew<T>(list: T[], items: T[] = []) {
   for (const x of items) if (!list.includes(x)) list.push(x)
 }
 
+const keywords = (s: string): string[] =>
+  s
+    .split(' ')
+    .filter((t) => t.length >= 2 && !STOP.has(t) && !/^\d+$/.test(t))
+    .slice(0, 8)
+
 export function parseQuery(text: string): QueryHints {
   const f = fold(text)
     .replace(/[^a-z0-9\s]/g, ' ')
     .replace(/\s+/g, ' ')
     .trim()
-  const hints: QueryHints = { tokens: [], vibes: [], cats: [], slots: [], indoor: null, budget: null }
+  const hints: QueryHints = { tokens: [], plain: [], vibes: [], cats: [], slots: [], indoor: null, budget: null }
   if (!f) return hints
 
   let rest = f
+  let plain = f
   for (const ph of PHRASES) {
     if (wholeWords(ph.re).test(f)) {
+      plain = plain.replace(new RegExp(wholeWords(ph.re), 'g'), ' ')
       addNew(hints.vibes, ph.vibes)
       addNew(hints.cats, ph.cats)
       addNew(hints.slots, ph.slots)
@@ -88,17 +98,18 @@ export function parseQuery(text: string): QueryHints {
   if (tr) {
     hints.budget = Number(tr[1]) * 1000 + (tr[2] ? Number(tr[2]) * 100 : 0)
     rest = rest.replace(tr[0], ' ')
+    plain = plain.replace(tr[0], ' ')
   } else if (k) {
     hints.budget = Number(k[1])
     rest = rest.replace(k[0], ' ')
+    plain = plain.replace(k[0], ' ')
   } else if (/\bre\b|tiet kiem|binh dan|sinh vien|it tien|mien phi|free/.test(f)) {
     hints.budget = /mien phi|free/.test(f) ? 0 : 120
+    plain = plain.replace(/\bre\b|tiet kiem|binh dan|sinh vien|it tien|mien phi|free/g, ' ')
   }
 
-  hints.tokens = rest
-    .split(' ')
-    .filter((t) => t.length >= 2 && !STOP.has(t) && !/^\d+$/.test(t))
-    .slice(0, 8)
+  hints.tokens = keywords(rest)
+  hints.plain = keywords(plain)
   return hints
 }
 
@@ -139,12 +150,4 @@ export function queryScore(p: Place, q: QueryHints): number {
     s += Math.min(48, hit * 13)
   }
   return s
-}
-
-/** Tìm kiếm đơn giản cho trang Khám phá. */
-export function matchesSearch(p: Place, text: string): boolean {
-  const f = fold(text).trim()
-  if (!f) return true
-  const hay = haystack(p)
-  return f.split(/\s+/).every((t) => hay.includes(t))
 }

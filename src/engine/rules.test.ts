@@ -147,3 +147,26 @@ test('trời tối thì không rủ ra chỗ vắng chỉ hợp ban ngày', () =
   expect(ids(19)).not.toContain('duong-rung')
   expect(ids(9)).toContain('duong-rung')
 })
+
+describe('ý riêng của người dùng', () => {
+  const pool = Array.from({ length: 24 }, (_, i) => makePlace(`p${i}`, { cat: i % 2 ? 'food' : 'cafe' }))
+  const mine = makePlace('cua-minh', { cat: 'culture' })
+  const draw = (over: Partial<Parameters<typeof makeCtx>[0]>, places = [...pool, mine]) =>
+    [0, 1, 2, 3].flatMap((seed) =>
+      suggest(makeAsk({ span: 'short', start: at(14) }), makeCtx({ places, ...over }), 3, seed),
+    )
+  test('chỗ muốn đi được ưu tiên và nói rõ vì sao', () => {
+    const got = draw({ wishlist: ['cua-minh'] }).filter((k) => k.id === 'c:cua-minh')
+    expect(got.length).toBe(4)
+    expect(got[0]?.reasons).toContain('Bạn đã lưu muốn đi')
+  })
+  test('chỗ đã ẩn không bao giờ hiện, kể cả làm chặng ghép thêm', () => {
+    const hidden = pool.slice(0, 20).map((p) => p.id)
+    const seen = draw({ hidden }).flatMap((k) => k.stops.map((s) => s.placeId))
+    expect(seen.filter((id) => hidden.includes(id))).toEqual([])
+  })
+  test('chỗ tự thêm bốc ra được', () => {
+    const got = draw({}, [...pool, { ...mine, custom: true }]).find((k) => k.id === 'c:cua-minh')
+    expect(got?.reasons).toContain('Chỗ bạn tự thêm')
+  })
+})

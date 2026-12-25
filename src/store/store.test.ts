@@ -1,4 +1,5 @@
 import { describe, expect, test, vi } from 'vitest'
+import { makePlace } from '../engine/testkit'
 import type { Keo } from '../types'
 import { DATA_VERSION, emptyData, readData, type UserData } from './data'
 import { createUserStore } from './user'
@@ -35,6 +36,16 @@ describe('đọc dữ liệu đã lưu', () => {
     ]
     const out = readData({ version: 1, home, theme: 'xanh', round: { ask: null }, plans })
     expect(out).toEqual({ ...emptyData(), home, plans: [plans[0]] })
+  })
+  test('nâng từ bản 1 lên giữ nguyên thứ cũ, thêm ba danh sách trống', () => {
+    const old = { version: 1, home, theme: 'dark', round: null, plans: [{ keo, savedAt: 1, status: 'planned' }] }
+    expect(readData(old)).toEqual({ ...old, version: DATA_VERSION, wishlist: [], hidden: [], custom: [] })
+  })
+  test('chỗ tự thêm bị hỏng thì bỏ riêng chỗ đó', () => {
+    const good = makePlace('rieng-1', { custom: true })
+    const out = readData({ ...emptyData(), custom: [good, { id: 'rieng-2' }], wishlist: ['a', 3] })
+    expect(out?.custom).toEqual([good])
+    expect(out?.wishlist).toEqual(['a'])
   })
   test('dữ liệu của bản app mới hơn thì không đụng vào', () => {
     expect(readData({ version: DATA_VERSION + 1, home })).toBeNull()

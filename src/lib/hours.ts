@@ -87,3 +87,27 @@ export function clipStay(p: Timed, arriveMs: number, stayH: number): number {
   const left = close < open && h >= open ? close + 24 - h : close - h
   return left > 0 ? Math.min(stayH, Math.round(left * 4) / 4 || 0.25) : stayH
 }
+
+export type OpenState =
+  | { state: 'unknown' | 'all-day' | 'day-off' }
+  /** at: giờ đóng cửa với open, closing; giờ mở cửa với closed. */
+  | { state: 'open' | 'closing' | 'closed'; at: number }
+
+/** Lúc này chỗ này đang mở hay đóng. Giờ suy đoán thì trả lời là chưa rõ. */
+export function openState(p: Timed & { closedDays?: number[] | null }, now: number): OpenState {
+  const { open: span, sure } = hoursFor(p)
+  if (!sure) return { state: 'unknown' }
+  const [open, close] = span
+  const overnight = close < open
+  let h = hourOf(now)
+  let dayMs = now
+  if (overnight && h < close) {
+    h += 24
+    dayMs -= DAY
+  }
+  if (p.closedDays?.includes(new Date(dayMs).getDay())) return { state: 'day-off' }
+  if (open === 0 && close >= 24) return { state: 'all-day' }
+  const end = overnight ? close + 24 : close
+  if (h < open || h >= end) return { state: 'closed', at: open }
+  return { state: end - h < 0.75 ? 'closing' : 'open', at: close }
+}

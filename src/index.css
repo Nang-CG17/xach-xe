@@ -141,6 +141,10 @@
   select {
     font-size: 1rem;
   }
+  /* Tấm trượt đang mở thì trang bên dưới đứng yên. */
+  html:has(dialog[open]) {
+    overflow: hidden;
+  }
   :focus-visible {
     outline: 3px solid var(--c-brand-deep);
     outline-offset: 2px;
@@ -198,6 +202,25 @@
   from {
     opacity: 0;
   }
+}
+
+/* Tấm trượt từ dưới lên. */
+@utility sheet-in {
+  animation: sheet-in 250ms var(--ease-out-soft) both;
+  @media (prefers-reduced-motion: reduce) {
+    animation: skeleton-in 150ms linear both;
+  }
+}
+@keyframes sheet-in {
+  from {
+    transform: translateY(100%);
+  }
+}
+
+/* Danh sách dài: thẻ ngoài màn hình thì trình duyệt khỏi vẽ, chừa sẵn chiều cao ước chừng. */
+@utility lazy-row {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 7.5rem;
 }
 
 /* Lật thẻ kèo. Mặt sau quay sẵn 180 độ, hai mặt đều ẩn khi quay lưng lại. */

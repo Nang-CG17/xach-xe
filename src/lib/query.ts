@@ -54,7 +54,7 @@ const PHRASES: { re: RegExp; vibes?: Vibe[]; cats?: Cat[]; slots?: Slot[]; indoo
   { re: /ban dem|ve dem|buoi toi|toi nay|khuya/, slots: ['toi', 'khuya'] },
   { re: /trong nha|may lanh|tranh mua|tron nang|tranh nang|troi mua|co mai che/, indoor: true },
   { re: /ngoai troi|hong gio|picnic|cam trai|da ngoai/, indoor: false },
-  { re: /vui choi|giai tri|choi game|tro choi/, cats: ['fun'] },
+  { re: /vui choi|cho vui|dau vui|giai tri|choi game|tro choi/, cats: ['fun'] },
 ]
 
 /** Chỉ khớp nguyên từ, để "trung tâm" không bị hiểu là "rừng". */

@@ -1,12 +1,25 @@
 import { type Ctx, suggest } from '../../engine'
+import type { Catalog } from '../../lib/catalog'
 import { HOUR } from '../../lib/time'
-import type { Round } from '../../store/data'
-import type { Ask, Keo, WeatherBrief } from '../../types'
+import type { WeatherData } from '../../lib/weather'
+import type { Round, UserData } from '../../store/data'
+import type { Ask, Home, Keo, WeatherBrief } from '../../types'
 
 /** Mỗi lượt chỉ được đổi kèo chừng này lần, để ép mình quyết. */
 export const REROLLS = 3
 
 type RoundCtx = Omit<Ctx, 'seen'>
+
+/** Mọi thứ bộ gợi ý cần biết về người dùng và kho địa điểm. */
+export function roundCtx(
+  { places, dests, events }: Catalog,
+  { wishlist, hidden }: UserData,
+  home: Home,
+  weather: WeatherData | null,
+  now: number,
+): RoundCtx {
+  return { places, dests, events, home, weather, visits: [], wishlist, hidden, now }
+}
 
 export function drawRound(ask: Ask, ctx: RoundCtx): Round {
   const keos = suggest(ask, { ...ctx, seen: [] })

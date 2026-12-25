@@ -14,13 +14,12 @@ import { isSame, planPath, upcoming } from '../itinerary/plan'
 import { NextPlans } from './NextPlans'
 import { QuickForm } from './QuickForm'
 import { RoundView } from './RoundView'
-import { drawRound, isStale, reroll, sameAsk } from './round'
+import { drawRound, isStale, reroll, roundCtx, sameAsk } from './round'
 
 export default function KeoPage() {
   const ready = useUser((s) => s.ready)
-  const home = useUser((s) => s.data.home)
-  const round = useUser((s) => s.data.round)
-  const plans = useUser((s) => s.data.plans)
+  const data = useUser((s) => s.data)
+  const { home, round, plans } = data
   const update = useUser((s) => s.update)
   const catalog = useCatalog((s) => s.catalog)
   const status = useCatalog((s) => s.status)
@@ -51,9 +50,7 @@ export default function KeoPage() {
     )
   }
 
-  const ctx = catalog
-    ? { ...catalog, home, weather: weather.data, visits: [], wishlist: [], hidden: [], now: getNow() }
-    : null
+  const ctx = catalog ? roundCtx(catalog, data, home, weather.data, getNow()) : null
   // Chốt một kèo là xong lượt đó. Bỏ kèo đã chốt thì ba thẻ cũ hiện lại.
   const settled = round?.keos.some((k) => plans.some((p) => isSame(p.keo, k)))
   const active = round && !settled && !isStale(round, now) ? round : null

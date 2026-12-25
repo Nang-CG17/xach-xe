@@ -1,6 +1,6 @@
 import { eventAsPlace, parseDay } from '../../engine/context'
 import { HCM_CENTER, roadKm } from '../../lib/geo'
-import { hoursFor, isOpenAt } from '../../lib/hours'
+import { openState } from '../../lib/hours'
 import { searcher } from '../../lib/search'
 import { DAY } from '../../lib/time'
 import type { Spot } from '../../store/catalog'
@@ -51,7 +51,7 @@ export const isEvent = (s: Spot): s is PlaceEvent => 'start' in s
 export const asPlace = (s: Spot): Place => (isEvent(s) ? eventAsPlace(s) : s)
 
 /** Đang mở và còn ít nhất 45 phút nữa mới đóng. Không rõ giờ thì không dám nói là đang mở. */
-export const isOpenNow = (p: Place, now: number): boolean => hoursFor(p).sure && isOpenAt(p, now, 0.75)
+export const isOpenNow = (p: Place, now: number): boolean => ['open', 'all-day'].includes(openState(p, now).state)
 
 const isRunning = (e: PlaceEvent, now: number) => parseDay(e.start) <= now && now < parseDay(e.end) + DAY
 

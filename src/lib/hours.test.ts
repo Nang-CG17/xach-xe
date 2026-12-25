@@ -1,6 +1,6 @@
 import { describe, expect, test } from 'vitest'
 import type { Place } from '../types'
-import { clipStay, hoursFor, isOpenAt } from './hours'
+import { clipStay, hoursFor, isOpenAt, openState } from './hours'
 
 // 26/12/2026 là thứ 7.
 const at = (h: number, m = 0, day = 26) => new Date(2026, 11, day, h, m).getTime()
@@ -58,4 +58,26 @@ test('clipStay không cho ở quá giờ đóng cửa', () => {
   expect(clipStay(place(), at(9), 2)).toBe(2)
   expect(clipStay(place({ open: [18, 2] }), at(1), 2)).toBe(1)
   expect(clipStay(place({ open: [18, 2] }), at(23), 2)).toBe(2)
+})
+
+describe('openState', () => {
+  const p = place({ open: [8, 22], closedDays: [1] })
+  // 26/12/2026 là thứ bảy, 28/12 là thứ hai.
+  test('đang mở, sắp đóng, đã đóng', () => {
+    expect(openState(p, at(10))).toEqual({ state: 'open', at: 22 })
+    expect(openState(p, at(21, 30))).toEqual({ state: 'closing', at: 22 })
+    expect(openState(p, at(23))).toEqual({ state: 'closed', at: 8 })
+    expect(openState(p, at(7))).toEqual({ state: 'closed', at: 8 })
+  })
+  test('ngày nghỉ và chỗ chưa rõ giờ', () => {
+    expect(openState(p, at(10, 0, 28))).toEqual({ state: 'day-off' })
+    expect(openState(place({ open: null }), at(10))).toEqual({ state: 'unknown' })
+    expect(openState(place({ open: [0, 24] }), at(3))).toEqual({ state: 'all-day' })
+  })
+  test('quán mở qua đêm: 1 giờ sáng thứ ba vẫn là ca thứ hai', () => {
+    const bar = place({ open: [18, 2], closedDays: [1] })
+    expect(openState(bar, at(1, 0, 27))).toEqual({ state: 'open', at: 2 })
+    expect(openState(bar, at(1, 0, 29))).toEqual({ state: 'day-off' })
+    expect(openState(bar, at(12, 0, 27))).toEqual({ state: 'closed', at: 18 })
+  })
 })

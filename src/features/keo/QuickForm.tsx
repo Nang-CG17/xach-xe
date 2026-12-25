@@ -37,6 +37,10 @@ const MOODS = (Object.keys(VIBE_LABEL) as Vibe[]).map((value) => {
 })
 
 interface Props {
+  /** Chỉ cho chọn những thời lượng này. Mặc định là đủ cả bốn. */
+  spans?: Span[]
+  /** Bỏ phần "Kén thêm chút", dùng khi đã biết sẽ đi đâu. */
+  brief?: boolean
   last: Ask | null
   /** Đang sửa lượt vừa bốc: giữ nguyên mọi lựa chọn. */
   resume: boolean
@@ -46,9 +50,14 @@ interface Props {
 }
 
 /** Chọn vài thứ rồi bốc. Mọi mục đều có sẵn mặc định nên bấm ngay cũng được. */
-export function QuickForm({ last, resume, disabled, onSubmit }: Props) {
+export function QuickForm({ spans, brief = false, last, resume, disabled, onSubmit }: Props) {
   const now = useNow()
-  const [q, setQ] = useState(() => (resume && last ? resumeQuick(getNow(), last) : initialQuick(getNow(), last)))
+  const [q, setQ] = useState(() => {
+    if (resume && last) return resumeQuick(getNow(), last)
+    const span = spans && !(last && spans.includes(last.span)) ? spans[0] : last?.span
+    return initialQuick(getNow(), span ? { span, who: last?.who ?? 'doi' } : null)
+  })
+  const spanChoices = spans ? SPANS.filter((s) => spans.includes(s.value)) : SPANS
   const set = (patch: Partial<Quick>) => setQ((old) => ({ ...old, ...patch }))
   const extras = q.moods.length + (q.budget === null ? 0 : 1) + (q.text.trim() ? 1 : 0)
 
@@ -61,7 +70,7 @@ export function QuickForm({ last, resume, disabled, onSubmit }: Props) {
         if (!disabled) onSubmit(toAsk(q, getNow()))
       }}
     >
-      <ChoiceGroup legend="Rảnh bao lâu?" choices={SPANS} value={q.span} onChange={(span) => set({ span })} />
+      <ChoiceGroup legend="Rảnh bao lâu?" choices={spanChoices} value={q.span} onChange={(span) => set({ span })} />
       <ChoiceGroup
         legend="Đi lúc nào?"
         choices={whenOptions(q.span, now)}
@@ -74,41 +83,43 @@ export function QuickForm({ last, resume, disabled, onSubmit }: Props) {
       ) : null}
       <ChoiceGroup legend="Đi với ai?" choices={WHOS} value={q.who} onChange={(who) => set({ who })} />
 
-      <details
-        className="group scroll-mt-4"
-        open={startOpen}
-        onToggle={(e) => {
-          // Mở ra thì kéo lên đầu màn hình, không thì nội dung nằm khuất dưới nút Bốc kèo.
-          if (e.currentTarget.open && !startOpen) e.currentTarget.scrollIntoView()
-        }}
-      >
-        <summary className="press flex min-h-12 cursor-pointer list-none items-center justify-between font-semibold [&::-webkit-details-marker]:hidden">
-          Kén thêm chút{extras > 0 ? ` (đã chọn ${extras})` : ''}
-          <ChevronDown size={24} aria-hidden="true" className="group-open:rotate-180" />
-        </summary>
-        <div className="space-y-6 pt-2">
-          <label className="block">
-            <span className="mb-2 block font-semibold">Gõ điều bạn đang thèm</span>
-            <input
-              type="text"
-              value={q.text}
-              onChange={(e) => set({ text: e.target.value })}
-              placeholder="cà phê yên tĩnh, dưới 100k"
-              enterKeyHint="go"
-              autoComplete="off"
-              maxLength={120}
-              className="h-12 w-full rounded-control border-2 border-line-strong bg-surface px-3 placeholder:text-ink-soft"
+      {brief ? null : (
+        <details
+          className="group scroll-mt-4"
+          open={startOpen}
+          onToggle={(e) => {
+            // Mở ra thì kéo lên đầu màn hình, không thì nội dung nằm khuất dưới nút Bốc kèo.
+            if (e.currentTarget.open && !startOpen) e.currentTarget.scrollIntoView()
+          }}
+        >
+          <summary className="press flex min-h-12 cursor-pointer list-none items-center justify-between font-semibold [&::-webkit-details-marker]:hidden">
+            Kén thêm chút{extras > 0 ? ` (đã chọn ${extras})` : ''}
+            <ChevronDown size={24} aria-hidden="true" className="group-open:rotate-180" />
+          </summary>
+          <div className="space-y-6 pt-2">
+            <label className="block">
+              <span className="mb-2 block font-semibold">Gõ điều bạn đang thèm</span>
+              <input
+                type="text"
+                value={q.text}
+                onChange={(e) => set({ text: e.target.value })}
+                placeholder="cà phê yên tĩnh, dưới 100k"
+                enterKeyHint="go"
+                autoComplete="off"
+                maxLength={120}
+                className="h-12 w-full rounded-control border-2 border-line-strong bg-surface px-3 placeholder:text-ink-soft"
+              />
+            </label>
+            <MultiChoice legend="Tâm trạng" choices={MOODS} values={q.moods} onChange={(moods) => set({ moods })} />
+            <ChoiceGroup
+              legend="Tiền chơi mỗi người"
+              choices={BUDGETS}
+              value={q.budget === null ? '' : String(q.budget)}
+              onChange={(v) => set({ budget: v === '' ? null : Number(v) })}
             />
-          </label>
-          <MultiChoice legend="Tâm trạng" choices={MOODS} values={q.moods} onChange={(moods) => set({ moods })} />
-          <ChoiceGroup
-            legend="Tiền chơi mỗi người"
-            choices={BUDGETS}
-            value={q.budget === null ? '' : String(q.budget)}
-            onChange={(v) => set({ budget: v === '' ? null : Number(v) })}
-          />
-        </div>
-      </details>
+          </div>
+        </details>
+      )}
 
       <div className="sticky bottom-nav -mx-4 bg-bg px-4 py-3">
         <Button type="submit" disabled={disabled}>

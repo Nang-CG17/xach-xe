@@ -60,6 +60,12 @@ export function fmtTime(ms: number): string {
 /** Giờ ước tính, làm tròn 5 phút: 10:43 trông chính xác hơn mức mình biết. */
 export const fmtAbout = (ms: number): string => fmtTime(Math.round(ms / FIVE_MIN) * FIVE_MIN)
 
+/** Giờ trong dữ liệu (17.5) thành chữ (17:30). Nửa đêm viết 24:00 cho khỏi nhầm với đầu ngày. */
+export function fmtHour(h: number): string {
+  const min = Math.round(h * 60)
+  return `${String(Math.floor(min / 60)).padStart(2, '0')}:${String(min % 60).padStart(2, '0')}`
+}
+
 export function fmtDay(ms: number, now: number): string {
   const diff = Math.round((startOfDay(ms) - startOfDay(now)) / DAY)
   if (diff === 0) return 'Hôm nay'

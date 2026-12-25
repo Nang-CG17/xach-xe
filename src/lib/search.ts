@@ -42,7 +42,9 @@ export function searcher(text: string): ((p: Place) => number | null) | null {
     if (area && fold(p.area) !== area) return null
     const { name, all } = wordsOf(p)
     const has = (hay: string, t: string) => hay.includes(` ${t}`)
-    const literal = tokens.every((t) => has(all, t))
+    // "cho mình kiếm bánh xèo": bỏ từ đệm đi rồi so phần còn lại.
+    const loose = !wanted && budget === null && hints.tokens.length > 0 && hints.tokens.every((t) => has(all, t))
+    const literal = loose || tokens.every((t) => has(all, t))
     // Có ý muốn thì những từ còn lại (đã bỏ từ đệm và từ nằm trong ý muốn) vẫn phải có trong mô tả.
     const meaning = (wanted || budget !== null) && suits(p) && hints.plain.every((t) => has(all, t))
     if (!literal && !meaning) return null

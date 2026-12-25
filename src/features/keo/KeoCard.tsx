@@ -16,7 +16,8 @@ interface Props {
   /** Lý do hiện lúc thẻ thu gọn. */
   headline: string | null
   open: boolean
-  onOpen: () => void
+  /** Bỏ trống khi thẻ đứng một mình, luôn mở. */
+  onOpen?: () => void
   /** Thứ tự lật, null là hiện luôn không lật. */
   flip: number | null
 }
@@ -29,6 +30,26 @@ export function KeoCard({ keo, spots, weather, weatherLoading, reasons, headline
   useEffect(() => {
     if (open) box.current?.scrollIntoView({ block: 'nearest' })
   }, [open])
+
+  const head = (
+    <>
+      <span className={`block text-balance ${open ? 'text-h2 font-bold' : 'text-title font-semibold'}`}>
+        {keo.title}
+      </span>
+      <span className="mt-1 block font-normal text-ink-soft">{keo.subtitle}</span>
+      {open ? null : (
+        <>
+          <span className="mt-2 flex flex-wrap gap-x-4 gap-y-1 font-normal tabular-nums">
+            <WeatherLine weather={weather} loading={weatherLoading} />
+            {/* Đi xa thì quãng đường đã nằm ở dòng trên. */}
+            <span>{keo.kind === 'city' ? fmtKm(keo.km) : `ngồi xe ${fmtMinutes(keo.rideMin)}`}</span>
+            <span>{fmtKeoCost(keo)}</span>
+          </span>
+          {headline ? <ReasonLine text={headline} /> : null}
+        </>
+      )}
+    </>
+  )
 
   return (
     <li
@@ -46,23 +67,13 @@ export function KeoCard({ keo, spots, weather, weatherLoading, reasons, headline
       )}
       <article className={`rounded-card border-2 bg-surface ${open ? 'border-ink' : 'border-line-strong'}`}>
         <h2>
-          <button type="button" aria-expanded={open} onClick={onOpen} className="press w-full p-4 text-left">
-            <span className={`block text-balance ${open ? 'text-h2 font-bold' : 'text-title font-semibold'}`}>
-              {keo.title}
-            </span>
-            <span className="mt-1 block font-normal text-ink-soft">{keo.subtitle}</span>
-            {open ? null : (
-              <>
-                <span className="mt-2 flex flex-wrap gap-x-4 gap-y-1 font-normal tabular-nums">
-                  <WeatherLine weather={weather} loading={weatherLoading} />
-                  {/* Đi xa thì quãng đường đã nằm ở dòng trên. */}
-                  <span>{keo.kind === 'city' ? fmtKm(keo.km) : `ngồi xe ${fmtMinutes(keo.rideMin)}`}</span>
-                  <span>{fmtKeoCost(keo)}</span>
-                </span>
-                {headline ? <ReasonLine text={headline} /> : null}
-              </>
-            )}
-          </button>
+          {onOpen ? (
+            <button type="button" aria-expanded={open} onClick={onOpen} className="press w-full p-4 text-left">
+              {head}
+            </button>
+          ) : (
+            <span className="block p-4">{head}</span>
+          )}
         </h2>
         {open ? (
           <div className="space-y-4 px-4 pb-4">

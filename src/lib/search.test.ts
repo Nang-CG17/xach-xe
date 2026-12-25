@@ -31,6 +31,10 @@ describe('tìm trong kho thật', () => {
     expect(find('ho thi ky')[0]?.id).toBe('cho-hoa-ho-thi-ky')
     expect(find('Bún bò Huế 14B')[0]?.id).toBe('bun-bo-hue-14b')
   })
+  test('gõ cả câu nói chuyện vẫn hiểu', () => {
+    expect(find('mình muốn tìm bánh xèo').length).toBeGreaterThan(0)
+    expect(find('đi đâu vui').length).toBeGreaterThan(0)
+  })
   test('gõ dở chữ vẫn ra, chữ vô nghĩa thì không ra gì', () => {
     expect(find('landm').length).toBeGreaterThan(0)
     expect(find('zzzkhongco')).toEqual([])

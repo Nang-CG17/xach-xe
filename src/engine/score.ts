@@ -39,7 +39,7 @@ export const VIBE_LABEL: Record<Vibe, string> = {
   'yen-tinh': 'yên tĩnh',
   'nao-nhiet': 'náo nhiệt',
   'thien-nhien': 'thiên nhiên',
-  'van-hoa': 'văn hóa',
+  'van-hoa': 'văn hoá',
   'mao-hiem': 'mạo hiểm',
   'ngam-canh': 'ngắm cảnh',
 }

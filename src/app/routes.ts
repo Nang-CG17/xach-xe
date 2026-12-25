@@ -5,18 +5,39 @@ export interface TabRoute {
   path: string
   label: string
   icon: LucideIcon
+  /** Đầu đường dẫn của các trang con thuộc mục này, để thanh điều hướng vẫn sáng đúng mục. */
+  under?: string[]
   page: LazyExoticComponent<ComponentType>
 }
 
 /** Năm trang chính, theo đúng thứ tự trên thanh điều hướng dưới. */
 export const TABS: TabRoute[] = [
-  { path: '/', label: 'Bốc kèo', icon: Dices, page: lazy(() => import('../features/keo/KeoPage')) },
-  { path: '/kham-pha', label: 'Khám phá', icon: Compass, page: lazy(() => import('../features/explore/ExplorePage')) },
-  { path: '/choi-chung', label: 'Chơi chung', icon: UsersRound, page: lazy(() => import('../features/room/RoomPage')) },
+  {
+    path: '/',
+    label: 'Bốc kèo',
+    icon: Dices,
+    under: ['/lich-trinh/', '/k/'],
+    page: lazy(() => import('../features/keo/KeoPage')),
+  },
+  {
+    path: '/kham-pha',
+    label: 'Khám phá',
+    icon: Compass,
+    under: ['/cho/', '/them-cho', '/sua-cho/', '/quanh/'],
+    page: lazy(() => import('../features/explore/ExplorePage')),
+  },
+  {
+    path: '/choi-chung',
+    label: 'Chơi chung',
+    icon: UsersRound,
+    under: ['/p/', '/phong/', '/phieu/'],
+    page: lazy(() => import('../features/room/RoomPage')),
+  },
   {
     path: '/ho-chieu',
     label: 'Hộ chiếu',
     icon: BookOpenCheck,
+    under: ['/dong-dau/', '/dau/'],
     page: lazy(() => import('../features/passport/PassportPage')),
   },
   { path: '/cai-dat', label: 'Cài đặt', icon: Settings, page: lazy(() => import('../features/settings/SettingsPage')) },

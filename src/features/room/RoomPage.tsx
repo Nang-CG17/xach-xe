@@ -2,6 +2,7 @@ import { ChevronRight, Smartphone, UsersRound } from 'lucide-react'
 import { Link, useNavigate } from 'react-router-dom'
 import { useNow } from '../../lib/clock'
 import { fmtDay, fmtTime, HOUR } from '../../lib/time'
+import { useOnline } from '../../lib/useOnline'
 import { Button } from '../../ui/Button'
 import { PageSkeleton } from '../../ui/PageSkeleton'
 import { finalCode, hasVoted, isHost, isOld, myBallot, type Room } from './room'
@@ -21,11 +22,34 @@ const STEPS = [
 export default function RoomPage() {
   const navigate = useNavigate()
   const now = useNow()
+  const online = useOnline()
   const ready = useRoomsReady()
   const rooms = useRooms((s) => s.rooms).filter((r) => !isOld(r, now))
   if (!ready) return <PageSkeleton />
   const live = rooms.filter((r) => r.info.ask.start + PLAYED > now)
   const past = rooms.filter((r) => !live.includes(r))
+  const open = (
+    <Button
+      key="mo"
+      variant={online ? 'primary' : 'secondary'}
+      className="w-full"
+      onClick={() => navigate('/choi-chung/mo')}
+    >
+      <UsersRound size={24} aria-hidden="true" />
+      Mở phòng, mỗi người một máy
+    </Button>
+  )
+  const pass = (
+    <Button
+      key="chuyen"
+      variant={online ? 'secondary' : 'primary'}
+      className="w-full"
+      onClick={() => navigate('/choi-chung/chuyen-may')}
+    >
+      <Smartphone size={20} aria-hidden="true" />
+      Chuyền một máy cho nhau
+    </Button>
+  )
   return (
     <div className="space-y-6">
       <header>
@@ -50,15 +74,12 @@ export default function RoomPage() {
       </ol>
 
       <div className="space-y-2">
-        <Button onClick={() => navigate('/choi-chung/mo')}>
-          <UsersRound size={24} aria-hidden="true" />
-          Mở phòng, mỗi người một máy
-        </Button>
-        <Button variant="secondary" className="w-full" onClick={() => navigate('/choi-chung/chuyen-may')}>
-          <Smartphone size={20} aria-hidden="true" />
-          Chuyền một máy cho nhau
-        </Button>
-        <p className="text-ink-soft">Ngồi cạnh nhau mà mạng yếu thì chuyền máy là gọn nhất.</p>
+        {online ? null : (
+          <p className="font-semibold">Mất mạng thì mỗi người một máy chưa chơi được. Chuyền một máy cho nhau nha.</p>
+        )}
+        {/* Mất mạng thì chuyền máy lên làm nút chính. */}
+        {online ? [open, pass] : [pass, open]}
+        {online ? <p className="text-ink-soft">Ngồi cạnh nhau mà mạng yếu thì chuyền máy là gọn nhất.</p> : null}
       </div>
 
       {past.length > 0 ? <RoomList title="Mới chơi xong" rooms={past} now={now} /> : null}

@@ -5,11 +5,21 @@ import { Button } from '../../ui/Button'
 import { focusOnShow } from '../../ui/focus'
 import { QrCode } from '../../ui/QrCode'
 import { ShareLink } from '../../ui/ShareLink'
+import { LinkStatus } from './LinkStatus'
 import { encodeRoom } from './protocol'
 import { hasVoted, labels, myBallot, type Room } from './room'
+import type { RoomLink } from './useRoomLink'
+
+interface Props {
+  room: Room
+  link: RoomLink
+  /** Không nối được thì chuyền máy. */
+  onPass: () => void
+  onDone: () => void
+}
 
 /** Mời cả nhóm: quét mã khi ngồi cạnh nhau, gửi link khi ở xa. */
-export function Invite({ room, onDone }: { room: Room; onDone: () => void }) {
+export function Invite({ room, link, onPass, onDone }: Props) {
   const now = useNow()
   const { ask } = room.info
   const mine = myBallot(room)
@@ -22,12 +32,22 @@ export function Invite({ room, onDone }: { room: Room; onDone: () => void }) {
       <header>
         <BackButton fallback={`/phong/${room.info.id}`} />
         <h1 ref={focusOnShow} tabIndex={-1} className="text-h1 font-bold text-balance outline-none">
-          Mời cả nhóm vô
+          Mời cả nhóm vào
         </h1>
         <p className="mt-1 text-ink-soft tabular-nums">{when}. Ai có link là vào được, nên chỉ gửi người đi chung.</p>
       </header>
+      <LinkStatus
+        link={link}
+        action={
+          <Button variant="secondary" onClick={onPass}>
+            Chuyền máy
+          </Button>
+        }
+      >
+        <p>Có mạng lại thì phiếu tự tới. Đang ngồi cạnh nhau thì chuyền máy cho lẹ.</p>
+      </LinkStatus>
       <QrCode text={url} label="Mã QR vào phòng" />
-      <ShareLink url={url} text={`${when} đi chơi nha. Vô quẹt chọn chỗ, mình cũng đang quẹt.`} />
+      <ShareLink url={url} text={`${when} đi chơi nha. Vào quẹt chọn chỗ, mình cũng đang quẹt.`} />
       <p role="status" className="font-semibold">
         {others.length > 0 ? `Đã vào: ${others.join(', ')}` : 'Chưa ai vào. Cứ quẹt trước, bạn bè vào sau cũng kịp.'}
       </p>

@@ -1,7 +1,9 @@
 import { Smartphone } from 'lucide-react'
+import { useState } from 'react'
 import { isInstalled, type System, systemOf } from '../../lib/device'
 import { useInstall } from '../../store/install'
 import { Button } from '../../ui/Button'
+import { focusOnShow } from '../../ui/focus'
 
 const STEPS: Record<System, { name: string; steps: string[] }> = {
   ios: {
@@ -26,17 +28,29 @@ const STEPS: Record<System, { name: string; steps: string[] }> = {
 /** Cách đưa app ra màn hình chính, đúng theo máy đang cầm. */
 export function InstallSection() {
   const install = useInstall()
+  const [answer, setAnswer] = useState<'yes' | 'no' | null>(null)
   if (isInstalled()) return null
   const system = systemOf(navigator)
   const { name, steps } = STEPS[system]
   return (
     <section aria-labelledby="cai" className="space-y-3">
       <h2 id="cai" className="text-title font-semibold">
-        Để app ra màn hình chính
+        Đưa app ra màn hình chính
       </h2>
       <p className="text-ink-soft">Mở nhanh như app thường, mất mạng vẫn xài được.</p>
-      {install ? (
-        <Button variant="secondary" className="w-full" onClick={install}>
+      {answer ? (
+        <p ref={focusOnShow} tabIndex={-1} className="font-semibold outline-none">
+          {answer === 'yes'
+            ? 'Máy đang cài, lát nữa icon nằm ở màn hình chính.'
+            : 'Chưa cài. Muốn cài thì làm theo đây.'}
+        </p>
+      ) : null}
+      {answer === 'yes' ? null : install ? (
+        <Button
+          variant="secondary"
+          className="w-full"
+          onClick={() => void install().then((ok) => setAnswer(ok ? 'yes' : 'no'))}
+        >
           <Smartphone size={20} aria-hidden="true" />
           Cài vào máy này
         </Button>

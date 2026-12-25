@@ -1,12 +1,14 @@
 import { ChevronDown, Dices } from 'lucide-react'
-import { type ReactNode, useState } from 'react'
+import { type ReactNode, useEffect, useState } from 'react'
 import { VIBE_LABEL } from '../../engine'
 import { getNow, useNow } from '../../lib/clock'
 import type { DayOption } from '../../lib/time'
+import { useCatalog } from '../../store/catalog'
 import type { Ask, Span, Vibe, Who } from '../../types'
 import { Button } from '../../ui/Button'
 import { ChoiceGroup } from '../../ui/ChoiceGroup'
 import { MultiChoice } from '../../ui/MultiChoice'
+import { SlowNotice } from '../../ui/SlowNotice'
 import { initialQuick, needsPart, pickedWhen, type Quick, resumeQuick, toAsk, whenOptions } from './quick'
 
 export const SPANS: { value: Span; label: string }[] = [
@@ -82,7 +84,20 @@ export function QuickForm({
   const set = (patch: Partial<Quick>) => setQ((old) => ({ ...old, ...patch }))
   const extras = q.moods.length + (q.budget === null ? 0 : 1) + (q.text.trim() ? 1 : 0)
 
+  const whens = whenOptions(q.span, now, days)
   const [startOpen] = useState(extras > 0)
+
+  const loading = useCatalog((s) => s.status === 'loading')
+  const [waiting, setWaiting] = useState(false)
+  useEffect(() => {
+    if (!loading) return
+    // Thường tải xong trong chớp mắt, chờ lâu mới đổi chữ trên nút.
+    const timer = setTimeout(() => setWaiting(true), 1000)
+    return () => {
+      clearTimeout(timer)
+      setWaiting(false)
+    }
+  }, [loading])
   return (
     <form
       className="space-y-6"
@@ -95,10 +110,10 @@ export function QuickForm({
       <ChoiceGroup legend="Rảnh bao lâu?" choices={spanChoices} value={q.span} onChange={(span) => set({ span })} />
       <ChoiceGroup
         legend="Đi lúc nào?"
-        choices={whenOptions(q.span, now, days)}
+        choices={whens}
         value={pickedWhen(q, now, days)}
         onChange={(when) => set({ when })}
-        columns={3}
+        columns={whens.length === 4 ? 2 : 3}
       />
       {needsPart(q, now, days) ? (
         <ChoiceGroup legend="Buổi nào?" choices={PARTS} value={q.part} onChange={(part) => set({ part })} columns={3} />
@@ -149,10 +164,11 @@ export function QuickForm({
         </details>
       )}
 
-      <div className="sticky bottom-nav -mx-4 bg-bg px-4 py-3">
+      <div className="sticky bottom-nav -mx-4 space-y-3 bg-bg px-4 py-3">
+        {loading ? <SlowNotice /> : null}
         <Button type="submit" disabled={disabled}>
-          {group ? null : <Dices size={24} aria-hidden="true" />}
-          {action}
+          {group || waiting ? null : <Dices size={24} aria-hidden="true" />}
+          {waiting ? 'Đang tải chỗ chơi' : action}
         </Button>
       </div>
     </form>

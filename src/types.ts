@@ -98,7 +98,7 @@ export interface DataFile<T> {
 
 /** Một dòng trong mục "Mới tuần này". */
 export interface NewsItem {
-  /** Mã địa điểm, sự kiện hoặc vùng. */
+  /** Mã địa điểm hoặc sự kiện. */
   id: string
   kind: 'new' | 'event' | 'closed' | 'changed'
   /** Nói ngắn cho người dùng: có gì mới, đổi gì. */

@@ -6,6 +6,7 @@ import {
   fmtCost,
   fmtDay,
   fmtDuration,
+  fmtHoursNote,
   fmtKeoCost,
   fmtKm,
   fmtTime,
@@ -41,7 +42,7 @@ describe('chữ hiển thị theo docs/DESIGN.md', () => {
     expect([0.75, 2, 2.25].map(fmtDuration)).toEqual(['45 phút', '2 tiếng', '2 tiếng 15 phút'])
   })
   test('quãng đường', () => {
-    expect([0.8, 3.02, 4.25, 95.4].map(fmtKm)).toEqual(['800 m', '3 km', '4,3 km', '95 km'])
+    expect([0.8, 3.02, 4.25, 95.4].map(fmtKm)).toEqual(['800\u00a0m', '3\u00a0km', '4,3\u00a0km', '95\u00a0km'])
   })
   test('tiền: miễn phí khác với chưa rõ giá', () => {
     expect(fmtCost(null)).toBe('Chưa rõ giá')
@@ -92,4 +93,8 @@ test('weekKey: qua năm mới vẫn đúng tuần', () => {
   expect(weekKey(new Date(2026, 11, 31).getTime())).toBe('2026-W53')
   expect(weekKey(new Date(2027, 0, 3).getTime())).toBe('2026-W53')
   expect(weekKey(new Date(2027, 0, 4).getTime())).toBe('2027-W01')
+})
+
+test('giờ ghi bằng lời viết theo giọng của app', () => {
+  expect(fmtHoursNote('T2-T6 08:00-17:00, T7 8:00 - 11:30')).toBe('T2-T6 08:00 đến 17:00, T7 8:00 đến 11:30')
 })

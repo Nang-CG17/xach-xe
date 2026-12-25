@@ -129,10 +129,15 @@ export function fmtCost(cost: [number, number] | null): string {
   return `${fmtK(lo)} đến ${fmtK(hi)}`
 }
 
+/** Giờ mở cửa ghi bằng lời trong dữ liệu, viết khoảng giờ theo giọng của app: "08:00-17:00" thành "08:00 đến 17:00". */
+export const fmtHoursNote = (text: string): string =>
+  text.replace(/(\d{1,2}:\d{2})\s*-\s*(?=\d{1,2}:\d{2})/g, '$1 đến ')
+
+/** Dấu cách không ngắt dòng, để số và đơn vị luôn đi chung. */
 export function fmtKm(km: number): string {
-  if (km < 1) return `${Math.round(km * 1000)} m`
-  if (km < 10) return `${String(Math.round(km * 10) / 10).replace('.', ',')} km`
-  return `${Math.round(km)} km`
+  if (km < 1) return `${Math.round(km * 1000)}\u00a0m`
+  if (km < 10) return `${String(Math.round(km * 10) / 10).replace('.', ',')}\u00a0km`
+  return `${Math.round(km)}\u00a0km`
 }
 
 export interface DayOption {

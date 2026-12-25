@@ -59,7 +59,7 @@ export default function PassportPage() {
   return (
     <div
       data-wide={map ? true : undefined}
-      className={map ? 'lg:grid lg:grid-cols-[minmax(0,30rem)_minmax(0,1fr)] lg:gap-8' : undefined}
+      className={map ? 'lg:grid lg:grid-cols-2 xl:grid-cols-[minmax(0,30rem)_minmax(0,1fr)] lg:gap-8' : undefined}
     >
       <div className="space-y-8">
         <h1 className="text-h1 font-bold">Hộ chiếu</h1>
@@ -89,7 +89,7 @@ export default function PassportPage() {
             <h2 id="thu-thach" className="font-semibold">
               {weekDone ? 'Xong thử thách tuần này' : 'Thử thách tuần này'}
             </h2>
-            <p>{challenge.text}</p>
+            <p>{challenge.text}.</p>
             <p>{weekDone ? 'Được cộng 20 điểm rồi. Thứ 2 có cái mới.' : 'Được 20 điểm. Không làm cũng không sao.'}</p>
           </div>
         </section>

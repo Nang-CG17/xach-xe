@@ -32,7 +32,7 @@ export function SendVote({ room }: { room: Room }) {
       {url ? (
         <>
           <QrCode text={url} label="Mã QR phiếu của bạn" />
-          <ShareLink url={url} text="Phiếu của mình nè, bấm vô để nhận nha." />
+          <ShareLink url={url} text="Phiếu của mình nè, bấm vào để nhận nha." />
         </>
       ) : null}
     </section>

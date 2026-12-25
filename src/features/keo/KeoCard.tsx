@@ -129,7 +129,9 @@ function Stops({ keo, spots }: { keo: Keo; spots: ReadonlyMap<string, Spot> }) {
           <li key={`${s.placeId}-${s.arrive}`}>
             {newDay ? <p className="mb-1 text-small font-semibold text-ink-soft">Ngày {s.day}</p> : null}
             <div className="flex items-start gap-3">
-              <span className="w-11 shrink-0 font-semibold tabular-nums">{fmtAbout(s.arrive)}</span>
+              <span className="min-w-12 shrink-0 whitespace-nowrap font-semibold tabular-nums">
+                {fmtAbout(s.arrive)}
+              </span>
               {Icon ? <Icon size={20} aria-hidden="true" className="mt-0.5 shrink-0 text-ink-soft" /> : null}
               <span>{p?.name ?? 'Chỗ này không còn trong danh sách'}</span>
             </div>
@@ -137,7 +139,7 @@ function Stops({ keo, spots }: { keo: Keo; spots: ReadonlyMap<string, Spot> }) {
         )
       })}
       <li className="flex items-start gap-3 text-ink-soft">
-        <span className="w-11 shrink-0 tabular-nums">{fmtAbout(keo.end)}</span>
+        <span className="min-w-12 shrink-0 whitespace-nowrap tabular-nums">{fmtAbout(keo.end)}</span>
         Về tới nhà
       </li>
     </ol>

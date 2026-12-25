@@ -264,7 +264,20 @@ Cách ghi: `[x]` xong và đã kiểm tra, `[~]` đang làm, `[ ]` chưa làm.
 - [x] 7.3 Hướng dẫn cài ra màn hình chính cho iPhone và Android, có nút cài khi trình duyệt cho phép
 - [x] 7.4 Mục "Mới tuần này" trong Cài đặt, đọc từ file thay đổi mà giai đoạn 8 sẽ ghi
 - [x] 7.5 Cỡ chữ hệ thống lớn, trạng thái rỗng và lỗi còn thiếu, bản app mới thì báo tải lại
-- [ ] 7.6 Dung lượng lần đầu dưới 400 KB nén (đo lúc bắt đầu: khoảng 300 KB, chưa tính dữ liệu), hồi quy ở 375, 768, 1280, soát, cổng giai đoạn 7
+- [x] 7.6 Dung lượng lần đầu dưới 400 KB nén (đo lúc bắt đầu: khoảng 300 KB, chưa tính dữ liệu), hồi quy ở 375, 768, 1280, soát, cổng giai đoạn 7
+
+**Cổng giai đoạn 7 (26/12/2026), xem commit "Sửa lỗi soát tổng...":**
+- 277 test, typecheck, lint, build, dữ liệu, riêng tư đều đạt. Bản build đạt 51 mục, gồm khổ 768 và 1280. Lần mở đầu tải khoảng 300 KB nén, thêm 125 KB dữ liệu.
+- Lượt soát tổng ở 1280, 1024, 768, 375, 320, nền tối và chữ gốc 24px ra 23 mục: 1 nặng (giờ trên thẻ kèo gãy đôi), 7 vừa, 15 nhẹ. Đã sửa mục nặng, bảy mục vừa và phần lớn mục nhẹ, dựng lại từng lỗi nặng và vừa trên bản build để thử.
+- **Để nguyên, biết trước:** tấm lọc trên máy tính vẫn trượt từ đáy; thu cửa sổ dưới 1024 lúc đang chọn chấm thì về danh sách; mất mạng ở khổ rộng thì chú thích dưới bản đồ khuất một dòng khi chưa cuộn; khổ 320 với chữ 24px thì nhãn thanh dưới sát nhau.
+- **Chưa thử được:** cài thật trên iPhone và Android, Safari thật, bàn phím ảo, tai thỏ, đọc ngoài nắng.
+
+### Giai đoạn 8: Cập nhật hằng tuần
+- [ ] 8.1 `scripts/weekly/check.mjs`: chọn việc của tuần (sự kiện sắp hết hạn, chỗ lâu chưa soát, lô xoay vòng), kiểm link nguồn
+- [ ] 8.2 `scripts/weekly/apply.mjs`: nhận file vá, chạy mọi kiểm tra, dựng lại dữ liệu, hỏng thì trả lại như cũ
+- [ ] 8.3 `scripts/weekly/HUONG-DAN.md`: hướng dẫn tự chứa cho lượt chạy hằng tuần
+- [ ] 8.4 Chạy tay một vòng thật theo đúng hướng dẫn, ghi kết quả
+- [ ] 8.5 Gọi công cụ tạo lịch thứ 5 lúc 20:00 đúng một lần; bị từ chối thì ghi lại và báo
 
 ### Quyết định đã thêm hoặc đổi so với plan
 - **Máy tính (từ 1024px):** thanh điều hướng qua bên trái; Khám phá, lịch trình và Hộ chiếu có bản đồ đứng yên bên phải (trang gắn `data-wide`, `useWide()`), các trang còn lại giữ một cột giữa trang. 768px dùng bố cục điện thoại canh giữa.

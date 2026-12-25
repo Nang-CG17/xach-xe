@@ -62,8 +62,8 @@ export const BADGES: Badge[] = [
   { id: 'me-cay', name: 'Mê cây cỏ', how: 'Tới 8 chỗ thiên nhiên', icon: Trees, need: 8, count: placesOf('nature') },
   {
     id: 'mot-van-hoa',
-    name: 'Mọt văn hóa',
-    how: 'Xem 8 chỗ văn hóa, lịch sử',
+    name: 'Mọt văn hoá',
+    how: 'Xem 8 chỗ văn hoá, lịch sử',
     icon: Landmark,
     need: 8,
     count: placesOf('culture'),

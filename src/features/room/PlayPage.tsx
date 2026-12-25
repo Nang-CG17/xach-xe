@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useLayoutEffect, useRef, useState } from 'react'
 import { useLocation, useNavigate, useParams } from 'react-router-dom'
 import { useCatalog } from '../../store/catalog'
 import { useUser } from '../../store/user'
@@ -11,7 +11,7 @@ import { FinalView } from './FinalView'
 import { Invite } from './Invite'
 import { NextPerson } from './NextPerson'
 import { ResultView } from './ResultView'
-import { finalCode, hasVoted, INVITE, isOpen, myBallot, type Room, undoVote, vote } from './room'
+import { finalCode, hasVoted, INVITE, isOpen, myBallot, type Room, setPassing, undoVote, vote } from './room'
 import { useRooms } from './rooms'
 import { SwipeDeck } from './SwipeDeck'
 import { useRoomLink } from './useRoomLink'
@@ -57,13 +57,26 @@ function Play({ room }: { room: Room }) {
   const [decided, setDecided] = useState(false)
   if (code && !decided) setDecided(true)
   const back = useBack(`/phong/${info.id}`)
+  const voted = mine !== undefined && hasVoted(room, mine)
+  // Cả phòng nằm trên một đường dẫn, nên sang bước khác phải tự cuộn về đầu.
+  const step = code ? 'chot' : voted && isOpen(room) ? 'ket-qua' : `${room.me} ${voted}`
+  const lastStep = useRef(step)
+  useLayoutEffect(() => {
+    if (lastStep.current === step) return
+    lastStep.current = step
+    window.scrollTo(0, 0)
+  }, [step])
 
   if (!mine) return null
-  const voted = hasVoted(room, mine)
   if (code) return <FinalView room={room} link={link} onChange={change} />
   if (search === INVITE) {
     // Mới mở phòng thì đi tiếp tới quẹt; từ phòng chờ qua thì lùi về phòng chờ.
-    return <Invite room={room} onDone={voted ? back : () => navigate(`/phong/${info.id}`, { replace: true })} />
+    const done = voted ? back : () => navigate(`/phong/${info.id}`, { replace: true })
+    const pass = () => {
+      change((r) => setPassing(r, true))
+      done()
+    }
+    return <Invite room={room} link={link} onPass={pass} onDone={done} />
   }
   if (!voted) {
     return (

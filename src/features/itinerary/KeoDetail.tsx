@@ -15,7 +15,7 @@ import { byDay, freeBefore, missingMeals, packing } from './plan'
 import { StopItem } from './StopItem'
 
 /** Màn hình rộng thì bản đồ nằm bên phải và đứng yên khi cuộn. */
-const SPLIT = 'lg:grid lg:grid-cols-[minmax(0,30rem)_minmax(0,1fr)] lg:gap-8'
+const SPLIT = 'lg:grid lg:grid-cols-2 xl:grid-cols-[minmax(0,30rem)_minmax(0,1fr)] lg:gap-8'
 
 const KeoMap = lazy(() => import('./KeoMap'))
 
@@ -194,7 +194,7 @@ export function KeoDetail({ keo, home, intro, actions }: Props) {
           <div className="sticky bottom-nav z-10 -mx-4 bg-bg px-4 py-3">
             <ButtonLink href={route}>
               <Navigation size={24} aria-hidden="true" />
-              {days.length > 1 ? `Chỉ đường ngày ${today.day}` : 'Chỉ đường bằng Google Maps'}
+              {days.length > 1 ? `Chỉ đường cả ngày ${today.day}` : 'Chỉ đường bằng Google Maps'}
             </ButtonLink>
           </div>
         ) : null}

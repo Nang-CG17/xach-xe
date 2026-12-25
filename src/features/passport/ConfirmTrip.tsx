@@ -52,7 +52,7 @@ export function ConfirmTrip() {
           Đi {keo.title} chưa?
         </h2>
         <p className="text-ink-soft tabular-nums">
-          Kèo {fmtDayShort(keo.start)}. Đi rồi thì đóng dấu vào hộ chiếu nha.
+          Kèo hôm {fmtDayShort(keo.start).toLowerCase()}. Đi rồi thì đóng dấu vào hộ chiếu nha.
         </p>
       </div>
       <div className="grid grid-cols-2 gap-2">

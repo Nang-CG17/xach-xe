@@ -198,7 +198,7 @@ function StampForm({ draftKey, rows: initial, keo, missing, onDone }: FormProps)
         <h1 className="text-h1 font-bold text-balance">{keo ? 'Đi vui không?' : 'Đóng dấu'}</h1>
         <p className="mt-1 text-ink-soft">
           {keo
-            ? 'Chỗ nào có ghé thì chấm sao, chỗ nào bỏ qua thì tắt đi.'
+            ? 'Chỗ nào có ghé thì chấm sao, chỗ nào không ghé thì bỏ chọn.'
             : 'Chấm sao để lần sau mình biết đường mà rủ.'}
         </p>
         {missing > 0 ? (
@@ -289,7 +289,7 @@ function StampForm({ draftKey, rows: initial, keo, missing, onDone }: FormProps)
       ))}
       <div className="sticky bottom-nav z-10 -mx-4 bg-bg px-4 py-3">
         {went.length === 0 ? (
-          <p className="flex min-h-14 items-center justify-center text-center">Bật ít nhất một chỗ có ghé nha.</p>
+          <p className="flex min-h-14 items-center justify-center text-center">Chọn ít nhất một chỗ có ghé nha.</p>
         ) : (
           <Button type="submit" disabled={saving || busy}>
             <Stamp size={24} aria-hidden="true" />

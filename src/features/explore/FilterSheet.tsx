@@ -39,7 +39,7 @@ export function FilterSheet({ count, hasHome, onClose }: Props) {
           <Button variant="secondary" className="min-h-14" onClick={reset}>
             Bỏ lọc
           </Button>
-          <Button onClick={onClose}>{count > 0 ? `Xem ${count} chỗ` : 'Không có chỗ nào'}</Button>
+          <Button onClick={onClose}>{count > 0 ? `Coi ${count} chỗ` : 'Không có chỗ nào'}</Button>
         </div>
       }
     >

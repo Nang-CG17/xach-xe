@@ -1,8 +1,8 @@
 import 'leaflet/dist/leaflet.css'
 import { Browser, divIcon } from 'leaflet'
-import { AttributionControl, MapContainer, Marker, Polyline, TileLayer, ZoomControl } from 'react-leaflet'
-import { TILES } from '../../lib/tiles'
+import { AttributionControl, MapContainer, Marker, Polyline, ZoomControl } from 'react-leaflet'
 import type { LatLng } from '../../types'
+import { MapTiles } from '../../ui/MapTiles'
 
 export interface MapPoint extends LatLng {
   key: string
@@ -31,7 +31,7 @@ export default function KeoMap({ points }: Props) {
       zoomControl={false}
       className="isolate h-72 rounded-card lg:h-map border border-line"
     >
-      <TileLayer {...TILES} />
+      <MapTiles />
       <ZoomControl zoomInTitle="Phóng to" zoomOutTitle="Thu nhỏ" />
       <AttributionControl prefix={false} />
       <Polyline positions={line} className="map-line" />

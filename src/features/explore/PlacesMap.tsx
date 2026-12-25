@@ -1,10 +1,10 @@
 import 'leaflet/dist/leaflet.css'
 import { X } from 'lucide-react'
 import { type RefObject, useEffect, useRef } from 'react'
-import { AttributionControl, MapContainer, TileLayer, useMap, ZoomControl } from 'react-leaflet'
-import { TILES } from '../../lib/tiles'
+import { AttributionControl, MapContainer, useMap, ZoomControl } from 'react-leaflet'
 import type { LatLng } from '../../types'
 import { boundsOf, ClusterDots, FIT } from '../../ui/ClusterDots'
+import { MapTiles } from '../../ui/MapTiles'
 import type { Item } from './filter'
 import { PlaceCard } from './PlaceCard'
 import { useExplore } from './state'
@@ -41,7 +41,7 @@ export default function PlacesMap({ items, center, sig, filtered, now, showKm }:
         zoomControl={false}
         className="isolate h-[62dvh] min-h-80 rounded-card lg:h-map border border-line"
       >
-        <TileLayer {...TILES} />
+        <MapTiles />
         <ZoomControl zoomInTitle="Phóng to" zoomOutTitle="Thu nhỏ" />
         <AttributionControl prefix={false} position="topright" />
         <KeepInSight picked={picked} items={items} card={card} />
@@ -50,7 +50,7 @@ export default function PlacesMap({ items, center, sig, filtered, now, showKm }:
       {shown.length > 0 ? (
         <div
           ref={card}
-          className="fixed inset-x-0 bottom-nav z-[1000] mx-auto max-h-[40dvh] max-w-app space-y-2 overflow-y-auto overscroll-contain rounded-t-sheet border-t-2 border-line-strong bg-bg p-2 lg:absolute lg:inset-x-3 lg:bottom-3 lg:rounded-card lg:border-2"
+          className="fixed inset-x-0 bottom-nav z-[1000] mx-auto max-h-[40dvh] max-w-app space-y-2 overflow-y-auto overscroll-contain rounded-t-sheet border-t-2 border-line-strong bg-bg p-2 lg:absolute lg:inset-x-3 lg:bottom-3 lg:max-h-[75%] lg:rounded-card lg:border-2"
         >
           <div className="flex items-center justify-between pl-2">
             <p role="status" className="font-semibold">

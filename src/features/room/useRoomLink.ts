@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
+import { useOnline } from '../../lib/useOnline'
 import { type Channel, openChannel } from './channel'
 import { ROOM_VERSION, readBallots, writeBallots } from './protocol'
 import { type Room, receive } from './room'
@@ -18,6 +19,7 @@ export interface RoomLink {
 /** Giữ phòng đồng bộ với các máy khác chừng nào trang còn mở. */
 export function useRoomLink(room: Room): RoomLink {
   const edit = useRooms((s) => s.edit)
+  const online = useOnline()
   const channel = useRef<Channel | null>(null)
   const [up, setUp] = useState(false)
   const [late, setLate] = useState(false)
@@ -79,5 +81,6 @@ export function useRoomLink(room: Room): RoomLink {
     setAttempt((n) => n + 1)
     channel.current?.wake()
   }
-  return { state: local ? 'off' : up ? 'up' : late ? 'down' : 'connecting', retry }
+  // Máy đang mất mạng thì biết chắc rồi, khỏi chờ đủ 8 giây mới nói.
+  return { state: local ? 'off' : !online ? 'down' : up ? 'up' : late ? 'down' : 'connecting', retry }
 }

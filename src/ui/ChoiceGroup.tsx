@@ -29,7 +29,7 @@ export function ChoiceGroup<T extends string>({ legend, choices, value, onChange
         {choices.map(({ value: v, label, sub, icon: Icon }) => (
           <label
             key={v}
-            className="press flex min-h-12 cursor-pointer flex-wrap content-center items-center justify-center gap-x-2 gap-y-1 rounded-control border-2 border-line-strong bg-surface px-2 py-2 text-center font-medium select-none has-checked:border-ink has-checked:bg-ink has-checked:font-semibold has-checked:text-bg has-focus-visible:outline-3 has-focus-visible:outline-offset-2 has-focus-visible:outline-brand-deep"
+            className={`${columns > 2 && Icon ? 'flex-col' : 'flex-wrap'} press flex min-h-12 cursor-pointer content-center items-center justify-center gap-x-2 gap-y-1 rounded-control border-2 border-line-strong bg-surface px-2 py-2 text-center font-medium select-none has-checked:border-ink has-checked:bg-ink has-checked:font-semibold has-checked:text-bg has-focus-visible:outline-3 has-focus-visible:outline-offset-2 has-focus-visible:outline-brand-deep`}
           >
             <input
               type="radio"

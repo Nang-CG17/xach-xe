@@ -339,6 +339,7 @@
 }
 /* Lặp tên lớp để thắng leaflet.css, vốn được nạp sau cùng trang bản đồ. */
 .leaflet-container.leaflet-container {
+  background: var(--c-line);
   font-family: var(--font-sans);
 }
 .leaflet-container.leaflet-container .leaflet-control-attribution {

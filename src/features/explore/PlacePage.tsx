@@ -21,7 +21,7 @@ import { useNow } from '../../lib/clock'
 import { isPhone } from '../../lib/device'
 import { HCM_CENTER, rideMinutes, roadKm } from '../../lib/geo'
 import { directionsUrl } from '../../lib/gmaps'
-import { fmtCost, fmtDayPast, fmtDuration, fmtKm, fmtMinutes } from '../../lib/time'
+import { fmtCost, fmtDayPast, fmtDuration, fmtHoursNote, fmtKm, fmtMinutes } from '../../lib/time'
 import { useCatalog } from '../../store/catalog'
 import type { UserData } from '../../store/data'
 import { hide, toggleWish, unhide } from '../../store/personal'
@@ -118,7 +118,7 @@ export default function PlacePage() {
         <Fact icon={Clock}>
           <span className={`font-semibold ${TONE[open.tone]}`}>{open.text}</span>
           {p.hours && /\p{L}{2}/u.test(p.hours) && p.hours !== open.text ? (
-            <span className="block text-ink-soft">{p.hours}</span>
+            <span className="block text-ink-soft">{fmtHoursNote(p.hours)}</span>
           ) : null}
           {open.text.startsWith('Chưa rõ') ? (
             <span className="block text-ink-soft">Coi Google Maps trước khi đi nha.</span>

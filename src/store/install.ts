@@ -24,8 +24,8 @@ export function catchInstall(): void {
   window.addEventListener('appinstalled', () => change(null))
 }
 
-/** Hàm mở bảng cài của trình duyệt, null khi trình duyệt không cho. */
-export function useInstall(): (() => void) | null {
+/** Mở bảng cài của trình duyệt, trả lời người dùng có đồng ý hay không. Null khi trình duyệt không cho. */
+export function useInstall(): (() => Promise<boolean>) | null {
   const event = useSyncExternalStore(
     (tell) => {
       listeners.add(tell)
@@ -34,9 +34,14 @@ export function useInstall(): (() => void) | null {
     () => waiting,
   )
   if (!event) return null
-  return () => {
+  return async () => {
     // Mỗi lời mời chỉ dùng được một lần, bấm rồi là bỏ dù người dùng có cài hay không.
     change(null)
-    event.prompt().catch(() => {})
+    try {
+      const answer = await event.prompt()
+      return typeof answer === 'object' && answer !== null && 'outcome' in answer && answer.outcome === 'accepted'
+    } catch {
+      return false
+    }
   }
 }

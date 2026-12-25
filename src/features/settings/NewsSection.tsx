@@ -6,6 +6,7 @@ import { useNow } from '../../lib/clock'
 import { DAY, fmtDate } from '../../lib/time'
 import { useCatalog } from '../../store/catalog'
 import type { NewsItem, NewsWeek } from '../../types'
+import { Button } from '../../ui/Button'
 
 const KIND: Record<NewsItem['kind'], { icon: LucideIcon; label: string }> = {
   new: { icon: Sparkles, label: 'Chỗ mới' },
@@ -21,7 +22,9 @@ export function NewsSection() {
   const now = useNow()
   const spots = useCatalog((s) => s.spots)
   const updatedAt = useCatalog((s) => s.catalog?.updatedAt)
-  const [weeks, setWeeks] = useState<NewsWeek[] | null>(null)
+  const [weeks, setWeeks] = useState<NewsWeek[] | 'loading' | null>('loading')
+  const [tries, setTries] = useState(0)
+  // biome-ignore lint/correctness/useExhaustiveDependencies: bấm thử lại thì tải lại
   useEffect(() => {
     let alive = true
     void loadNews().then((w) => {
@@ -30,8 +33,8 @@ export function NewsSection() {
     return () => {
       alive = false
     }
-  }, [])
-  const last = weeks?.[0]
+  }, [tries])
+  const last = weeks === 'loading' ? undefined : weeks?.[0]
   const fresh = last !== undefined && now - dayOf(last.date) < 8 * DAY
   return (
     <section aria-labelledby="moi" className="space-y-3">
@@ -57,8 +60,23 @@ export function NewsSection() {
             )
           })}
         </ul>
-      ) : (
+      ) : weeks === 'loading' ? (
+        <p className="skeleton-delay text-ink-soft">Đang coi có gì mới</p>
+      ) : weeks ? (
         <p>Tuần này chưa có gì mới.</p>
+      ) : (
+        <div className="space-y-2">
+          <p>Chưa tải được tin mới.</p>
+          <Button
+            variant="secondary"
+            onClick={() => {
+              setWeeks('loading')
+              setTries(tries + 1)
+            }}
+          >
+            Thử lại
+          </Button>
+        </div>
       )}
       {updatedAt ? (
         <p className="text-ink-soft tabular-nums">Danh sách chỗ chơi cập nhật ngày {fmtDate(dayOf(updatedAt))}.</p>

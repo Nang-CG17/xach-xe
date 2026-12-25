@@ -7,6 +7,6 @@ export const CATS: Record<Cat, { label: string; icon: LucideIcon }> = {
   food: { label: 'Ăn uống', icon: UtensilsCrossed },
   nature: { label: 'Thiên nhiên', icon: Trees },
   activity: { label: 'Vận động', icon: Footprints },
-  culture: { label: 'Văn hóa', icon: Landmark },
+  culture: { label: 'Văn hoá', icon: Landmark },
   fun: { label: 'Vui chơi', icon: PartyPopper },
 }

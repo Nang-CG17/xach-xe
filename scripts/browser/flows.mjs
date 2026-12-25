@@ -110,9 +110,9 @@ export async function exploreFlow({ page, check }) {
 
   await page.tap('Xoá chữ đang tìm', main)
   await page.tap('Lọc', main)
-  await page.tap('Văn hóa', { within: 'dialog' })
+  await page.tap('Văn hoá', { within: 'dialog' })
   await page.tap('Trong 10 km', { within: 'dialog' })
-  await page.tap('Xem ', { within: 'dialog' })
+  await page.tap('Coi ', { within: 'dialog' })
   check(
     'lọc theo loại và tầm xa',
     (await page.eval('document.querySelectorAll("dialog").length')) === 0,
@@ -241,7 +241,7 @@ export async function passportFlow({ page, check }) {
   check(`đóng ${n} dấu, mở huy hiệu đầu tiên`, (await page.text()).includes('Huy hiệu Khai trương'))
   await page.sleep(900)
   await page.shot('.work/shots/smoke-an-mung.png')
-  await page.tap('Xem hộ chiếu', main)
+  await page.tap('Coi hộ chiếu', main)
   await page.waitFor('document.querySelectorAll("main a[href*=dau]").length > 0')
   const total = await page.eval('document.querySelector("main [aria-label^=Cấp]").innerText')
   check('hộ chiếu lên điểm', /[1-9]\d* điểm/.test(total), total.replace(/\n+/g, ', '))
@@ -305,7 +305,7 @@ export async function roomFlow({ browser, page, url, check }) {
   await typeName(page, 'Ớt')
   await page.tap('Ngày mai', { within: 'form' })
   await page.tap('Mở phòng', { within: 'form' })
-  await seesText(page, 'Mời cả nhóm vô')
+  await seesText(page, 'Mời cả nhóm vào')
   await page.eval('navigator.share = undefined; navigator.clipboard.writeText = async (t) => { window.__link = t }')
   await page.tap('Chép link', main)
   await page.waitFor('window.__link')

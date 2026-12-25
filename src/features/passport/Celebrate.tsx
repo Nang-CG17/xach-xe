@@ -67,7 +67,7 @@ export function Celebrate({ gain, names, photoLost }: Props) {
         Bốc kèo tiếp
       </Button>
       <div className="sticky bottom-nav z-10 -mx-4 bg-bg px-4 py-3">
-        <Button onClick={() => navigate('/ho-chieu', { replace: true })}>Xem hộ chiếu</Button>
+        <Button onClick={() => navigate('/ho-chieu', { replace: true })}>Coi hộ chiếu</Button>
       </div>
     </div>
   )

@@ -1,5 +1,5 @@
 import { Heart, List, Map as MapIcon, Plus, Search, SlidersHorizontal, X } from 'lucide-react'
-import { lazy, Suspense, useDeferredValue, useState } from 'react'
+import { lazy, Suspense, useDeferredValue, useRef, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { useNow } from '../../lib/clock'
 import { HCM_CENTER } from '../../lib/geo'
@@ -36,6 +36,7 @@ export default function ExplorePage() {
   const setView = useExplore((s) => s.setView)
   const online = useOnline()
   const wide = useWide()
+  const mapBox = useRef<HTMLDivElement>(null)
   const [filtering, setFiltering] = useState(false)
   // Gõ nhanh thì chữ hiện ngay, danh sách theo sau một nhịp.
   const settled = useDeferredValue(filter)
@@ -60,14 +61,24 @@ export default function ExplorePage() {
           showKm={home !== null}
         />
       </Suspense>
-      <p className="text-ink-soft">Vị trí là ước chừng. Muốn tới đúng chỗ thì mở nó ra rồi bấm Chỉ đường.</p>
+      <p className="text-ink-soft">Vị trí là ước chừng. Muốn tới đúng chỗ thì mở chỗ đó ra rồi bấm Chỉ đường.</p>
     </>
   )
 
   return (
-    <div data-wide className="lg:grid lg:grid-cols-[minmax(0,26rem)_minmax(0,1fr)] lg:gap-8">
+    <div data-wide className="lg:grid lg:grid-cols-2 xl:grid-cols-[minmax(0,26rem)_minmax(0,1fr)] lg:gap-8">
       <div className="space-y-4">
-        <div className="flex items-center justify-between gap-2">
+        {wide ? (
+          // Danh sách tự dài thêm khi Tab tới cuối, không có lối này thì bàn phím khó mà ra tới bản đồ.
+          <button
+            type="button"
+            onClick={() => mapBox.current?.querySelector<HTMLElement>('.leaflet-container')?.focus()}
+            className="sr-only font-semibold text-brand-deep focus:not-sr-only focus:flex focus:min-h-12 focus:items-center"
+          >
+            Nhảy tới bản đồ
+          </button>
+        ) : null}
+        <div className="flex flex-wrap items-center justify-between gap-2">
           <h1 className="whitespace-nowrap text-h1 font-bold">Khám phá</h1>
           <Button
             variant="secondary"
@@ -190,7 +201,11 @@ export default function ExplorePage() {
           <FilterSheet count={items.length} hasHome={home !== null} onClose={() => setFiltering(false)} />
         ) : null}
       </div>
-      {wide && items.length > 0 ? <div className="sticky top-6 space-y-2 self-start">{map}</div> : null}
+      {wide ? (
+        <div ref={mapBox} className="sticky top-6 space-y-2 self-start">
+          {map}
+        </div>
+      ) : null}
     </div>
   )
 }

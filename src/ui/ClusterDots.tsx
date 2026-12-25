@@ -1,4 +1,4 @@
-import { divIcon, type LatLngBounds, type Map as LeafletMap, latLngBounds } from 'leaflet'
+import { divIcon, type LatLngBounds, type LeafletKeyboardEvent, type Map as LeafletMap, latLngBounds } from 'leaflet'
 import { useEffect, useRef, useState } from 'react'
 import { Marker, useMapEvents } from 'react-leaflet'
 import { cluster } from '../lib/cluster'
@@ -56,6 +56,13 @@ export function ClusterDots({ dots, picked, onPick, sig = '', onMove }: Props) {
   const seen = cluster(dots, view.zoom).filter((c) => view.bounds.contains([c.lat, c.lng]))
   return seen.map((c) => {
     const inside = c.ids.flatMap((id) => byId.get(id) ?? [])
+    const open = () => {
+      const bounds = boundsOf(inside)
+      // Phóng hết cỡ mà vẫn dính nhau thì liệt kê ra luôn.
+      const next = Math.min(map.getBoundsZoom(bounds), MAX_FIT)
+      if (c.ids.length > 1 && next > map.getZoom()) map.fitBounds(bounds, FIT)
+      else onPick(c.ids)
+    }
     const name = c.ids.length > 1 ? `${c.ids.length} chỗ, chạm để phóng vào` : (inside[0]?.name ?? '')
     return (
       <Marker
@@ -68,12 +75,13 @@ export function ClusterDots({ dots, picked, onPick, sig = '', onMove }: Props) {
         title={name}
         alt={name}
         eventHandlers={{
-          click: () => {
-            const bounds = boundsOf(inside)
-            // Phóng hết cỡ mà vẫn dính nhau thì liệt kê ra luôn.
-            const next = Math.min(map.getBoundsZoom(bounds), MAX_FIT)
-            if (c.ids.length > 1 && next > map.getZoom()) map.fitBounds(bounds, FIT)
-            else onPick(c.ids)
+          click: open,
+          keydown: ({ originalEvent: e }: LeafletKeyboardEvent) => {
+            if (e.key !== 'Enter' && e.key !== ' ') return
+            e.preventDefault()
+            open()
+            // Phóng vào thì cụm này biến mất, giữ bàn phím lại trên bản đồ.
+            if (c.ids.length > 1) map.getContainer().focus({ preventScroll: true })
           },
         }}
       />

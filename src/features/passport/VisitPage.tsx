@@ -115,7 +115,7 @@ function VisitForm({ visit }: { visit: Visit }) {
             className="w-full"
             onClick={() => navigate(`/cho/${encodeURIComponent(visit.placeId)}`)}
           >
-            Xem lại chỗ này
+            Coi lại chỗ này
           </Button>
         ) : null}
         <Confirm

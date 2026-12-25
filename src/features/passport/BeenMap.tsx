@@ -1,10 +1,10 @@
 import 'leaflet/dist/leaflet.css'
 import { Browser } from 'leaflet'
 import { useState } from 'react'
-import { AttributionControl, MapContainer, TileLayer, ZoomControl } from 'react-leaflet'
-import { TILES } from '../../lib/tiles'
+import { AttributionControl, MapContainer, ZoomControl } from 'react-leaflet'
 import type { Visit } from '../../types'
 import { boundsOf, ClusterDots, FIT } from '../../ui/ClusterDots'
+import { MapTiles } from '../../ui/MapTiles'
 
 /** Bản đồ nơi đã đi. Nằm giữa trang dài nên trên máy cảm ứng không kéo bằng một ngón, để khỏi kẹt lúc cuộn. */
 export default function BeenMap({ visits }: { visits: Visit[] }) {
@@ -22,7 +22,7 @@ export default function BeenMap({ visits }: { visits: Visit[] }) {
         zoomControl={false}
         className="isolate h-72 rounded-card lg:h-map border border-line"
       >
-        <TileLayer {...TILES} />
+        <MapTiles />
         <ZoomControl zoomInTitle="Phóng to" zoomOutTitle="Thu nhỏ" />
         <AttributionControl prefix={false} />
         <ClusterDots dots={dots} picked={picked} onPick={setPicked} />

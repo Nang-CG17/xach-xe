@@ -1,0 +1,23 @@
+import { BookOpenCheck, Compass, Dices, type LucideIcon, Settings, UsersRound } from 'lucide-react'
+import { type ComponentType, type LazyExoticComponent, lazy } from 'react'
+
+export interface TabRoute {
+  path: string
+  label: string
+  icon: LucideIcon
+  page: LazyExoticComponent<ComponentType>
+}
+
+/** Năm trang chính, theo đúng thứ tự trên thanh điều hướng dưới. */
+export const TABS: TabRoute[] = [
+  { path: '/', label: 'Bốc kèo', icon: Dices, page: lazy(() => import('../features/keo/KeoPage')) },
+  { path: '/kham-pha', label: 'Khám phá', icon: Compass, page: lazy(() => import('../features/explore/ExplorePage')) },
+  { path: '/choi-chung', label: 'Chơi chung', icon: UsersRound, page: lazy(() => import('../features/room/RoomPage')) },
+  {
+    path: '/ho-chieu',
+    label: 'Hộ chiếu',
+    icon: BookOpenCheck,
+    page: lazy(() => import('../features/passport/PassportPage')),
+  },
+  { path: '/cai-dat', label: 'Cài đặt', icon: Settings, page: lazy(() => import('../features/settings/SettingsPage')) },
+]

@@ -1,0 +1,187 @@
+@import "tailwindcss";
+
+/* Màu theo docs/DESIGN.md mục 5. data-theme trên <html> thắng cài đặt của máy. */
+:root {
+  color-scheme: light;
+  --c-bg: #fff6e5;
+  --c-surface: #ffffff;
+  --c-ink: #1f1611;
+  --c-ink-soft: #5c4a3d;
+  --c-line: #e6d5bc;
+  --c-line-strong: #8a7460;
+  --c-brand: #ff5a1f;
+  --c-brand-deep: #c2410c;
+  --c-on-brand: #1f1611;
+  --c-ok: #17663f;
+  --c-warn: #8a4b00;
+  --c-danger: #b3261e;
+  --c-rain: #175e9e;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --c-bg: #17120e;
+    --c-surface: #241c16;
+    --c-ink: #fff3e0;
+    --c-ink-soft: #cdbba6;
+    --c-line: #4a3d32;
+    --c-line-strong: #9a8672;
+    --c-brand: #ff7a45;
+    --c-brand-deep: #ff9466;
+    --c-on-brand: #17120e;
+    --c-ok: #5fd39a;
+    --c-warn: #ffc266;
+    --c-danger: #ff8a80;
+    --c-rain: #7cc0ff;
+  }
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --c-bg: #17120e;
+  --c-surface: #241c16;
+  --c-ink: #fff3e0;
+  --c-ink-soft: #cdbba6;
+  --c-line: #4a3d32;
+  --c-line-strong: #9a8672;
+  --c-brand: #ff7a45;
+  --c-brand-deep: #ff9466;
+  --c-on-brand: #17120e;
+  --c-ok: #5fd39a;
+  --c-warn: #ffc266;
+  --c-danger: #ff8a80;
+  --c-rain: #7cc0ff;
+}
+
+/* Bỏ bảng màu mặc định của Tailwind để không dùng nhầm. Phải đứng TRƯỚC các token màu bên dưới. */
+@theme {
+  --color-*: initial;
+}
+
+@theme inline {
+  --color-bg: var(--c-bg);
+  --color-surface: var(--c-surface);
+  --color-ink: var(--c-ink);
+  --color-ink-soft: var(--c-ink-soft);
+  --color-line: var(--c-line);
+  --color-line-strong: var(--c-line-strong);
+  --color-brand: var(--c-brand);
+  --color-brand-deep: var(--c-brand-deep);
+  --color-on-brand: var(--c-on-brand);
+  --color-ok: var(--c-ok);
+  --color-warn: var(--c-warn);
+  --color-danger: var(--c-danger);
+  --color-rain: var(--c-rain);
+}
+
+@theme {
+  --color-sun: #ffc93c;
+  --color-on-sun: #1f1611;
+
+  --font-sans: "Be Vietnam Pro", system-ui, sans-serif;
+
+  --text-display: 2.25rem;
+  --text-display--line-height: 2.75rem;
+  --text-h1: 1.875rem;
+  --text-h1--line-height: 2.375rem;
+  --text-h2: 1.5rem;
+  --text-h2--line-height: 2rem;
+  --text-title: 1.25rem;
+  --text-title--line-height: 1.75rem;
+  --text-lead: 1.125rem;
+  --text-lead--line-height: 1.75rem;
+  --text-body: 1rem;
+  --text-body--line-height: 1.5rem;
+  --text-small: 0.875rem;
+  --text-small--line-height: 1.25rem;
+  --text-caption: 0.8125rem;
+  --text-caption--line-height: 1.125rem;
+
+  --radius-control: 0.75rem;
+  --radius-card: 1rem;
+  --radius-sheet: 1.5rem;
+
+  --container-app: 30rem;
+  --spacing-nav: 3.5rem;
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@layer base {
+  html {
+    background-color: var(--c-bg);
+    color: var(--c-ink);
+    font-size: 100%;
+    -webkit-tap-highlight-color: transparent;
+    -webkit-text-size-adjust: 100%;
+  }
+  html,
+  body {
+    overscroll-behavior: none;
+  }
+  body {
+    font-family: var(--font-sans);
+    font-size: var(--text-body);
+    line-height: var(--text-body--line-height);
+  }
+  button,
+  a,
+  [role="button"],
+  summary {
+    touch-action: manipulation;
+  }
+  button,
+  [role="button"] {
+    cursor: pointer;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
+  }
+  input,
+  textarea,
+  select {
+    font-size: 1rem;
+  }
+  :focus-visible {
+    outline: 3px solid var(--c-brand-deep);
+    outline-offset: 2px;
+  }
+}
+
+/* Phản hồi khi chạm, dùng cho mọi thứ bấm được. */
+@utility press {
+  transition:
+    transform 120ms var(--ease-out-soft),
+    opacity 120ms var(--ease-out-soft);
+  &:active {
+    transform: scale(0.97);
+    opacity: 0.85;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
+    &:active {
+      transform: none;
+    }
+  }
+}
+
+@utility pt-safe {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+@utility pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+/* Chừa chỗ cho thanh điều hướng dưới cộng vùng an toàn. */
+@utility pb-nav {
+  padding-bottom: calc(var(--spacing-nav) + env(safe-area-inset-bottom, 0px) + 1.5rem);
+}
+
+/* Ẩn khung xương trong 300ms đầu, sau đó hiện ra. */
+@utility skeleton-delay {
+  animation: skeleton-in 200ms var(--ease-out-soft) 300ms both;
+}
+@keyframes skeleton-in {
+  from {
+    opacity: 0;
+  }
+}

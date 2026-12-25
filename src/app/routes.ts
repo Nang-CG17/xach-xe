@@ -23,7 +23,7 @@ export const TABS: TabRoute[] = [
 ]
 
 /** Trang con, không nằm trên thanh điều hướng. */
-export const ITINERARY = {
-  path: '/lich-trinh/:id/:start',
-  page: lazy(() => import('../features/itinerary/ItineraryPage')),
-}
+export const PAGES: { path: string; page: LazyExoticComponent<ComponentType> }[] = [
+  { path: '/lich-trinh/:id/:start', page: lazy(() => import('../features/itinerary/ItineraryPage')) },
+  { path: '/k/:code', page: lazy(() => import('../features/itinerary/SharedKeoPage')) },
+]

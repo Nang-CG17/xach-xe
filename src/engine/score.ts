@@ -177,7 +177,7 @@ export function overBudget(cost: [number, number] | null, budget: number | null)
 }
 
 /** Tổng chi phí của những chỗ đã rõ giá. Null nếu không chỗ nào rõ. */
-export function sumCost(places: Place[]): [number, number] | null {
+export function sumCost(places: Pick<Place, 'cost'>[]): [number, number] | null {
   const known = places.flatMap((p) => (p.cost ? [p.cost] : []))
   const hi = known.reduce((a, c) => a + c[1], 0)
   // Vài chỗ miễn phí cộng một quán chưa rõ giá thì cả kèo là chưa rõ giá, không phải miễn phí.
@@ -185,4 +185,4 @@ export function sumCost(places: Place[]): [number, number] | null {
   return [known.reduce((a, c) => a + c[0], 0), hi]
 }
 
-export const countUnpriced = (places: Place[]): number => places.filter((p) => p.cost === null).length
+export const countUnpriced = (places: Pick<Place, 'cost'>[]): number => places.filter((p) => p.cost === null).length

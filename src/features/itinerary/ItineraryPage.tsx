@@ -7,6 +7,7 @@ import { CatalogError } from '../../ui/CatalogError'
 import { PageSkeleton } from '../../ui/PageSkeleton'
 import { KeoDetail } from './KeoDetail'
 import { isSame } from './plan'
+import { ShareKeo } from './ShareKeo'
 
 /** Lịch trình của một kèo đã chốt trên máy này. */
 export default function ItineraryPage() {
@@ -42,23 +43,26 @@ export default function ItineraryPage() {
       keo={keo}
       home={home}
       actions={
-        asking ? (
-          <div className="space-y-3 rounded-card border border-line bg-surface p-4">
-            <p>Bỏ kèo này khỏi máy nha? Bỏ rồi thì không lấy lại lịch trình được.</p>
-            <div className="grid grid-cols-2 gap-2">
-              <Button variant="secondary" onClick={() => setAsking(false)}>
-                Giữ lại
-              </Button>
-              <Button variant="secondary" className="text-danger" onClick={drop}>
-                Bỏ kèo
-              </Button>
+        <div className="space-y-3">
+          <ShareKeo keo={keo} />
+          {asking ? (
+            <div className="space-y-3 rounded-card border border-line bg-surface p-4">
+              <p>Bỏ kèo này khỏi máy nha? Bỏ rồi thì không lấy lại lịch trình được.</p>
+              <div className="grid grid-cols-2 gap-2">
+                <Button variant="secondary" onClick={() => setAsking(false)}>
+                  Giữ lại
+                </Button>
+                <Button variant="secondary" className="text-danger" onClick={drop}>
+                  Bỏ kèo
+                </Button>
+              </div>
             </div>
-          </div>
-        ) : (
-          <Button variant="secondary" className="w-full" onClick={() => setAsking(true)}>
-            Bỏ kèo này
-          </Button>
-        )
+          ) : (
+            <Button variant="secondary" className="w-full" onClick={() => setAsking(true)}>
+              Bỏ kèo này
+            </Button>
+          )}
+        </div>
       }
     />
   )

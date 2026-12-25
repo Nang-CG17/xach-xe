@@ -201,7 +201,7 @@ Cách ghi: `[x]` xong và đã kiểm tra, `[~]` đang làm, `[ ]` chưa làm.
 - [x] 3.3 Màn hình chọn nhanh: rảnh bao lâu, đi lúc nào, đi với ai, tâm trạng, ngân sách, câu gõ tự do. Có mặc định hợp lý. Tham số dev `?now=` (`?wx=` làm cùng 3.4 vì tới đó mới dùng thời tiết)
 - [x] 3.4 Ba thẻ kèo: lật thẻ, thời tiết điền sau, giá bằng `fmtKeoCost`, lý do, bộ đếm 3 lượt đổi, đủ trạng thái rỗng, đang tải, lỗi, mất mạng
 - [x] 3.5 Trang lịch trình: các chặng, chỉ đường Google Maps theo tên và địa chỉ, đồ nên mang, ghi chú xe máy, chỗ ngủ lại, nhắc ăn dọc đường khi kèo không có quán. Bản đồ Leaflet tải lười
-- [ ] 3.6 Chia sẻ: link nén có tiền tố phiên bản, mã QR. Mở được ở máy khác, link hỏng thì báo rõ
+- [x] 3.6 Chia sẻ: link nén có tiền tố phiên bản, mã QR. Mở được ở máy khác, link hỏng thì báo rõ
 - [ ] 3.7 Soát từng màn hình bằng `/soat-man-hinh`, thử 8 tình huống ở mục giai đoạn 3, thêm luồng này vào `scripts/browser/smoke.mjs`, rồi cổng giai đoạn 3
 
 ### Quyết định đã thêm hoặc đổi so với plan
@@ -216,6 +216,7 @@ Cách ghi: `[x]` xong và đã kiểm tra, `[~]` đang làm, `[ ]` chưa làm.
 - **Kèo cụt:** đi nửa ngày mà chơi dưới 3 tiếng, cả ngày dưới 5 tiếng thì bị trừ điểm; chỗ ghép được cách tới 5 km. Đo 840 kèo nửa ngày: kèo một chỗ từ 31 còn 8, chơi dưới 2,5 tiếng từ 59 còn 18.
 - **Nền bản đồ đổi từ CARTO sang OpenStreetMap:** ngày 26/12/2026 ô bản đồ CARTO chỉ còn hiện chữ "API KEY REQUIRED", mà lấy key là phải tạo tài khoản. Dùng `tile.openstreetmap.org`, khai ở `src/lib/tiles.ts`: chỉ tải ô đang xem, không tải trước, luôn ghi công. Không có bản tối nên đảo màu bằng CSS.
 - **Chỉ đường:** Google Maps trên trình duyệt điện thoại nhận tối đa 3 điểm giữa, nên mỗi link tối đa 4 chỗ và chuyến hai ngày tách theo ngày. Câu tìm bỏ phần chú thích và lời tả đường trong địa chỉ.
+- **Link chia sẻ kèo** là `#/k/1_<kiểm tra>_...` (`src/lib/share.ts`): số `1` là phiên bản, có đoạn kiểm tra để nhận ra link bị ứng dụng nhắn tin cắt đuôi. Chỉ chứa mã địa điểm và giờ, không có nơi ở hay quãng đường. Vì vậy kèo nhận từ người khác có `km` bằng 0: giai đoạn hộ chiếu cộng quãng đường thì phải tính lại theo khu của người nhận.
 - **Kèo đã chốt** nằm ở `/lich-trinh/<mã kèo>/<giờ đi>`. Chốt là xong lượt bốc; bỏ kèo đã chốt thì ba thẻ cũ hiện lại.
 - **Thẻ kèo thu gọn trước:** ba thẻ vừa một màn hình để so, chạm mới mở lịch trình và hiện nút chốt. Hỏi lại y như cũ thì mở lại lượt cũ, không được thêm lượt đổi.
 - **Giá kèo:** có chỗ chưa rõ giá thì ghi "chưa tính N chỗ", không bao giờ ghi "Miễn phí". Trường `unpriced` của `Keo`.
@@ -234,6 +235,7 @@ Mỗi vòng: người A nghe, B gửi tin giữ lại, C vào sau đọc tin. Ch
 - Lượt thử đầu tiên trước đó cả hai đều hỏng (một báo lỗi kết nối, một quá 8 giây). Vậy phải nối song song hai máy chủ và tự nối lại, đúng như mục 1.4.
 
 ### Bẫy đã gặp
+- **`page.waitFor` trong `cdp.mjs`** từng luôn báo "chờ quá lâu" khi biểu thức trả về phần tử DOM do React dựng (không chép ra ngoài được). Đã ép về đúng/sai.
 - **`window.scrollTo` của Chrome mới trả về Promise.** Viết `useEffect(() => window.scrollTo(0, 0))` là sập cả trang, mà TypeScript không báo. Effect luôn viết có ngoặc nhọn. Chỉ lộ ra khi mở app thật.
 - Tailwind 4: `--color-*: initial` phải đứng TRƯỚC khối khai báo token màu. Đứng sau là mất hết màu mà build vẫn sạch, nhìn ảnh chụp mới thấy.
 - Ở 320px năm nhãn thanh dưới chỉ vừa khi chia bề rộng theo nội dung (`flex-auto`), chia đều là đè chữ.

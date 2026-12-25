@@ -111,17 +111,18 @@ export async function launch() {
       async waitFor(expression, timeout = 10_000) {
         const end = Date.now() + timeout
         while (Date.now() < end) {
-          if (await page.eval(expression).catch(() => false)) return
+          // Ép về đúng/sai: phần tử DOM do React dựng không chép ra ngoài được.
+          if (await page.eval(`Promise.resolve(${expression}).then(Boolean)`).catch(() => false)) return
           await sleep(80)
         }
         throw new Error(`Chờ quá lâu: ${expression}`)
       },
-      /** Bấm bằng chạm thật (không gọi click() trong trang) vào phần tử có chữ hoặc nhãn này. */
-      async tap(label, { exact = false } = {}) {
+      /** Bấm bằng chạm thật (không gọi click() trong trang) vào phần tử có chữ hoặc nhãn này, nằm trong khung within. */
+      async tap(label, { exact = false, within = 'body' } = {}) {
         const find = `(() => {
           const want = ${JSON.stringify(label)}, exact = ${exact}
           const name = (e) => (e.getAttribute('aria-label') || e.innerText || '').replace(/\\s+/g, ' ').trim()
-          const all = [...document.querySelectorAll('a,button,[role=button],[role=radio],[role=tab],label,input,summary')]
+          const all = [...document.querySelectorAll('a,button,[role=button],[role=radio],[role=tab],label,input,summary')].filter((e) => e.closest(${JSON.stringify(within)}))
           const el = all.find((e) => name(e) === want) || (exact ? null : all.find((e) => name(e).includes(want)))
           if (!el) return null
           el.scrollIntoView({ block: 'center', behavior: 'instant' })

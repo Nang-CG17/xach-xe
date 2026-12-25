@@ -17,12 +17,14 @@ const KeoMap = lazy(() => import('./KeoMap'))
 interface Props {
   keo: Keo
   home: Home | null
+  /** Câu mở đầu, ví dụ ai rủ đi kèo này. */
+  intro?: string
   /** Các nút riêng của trang gọi tới (chia sẻ, bỏ kèo, lưu kèo). */
   actions?: ReactNode
 }
 
 /** Lịch trình đầy đủ của một kèo, dùng cho cả kèo của mình lẫn kèo người khác gửi. */
-export function KeoDetail({ keo, home, actions }: Props) {
+export function KeoDetail({ keo, home, intro, actions }: Props) {
   const now = useNow()
   const catalog = useCatalog((s) => s.catalog)
   const spots = useCatalog((s) => s.spots)
@@ -47,6 +49,7 @@ export function KeoDetail({ keo, home, actions }: Props) {
     <div className="space-y-6">
       <header className="space-y-3">
         <div>
+          {intro ? <p className="mb-1 font-medium text-brand-deep">{intro}</p> : null}
           <h1 className="text-h1 font-bold text-balance">{keo.title}</h1>
           <p className="mt-1 text-ink-soft">{keo.subtitle}</p>
         </div>
@@ -55,10 +58,12 @@ export function KeoDetail({ keo, home, actions }: Props) {
         </p>
         <div className="space-y-2 rounded-card border border-line bg-surface p-4 tabular-nums">
           <WeatherLine weather={weather} loading={status === 'loading'} advice />
-          <p className="flex items-start gap-2">
-            <Bike size={20} aria-hidden="true" className="mt-0.5 shrink-0" />
-            {fmtKm(keo.km)}, ngồi xe {fmtMinutes(keo.rideMin)}
-          </p>
+          {keo.km > 0 ? (
+            <p className="flex items-start gap-2">
+              <Bike size={20} aria-hidden="true" className="mt-0.5 shrink-0" />
+              {fmtKm(keo.km)}, ngồi xe {fmtMinutes(keo.rideMin)}
+            </p>
+          ) : null}
           <p className="flex items-start gap-2">
             <Wallet size={20} aria-hidden="true" className="mt-0.5 shrink-0" />
             {keo.cost && keo.cost[1] > 0 ? 'Mỗi người ' : ''}

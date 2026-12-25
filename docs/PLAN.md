@@ -276,8 +276,21 @@ Cách ghi: `[x]` xong và đã kiểm tra, `[~]` đang làm, `[ ]` chưa làm.
 - [x] 8.1 `scripts/weekly/pick.ts`: chọn việc của tuần (sự kiện sắp hết hạn, chỗ lâu chưa soát, lô xoay vòng), kiểm link nguồn
 - [x] 8.2 `scripts/weekly/apply.ts`: nhận file vá, chạy mọi kiểm tra, dựng lại dữ liệu, hỏng thì trả lại như cũ; `publish.ts`: đẩy, chờ CI, CI đỏ hai lần thì tự đảo ngược, xanh thì thử link thật
 - [x] 8.3 `scripts/weekly/HUONG-DAN.md`: hướng dẫn tự chứa cho lượt chạy hằng tuần
-- [ ] 8.4 Chạy tay một vòng thật theo đúng hướng dẫn, ghi kết quả
-- [ ] 8.5 Gọi công cụ tạo lịch thứ 5 lúc 20:00 đúng một lần; bị từ chối thì ghi lại và báo
+- [x] 8.4 Chạy tay một vòng thật theo đúng hướng dẫn, ghi kết quả (commit `98c14b2`)
+- [~] 8.5 **Chưa có lịch.** Gọi công cụ tạo lịch thứ 5 lúc 20:00 đúng một lần; bị từ chối thì ghi lại và báo
+
+**Cổng giai đoạn 8 (26/12/2026): vòng chạy tay qua, lịch tự động chưa có.**
+- Lượt đầu: soát 29 chỗ (2 chỗ có sửa: giá phố Nhật, giờ Hội quán Vàm Cỏ), 9 sự kiện coi lại (3 có sửa), 5 sự kiện mới, 6 dòng tin, không chỗ nào đóng cửa. Lên link thật lúc CI xanh, bài thử link thật đạt 50 mục.
+- Tự mở lại 5 nguồn soát chỗ và nguồn của mọi sự kiện mới hay có đổi. Bỏ 1 thay đổi ngày không đọc được nguồn (Lễ hội Tết Việt), bỏ 1 khung giờ không có trong bài (Hò Dô), sửa ngày cuối của 2 buổi đếm ngược.
+- Các cổng đã chặn thật: thiếu giờ, khu vực không có ranh giới, thư mục có việc dở. Đường lùi thử trong một kho giả với CI luôn đỏ: chạy lại một lần rồi tự đảo ngược, dữ liệu về y như cũ.
+- **Chưa rõ, tuần sau coi tiếp:** quán cơm Ba Tâm (một trang ghi đã đóng), giờ cơm gà Phước Thành (trang của quán ghi chỉ bán tới trưa, ba trang khác ghi tới tối), ngày Lễ hội Tết Việt.
+- **Lịch thứ 5 lúc 20:00:** gọi công cụ một lần, bị bộ kiểm tra của chế độ tự động từ chối. Không gọi lại, không làm cách khác. Chủ dự án tự tạo nếu muốn; chưa tạo thì chạy tay theo `scripts/weekly/HUONG-DAN.md`.
+
+### Giai đoạn 9: Nghiệm thu
+- [x] 9.0 Sửa lỗi lòi ra lúc nghiệm thu: ngày nắng 41 độ, kèo đi xa và qua đêm vẫn xếp trekking lúc 10:25, thác lúc 14:00 (luật né nắng gắt, mưa to trước đó chỉ áp cho kèo trong thành phố). Giờ chỗ phơi nắng dời qua 15:30 hoặc bỏ, leo núi xét theo giờ giữa chuyến, chỗ người dùng tự chọn thì giữ. Test mô phỏng 500 lượt có thêm luật này; tắt luật thì test đỏ.
+- [ ] 9.1 Chạy trọn năm phần trên link thật ở khổ điện thoại, có ảnh
+- [ ] 9.2 Mất mạng, hai người chơi, bàn phím, nền tối trên link thật
+- [ ] 9.3 Báo cáo cuối
 
 ### Quyết định đã thêm hoặc đổi so với plan
 - **Lượt tuần viết bằng TypeScript** (`pick.ts`, `apply.ts`, `publish.ts`) thay cho `.mjs` như plan, để dùng chung kiểu và luật với `scripts/data`, có unit test. Thêm hai cổng so với plan: báo đóng cửa phải có 2 trang khác nhau, và không được sửa toạ độ hay khu vực của chỗ đã có.

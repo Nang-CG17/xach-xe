@@ -120,7 +120,7 @@ export async function exploreFlow({ page, check }) {
   )
   const [pick] = await names(page)
   await page.tap(pick, main)
-  await page.waitFor('location.hash.startsWith("#/cho/")')
+  await page.waitFor('location.hash.startsWith("#/cho/") && !!document.querySelector("main h1")')
   await page.shot('.work/shots/smoke-cho.png')
   await page.tap('Muốn đi', main)
   await page.tap('Bốc kèo quanh chỗ này', main)

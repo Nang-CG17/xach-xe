@@ -23,6 +23,18 @@ describe('leo núi', () => {
     expect(first?.stay).toBeGreaterThanOrEqual(4)
     expect(hourOf((first?.arrive ?? 0) + (first?.stay ?? 0) * HOUR)).toBeLessThanOrEqual(16)
   })
+  test('nắng gắt thì chỉ leo khi xong trước lúc đứng bóng', () => {
+    const hot = makeWeather([HOME, { lat: 10.35, lng: 107.08 }], at(0), { rainP: 0, temp: 39 })
+    const ids = (hour: number) =>
+      suggest(
+        makeAsk({ span: 'day', start: at(hour) }),
+        makeCtx({ places: [beach, { ...hike, dur: 4 }], dests: [makeDest('nui')], weather: hot }),
+      )
+        .find((k) => k.destId === 'nui')
+        ?.stops.map((s) => s.placeId)
+    expect(ids(5)).toContain('leo')
+    expect(ids(7.5)).not.toContain('leo')
+  })
   test('tới trễ quá thì bỏ, không cắt ngắn', () => {
     const k = trip([beach, hike], 'day', 10)
     expect(k?.stops.map((s) => s.placeId)).toEqual(['bien'])
@@ -129,6 +141,21 @@ test('nắng 37 độ hay mưa to thì giữa trưa không ghép công viên và
   expect(middayStops(37)).toBe(0)
   expect(middayStops(27, 85)).toBe(0)
   expect(middayStops(29)).toBeGreaterThan(0)
+})
+
+test('đi xa ngày nắng gắt: chỗ phơi nắng dời qua chiều mát, trưa vào chỗ có mái che', () => {
+  const spot = { lat: 10.35, lng: 107.08 }
+  const falls = near('thac', { best: ['trua'], open: [0, 24], dur: 1 })
+  const museum = near('bao-tang', { cat: 'culture', indoor: true, best: ['trua'], open: [6, 21], dur: 1.5 })
+  const hours = (temp: number) => {
+    const weather = makeWeather([HOME, spot], at(0), { rainP: 0, temp })
+    const ctx = makeCtx({ places: [falls, museum], dests: [makeDest('nui')], weather })
+    const k = suggest(makeAsk({ span: 'day', start: at(7) }), ctx).find((x) => x.destId === 'nui')
+    return new Map(k?.stops.map((s) => [s.placeId, hourOf(s.arrive)]))
+  }
+  expect(hours(29).get('thac')).toBeLessThan(15.5)
+  expect(hours(39).get('thac')).toBeGreaterThanOrEqual(15.5)
+  expect(hours(39).get('bao-tang')).toBeLessThan(15.5)
 })
 
 test('trời tối thì không rủ ra chỗ vắng chỉ hợp ban ngày', () => {

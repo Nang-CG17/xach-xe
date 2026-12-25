@@ -3,9 +3,11 @@ import { loadCatalog } from '../../scripts/data/load.ts'
 import { AREAS, haversine, mulberry32 } from '../lib/geo'
 import { isOpenAt } from '../lib/hours'
 import { HOUR, hourOf, startOfDay } from '../lib/time'
+import { briefAt } from '../lib/weather'
 import type { Ask, Keo, Place, Span, Vibe, Who } from '../types'
 import { eventAsPlace } from './context'
 import { suggest, weatherPoints } from './index'
+import { isHarsh } from './score'
 import { at, makeCtx, makeWeather } from './testkit'
 
 const N = 500
@@ -70,6 +72,8 @@ function problemsOf(keos: Keo[], c: ReturnType<typeof randomCase>): string[] {
       if (!isOpenAt(p, s.arrive, Math.min(s.stay, 0.75))) bad.push(`${k.id}: ${p.id} đóng cửa lúc ${hourOf(s.arrive)}h`)
       if (s.arrive < free) bad.push(`${k.id}: tới ${p.id} trước khi rời chỗ trước`)
       if (s.stay <= 0) bad.push(`${k.id}: ở ${p.id} ${s.stay} tiếng`)
+      const sky = briefAt(c.ctx.weather, p, s.arrive, s.arrive + HOUR)
+      if (k.kind !== 'city' && isHarsh(p, s.arrive, sky)) bad.push(`${k.id}: phơi ở ${p.id} lúc ${hourOf(s.arrive)}h`)
       free = s.arrive + s.stay * HOUR
     }
     if (k.end < free) bad.push(`${k.id}: về nhà trước khi chơi xong`)

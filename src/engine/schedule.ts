@@ -1,9 +1,10 @@
 import { rideMinutes, roadKm } from '../lib/geo'
 import { clipStay, hoursFor, isCamping, isHike, isOpenAt, minStay } from '../lib/hours'
 import { atHour, DAY, HOUR, startOfDay } from '../lib/time'
+import { briefAt } from '../lib/weather'
 import type { Ask, LatLng, Place, Slot, Stop } from '../types'
 import type { Prep } from './context'
-import { type Scored, scorePlace } from './score'
+import { COOL_HOUR, isHarsh, type Scored, scorePlace } from './score'
 
 const SLOT_HOUR: Record<Slot, number> = {
   'sang-som': 5.5,
@@ -30,6 +31,17 @@ export interface Leg {
   origin: LatLng
   stayCap: number
   day?: 1 | 2
+  /** Tới chỗ đó giờ đó thì phơi giữa mưa to hay nắng gắt. */
+  harsh?: (p: Place, arrive: number) => boolean
+}
+
+/** Né mưa to, nắng gắt khi xếp lịch. Chỗ người dùng tự chọn thì vẫn giữ. */
+export const harshIn = (P: Prep) => (p: Place, arrive: number) => {
+  if (P.must.has(p.id)) return false
+  // Leo núi mất nửa ngày: tới lúc 9 giờ mát mà đang leo thì đứng bóng, nên xét giờ giữa chuyến.
+  const hours = isHike(p) ? p.dur : Math.min(p.dur, 2)
+  const at = isHike(p) ? arrive + (hours / 2) * HOUR : arrive
+  return isHarsh(p, at, briefAt(P.ctx.weather, p, arrive, arrive + hours * HOUR))
 }
 
 export interface Schedule {
@@ -108,6 +120,12 @@ export function schedule(items: Place[], leg: Leg): Schedule {
     const km = roadKm(cur, p)
     const min = rideMinutes(km)
     const arrive = Math.max(out.end + min * 60_000, at)
+    if (leg.harsh?.(p, arrive)) {
+      // Dời tới lúc nắng dịu; leo núi thì chiều mới đi là trễ, nên bỏ.
+      const cool = atHour(startOfDay(leg.from), COOL_HOUR)
+      if (arrive < cool && !isHike(p)) waiting.push({ p, at: cool })
+      continue
+    }
     const room = (leg.to - arrive) / HOUR
     const wanted = isHike(p) ? p.dur : Math.min(p.dur, leg.stayCap)
     if (room < (isHike(p) ? minStay(p, wanted) : Math.min(wanted, 1)) || !isOpenAt(p, arrive, wanted)) continue

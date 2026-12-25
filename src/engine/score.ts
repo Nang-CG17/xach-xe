@@ -64,7 +64,9 @@ function slotPart(p: Place, arrive: number): Part {
   return [d === 1 ? 4 : -6 - d * 2]
 }
 
-const isMidday = (h: number) => h >= 10 && h < 15.5
+/** Từ giờ này nắng dịu, ra ngoài trời được. */
+export const COOL_HOUR = 15.5
+const isMidday = (h: number) => h >= 10 && h < COOL_HOUR
 
 /** Phơi giữa mưa to hoặc nắng 35 độ: không đáng ghép thêm vào kèo, dù những thứ khác có hợp. */
 export function isHarsh(p: Place, arrive: number, w: WeatherBrief | null): boolean {

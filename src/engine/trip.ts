@@ -5,7 +5,7 @@ import { atHour, HOUR } from '../lib/time'
 import { briefAt } from '../lib/weather'
 import type { Ask, Destination, Home, Keo, Place, WeatherBrief } from '../types'
 import type { Prep } from './context'
-import { rankPlaces, scheduleWithSpares } from './schedule'
+import { harshIn, rankPlaces, scheduleWithSpares } from './schedule'
 import { countUnpriced, EVENT_W, overBudget, RAINY, type Reason, type Scored, sumCost, topReasons } from './score'
 
 export interface Ride {
@@ -99,7 +99,7 @@ export function buildTrip(d: Destination, ask: Ask, P: Prep): Keo | null {
   const sch = scheduleWithSpares(
     [...pool.slice(0, 3), ...foods].map((r) => r.p),
     pool.slice(3, 9).map((r) => r.p),
-    { from: arrive, to: leaveBy, origin: d, stayCap: 2.5 },
+    { from: arrive, to: leaveBy, origin: d, stayCap: 2.5, harsh: harshIn(P) },
     5,
     P.must,
   )

@@ -3,7 +3,7 @@ import { atHour, DAY, HOUR, startOfDay } from '../lib/time'
 import { briefAt } from '../lib/weather'
 import type { Ask, Destination, Keo, Place } from '../types'
 import type { Prep } from './context'
-import { rankPlaces, scheduleWithSpares } from './schedule'
+import { harshIn, rankPlaces, scheduleWithSpares } from './schedule'
 import { countUnpriced, overBudget, type Reason, sumCost, topReasons } from './score'
 import { destScore, highlights, rideFrom, tripWeather } from './trip'
 
@@ -56,7 +56,7 @@ export function buildOvernight(d: Destination, ask: Ask, P: Prep): Keo | null {
   if (foods[0]) d1.push(foods[0].p)
   if (foods[1]) d2.push(foods[1].p)
 
-  const leg = { stayCap: 3 }
+  const leg = { stayCap: 3, harsh: harshIn(P) }
   const spares = ranked.filter((r) => r.p.cat !== 'food' && !others.includes(r)).map((r) => r.p)
   const plan = (first: Place[], second: Place[]) => {
     const s1 = scheduleWithSpares(first, spares, { ...leg, from: arrive, to: day1End, origin: d, day: 1 }, 4, P.must)

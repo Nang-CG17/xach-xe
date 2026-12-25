@@ -23,7 +23,6 @@ interface RoomsState {
   /** Thêm phòng mới hoặc ghi đè phòng cùng mã. */
   put: (room: Room, name?: string) => void
   edit: (id: string, fn: (room: Room) => Room) => void
-  remove: (id: string) => void
 }
 
 const isRecord = (x: unknown): x is Record<string, unknown> => typeof x === 'object' && x !== null && !Array.isArray(x)
@@ -47,7 +46,8 @@ function readRoom(x: unknown): Room | null {
   })
   if (!ballots.some((b) => b.id === x.me)) return null
   const ask = isAsk(x.ask) ? x.ask : null
-  return { info: info.value, ask, me: x.me, local: x.local === true, ballots, createdAt: x.createdAt }
+  const [local, passing] = [x.local === true, x.passing === true]
+  return { info: info.value, ask, me: x.me, local, passing, ballots, createdAt: x.createdAt }
 }
 
 function readSaved(raw: unknown): Saved {
@@ -104,10 +104,6 @@ export const roomsStore = createStore<RoomsState>()((set, getState) => {
       if (!room || room === old) return
       set((s) => ({ rooms: s.rooms.map((r) => (r === old ? room : r)) }))
       saveRoom(room)
-    },
-    remove: (id) => {
-      set((s) => ({ rooms: s.rooms.filter((r) => r.info.id !== id) }))
-      save(({ rooms }) => ({ rooms: rooms.filter((r) => r.info.id !== id) }))
     },
   }
 })

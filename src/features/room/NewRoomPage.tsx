@@ -14,7 +14,7 @@ import { HomePicker } from '../home/HomePicker'
 import { QuickForm } from '../keo/QuickForm'
 import { roundCtx } from '../keo/round'
 import { cleanName, MAX_NAME } from './protocol'
-import { createRoom, drawDeck } from './room'
+import { createRoom, drawDeck, INVITE } from './room'
 import { useRooms } from './rooms'
 import { useRoomsReady } from './useRoomsReady'
 
@@ -50,6 +50,8 @@ function NewRoom({ local }: { local: boolean }) {
   const put = useRooms((s) => s.put)
   const [name, setName] = useState(lastName)
   const [problem, setProblem] = useState<'name' | 'few' | null>(null)
+  /** Bấm lần nữa mà vẫn thiếu chỗ thì khung báo phải hiện lại từ đầu, không thì tưởng nút hỏng. */
+  const [tries, setTries] = useState(0)
   const top = useRef<HTMLDivElement>(null)
 
   const start = (ask: Ask) => {
@@ -61,10 +63,13 @@ function NewRoom({ local }: { local: boolean }) {
     if (!catalog || !data.home) return
     const now = getNow()
     const deck = drawDeck(ask, roundCtx(catalog, data, data.home, weather.data, now))
-    if (!deck) return setProblem('few')
+    if (!deck) {
+      setTries((n) => n + 1)
+      return setProblem('few')
+    }
     const room = createRoom(name, ask, deck, local, now)
     put(room, cleanName(name))
-    navigate(`/phong/${room.info.id}`, { replace: true })
+    navigate(`/phong/${room.info.id}${local ? '' : INVITE}`, { replace: true })
   }
 
   return (
@@ -79,7 +84,13 @@ function NewRoom({ local }: { local: boolean }) {
         </p>
       </header>
       {problem === 'few' ? (
-        <p ref={revealOnShow} role="alert" tabIndex={-1} className="rounded-card border-2 border-warn bg-surface p-4">
+        <p
+          key={tries}
+          ref={revealOnShow}
+          role="alert"
+          tabIndex={-1}
+          className="rounded-card border-2 border-warn bg-surface p-4"
+        >
           Giờ đó ít chỗ hợp quá, không đủ để quẹt. Đổi giờ đi hoặc bỏ bớt mục "Kén thêm chút" nha.
         </p>
       ) : null}

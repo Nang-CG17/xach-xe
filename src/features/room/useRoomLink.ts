@@ -10,12 +10,18 @@ export type LinkState = 'off' | 'connecting' | 'up' | 'down'
 
 const PATIENCE = 8000
 
+export interface RoomLink {
+  state: LinkState
+  retry: () => void
+}
+
 /** Giữ phòng đồng bộ với các máy khác chừng nào trang còn mở. */
-export function useRoomLink(room: Room): { state: LinkState; retry: () => void } {
+export function useRoomLink(room: Room): RoomLink {
   const edit = useRooms((s) => s.edit)
   const channel = useRef<Channel | null>(null)
   const [up, setUp] = useState(false)
   const [late, setLate] = useState(false)
+  const [attempt, setAttempt] = useState(0)
   const { info, me, local, ballots } = room
   const { id, key } = info
 
@@ -59,6 +65,7 @@ export function useRoomLink(room: Room): { state: LinkState; retry: () => void }
     }
   }, [ballots, info.deck, key, id, local])
 
+  // biome-ignore lint/correctness/useExhaustiveDependencies: bấm thử lại thì đếm giờ từ đầu
   useEffect(() => {
     if (up || local) return
     const timer = setTimeout(() => setLate(true), PATIENCE)
@@ -66,7 +73,11 @@ export function useRoomLink(room: Room): { state: LinkState; retry: () => void }
       clearTimeout(timer)
       setLate(false)
     }
-  }, [up, local])
+  }, [up, local, attempt])
 
-  return { state: local ? 'off' : up ? 'up' : late ? 'down' : 'connecting', retry: () => channel.current?.wake() }
+  const retry = () => {
+    setAttempt((n) => n + 1)
+    channel.current?.wake()
+  }
+  return { state: local ? 'off' : up ? 'up' : late ? 'down' : 'connecting', retry }
 }

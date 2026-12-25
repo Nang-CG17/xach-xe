@@ -8,9 +8,9 @@ import {
   useReducedMotion,
   useTransform,
 } from 'motion/react'
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { Button } from '../../ui/Button'
-import { DeckCard } from './DeckCard'
+import { DeckCard, useCardName } from './DeckCard'
 
 interface Props {
   deck: string[]
@@ -29,23 +29,35 @@ export function SwipeDeck({ deck, seen, onVote, onUndo }: Props) {
   const [side, setSide] = useState<1 | -1>(1)
   const key = deck[seen]
   const next = deck[seen + 1]
+  const nameOf = useCardName()
+  const likeButton = useRef<HTMLButtonElement>(null)
   const send = (like: boolean) => {
     setSide(like ? 1 : -1)
+    // Màn hình thấp thì đang cuộn dở: thẻ mới phải thấy từ đầu.
+    window.scrollTo(0, 0)
     onVote(like)
   }
+  const undo = () => {
+    // Về tới thẻ đầu thì nút lùi bị khoá, đừng để bàn phím rơi mất chỗ.
+    if (seen === 1) likeButton.current?.focus({ preventScroll: true })
+    onUndo()
+  }
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.repeat || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return
+      if (e.key === 'ArrowRight') send(true)
+      if (e.key === 'ArrowLeft') send(false)
+    }
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+  })
   return (
-    // biome-ignore lint/a11y/noStaticElementInteractions: phím mũi tên chỉ là lối tắt, hai nút bên dưới làm được y hệt
-    <div
-      className="space-y-4"
-      onKeyDown={(e) => {
-        if (e.key === 'ArrowRight') send(true)
-        if (e.key === 'ArrowLeft') send(false)
-      }}
-    >
+    <div className="flex flex-1 flex-col gap-4">
       <p className="font-semibold tabular-nums" role="status">
         Thẻ {Math.min(seen + 1, deck.length)} trên {deck.length}
+        {key ? <span className="sr-only">: {nameOf(key)}</span> : null}
       </p>
-      <div className="relative -mx-4 grid overflow-x-clip px-4 *:col-start-1 *:row-start-1">
+      <div className="relative -mx-4 grid flex-1 grid-cols-[minmax(0,1fr)] overflow-x-clip px-4 *:col-start-1 *:row-start-1">
         {next ? (
           <div aria-hidden="true" className="scale-95 opacity-60">
             <DeckCard key={next} card={next} />
@@ -59,9 +71,9 @@ export function SwipeDeck({ deck, seen, onVote, onUndo }: Props) {
           ) : null}
         </AnimatePresence>
       </div>
-      <div className="sticky bottom-nav z-10 -mx-4 grid grid-cols-[1fr_auto_1fr] gap-2 bg-bg px-4 py-3">
-        <Button variant="secondary" className="min-h-14 text-lead" onClick={() => send(false)}>
-          <X size={24} aria-hidden="true" />
+      <div className="sticky bottom-nav z-10 -mx-4 -mb-6 grid grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] gap-2 bg-bg px-4 py-3">
+        <Button variant="secondary" className="min-h-14 gap-1.5! px-1! text-lead" onClick={() => send(false)}>
+          <X size={20} aria-hidden="true" />
           Bỏ qua
         </Button>
         <Button
@@ -69,12 +81,12 @@ export function SwipeDeck({ deck, seen, onVote, onUndo }: Props) {
           className="min-h-14"
           aria-label="Lùi lại một thẻ"
           disabled={seen === 0}
-          onClick={onUndo}
+          onClick={undo}
         >
           <Undo2 size={24} aria-hidden="true" />
         </Button>
-        <Button onClick={() => send(true)}>
-          <Heart size={24} aria-hidden="true" />
+        <Button ref={likeButton} className="gap-1.5! px-1!" onClick={() => send(true)}>
+          <Heart size={20} aria-hidden="true" />
           Thích
         </Button>
       </div>
@@ -90,7 +102,9 @@ function SwipeCard({ onSend, children }: { onSend: (like: boolean) => void; chil
   const rotate = useTransform(x, [-300, 300], [-12, 12])
   const like = useTransform(x, [20, FAR], [0, 1])
   const skip = useTransform(x, [-FAR, -20], [1, 0])
-  const release = (_: unknown, { offset, velocity }: PanInfo) => {
+  const release = (e: Event, { offset, velocity }: PanInfo) => {
+    // Trình duyệt giành lại ngón tay để cuộn trang thì cũng báo "thả", nhưng đó không phải một phiếu.
+    if (e.type === 'pointercancel' || Math.abs(offset.y) > Math.abs(offset.x)) return
     const flung = Math.abs(velocity.x) > FAST && Math.sign(velocity.x) === Math.sign(offset.x)
     if (Math.abs(offset.x) > FAR || flung) onSend(offset.x > 0)
   }

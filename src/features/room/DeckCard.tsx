@@ -70,7 +70,7 @@ interface FrameProps {
 
 function Frame({ icon, kicker, title, children }: FrameProps) {
   return (
-    <article className="flex h-full min-h-104 flex-col gap-3 rounded-card border-2 border-line-strong bg-surface p-5">
+    <article className="flex h-full flex-col gap-3 rounded-card border-2 border-line-strong bg-surface p-5">
       {icon ? (
         <span className="flex size-12 items-center justify-center rounded-full bg-sun text-on-sun">{icon}</span>
       ) : null}

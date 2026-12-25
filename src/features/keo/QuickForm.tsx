@@ -151,7 +151,7 @@ export function QuickForm({
 
       <div className="sticky bottom-nav -mx-4 bg-bg px-4 py-3">
         <Button type="submit" disabled={disabled}>
-          <Dices size={24} aria-hidden="true" />
+          {group ? null : <Dices size={24} aria-hidden="true" />}
           {action}
         </Button>
       </div>

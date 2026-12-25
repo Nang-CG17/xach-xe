@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { Button } from '../../ui/Button'
 import { revealOnShow } from '../../ui/focus'
 import { QrCode } from '../../ui/QrCode'
@@ -45,14 +45,21 @@ const BAD = 'Link này không phải phiếu của phòng nào trên máy bạn.
 export function ReceiveVote() {
   const [text, setText] = useState('')
   const [said, setSaid] = useState<{ ok: boolean; text: string } | null>(null)
+  const form = useRef<HTMLFormElement>(null)
   const take = async () => {
     const got = await takeVote(text)
-    if (got.why !== 'ok') return setSaid({ ok: false, text: BAD })
+    if (got.why !== 'ok') {
+      setSaid({ ok: false, text: BAD })
+      // Câu báo nằm dưới ô, kéo lên giữa màn hình cho khỏi bị thanh nút che.
+      requestAnimationFrame(() => revealOnShow(form.current?.querySelector('input') ?? null))
+      return
+    }
     setText('')
     setSaid({ ok: true, text: `Đã nhận phiếu của ${got.names.join(', ')}.` })
   }
   return (
     <form
+      ref={form}
       className="space-y-3 rounded-card border border-line bg-surface p-4"
       onSubmit={(e) => {
         e.preventDefault()

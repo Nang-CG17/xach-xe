@@ -9,7 +9,7 @@ const WHY: Record<Exclude<VoteResult['why'], 'ok'>, string> = {
   bad: 'Link phiếu bị thiếu một khúc hoặc không đúng phòng. Nhờ người gửi chép lại hết link nha.',
   newer: 'Phiếu này của bản app mới hơn. Tải lại trang lúc có mạng rồi mở link lần nữa nha.',
   'no-room':
-    'Phiếu này phải mở trên máy của người mở phòng. Nếu đúng là bạn mở phòng thì vào phòng, dán link vào ô "Nhận phiếu bằng link".',
+    'Phiếu này phải mở trên máy của người mở phòng. Nếu đúng là bạn mở phòng thì vào phòng, bấm "Nhận phiếu bằng link" rồi dán vào.',
 }
 
 /** Mở link phiếu người khác gửi: gộp vào phòng rồi đưa về phòng đó. */
@@ -23,8 +23,9 @@ export default function VotePage() {
     let alive = true
     void takeVote(code).then((r) => {
       if (!alive) return
-      if (r.why === 'ok') navigate(`/phong/${r.roomId}`, { replace: true })
-      else setGot(r)
+      if (r.why === 'ok') {
+        navigate(`/phong/${r.roomId}`, { replace: true, state: { votes: r.names.join(', ') } })
+      } else setGot(r)
     })
     return () => {
       alive = false

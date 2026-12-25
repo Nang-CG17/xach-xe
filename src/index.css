@@ -122,6 +122,8 @@
     font-family: var(--font-sans);
     font-size: var(--text-body);
     line-height: var(--text-body--line-height);
+    /* Tên người ta gõ liền một mạch cũng phải xuống dòng, không đẩy trang rộng ra. */
+    overflow-wrap: break-word;
   }
   button,
   a,
@@ -192,6 +194,20 @@
 /* Dính ngay trên thanh điều hướng dưới. */
 @utility bottom-nav {
   bottom: calc(var(--nav-height) + env(safe-area-inset-bottom, 0px));
+}
+
+/*
+ * Trang cao vừa đúng màn hình, trừ thanh điều hướng và lề trên dưới (1.5rem mỗi bên) của main.
+ * Thanh nút nằm cuối trang kèm -mb-6 thì luôn ở đúng một chỗ, dù nội dung ngắn hay dài hơn màn hình.
+ */
+@utility min-h-page {
+  min-height: calc(
+    100dvh -
+    var(--nav-height) -
+    env(safe-area-inset-top, 0px) -
+    env(safe-area-inset-bottom, 0px) -
+    3rem
+  );
 }
 
 /* Ẩn khung xương trong 300ms đầu, sau đó hiện ra. */

@@ -30,7 +30,7 @@ export default function JoinPage() {
             ? 'Link này của bản app mới hơn. Tải lại trang lúc có mạng rồi mở link lần nữa nha.'
             : 'Link bị thiếu một khúc. Nhờ người mời gửi lại, nhớ chép hết link nha.'}
         </p>
-        <Button onClick={() => navigate('/choi-chung')}>Mở phòng khác</Button>
+        <Button onClick={() => navigate('/choi-chung/mo')}>Mở phòng khác</Button>
       </div>
     )
   }
@@ -43,7 +43,7 @@ export default function JoinPage() {
         <p className="tabular-nums">
           Cả nhóm hẹn {fmtDay(info.ask.start, now).toLowerCase()} lúc {fmtTime(info.ask.start)}. Rủ lại kèo mới nha.
         </p>
-        <Button onClick={() => navigate('/choi-chung')}>Mở phòng mới</Button>
+        <Button onClick={() => navigate('/choi-chung/mo')}>Mở phòng mới</Button>
       </div>
     )
   }

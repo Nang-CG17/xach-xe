@@ -1,5 +1,6 @@
 import { Heart } from 'lucide-react'
 import { useState } from 'react'
+import { useNavigate } from 'react-router-dom'
 import { getNow } from '../../lib/clock'
 import { encodeKeo } from '../../lib/share'
 import { useCatalog } from '../../store/catalog'
@@ -10,11 +11,16 @@ import { Button } from '../../ui/Button'
 import { focusOnShow, revealOnShow } from '../../ui/focus'
 import { roundCtx } from '../keo/round'
 import { useCardName } from './DeckCard'
+import { LinkStatus } from './LinkStatus'
 import { outcome, type Score } from './protocol'
 import { isHost, keoFor, type Room, setFinal } from './room'
+import type { RoomLink } from './useRoomLink'
 
 interface Props {
   room: Room
+  link: RoomLink
+  /** Vừa chốt xong rồi chủ phòng đổi ý. */
+  reopened: boolean
   onChange: (fn: (r: Room) => Room) => void
 }
 
@@ -22,17 +28,22 @@ interface Props {
 const TOP = 3
 
 /** Kết quả: chỗ cả nhóm thích, không có thì chỗ nhiều phiếu nhất. Chủ phòng chọn một rồi chốt. */
-export function ResultView({ room, onChange }: Props) {
+export function ResultView({ room, link, reopened, onChange }: Props) {
+  const navigate = useNavigate()
   const { voters, all, rest } = outcome(room.ballots, room.info.deck)
   const nameOf = useCardName()
   const host = isHost(room)
   const shown = all.length > 0 ? all : rest.slice(0, TOP)
   const others = all.length > 0 ? rest.slice(0, TOP) : []
-  const [picked, setPicked] = useState<string | null>(null)
-  const choice = [...shown, ...others].some((s) => s.key === picked) ? picked : (shown[0]?.key ?? null)
+  // Chọn sẵn chỗ đứng đầu lúc mở ra rồi giữ nguyên: phiếu tới muộn đổi thứ hạng cũng không được đổi chỗ sắp chốt.
+  const [first] = useState(shown[0]?.key ?? null)
+  const [choice, setChoice] = useState(first)
+  const lost = rest.find((s) => s.key === choice && !shown.includes(s) && !others.includes(s))
   const title =
     all.length > 0
-      ? 'Ai cũng thích chỗ này'
+      ? all.length > 1
+        ? `Có ${all.length} chỗ ai cũng thích`
+        : 'Ai cũng thích chỗ này'
       : shown.length > 0
         ? 'Chưa có chỗ ai cũng thích'
         : 'Không ai thích chỗ nào hết'
@@ -41,7 +52,7 @@ export function ResultView({ room, onChange }: Props) {
       key={s.key}
       name={nameOf(s.key)}
       text={s.likes === voters ? `Cả ${voters} người thích` : `${s.likes} trên ${voters} người thích`}
-      pick={host ? { on: s.key === choice, set: () => setPicked(s.key) } : null}
+      pick={host ? { on: s.key === choice, set: () => setChoice(s.key) } : null}
     />
   )
   return (
@@ -59,27 +70,47 @@ export function ResultView({ room, onChange }: Props) {
               : 'Đây là mấy chỗ được nhiều phiếu nhất.'}
         </p>
       </header>
-      {shown.length > 0 ? <ul className="space-y-3">{shown.map(row)}</ul> : null}
-      {others.length > 0 ? (
-        <section aria-labelledby="gan-dc" className="space-y-3">
-          <h2 id="gan-dc" className="text-title font-semibold">
-            Suýt được
-          </h2>
-          <ul className="space-y-3">{others.map(row)}</ul>
-        </section>
+      <fieldset className="min-w-0 space-y-6">
+        <legend className="sr-only">{host ? 'Chọn chỗ để chốt' : 'Chỗ được thích'}</legend>
+        {shown.length > 0 ? <ul className="space-y-3">{shown.map(row)}</ul> : null}
+        {others.length > 0 || lost ? (
+          <section aria-labelledby="gan-dc" className="space-y-3">
+            <h2 id="gan-dc" className="text-title font-semibold">
+              Suýt được
+            </h2>
+            <ul className="space-y-3">{[...others, ...(lost ? [lost] : [])].map(row)}</ul>
+          </section>
+        ) : null}
+      </fieldset>
+      {host && shown.length > 0 && shown[0]?.key !== first ? (
+        <p role="status" className="font-semibold">
+          Có phiếu mới tới nên thứ hạng vừa đổi. Coi lại rồi hẵng chốt nha.
+        </p>
       ) : null}
       {host && choice ? <Decide room={room} choice={choice} onChange={onChange} /> : null}
       {!host && shown.length > 0 ? (
         <p role="status" className="font-semibold">
-          Chờ {room.info.hostName} chốt rồi lịch trình hiện ở đây.
+          {reopened
+            ? `${room.info.hostName} đang đổi chỗ khác. Chốt lại xong là lịch trình mới hiện ở đây.`
+            : `Chờ ${room.info.hostName} chốt rồi lịch trình hiện ở đây.`}
         </p>
+      ) : null}
+      {host ? null : (
+        <LinkStatus link={link}>
+          <p>Nối lại được là thấy kèo liền. Gấp thì nhờ {room.info.hostName} gửi link kèo cho bạn.</p>
+        </LinkStatus>
+      )}
+      {shown.length === 0 ? (
+        <Button onClick={() => navigate(room.local ? '/choi-chung/chuyen-may' : '/choi-chung/mo')}>
+          {room.local ? 'Chơi ván khác' : 'Mở phòng khác'}
+        </Button>
       ) : null}
     </div>
   )
 }
 
 /** Nút chốt: ghép lịch trình, lưu vào máy chủ phòng và gửi cho cả nhóm. */
-function Decide({ room, choice, onChange }: Props & { choice: string }) {
+function Decide({ room, choice, onChange }: Pick<Props, 'room' | 'onChange'> & { choice: string }) {
   const data = useUser((s) => s.data)
   const update = useUser((s) => s.update)
   const catalog = useCatalog((s) => s.catalog)
@@ -136,7 +167,7 @@ function ScoreRow({ name, text, pick }: RowProps) {
   return (
     <li>
       <label
-        className={`press cursor-pointer has-focus-visible:outline-3 has-focus-visible:outline-offset-2 has-focus-visible:outline-brand-deep ${box} ${pick.on ? 'border-ink' : 'border-line'}`}
+        className={`press cursor-pointer has-focus-visible:outline-3 has-focus-visible:outline-offset-2 has-focus-visible:outline-brand-deep ${box} ${pick.on ? 'border-ink' : 'border-line-strong'}`}
       >
         {body}
         <input type="radio" name="chot" checked={pick.on} onChange={pick.set} className="size-6 shrink-0 accent-ink" />

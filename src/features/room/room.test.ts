@@ -14,13 +14,14 @@ import {
   isOpen,
   joinRoom,
   keoFor,
+  labels,
   myBallot,
   nextPerson,
   type Room,
   receive,
-  revote,
   setFinal,
   setOpen,
+  setPassing,
   undoVote,
   vote,
 } from './room'
@@ -141,14 +142,16 @@ describe('chơi một ván', () => {
   })
 })
 
-test('lùi một thẻ, quẹt lại từ đầu', () => {
+test('lùi từng thẻ để sửa, kể cả khi đã quẹt xong', () => {
   let r = swipeAll(open(), '11')
   r = undoVote(r)
   expect(mine(r)).toMatchObject({ seen: 1, likes: ['p:a'] })
   r = swipeAll(r, '01')
   expect(hasVoted(r, mine(r))).toBe(true)
   expect(mine(r).likes).toEqual(['p:a', 'p:c'])
-  expect(mine(revote(r))).toMatchObject({ seen: 0, likes: [] })
+  r = undoVote(r)
+  expect(hasVoted(r, mine(r))).toBe(false)
+  expect(mine(r)).toMatchObject({ seen: 2, likes: ['p:a'] })
 })
 
 test('chuyền máy: người sau không đụng phiếu người trước, vẫn chốt được', () => {
@@ -161,6 +164,26 @@ test('chuyền máy: người sau không đụng phiếu người trước, vẫ
   ])
   r = setFinal(setOpen(r), 'ma')
   expect([isOpen(r), finalCode(r)]).toEqual([true, 'ma'])
+})
+
+test('phòng qua mạng chuyền máy giữa chừng rồi trả máy về chủ phòng', () => {
+  const host = swipeAll(open(), '100')
+  let r = swipeAll(nextPerson(setPassing(host, true), 'Mẹ'), '110')
+  r = setPassing(r, false)
+  expect(r.me).toBe(host.me)
+  expect(mine(r).likes).toEqual(['p:a'])
+  // Người ở xa vẫn nhận được phiếu của người vừa mượn máy.
+  const lan = send(r, enter(host, 'Lan'))
+  expect(lan.ballots.map((b) => b.name).sort()).toEqual(['Lan', 'Mẹ', 'Ớt'])
+})
+
+test('trùng tên thì thêm số, máy nào cũng ra cùng một số', () => {
+  const host = open()
+  const lan = enter(host, 'Lan')
+  const r = send(enter(host, 'lan'), send(lan, host))
+  const names = labels(r)
+  expect([...names.values()].map((n) => n.toLowerCase()).sort()).toEqual(['lan', 'lan (2)', 'ớt'])
+  expect(labels({ ...r, ballots: [...r.ballots].reverse() })).toEqual(names)
 })
 
 test('phòng dọn sau giờ đi hai ngày', () => {

@@ -253,6 +253,9 @@ Cách ghi: `[x]` xong và đã kiểm tra, `[~]` đang làm, `[ ]` chưa làm.
 - [ ] 6.10 Luồng hai người trên hai hồ sơ Chrome riêng, tải lại giữa chừng, vào muộn, chặn MQTT; soát màn hình; cổng giai đoạn 6
 
 ### Quyết định đã thêm hoặc đổi so với plan
+- **Chuyền máy giữa chừng vẫn giữ đường nối:** phòng qua mạng mà chủ phòng đưa máy cho người ngồi cạnh (`passing`) thì phiếu của người ở xa vẫn vào, và quay lại phòng chờ được. Chuyền máy từ đầu (`local`) thì không nối gì cả.
+- **Không có nút "quẹt lại từ đầu":** chỉ lùi từng thẻ, nên lỡ tay không mất cả 10 phiếu.
+- **Bỏ qua khi soát Chơi chung:** nút chính ở form có ô gõ tên nằm giữa trang để khỏi bị bàn phím che; người mất dữ liệu trên máy vào lại bằng link thành người mới (phiếu cũ còn trong danh sách, chủ phòng bấm "Khỏi chờ" là qua); phòng quá 20 người thì người thứ 21 không được tính mà chưa có lời báo; phòng cũ tự dọn sau hai ngày nên không có nút xoá.
 - **Phòng chơi chung không có máy chủ riêng.** Link mời chứa trọn phòng (mã phòng, khoá, tên chủ phòng, giờ đi, 10 thẻ), khoá nằm sau dấu `#` nên không gửi lên đâu. Phiếu mã hoá AES-GCM rồi mới đẩy qua MQTT. Code ở `src/features/room/`, không phải `src/room/` như plan ghi lúc đầu.
 - **Mỗi máy gửi kèm mọi phiếu nó biết,** không chỉ phiếu mình, và gửi lại khi có người mới. Lý do: EMQX nhiều khi không giữ tin cho người vào sau, HiveMQ thì giữ đủ. Vì vậy dùng MQTT 5, tin giữ lại tự hết hạn sau 3 ngày. Người trong phòng đọc được phiếu của nhau nếu cố tình soi máy; giao diện thì giấu tới khi có kết quả.
 - **Chủ phòng tự mở kết quả** khi có từ hai người quẹt xong, app không tự mở vì không biết còn ai sắp vào. Chốt rồi vẫn đổi chỗ khác được.
@@ -304,6 +307,9 @@ Mỗi vòng: người A nghe, B gửi tin giữ lại, C vào sau đọc tin. Ch
 - Lượt thử đầu tiên trước đó cả hai đều hỏng (một báo lỗi kết nối, một quá 8 giây). Vậy phải nối song song hai máy chủ và tự nối lại, đúng như mục 1.4.
 
 ### Bẫy đã gặp
+- **Trình duyệt giành ngón tay để cuộn thì `motion` vẫn gọi `onDragEnd`** với sự kiện `pointercancel`. Không lọc là cuộn hơi chéo cũng thành phiếu (đo 13 trên 96 lần, lọc rồi còn 0).
+- **Thẻ đang bay ra vẫn hứng chạm** của cú quẹt kế tiếp, phải tắt `pointer-events` khi `useIsPresent()` là false.
+- **Thanh nút dính đáy chỉ dính khi trang dài hơn màn hình.** Trang có nội dung cao thấp khác nhau thì dùng `min-h-page` và `-mb-6` để nút đứng yên một chỗ.
 - **Đặt tên biến `--spacing-nav` trong `@theme` là Tailwind tự sinh `pb-nav`, `bottom-nav`** và đè lên utility cùng tên của mình, làm mất phần chừa vùng an toàn: trên iPhone nút chính bị che. Giờ dùng `--nav-height` đặt ở `:root`. Thử bằng `Emulation.setSafeAreaInsetsOverride` của Chrome.
 - **Một Chrome mở nhiều tab** thì tab nằm sau không nhận chạm và kịch bản đứng luôn. Chạy song song thì mỗi kịch bản một Chrome.
 - **`page.waitFor` trong `cdp.mjs`** từng luôn báo "chờ quá lâu" khi biểu thức trả về phần tử DOM do React dựng (không chép ra ngoài được). Đã ép về đúng/sai.

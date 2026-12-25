@@ -55,9 +55,17 @@ function slotPart(p: Place, arrive: number): Part {
   return [d === 1 ? 4 : -6 - d * 2]
 }
 
+const isMidday = (h: number) => h >= 10 && h < 15.5
+
+/** Phơi giữa mưa to hoặc nắng 35 độ: không đáng ghép thêm vào kèo, dù những thứ khác có hợp. */
+export function isHarsh(p: Place, arrive: number, w: WeatherBrief | null): boolean {
+  if (!w || p.indoor !== false) return false
+  return w.rainP >= 70 || (isMidday(hourOf(arrive)) && w.tempMax >= 35)
+}
+
 function weatherPart(p: Place, arrive: number, w: WeatherBrief | null): Part {
   const h = hourOf(arrive)
-  const midday = h >= 10 && h < 15.5
+  const midday = isMidday(h)
   const outdoor = p.indoor === false ? 1 : p.indoor === 'mixed' ? 0.5 : 0
   // Chưa có dự báo thì vẫn né phơi nắng lúc đứng bóng.
   if (!w) return [outdoor > 0 && h >= 11 && h < 14 ? -8 * outdoor : 0]
@@ -71,7 +79,9 @@ function weatherPart(p: Place, arrive: number, w: WeatherBrief | null): Part {
   else if (w.rainP >= RAINY) s -= 28
   else if (w.rainP >= 30) s -= 10
   else if (w.rainP < 15) s += 6
-  if (midday && (w.tempMax >= 35 || w.uvMax >= 10)) s -= 14
+  // Nắng 35 độ trở lên thì phơi ngoài trời cũng mệt như dính mưa.
+  if (midday && w.tempMax >= 35) s -= 40
+  else if (midday && w.uvMax >= 10) s -= 14
   else if (midday && (w.tempMax >= 33 || w.uvMax >= 8)) s -= 7
   const dry = w.rainP < 15 && outdoor === 1
   return [s * outdoor, dry ? { w: 7, text: `Trời khô ráo, mưa chỉ ${w.rainP}%` } : undefined]

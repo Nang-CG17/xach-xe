@@ -3,7 +3,7 @@ import { HOUR, hourOf } from '../lib/time'
 import type { Place } from '../types'
 import { suggest } from './index'
 import { countUnpriced, overBudget, sumCost } from './score'
-import { at, HOME, makeAsk, makeCtx, makeDest, makePlace } from './testkit'
+import { at, HOME, makeAsk, makeCtx, makeDest, makePlace, makeWeather } from './testkit'
 
 const near = (id: string, over: Partial<Place> = {}): Place =>
   makePlace(id, { region: 'near', dest: 'nui', lat: 10.35, lng: 107.08, cat: 'nature', indoor: false, ...over })
@@ -108,4 +108,25 @@ test('đi nửa ngày thì ưu tiên chỗ chơi được lâu hơn, không đư
   const [first] = suggest(makeAsk({ span: 'half', moods: ['chill'] }), ctx)
   expect(first?.stops.length).toBeGreaterThan(1)
   expect(first?.stops.map((s) => s.placeId)).not.toContain('lone')
+})
+
+test('nắng 37 độ hay mưa to thì giữa trưa không ghép công viên vào kèo, trời mát thì được', () => {
+  const cafe = makePlace('cafe', { cat: 'cafe', indoor: true, dur: 1 })
+  const park = makePlace('cong-vien', { cat: 'nature', indoor: false, dur: 1, open: [0, 24] })
+  const mall = makePlace('bao-tang', { cat: 'culture', indoor: true, dur: 1 })
+  const middayStops = (temp: number, rainP = 0) =>
+    [0, 1, 2, 3].flatMap((seed) =>
+      suggest(
+        makeAsk({ span: 'half', start: at(11) }),
+        makeCtx({ places: [cafe, park, mall], weather: makeWeather([HOME], at(0), { rainP, temp }) }),
+        3,
+        seed,
+      )
+        // Kho chỉ có 3 chỗ nên công viên có thể tự làm điểm chính; ở đây xét lúc nó được ghép thêm.
+        .filter((k) => k.id !== 'c:cong-vien')
+        .flatMap((k) => k.stops.filter((s) => s.placeId === 'cong-vien' && hourOf(s.arrive) < 15.5)),
+    ).length
+  expect(middayStops(37)).toBe(0)
+  expect(middayStops(27, 85)).toBe(0)
+  expect(middayStops(29)).toBeGreaterThan(0)
 })

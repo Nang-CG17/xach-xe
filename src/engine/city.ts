@@ -4,7 +4,7 @@ import { HOUR, hourOf } from '../lib/time'
 import { briefAt } from '../lib/weather'
 import type { Ask, Cat, Keo, LatLng, Place, Stop } from '../types'
 import type { Prep } from './context'
-import { countUnpriced, overBudget, type Scored, scorePlace, sumCost, topReasons } from './score'
+import { countUnpriced, isHarsh, overBudget, type Scored, scorePlace, sumCost, topReasons } from './score'
 
 export type CitySpan = 'short' | 'half' | 'day'
 
@@ -64,8 +64,9 @@ function pickCompanion(
     if (want ? !want.includes(c.cat) : usedCats.has(c.cat)) continue
     if (haversine(from, c) > radius) continue
     const km = roadKm(from, c)
-    const scored = scorePlace(c, leave + rideMinutes(km) * 60_000, Math.min(c.dur, stayCap), ask, P)
-    if (!scored) continue
+    const arrive = leave + rideMinutes(km) * 60_000
+    const scored = scorePlace(c, arrive, Math.min(c.dur, stayCap), ask, P)
+    if (!scored || isHarsh(c, arrive, scored.weather)) continue
     const total = scored.score - km * 6
     if (total < COMPANION_MIN_SCORE) continue
     if (!best || total > best.total) best = { place: c, km, score: scored.score, total }

@@ -216,6 +216,8 @@ Cách ghi: `[x]` xong và đã kiểm tra, `[~]` đang làm, `[ ]` chưa làm.
 - **Kèo cụt:** đi nửa ngày mà chơi dưới 3 tiếng, cả ngày dưới 5 tiếng thì bị trừ điểm; chỗ ghép được cách tới 5 km. Đo 840 kèo nửa ngày: kèo một chỗ từ 31 còn 8, chơi dưới 2,5 tiếng từ 59 còn 18.
 - **Nền bản đồ đổi từ CARTO sang OpenStreetMap:** ngày 26/12/2026 ô bản đồ CARTO chỉ còn hiện chữ "API KEY REQUIRED", mà lấy key là phải tạo tài khoản. Dùng `tile.openstreetmap.org`, khai ở `src/lib/tiles.ts`: chỉ tải ô đang xem, không tải trước, luôn ghi công. Không có bản tối nên đảo màu bằng CSS.
 - **Chỉ đường:** Google Maps trên trình duyệt điện thoại nhận tối đa 3 điểm giữa, nên mỗi link tối đa 4 chỗ và chuyến hai ngày tách theo ngày. Câu tìm bỏ phần chú thích và lời tả đường trong địa chỉ.
+- **Nắng gắt cũng né như mưa to:** trời từ 35° mà 10:00-15:30 thì không ghép thêm chỗ ngoài trời, mưa từ 70% cũng vậy (`isHarsh` trong `src/engine/score.ts`). Đo trên 576 kèo lúc 37°: chặng phơi nắng giữa trưa từ 13 còn 0, kèo một chặng từ 20 lên 24.
+- **Sự kiện chỉ ghi giờ bằng chữ** ("chủ yếu buổi tối") phải có thêm `open` dạng số, không thì bị xếp vào ban ngày.
 - **Link chia sẻ kèo** là `#/k/1_<kiểm tra>_...` (`src/lib/share.ts`): số `1` là phiên bản, có đoạn kiểm tra để nhận ra link bị ứng dụng nhắn tin cắt đuôi. Chỉ chứa mã địa điểm và giờ, không có nơi ở hay quãng đường. Vì vậy kèo nhận từ người khác có `km` bằng 0: giai đoạn hộ chiếu cộng quãng đường thì phải tính lại theo khu của người nhận.
 - **Kèo đã chốt** nằm ở `/lich-trinh/<mã kèo>/<giờ đi>`. Chốt là xong lượt bốc; bỏ kèo đã chốt thì ba thẻ cũ hiện lại.
 - **Thẻ kèo thu gọn trước:** ba thẻ vừa một màn hình để so, chạm mới mở lịch trình và hiện nút chốt. Hỏi lại y như cũ thì mở lại lượt cũ, không được thêm lượt đổi.

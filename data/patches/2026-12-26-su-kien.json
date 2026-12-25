@@ -61,7 +61,10 @@
    "region": "near",
    "dest": "vung-tau",
    "hours": "Chủ yếu buổi tối và lúc bình minh",
-   "open": null,
+   "open": [
+    17,
+    24
+   ],
    "dur": 4,
    "cost": null,
    "indoor": false,
@@ -72,6 +75,7 @@
    ],
    "tips": "Đường ven biển đêm 31/12 rất đông, nên tới sớm và đặt chỗ ngủ trước, đừng chạy xe về ngay trong đêm.",
    "sure": true,
+   "_open": "hours ghi chủ yếu buổi tối; lấy khung tối để không xếp vào ban ngày, chưa có giờ công bố",
    "_conflicts": "Nguồn ghi \"dự kiến\".",
    "id": "khoi-song-binh-minh-vung-tau-2027",
    "name": "Khơi sóng bình minh 2027 ở Vũng Tàu",

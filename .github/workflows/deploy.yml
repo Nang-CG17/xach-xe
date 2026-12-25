@@ -28,6 +28,7 @@ jobs:
       - run: npm run check:privacy
       - run: npm run lint
       - run: npm run typecheck
+      - run: npm run check:data
       - run: npm test
       - run: npm run build
       - uses: actions/upload-pages-artifact@v5

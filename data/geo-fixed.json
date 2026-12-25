@@ -1,8 +1,10 @@
 {
+"acoustic-bar": {"lat": 10.78116, "lng": 106.68985, "by": "name", "label": "Cà Phê Acoustic, Ngô Thời Nhiệm (OpenStreetMap node/714567078)"},
 "an-vat-cho-ba-chieu": {"lat": 10.801682, "lng": 106.698818, "by": "name", "label": "Chợ Bà Chiểu (OpenStreetMap way/292075521)"},
 "cho-ba-hoa": {"lat": 10.791689, "lng": 106.647484, "by": "name", "label": "Chợ Bà Hoa (OpenStreetMap way/522958354)"},
 "dao-thanh-an": {"lat": 10.470667, "lng": 106.975295, "by": "name", "label": "Ủy ban nhân dân xã Thạnh An (OpenStreetMap way/895209263)"},
 "dia-dao-cu-chi-ben-duoc": {"lat": 11.143242, "lng": 106.462061, "by": "name", "label": "Địa đạo Bến Dược (OpenStreetMap way/973258391)"},
+"dia-dao-phu-tho-hoa": {"lat": 10.78368, "lng": 106.63097, "by": "name", "label": "Địa đạo Phú Thọ Hòa (OpenStreetMap way/612890930)"},
 "infinity-racing-vincom-thao-dien": {"lat": 10.802, "lng": 106.740614, "by": "name", "label": "Vincom Mega Mall Thảo Điền (OpenStreetMap node/11868700659)"},
 "khu-du-lich-sinh-thai-vam-sat": {"lat": 10.489441, "lng": 106.795823, "by": "name", "label": "Rừng Ngập Mặn Vàm Sát (OpenStreetMap node/4187221190)"},
 "pho-am-thuc-co-giang": {"lat": 10.762397, "lng": 106.694095, "by": "street", "label": "Cô Giang (OpenStreetMap way/408205329)"},

@@ -25,6 +25,10 @@ export const AREA_ALIASES: Record<string, string[]> = {
   'Mũi Né': ['Phan Thiet', 'Bac Binh'],
   'Phan Rang': ['Phan Rang-Thap Cham'],
   'Cần Thơ': ['Ninh Kieu', 'Binh Thuy', 'Cai Rang', 'O Mon', 'Phong Dien'],
+  'TP. Cao Lãnh': ['Thi xa Cao Lanh'],
+  'TP. Bến Tre': ['Ben Tre', 'Thanh Pho Ben Tre'],
+  'Nam Du': ['Kien Hai'],
+  'Hòn Sơn': ['Kien Hai'],
   'Cao Lãnh': ['Huyen Cao Lanh', 'Thanh Pho Cao Lanh', 'Cao Lanh'],
 }
 

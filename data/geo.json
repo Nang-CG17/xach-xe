@@ -1,5 +1,6 @@
 {
 "ace-escape-room": {"lat":10.813718547191012,"lng":106.6941859505618,"label":"giữa số 207 và 296","by":"between"},
+"acoustic-bar": {"lat":10.78116,"lng":106.68985,"by":"name","label":"Cà Phê Acoustic, Ngô Thời Nhiệm (OpenStreetMap node/714567078)"},
 "aeon-mall-binh-tan": {"lat":10.7433415,"lng":106.6131469,"label":"số 1","by":"between"},
 "aeon-mall-tan-phu-celadon": {"lat":10.8013943,"lng":106.6186522,"label":"số 30","by":"between"},
 "an-vat-cho-ba-chieu": {"lat":10.801682,"lng":106.698818,"by":"name","label":"Chợ Bà Chiểu (OpenStreetMap way/292075521)"},
@@ -115,6 +116,7 @@
 "deo-nuoc-ngot": {"lat":10.3800403,"lng":107.2553044,"by":"name","label":"Đèo Nước Ngọt"},
 "dia-dao-cu-chi-ben-dinh": {"lat":11.0630436,"lng":106.5291244,"by":"name","label":"Địa Đạo Bến Đình Củ Chi · 741 · Tỉnh lộ 15"},
 "dia-dao-cu-chi-ben-duoc": {"lat":11.143242,"lng":106.462061,"by":"name","label":"Địa đạo Bến Dược (OpenStreetMap way/973258391)"},
+"dia-dao-phu-tho-hoa": {"lat":10.78368,"lng":106.63097,"by":"name","label":"Địa đạo Phú Thọ Hòa (OpenStreetMap way/612890930)"},
 "dinh-cau": {"lat":10.2172156,"lng":103.9564314,"by":"name","label":"Dinh Cậu · Nguyễn Trung Trực"},
 "dinh-doc-lap": {"lat":10.7770348,"lng":106.695488,"by":"house","label":"Dinh Độc Lập · 135 · Nam Kỳ Khởi Nghĩa"},
 "dinh-tan-dong-go-tao": {"lat":10.3941891,"lng":106.7164684,"by":"name","label":"Đình Tân Đông · Đường tỉnh 871"},

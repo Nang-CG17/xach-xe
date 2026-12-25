@@ -8,6 +8,7 @@ import type { DataFile } from '../../src/types.ts'
 import type { Boundaries } from './areas.ts'
 import { checkCatalog } from './check.ts'
 import { loadCatalog, loadPatches, ROOT, readJson } from './load.ts'
+import { writeReport } from './report.ts'
 
 const args = process.argv.slice(2)
 const catalog = loadCatalog()
@@ -49,6 +50,7 @@ for (const [path, text] of Object.entries(outputs)) {
     writeFileSync(full, text)
   }
 }
+if (!args.includes('--check')) writeReport(catalog, updatedAt)
 const exact = catalog.places.filter((p) => p.geo === 'exact').length
 console.log(
   `Dữ liệu đạt: ${catalog.places.length} chỗ (${exact} đã đối chiếu toạ độ), ${catalog.destinations.length} vùng, ${catalog.events.length} sự kiện.`,

@@ -167,26 +167,26 @@ Cách ghi: `[x]` xong và đã kiểm tra, `[~]` đang làm, `[ ]` chưa làm.
 - Nhìn ảnh ở 375 và 320, cả sáng và tối.
 - Chưa thử được: điện thoại thật, cài ra màn hình chính.
 
-### Giai đoạn 1: Kho dữ liệu (đang làm: 1.4 tới 1.6)
+### Giai đoạn 1: Kho dữ liệu (đang làm: 1.7, chờ hai lô chỗ mới)
 - [x] 1.1 Mở rộng schema: `access` cho vùng đến, `closedDays`, `geo`, `checkedAt`, `closed` cho địa điểm, định dạng sự kiện. Sửa `data/SCHEMA.md` và `src/types.ts` cùng lúc
 - [x] 1.2 `scripts/data/merge.ts` và `rules.ts`: 436 còn 418 chỗ, 40 vùng. Gộp 5 file thô, gộp mã trùng và cặp gần trùng, gộp vùng trùng, đánh dấu "tiện đường". Phần gộp là hàm thuần, có test
 - [x] 1.3 Lô thử m1 (24 chỗ): tự mở 6 nguồn, khớp cả 6. Thử một lô 25 chỗ với subagent, tự đối chiếu nguồn, chỉnh lại đề bài rồi mới chạy hàng loạt
-- [~] 1.4 Xác minh nhóm bắt buộc: khoảng 35 cơ sở kinh doanh nội thành, 112 chỗ qua đêm, các chỗ bị đánh dấu ở file đi trong ngày
+- [x] 1.4 Xác minh nhóm bắt buộc: khoảng 35 cơ sở kinh doanh nội thành, 112 chỗ qua đêm, các chỗ bị đánh dấu ở file đi trong ngày
 - [x] 1.5 Xác minh ghi chú đường xe máy của cả 40 vùng, kèm `access`
-- [~] 1.6 Các chỗ còn lại: toạ độ, giờ mở cửa, ngày nghỉ
-- [ ] 1.7 Bổ sung chỗ ăn, cà phê, vùng thiếu, quận ngoài trung tâm, cắm trại
-- [ ] 1.8 Sự kiện đầu năm và mùa Tết 2027
-- [~] 1.9 Toạ độ ba lớp: Photon, nguồn agent, kiểm tra tự động đúng quận hoặc tỉnh cũ
-- [~] 1.10 `scripts/data/check.ts` (đã viết) chạy trong CI, xuất `public/data/*.json` và `data/BAO-CAO.md`, script mở thử link nguồn
-- [ ] 1.11 Rút ngẫu nhiên 30 chỗ tự đối chiếu nguồn, rồi cổng kiểm tra giai đoạn 1
+- [x] 1.6 Các chỗ còn lại: toạ độ, giờ mở cửa, ngày nghỉ. Đủ 20 lô
+- [~] 1.7 Bổ sung chỗ ăn, cà phê, vùng thiếu, quận ngoài trung tâm, cắm trại
+- [x] 1.8 Sự kiện đầu năm và mùa Tết 2027: 18 cái, 5 cái ngày còn là dự kiến
+- [x] 1.9 Toạ độ: Photon, số nhà trên OpenStreetMap (Overpass), điểm chốt tay ở `data/geo-fixed.json`, rồi kiểm đúng quận huyện cũ. Nội thành đối chiếu được 170/200 (85%)
+- [x] 1.10 `check.ts` chạy trong CI, xuất `public/data/*.json` và `data/BAO-CAO.md` (tự sinh), `links.ts` mở thử link nguồn: 0 link chết, 391/402 trang nhắc đúng tên
+- [~] 1.11 Rút ngẫu nhiên 30 chỗ tự đối chiếu nguồn: 29 khớp, 1 lệch giá (công viên sinh thái Hóc Môn, đã sửa). Còn cổng kiểm tra giai đoạn 1
 
 ### Giai đoạn 2: Bộ máy gợi ý (làm xen với giai đoạn 1)
 - [x] 2.1 Tách `src/engine/`, vá 5 lỗ hổng ở mục 1.1, thêm sự kiện và ngày nghỉ
 - [x] 2.2 Test cho `time`, `geo`, `query`, `hours`; mô phỏng 500 yêu cầu (mới chạy trên dữ liệu chưa xác minh)
-- [ ] 2.3 `src/lib/weather.ts`: giới hạn thời gian chờ, hỏng thì trả "chưa có", có test
-- [ ] 2.4 `src/lib/catalog.ts`: tải dữ liệu, lưu sẵn trên máy, mở được khi mất mạng
-- [ ] 2.5 Trang `#/lab` chỉ có ở bản dev
-- [ ] 2.6 Chạy lại mô phỏng trên dữ liệu đã xác minh, đọc tay 20 bộ kèo, rồi cổng giai đoạn 2
+- [x] 2.3 `src/lib/weather.ts`: giới hạn thời gian chờ, hỏng thì trả "chưa có", có test
+- [x] 2.4 `src/lib/catalog.ts`: tải dữ liệu, lưu sẵn trên máy, mở được khi mất mạng
+- [x] 2.5 Trang `#/lab` chỉ có ở bản dev, đã mở ở khổ 375×812 với dữ liệu thật
+- [~] 2.6 Đọc tay 20 bộ kèo trên dữ liệu đã xác minh, sửa 6 lỗi (xem dưới), mô phỏng 500 yêu cầu qua. Còn cổng giai đoạn 2
 
 ### Quyết định đã thêm hoặc đổi so với plan
 - **Script dữ liệu viết bằng `.ts`,** Node 24 chạy thẳng, dùng chung kiểu với app. Thứ tự: `data/raw` → luật gộp → `data/patches` → `data/geo.json` → `public/data`. Muốn sửa dữ liệu thì thêm file vá, không sửa file thô.
@@ -194,6 +194,9 @@ Cách ghi: `[x]` xong và đã kiểm tra, `[~]` đang làm, `[ ]` chưa làm.
 - **Ranh giới quận huyện cũ** lấy từ geoBoundaries (VNM ADM2 2020, CC BY 3.0 IGO). Phải ghi công trong trang cài đặt.
 - **Vùng:** Sa Đéc về `sa-dec`, phần còn lại của Đồng Tháp thành "Cao Lãnh - Đồng Tháp Mười", Nam Cát Tiên chỉ còn ở `nam-cat-tien`. Đảo (Côn Đảo, Phú Quốc, Phú Quý, Nam Du, Hòn Sơn) và Cam Ranh, Nha Trang không chạy xe thẳng tới được nên chỉ hiện khi gõ đúng tên.
 - **Chỗ không chắc còn mở:** cơ sở kinh doanh chỉ giữ khi có ít nhất hai nguồn và nguồn mới nhất từ 05/2025, còn lại bỏ. Bằng chứng nằm trong trường `_evidence` của file vá.
+- **Bỏ vùng Cam Ranh:** Bình Ba, Bình Hưng nằm trong khu bảo vệ căn cứ quân sự, tỉnh yêu cầu dừng du lịch từ 06/2026.
+- **Luật gợi ý thêm sau khi đọc tay:** leo núi đi đầu ngày, đủ thời gian và xong trước 16 giờ; cắm trại chỉ có trong chuyến ngủ lại; sau 23 giờ không rủ ra công viên; ngân sách tính cho cả kèo; đi xa mà trống buổi sáng thì lấp thêm chỗ; "vận động" chỉ tính chỗ có gắn nhãn đó, không tính workshop.
+- **Toạ độ nhà** gửi đi hỏi thời tiết làm tròn 0,1 độ (cỡ 11 km).
 - **Biome thay cho ESLint + Prettier.** `typescript-eslint` chỉ hỗ trợ TypeScript dưới 6.1, dự án dùng 7.1. Biome là một gói, bắt được lỗi dùng hook sai.
 - **Màu:** nhận nguyên bảng ở `docs/DESIGN.md`. Sáng, tối hoặc theo máy, đổi được trong Cài đặt (`data-theme` trên thẻ `html`). Sáu loại địa điểm phân biệt bằng icon và nhãn, không có màu riêng. Xưng "mình" và "bạn". Phông 400, 500, 600, 700. Không dùng rung.
 - **Cấu trúc thư mục:** `src/app` (khung, định tuyến), `src/features/{keo,explore,room,passport,settings}`, `src/ui` (thành phần chung), `src/lib` (hàm thuần chung), `src/engine` (giai đoạn 2).
@@ -210,6 +213,8 @@ Mỗi vòng: người A nghe, B gửi tin giữ lại, C vào sau đọc tin. Ch
 - Ở 320px năm nhãn thanh dưới chỉ vừa khi chia bề rộng theo nội dung (`flex-auto`), chia đều là đè chữ.
 - Khung trình duyệt trong app Claude KHÔNG chạy được service worker (báo "unknown error when fetching the script") dù bản build đúng. Muốn thử PWA, mất mạng hay hai người chơi thì dùng `scripts/browser/cdp.mjs` (Chrome headless, hồ sơ tạm, không thêm thư viện). Tuỳ chọn `isolated: true` mở một người dùng riêng.
 - Script chạy trong khung trình duyệt giới hạn 45 giây.
+- Photon chặn kết nối sau vài trăm câu hỏi, Overpass báo 429 khi hỏi dồn: gộp nhiều tên vào một câu hỏi, để nghỉ, đừng chạy song song.
+- Tìm kiếm web có hạn mức chung cho mọi subagent (1000 lượt mỗi session). Lần cập nhật hằng tuần nên ưu tiên mở lại link nguồn đã có.
 - Lệnh cắt mạng của DevTools có thể không áp lên service worker, nên mục mất mạng phải thử bằng cách tắt hẳn máy chủ (`--local`).
 
 ### Vướng mắc

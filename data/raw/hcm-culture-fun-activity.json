@@ -1,0 +1,3935 @@
+{
+  "destinations": [],
+  "places": [
+    {
+      "id": "bao-tang-my-thuat-tphcm",
+      "name": "Bảo tàng Mỹ thuật TP.HCM",
+      "cat": "culture",
+      "tags": [
+        "kiến trúc pháp",
+        "tranh",
+        "chụp ảnh"
+      ],
+      "area": "Quận 1",
+      "region": "hcm",
+      "dest": null,
+      "address": "97A Phó Đức Chính, Quận 1",
+      "lat": 10.7697,
+      "lng": 106.699,
+      "desc": "Ba toà biệt thự cổ của nhà chú Hoả với cầu thang máy gỗ, kính màu và sân trong rất ăn ảnh; bên trong trưng bày mỹ thuật Việt Nam từ cổ đến đương đại.",
+      "hours": "08:00-17:00",
+      "open": [
+        8,
+        17
+      ],
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 1.5,
+      "cost": [
+        30,
+        30
+      ],
+      "indoor": true,
+      "vibes": [
+        "van-hoa",
+        "song-ao",
+        "yen-tinh"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Gửi xe máy ngay trong sân. Đi buổi sáng ngày thường để vắng và nắng xiên qua cửa kính màu đẹp nhất.",
+      "src": "https://mia.vn/cam-nang-du-lich/bao-tang-my-thuat-thanh-pho-ho-chi-minh-12419"
+    },
+    {
+      "id": "bao-tang-chung-tich-chien-tranh",
+      "name": "Bảo tàng Chứng tích Chiến tranh",
+      "cat": "culture",
+      "tags": [
+        "lịch sử",
+        "ảnh tư liệu",
+        "chiến tranh"
+      ],
+      "area": "Quận 3",
+      "region": "hcm",
+      "dest": null,
+      "address": "28 Võ Văn Tần, Quận 3",
+      "lat": 10.7795,
+      "lng": 106.6921,
+      "desc": "Bảo tàng đông khách nhất thành phố, kể lại chiến tranh Việt Nam qua ảnh phóng sự, hiện vật và khu máy bay, xe tăng ngoài sân. Nội dung khá nặng nhưng rất đáng xem.",
+      "hours": "07:30-17:30 (quầy vé đóng 17:00)",
+      "open": [
+        7.5,
+        17.5
+      ],
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 2,
+      "cost": [
+        40,
+        40
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "van-hoa",
+        "kham-pha"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban"
+      ],
+      "months": null,
+      "tips": "Có bán vé online để khỏi xếp hàng giờ cao điểm. Một số phòng ảnh khá ám ảnh, cân nhắc nếu đi cùng trẻ nhỏ.",
+      "src": "https://www.sggp.org.vn/bao-tang-chung-tich-chien-tranh-van-hanh-he-thong-ban-ve-truc-tuyen-post838106.html"
+    },
+    {
+      "id": "bao-tang-lich-su-tphcm",
+      "name": "Bảo tàng Lịch sử TP.HCM",
+      "cat": "culture",
+      "tags": [
+        "cổ vật",
+        "kiến trúc đông dương",
+        "lịch sử"
+      ],
+      "area": "Quận 1",
+      "region": "hcm",
+      "dest": null,
+      "address": "2 Nguyễn Bỉnh Khiêm, Quận 1",
+      "lat": 10.7879,
+      "lng": 106.7047,
+      "desc": "Toà nhà phong cách Đông Dương gần 100 năm tuổi nằm sát Thảo Cầm Viên, trưng bày cổ vật từ thời tiền sử, văn hoá Óc Eo, Chăm Pa đến triều Nguyễn.",
+      "hours": "Thứ 3-CN 08:00-11:30, 13:30-17:00 (nghỉ thứ 2)",
+      "open": [
+        8,
+        17
+      ],
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 1.5,
+      "cost": [
+        30,
+        30
+      ],
+      "indoor": true,
+      "vibes": [
+        "van-hoa",
+        "yen-tinh",
+        "kham-pha"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Nghỉ trưa và nghỉ thứ Hai. Dễ ghép chung buổi với Thảo Cầm Viên ngay bên cạnh.",
+      "src": "https://www.vietnamtourism.com/vi/bao-tang-lich-su-tp-hcm-xem-gi-gia-ve-va-meo-tham-quan-thuc"
+    },
+    {
+      "id": "bao-tang-tphcm",
+      "name": "Bảo tàng TP.HCM (Dinh Gia Long)",
+      "cat": "culture",
+      "tags": [
+        "kiến trúc pháp",
+        "lịch sử sài gòn",
+        "chụp ảnh"
+      ],
+      "area": "Quận 1",
+      "region": "hcm",
+      "dest": null,
+      "address": "65 Lý Tự Trọng, Quận 1",
+      "lat": 10.776,
+      "lng": 106.6997,
+      "desc": "Dinh Gia Long cũ với sảnh cầu thang xoắn và hành lang cổ điển, kể chuyện hơn 300 năm Sài Gòn - Gia Định. Là điểm chụp ảnh áo dài, kỷ yếu quen thuộc.",
+      "hours": "08:00-17:00",
+      "open": [
+        8,
+        17
+      ],
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 1.5,
+      "cost": null,
+      "indoor": true,
+      "vibes": [
+        "van-hoa",
+        "song-ao",
+        "yen-tinh"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Cổng gửi xe phía Lý Tự Trọng. Sáng sớm ngày thường ít đoàn chụp ảnh hơn.",
+      "src": "https://vinwonders.com/?p=132191"
+    },
+    {
+      "id": "bao-tang-ao-dai",
+      "name": "Bảo tàng Áo Dài",
+      "cat": "culture",
+      "tags": [
+        "áo dài",
+        "nhà vườn",
+        "sông nước"
+      ],
+      "area": "Thủ Đức",
+      "region": "hcm",
+      "dest": null,
+      "address": "206/19/30 Long Thuận, Long Phước, Thủ Đức",
+      "lat": 10.809,
+      "lng": 106.857,
+      "desc": "Bảo tàng tư nhân giữa khu nhà vườn sông nước Long Phước, trưng bày áo dài qua các thời kỳ. Khuôn viên có ao sen, cầu gỗ, nhà rường rất hợp đi thong thả nửa buổi.",
+      "hours": "08:30-17:30",
+      "open": [
+        8.5,
+        17.5
+      ],
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 2,
+      "cost": [
+        50,
+        50
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "van-hoa",
+        "yen-tinh",
+        "song-ao"
+      ],
+      "who": [
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Cách trung tâm khoảng 25 km, đường Long Thuận nhỏ và vắng, chạy xe máy thong thả. Có thể ghép với chùa Bửu Long cùng hướng.",
+      "src": "https://mia.vn/cam-nang-du-lich/bao-tang-ao-dai-13081"
+    },
+    {
+      "id": "bao-tang-y-hoc-co-truyen-fito",
+      "name": "Bảo tàng Y học cổ truyền Việt Nam (FITO)",
+      "cat": "culture",
+      "tags": [
+        "thuốc nam",
+        "nhà gỗ",
+        "ít người biết"
+      ],
+      "area": "Quận 10",
+      "region": "hcm",
+      "dest": null,
+      "address": "41 Hoàng Dư Khương, Quận 10",
+      "lat": 10.7741,
+      "lng": 106.672,
+      "desc": "Sáu tầng nhà ốp gỗ chạm khắc, trưng bày hàng nghìn hiện vật về nghề thuốc Việt từ dao cầu, thuyền tán đến tủ thuốc cổ. Nhỏ nhưng rất chỉn chu, lạ và ít đông.",
+      "hours": "08:30-17:00",
+      "open": [
+        8.5,
+        17
+      ],
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 1.5,
+      "cost": [
+        90,
+        180
+      ],
+      "indoor": true,
+      "vibes": [
+        "van-hoa",
+        "kham-pha",
+        "yen-tinh"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Vé khá cao so với bảo tàng công (người lớn khoảng 180k, học sinh sinh viên khoảng 90k) nhưng có thuyết minh và mời trà thảo mộc.",
+      "src": "https://vinwonders.com/?p=132191"
+    },
+    {
+      "id": "dinh-doc-lap",
+      "name": "Dinh Độc Lập",
+      "cat": "culture",
+      "tags": [
+        "di tích",
+        "kiến trúc 1960s",
+        "lịch sử"
+      ],
+      "area": "Quận 1",
+      "region": "hcm",
+      "dest": null,
+      "address": "135 Nam Kỳ Khởi Nghĩa, Quận 1",
+      "lat": 10.777,
+      "lng": 106.6953,
+      "desc": "Công trình của kiến trúc sư Ngô Viết Thụ, giữ nguyên phòng khánh tiết, hầm chỉ huy và sân thượng trực thăng. Khuôn viên cây cổ thụ rộng, mát.",
+      "hours": "08:00-16:30",
+      "open": [
+        8,
+        16.5
+      ],
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 2,
+      "cost": [
+        40,
+        80
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "van-hoa",
+        "kham-pha",
+        "song-ao"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Vé gồm cả nhà trưng bày khoảng 80k người lớn. Trang chính thức có lúc ghi giờ mới dài hơn (07:00-18:00), nên xem lại dinhdoclap.gov.vn trước khi đi. Cổng khách lẻ ở Nam Kỳ Khởi Nghĩa.",
+      "src": "https://dinhdoclap.gov.vn/en/?p=9367"
+    },
+    {
+      "id": "buu-dien-trung-tam-sai-gon",
+      "name": "Bưu điện Trung tâm Sài Gòn",
+      "cat": "culture",
+      "tags": [
+        "kiến trúc pháp",
+        "bưu thiếp",
+        "trung tâm"
+      ],
+      "area": "Quận 1",
+      "region": "hcm",
+      "dest": null,
+      "address": "2 Công xã Paris, Quận 1",
+      "lat": 10.7799,
+      "lng": 106.6999,
+      "desc": "Bưu điện cuối thế kỷ 19 vẫn đang hoạt động, mái vòm sắt và hai tấm bản đồ cổ rất đẹp. Vào cửa miễn phí, có thể mua bưu thiếp gửi cho người thân ở xa.",
+      "hours": "07:00-19:00 (cuối tuần có thể đóng sớm hơn)",
+      "open": [
+        7,
+        19
+      ],
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 0.7,
+      "cost": [
+        0,
+        0
+      ],
+      "indoor": true,
+      "vibes": [
+        "van-hoa",
+        "song-ao",
+        "ngam-canh"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Đông nhất 10h-15h. Kết hợp đi bộ sang Đường sách Nguyễn Văn Bình và ngắm Nhà thờ Đức Bà ngay bên cạnh.",
+      "src": "https://www.vietnamtourism.com/vi/buu-ien-trung-tam-sai-gon-cam-nang-ay-u-ve-di-tich-thuoc-ia"
+    },
+    {
+      "id": "nha-tho-duc-ba-sai-gon",
+      "name": "Nhà thờ Đức Bà Sài Gòn",
+      "cat": "culture",
+      "tags": [
+        "nhà thờ",
+        "kiến trúc pháp",
+        "biểu tượng"
+      ],
+      "area": "Quận 1",
+      "region": "hcm",
+      "dest": null,
+      "address": "1 Công xã Paris, Quận 1",
+      "lat": 10.7798,
+      "lng": 106.699,
+      "desc": "Biểu tượng của Sài Gòn, đang đại trùng tu (dự kiến xong khoảng cuối 2027) nên còn giàn giáo và chủ yếu ngắm từ bên ngoài. Mùa Giáng sinh được giăng đèn rất rực rỡ.",
+      "hours": "Ngắm bên ngoài cả ngày; bên trong chỉ mở theo giờ lễ",
+      "open": [
+        0,
+        24
+      ],
+      "best": [
+        "sang-som",
+        "toi"
+      ],
+      "dur": 0.5,
+      "cost": [
+        0,
+        0
+      ],
+      "indoor": false,
+      "vibes": [
+        "van-hoa",
+        "ngam-canh",
+        "song-ao"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Buổi tối tháng 12 có đèn trang trí, rất đông. Gửi xe ở Đường sách hoặc Diamond Plaza rồi đi bộ.",
+      "src": "https://tienphong.vn/nha-tho-duc-ba-o-tphcm-trung-tu-suot-9-nam-vi-sao-van-chua-xong-post1901845.tpo"
+    },
+    {
+      "id": "nha-hat-thanh-pho",
+      "name": "Nhà hát Thành phố (À Ố Show)",
+      "cat": "culture",
+      "tags": [
+        "nhà hát",
+        "xiếc tre",
+        "kiến trúc pháp"
+      ],
+      "area": "Quận 1",
+      "region": "hcm",
+      "dest": null,
+      "address": "7 Công trường Lam Sơn, Quận 1",
+      "lat": 10.7766,
+      "lng": 106.7031,
+      "desc": "Nhà hát hơn 120 năm tuổi, chỉ vào được khi có vé xem diễn. Nổi nhất là À Ố Show, xiếc tre đương đại của Lune Production, cùng các đêm giao hưởng, ballet của HBSO.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "toi"
+      ],
+      "dur": 1.5,
+      "cost": [
+        630,
+        1470
+      ],
+      "indoor": true,
+      "vibes": [
+        "van-hoa",
+        "lang-man"
+      ],
+      "who": [
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Lịch diễn không cố định, xem trên trang Lune Production hoặc HBSO rồi đặt vé trước. Suất À Ố thường bắt đầu khoảng 18:00.",
+      "src": "https://www.vietnamtourism.com/vi/ao-show-tai-nha-hat-thanh-pho-ho-chi-minh-lich-dien-ve"
+    },
+    {
+      "id": "nha-tho-tan-dinh",
+      "name": "Nhà thờ Tân Định",
+      "cat": "culture",
+      "tags": [
+        "nhà thờ hồng",
+        "chụp ảnh",
+        "kiến trúc"
+      ],
+      "area": "Quận 3",
+      "region": "hcm",
+      "dest": null,
+      "address": "289 Hai Bà Trưng, Quận 3",
+      "lat": 10.7886,
+      "lng": 106.6908,
+      "desc": "Nhà thờ màu hồng nổi tiếng, kiến trúc pha Gothic và Roman, xây từ thập niên 1870. Khách nước ngoài ghé chụp ảnh rất đông.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 0.5,
+      "cost": [
+        0,
+        0
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "van-hoa",
+        "song-ao"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Giờ đón khách tham quan thay đổi và thường hạn chế cuối tuần, giờ lễ; nếu cổng đóng thì chụp từ bên kia đường. Xong ghé chợ Tân Định ngay gần.",
+      "src": "https://mia.vn/cam-nang-du-lich/nha-tho-tan-dinh-12481"
+    },
+    {
+      "id": "chua-ba-thien-hau",
+      "name": "Chùa Bà Thiên Hậu (Hội quán Tuệ Thành)",
+      "cat": "culture",
+      "tags": [
+        "người hoa",
+        "nhang vòng",
+        "chợ lớn"
+      ],
+      "area": "Quận 5",
+      "region": "hcm",
+      "dest": null,
+      "address": "710 Nguyễn Trãi, Quận 5",
+      "lat": 10.7536,
+      "lng": 106.6611,
+      "desc": "Miếu cổ của người Hoa Quảng Đông từ thế kỷ 18, mái gốm tiểu tượng tinh xảo và những vòng nhang treo kín giếng trời.",
+      "hours": "Khoảng 06:30-16:30",
+      "open": [
+        6.5,
+        16.5
+      ],
+      "best": [
+        "sang"
+      ],
+      "dur": 0.7,
+      "cost": [
+        0,
+        0
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "van-hoa",
+        "yen-tinh",
+        "song-ao"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Đi buổi sáng để còn nắng rọi qua khói nhang. Rằm tháng Giêng và vía Bà (23/3 âm) rất đông. Đi bộ được sang hội quán Nghĩa An, Ôn Lăng.",
+      "src": "https://mia.vn/cam-nang-du-lich/chua-ba-thien-hau-quan-5-12478"
+    },
+    {
+      "id": "hoi-quan-nghia-an",
+      "name": "Hội quán Nghĩa An (Chùa Ông Quận 5)",
+      "cat": "culture",
+      "tags": [
+        "người hoa",
+        "triều châu",
+        "chợ lớn"
+      ],
+      "area": "Quận 5",
+      "region": "hcm",
+      "dest": null,
+      "address": "678 Nguyễn Trãi, Quận 5",
+      "lat": 10.7541,
+      "lng": 106.6626,
+      "desc": "Hội quán của người Triều Châu thờ Quan Công, nổi tiếng với tượng ngựa Xích Thố và các mảng chạm gỗ sơn son. Tết Nguyên tiêu có đấu giá đèn lồng.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang"
+      ],
+      "dur": 0.5,
+      "cost": [
+        0,
+        0
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "van-hoa",
+        "yen-tinh"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Cách chùa Bà Thiên Hậu chừng 100 m, nên đi bộ nối các hội quán trong một buổi sáng.",
+      "src": "https://mia.vn/cam-nang-du-lich/hoi-quan-nghia-an-cho-lon-19132"
+    },
+    {
+      "id": "hoi-quan-on-lang",
+      "name": "Hội quán Ôn Lăng (Chùa Quan Âm)",
+      "cat": "culture",
+      "tags": [
+        "người hoa",
+        "phúc kiến",
+        "chợ lớn"
+      ],
+      "area": "Quận 5",
+      "region": "hcm",
+      "dest": null,
+      "address": "12 Lão Tử, Quận 5",
+      "lat": 10.7547,
+      "lng": 106.659,
+      "desc": "Hội quán của người Phúc Kiến, mái cong hình thuyền và hồ phóng sinh trước cổng. Nằm trên con đường nhỏ yên tĩnh giữa Chợ Lớn.",
+      "hours": "06:15-17:00",
+      "open": [
+        6.25,
+        17
+      ],
+      "best": [
+        "sang"
+      ],
+      "dur": 0.5,
+      "cost": [
+        0,
+        0
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "van-hoa",
+        "yen-tinh"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Đường Lão Tử hẹp, nên gửi xe ở chùa Bà Thiên Hậu rồi đi bộ sang.",
+      "src": "https://vinpearl.com/vi/ghe-tham-hoi-quan-on-lang-kien-truc-trung-hoa-giua-long-sai-thanh"
+    },
+    {
+      "id": "chua-ngoc-hoang",
+      "name": "Chùa Ngọc Hoàng (Phước Hải Tự)",
+      "cat": "culture",
+      "tags": [
+        "chùa cổ",
+        "người hoa",
+        "cầu duyên"
+      ],
+      "area": "Quận 1",
+      "region": "hcm",
+      "dest": null,
+      "address": "73 Mai Thị Lựu, Quận 1",
+      "lat": 10.7922,
+      "lng": 106.6981,
+      "desc": "Ngôi điện thờ đầu thế kỷ 20 với các pho tượng giấy bồi, gỗ chạm và không gian khói nhang huyền ảo. Người Sài Gòn hay tới cầu con, cầu duyên.",
+      "hours": "07:00-18:00 (mùng 1, rằm 05:00-19:00)",
+      "open": [
+        7,
+        18
+      ],
+      "best": [
+        "sang"
+      ],
+      "dur": 0.7,
+      "cost": [
+        0,
+        0
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "van-hoa",
+        "yen-tinh"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Hẻm vào nhỏ, có bãi giữ xe trong sân. Tránh mùng 1 và rằm nếu không thích đông.",
+      "src": "https://mia.vn/cam-nang-du-lich/top-chua-linh-thieng-sai-gon-20043"
+    },
+    {
+      "id": "chua-buu-long",
+      "name": "Chùa Bửu Long",
+      "cat": "culture",
+      "tags": [
+        "kiến trúc thái",
+        "bảo tháp",
+        "chụp ảnh"
+      ],
+      "area": "Thủ Đức",
+      "region": "hcm",
+      "dest": null,
+      "address": "81 Nguyễn Xiển, Long Bình, Thủ Đức",
+      "lat": 10.879,
+      "lng": 106.835,
+      "desc": "Thiền viện Nam tông với bảo tháp Gotama Cetiya trắng vàng soi bóng xuống hồ nước xanh, nhìn như ở Thái Lan hay Myanmar.",
+      "hours": "08:00-18:00 (11:00-14:00 không vào bên trong tháp)",
+      "open": [
+        8,
+        18
+      ],
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 1.5,
+      "cost": [
+        0,
+        0
+      ],
+      "indoor": false,
+      "vibes": [
+        "van-hoa",
+        "yen-tinh",
+        "song-ao"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Cách trung tâm khoảng 25 km, đi Xa lộ Hà Nội rồi rẽ Nguyễn Xiển. Mặc kín đáo (quần dài qua gối, áo có tay), giữ im lặng, không chụp ảnh tạo dáng phản cảm.",
+      "src": "https://www.vietnamairlines.com/vn/vi/useful-information/travel-guide/chua-buu-long"
+    },
+    {
+      "id": "chua-giac-lam",
+      "name": "Chùa Giác Lâm",
+      "cat": "culture",
+      "tags": [
+        "chùa cổ",
+        "di tích quốc gia",
+        "tháp bảy tầng"
+      ],
+      "area": "Tân Bình",
+      "region": "hcm",
+      "dest": null,
+      "address": "565 Lạc Long Quân, Tân Bình",
+      "lat": 10.7783,
+      "lng": 106.6493,
+      "desc": "Tổ đình lập năm 1744, thuộc hàng cổ nhất thành phố. Chánh điện toàn gỗ quý với hơn trăm pho tượng cổ, tường cẩn đĩa sứ và bảo tháp xá lợi bảy tầng trước sân.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 1,
+      "cost": [
+        0,
+        0
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "van-hoa",
+        "yen-tinh"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Chùa thường đóng cửa nghỉ trưa, nên đến buổi sáng hoặc sau 14h.",
+      "src": "https://www.vietnamtourism.com/vi/chua-giac-lam-thanh-pho-ho-chi-minh-lich-su-nhung-gi-can-xem"
+    },
+    {
+      "id": "chua-vinh-nghiem",
+      "name": "Chùa Vĩnh Nghiêm",
+      "cat": "culture",
+      "tags": [
+        "chùa lớn",
+        "kiến trúc bắc bộ",
+        "tháp đá"
+      ],
+      "area": "Quận 3",
+      "region": "hcm",
+      "dest": null,
+      "address": "339 Nam Kỳ Khởi Nghĩa, Quận 3",
+      "lat": 10.7906,
+      "lng": 106.6822,
+      "desc": "Ngôi chùa lớn xây 1964-1971 theo lối Bắc Bộ bằng bê tông, có tháp Quan Âm bảy tầng và tháp đá Vĩnh Nghiêm. Sân rộng, dễ ghé trên đường ra sân bay.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 0.7,
+      "cost": [
+        0,
+        0
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "van-hoa",
+        "yen-tinh"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Giữ xe trong sân chùa. Đêm giao thừa và rằm tháng Giêng cực kỳ đông.",
+      "src": "https://vinwonders.com/vi/wonderpedia/news/chua-o-sai-gon/"
+    },
+    {
+      "id": "lang-ong-ba-chieu",
+      "name": "Lăng Ông Bà Chiểu (Lăng Lê Văn Duyệt)",
+      "cat": "culture",
+      "tags": [
+        "lăng mộ",
+        "di tích",
+        "gia định xưa"
+      ],
+      "area": "Bình Thạnh",
+      "region": "hcm",
+      "dest": null,
+      "address": "1 Vũ Tùng, Bình Thạnh",
+      "lat": 10.8018,
+      "lng": 106.6975,
+      "desc": "Lăng thờ Tả quân Lê Văn Duyệt với cổng tam quan nổi tiếng từng là biểu tượng Sài Gòn - Gia Định, vườn cây cổ thụ rợp mát.",
+      "hours": "Khoảng 07:00-16:30",
+      "open": [
+        7,
+        16.5
+      ],
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 0.7,
+      "cost": [
+        0,
+        0
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "van-hoa",
+        "yen-tinh"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Vào cửa tự do, ăn mặc kín đáo. Ngay cạnh chợ Bà Chiểu, tiện ghé ăn vặt sau khi thăm lăng.",
+      "src": "https://mia.vn/cam-nang-du-lich/lang-ong-ba-chieu-va-tram-nam-dau-an-cua-sai-gon-xua-12416"
+    },
+    {
+      "id": "dia-dao-cu-chi-ben-duoc",
+      "name": "Địa đạo Củ Chi (Bến Dược)",
+      "cat": "culture",
+      "tags": [
+        "địa đạo",
+        "lịch sử",
+        "đi trong ngày"
+      ],
+      "area": "Củ Chi",
+      "region": "hcm",
+      "dest": null,
+      "address": "Ấp Phú Hiệp, xã Phú Mỹ Hưng, Củ Chi",
+      "lat": 11.1415,
+      "lng": 106.4625,
+      "desc": "Khu địa đạo rộng và ít khách đoàn hơn Bến Đình, có đền tưởng niệm Bến Dược, khu tái hiện vùng giải phóng và đoạn hầm cho khách chui thử, kèm khoai mì chấm muối mè.",
+      "hours": "07:00-17:00",
+      "open": [
+        7,
+        17
+      ],
+      "best": [
+        "sang"
+      ],
+      "dur": 3,
+      "cost": [
+        35,
+        90
+      ],
+      "indoor": false,
+      "vibes": [
+        "van-hoa",
+        "kham-pha",
+        "van-dong"
+      ],
+      "who": [
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Cách trung tâm khoảng 70 km, xe máy đi Quốc lộ 22 rồi Tỉnh lộ 15, mất chừng 2 tiếng; đi sớm cho mát. Các nguồn ghi giá vé khác nhau (khoảng 35k-90k), mang tiền mặt. Mặc đồ gọn để chui hầm.",
+      "src": "https://mia.vn/cam-nang-du-lich/dia-dao-cu-chi-12466"
+    },
+    {
+      "id": "dia-dao-cu-chi-ben-dinh",
+      "name": "Địa đạo Củ Chi (Bến Đình)",
+      "cat": "culture",
+      "tags": [
+        "địa đạo",
+        "lịch sử",
+        "đi trong ngày"
+      ],
+      "area": "Củ Chi",
+      "region": "hcm",
+      "dest": null,
+      "address": "Ấp Bến Đình, xã Nhuận Đức, Củ Chi",
+      "lat": 11.061,
+      "lng": 106.5265,
+      "desc": "Điểm địa đạo gần thành phố hơn, là căn cứ Huyện uỷ Củ Chi xưa. Quy mô gọn, nhiều đoàn khách quốc tế, có đoạn hầm mở rộng để chui thử và khu bắn súng thể thao.",
+      "hours": "07:00-17:00",
+      "open": [
+        7,
+        17
+      ],
+      "best": [
+        "sang"
+      ],
+      "dur": 2.5,
+      "cost": [
+        35,
+        110
+      ],
+      "indoor": false,
+      "vibes": [
+        "van-hoa",
+        "kham-pha",
+        "van-dong"
+      ],
+      "who": [
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Cách trung tâm khoảng 50 km theo Tỉnh lộ 15. Buổi trưa đông khách đoàn, nên tới trước 9h. Giá vé mỗi nguồn ghi một khác, hỏi tại quầy.",
+      "src": "https://www.vietnamairlines.com/gb/vi/plan-book/travel/travel-guide/cu-chi-tunnels"
+    },
+    {
+      "id": "duong-sach-nguyen-van-binh",
+      "name": "Đường sách Nguyễn Văn Bình",
+      "cat": "culture",
+      "tags": [
+        "sách",
+        "cà phê",
+        "trung tâm"
+      ],
+      "area": "Quận 1",
+      "region": "hcm",
+      "dest": null,
+      "address": "Đường Nguyễn Văn Bình, Quận 1",
+      "lat": 10.7806,
+      "lng": 106.6998,
+      "desc": "Con phố đi bộ dưới hàng cây cao, hai bên là gian sách của các nhà xuất bản, quán cà phê sách và thường xuyên có giao lưu tác giả, hội sách.",
+      "hours": "08:00-21:00 (cuối tuần đến 21:30)",
+      "open": [
+        8,
+        21
+      ],
+      "best": [
+        "sang",
+        "chieu",
+        "toi"
+      ],
+      "dur": 1,
+      "cost": [
+        0,
+        100
+      ],
+      "indoor": false,
+      "vibes": [
+        "van-hoa",
+        "chill",
+        "yen-tinh"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Có bãi giữ xe máy ở đầu đường phía Hai Bà Trưng. Sáng cuối tuần hay có sự kiện ra mắt sách.",
+      "src": "https://vinwonders.com/vi/wonderpedia/news/duong-sach-nguyen-van-binh-sai-gon/"
+    },
+    {
+      "id": "nha-hat-mua-roi-nuoc-rong-vang",
+      "name": "Nhà hát Múa rối nước Rồng Vàng",
+      "cat": "culture",
+      "tags": [
+        "rối nước",
+        "nghệ thuật truyền thống",
+        "buổi tối"
+      ],
+      "area": "Quận 1",
+      "region": "hcm",
+      "dest": null,
+      "address": "55B Nguyễn Thị Minh Khai, Quận 1",
+      "lat": 10.7765,
+      "lng": 106.6915,
+      "desc": "Sân khấu rối nước cố định của Sài Gòn, mỗi suất khoảng 45 phút với nhạc dân tộc chơi sống. Hợp dẫn ba mẹ, trẻ nhỏ hoặc bạn nước ngoài đi xem.",
+      "hours": "Suất diễn tối, thường 18:30",
+      "open": null,
+      "best": [
+        "toi"
+      ],
+      "dur": 1,
+      "cost": [
+        350,
+        350
+      ],
+      "indoor": true,
+      "vibes": [
+        "van-hoa"
+      ],
+      "who": [
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Nằm trong khuôn viên Cung Văn hoá Lao động, gửi xe trong cổng. Giá vé khoảng 350k theo ghi nhận tháng 9/2026; nên đặt trước vì khách đoàn hay lấy hết ghế.",
+      "src": "https://www.klook.com/activity/7795/"
+    },
+    {
+      "id": "san-khau-kich-idecaf",
+      "name": "Sân khấu kịch IDECAF",
+      "cat": "culture",
+      "tags": [
+        "kịch nói",
+        "sân khấu",
+        "buổi tối"
+      ],
+      "area": "Quận 1",
+      "region": "hcm",
+      "dest": null,
+      "address": "28 Lê Thánh Tôn, Quận 1",
+      "lat": 10.7818,
+      "lng": 106.7045,
+      "desc": "Sân khấu kịch xã hội hoá nổi tiếng nhất Sài Gòn với dàn nghệ sĩ quen mặt, sáng đèn chủ yếu các tối cuối tuần; mùa hè có loạt kịch thiếu nhi Ngày xửa ngày xưa.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "toi"
+      ],
+      "dur": 2.5,
+      "cost": null,
+      "indoor": true,
+      "vibes": [
+        "van-hoa",
+        "nao-nhiet"
+      ],
+      "who": [
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Xem lịch và đặt vé trên fanpage hoặc trang bán vé trước vài ngày, vở hot hết vé sớm. Một số chương trình lớn diễn ở Nhà hát Bến Thành chứ không phải ở đây.",
+      "src": "https://baovanhoa.vn/nghe-thuat/idecaf-cong-dien-vo-kich-hon-ai-nay-giu-170986.html"
+    },
+    {
+      "id": "nha-hat-kich-san-khau-nho-5b",
+      "name": "Nhà hát kịch Sân khấu nhỏ 5B",
+      "cat": "culture",
+      "tags": [
+        "kịch nói",
+        "sân khấu nhỏ",
+        "buổi tối"
+      ],
+      "area": "Quận 3",
+      "region": "hcm",
+      "dest": null,
+      "address": "5B Võ Văn Tần, Quận 3",
+      "lat": 10.7808,
+      "lng": 106.695,
+      "desc": "Sân khấu kịch lâu đời gần Hồ Con Rùa, khán phòng nhỏ nên ngồi rất gần diễn viên. Có cả kịch tâm lý, kinh dị lẫn kịch thiếu nhi.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "toi"
+      ],
+      "dur": 2.5,
+      "cost": null,
+      "indoor": true,
+      "vibes": [
+        "van-hoa"
+      ],
+      "who": [
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Thường diễn tối thứ Sáu đến Chủ nhật, xem lịch trên fanpage nhà hát. Xem xong ra Hồ Con Rùa ăn vặt rất tiện.",
+      "src": "https://tuoitre.vn/kich-moi.html"
+    },
+    {
+      "id": "bao-tang-biet-dong-sai-gon",
+      "name": "Bảo tàng Biệt động Sài Gòn - Gia Định",
+      "cat": "culture",
+      "tags": [
+        "biệt động",
+        "nhà cổ",
+        "ít người biết"
+      ],
+      "area": "Quận 1",
+      "region": "hcm",
+      "dest": null,
+      "address": "145 Trần Quang Khải, Quận 1",
+      "lat": 10.7918,
+      "lng": 106.6917,
+      "desc": "Bảo tàng tư nhân mở năm 2023 trong toà nhà cổ, kể chuyện lực lượng biệt động qua hầm bí mật, hộc thư, hiện vật thật; tầng trệt có quán cà phê Đỗ Phủ phong cách xưa.",
+      "hours": "07:30-19:00",
+      "open": [
+        7.5,
+        19
+      ],
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 1.5,
+      "cost": null,
+      "indoor": true,
+      "vibes": [
+        "van-hoa",
+        "kham-pha"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Nên nhờ thuyết minh viên dẫn để hiểu các căn hầm. Có thể nối tiếp sang hầm vũ khí 287/70 Nguyễn Đình Chiểu và cơm tấm Đại Hàn ở 113A Đặng Dung.",
+      "src": "https://mia.vn/cam-nang-du-lich/bao-tang-biet-dong-sai-gon-17247"
+    },
+    {
+      "id": "nha-trien-lam-nghe-thuat-duong-dai-dong-khoi",
+      "name": "Nhà triển lãm Nghệ thuật đương đại & Con đường Nhiếp ảnh Đồng Khởi",
+      "cat": "culture",
+      "tags": [
+        "triển lãm số",
+        "nhiếp ảnh",
+        "mới mở"
+      ],
+      "area": "Quận 1",
+      "region": "hcm",
+      "dest": null,
+      "address": "158E-D Đồng Khởi, Quận 1",
+      "lat": 10.779,
+      "lng": 106.7005,
+      "desc": "Không gian triển lãm công nghệ số ra mắt đầu 2026, kể lịch sử Sài Gòn bằng tư liệu, hình ảnh và thực tế ảo. Bên ngoài là Con đường Nhiếp ảnh trưng bày ảnh ngoài trời dọc Đồng Khởi và công viên Chi Lăng.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "chieu",
+        "toi"
+      ],
+      "dur": 1,
+      "cost": null,
+      "indoor": "mixed",
+      "vibes": [
+        "van-hoa",
+        "kham-pha",
+        "song-ao"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Ảnh ngoài trời xem tự do lúc nào cũng được; giờ mở cửa nhà triển lãm chưa rõ, nên ghé ban ngày.",
+      "src": "https://baovanhoa.vn/nghe-thuat/diem-den-van-hoa-moi-giua-long-thanh-pho-200831.html"
+    },
+    {
+      "id": "annam-gallery",
+      "name": "Annam Gallery",
+      "cat": "culture",
+      "tags": [
+        "gallery",
+        "tranh",
+        "yên tĩnh"
+      ],
+      "area": "Quận 3",
+      "region": "hcm",
+      "dest": null,
+      "address": "371/4 Hai Bà Trưng, Quận 3",
+      "lat": 10.7905,
+      "lng": 106.688,
+      "desc": "Phòng tranh trong căn biệt thự cuối hẻm, triển lãm thay đổi đều đặn với hội hoạ Việt Nam hiện đại và đương đại.",
+      "hours": "09:00-20:00",
+      "open": [
+        9,
+        20
+      ],
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 0.7,
+      "cost": [
+        0,
+        0
+      ],
+      "indoor": true,
+      "vibes": [
+        "van-hoa",
+        "yen-tinh"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban"
+      ],
+      "months": null,
+      "tips": "Xem trang của gallery để biết triển lãm đang diễn ra. Gần nhà thờ Tân Định, đi chung một buổi được.",
+      "src": "https://annamgallery.com/?p=13310"
+    },
+    {
+      "id": "lang-nhang-le-minh-xuan",
+      "name": "Làng nhang Lê Minh Xuân",
+      "cat": "culture",
+      "tags": [
+        "làng nghề",
+        "chụp ảnh",
+        "ngoại thành"
+      ],
+      "area": "Bình Chánh",
+      "region": "hcm",
+      "dest": null,
+      "address": "Đường Mai Bá Hương, xã Lê Minh Xuân, Bình Chánh",
+      "lat": 10.757,
+      "lng": 106.529,
+      "desc": "Làng nghề làm nhang cả trăm năm tuổi ở ven thành phố, những bó tăm nhang đỏ, vàng xoè tròn phơi dọc đường Mai Bá Hương rất bắt mắt.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang"
+      ],
+      "dur": 1.5,
+      "cost": [
+        0,
+        0
+      ],
+      "indoor": false,
+      "vibes": [
+        "van-hoa",
+        "song-ao",
+        "kham-pha"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban"
+      ],
+      "months": null,
+      "tips": "Cách trung tâm khoảng 25 km về phía tây, đi đường Trần Văn Giàu (Tỉnh lộ 10). Đi sáng ngày nắng mới có nhang phơi; nhộn nhất là các tháng cận Tết. Đây là nơi người ta làm việc, xin phép trước khi chụp.",
+      "src": "https://www.greensm.com/vn-vi/news/lang-nhang-le-minh-xuan-tphcm"
+    },
+    {
+      "id": "tu-vien-khanh-an",
+      "name": "Tu viện Khánh An",
+      "cat": "culture",
+      "tags": [
+        "kiến trúc nhật",
+        "chùa",
+        "chụp ảnh"
+      ],
+      "area": "Quận 12",
+      "region": "hcm",
+      "dest": null,
+      "address": "1055/3D Quốc lộ 1A (Võ Thị Thừa), An Phú Đông, Quận 12",
+      "lat": 10.8585,
+      "lng": 106.6985,
+      "desc": "Ngôi chùa gỗ nâu đỏ với mái cong, đèn lồng và hàng hiên trông như một góc Nhật Bản, yên tĩnh dù nằm sát quốc lộ.",
+      "hours": "05:00-12:00, 13:30-20:30",
+      "open": [
+        5,
+        20.5
+      ],
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 1,
+      "cost": [
+        0,
+        0
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "van-hoa",
+        "yen-tinh",
+        "song-ao"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Giữ xe miễn phí. Chùa không cho chụp ảnh thương mại, ăn mặc kín đáo và giữ yên lặng.",
+      "src": "https://mia.vn/cam-nang-du-lich/co-gi-tai-tu-vien-khanh-an-ngoi-chua-voi-kien-truc-a-dong-truyen-thong-12209"
+    },
+    {
+      "id": "mieu-noi-phu-chau",
+      "name": "Miếu Nổi Phù Châu",
+      "cat": "culture",
+      "tags": [
+        "miếu trên sông",
+        "đi đò",
+        "người hoa"
+      ],
+      "area": "Gò Vấp",
+      "region": "hcm",
+      "dest": null,
+      "address": "Cuối đường Trần Bá Giao, Gò Vấp (đi đò qua)",
+      "lat": 10.838,
+      "lng": 106.695,
+      "desc": "Ngôi miếu hơn 300 năm nằm trên cù lao nhỏ giữa sông Vàm Thuật, phải đi đò vài phút mới tới. Khắp miếu khảm sành sứ với hàng trăm hình rồng.",
+      "hours": "08:00-18:00",
+      "open": [
+        8,
+        18
+      ],
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 1,
+      "cost": [
+        15,
+        30
+      ],
+      "indoor": false,
+      "vibes": [
+        "van-hoa",
+        "kham-pha",
+        "yen-tinh"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Gửi xe ở bến đò cuối đường Trần Bá Giao, đò khoảng 15k một lượt. Rằm và mùng 1 đông người đi lễ.",
+      "src": "https://mia.vn/cam-nang-du-lich/mieu-noi-go-vap-13100"
+    },
+    {
+      "id": "bao-tang-phu-nu-nam-bo",
+      "name": "Bảo tàng Phụ nữ Nam Bộ",
+      "cat": "culture",
+      "tags": [
+        "bảo tàng",
+        "áo dài",
+        "lịch sử"
+      ],
+      "area": "Quận 3",
+      "region": "hcm",
+      "dest": null,
+      "address": "202 Võ Thị Sáu, Quận 3",
+      "lat": 10.785,
+      "lng": 106.6865,
+      "desc": "Bảo tàng về phụ nữ miền Nam với các bộ sưu tập áo dài, trang sức, nghề dệt và chuyện những nữ chiến sĩ. Ít khách, mát, hợp ghé chừng một tiếng.",
+      "hours": "07:30-17:00",
+      "open": [
+        7.5,
+        17
+      ],
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 1,
+      "cost": null,
+      "indoor": true,
+      "vibes": [
+        "van-hoa",
+        "yen-tinh"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Gửi xe trong sân. Có thể ghép với Bảo tàng Chứng tích Chiến tranh cách đó khoảng 1 km.",
+      "src": "https://vinwonders.com/?p=132191"
+    },
+    {
+      "id": "pho-di-bo-nguyen-hue",
+      "name": "Phố đi bộ Nguyễn Huệ",
+      "cat": "fun",
+      "tags": [
+        "phố đi bộ",
+        "trung tâm",
+        "nhạc nước"
+      ],
+      "area": "Quận 1",
+      "region": "hcm",
+      "dest": null,
+      "address": "Đường Nguyễn Huệ, Quận 1",
+      "lat": 10.7741,
+      "lng": 106.7036,
+      "desc": "Quảng trường đi bộ dài từ UBND Thành phố ra bến Bạch Đằng, tối có nhạc nước, nghệ sĩ đường phố và rất nhiều người ra hóng gió. Đi tiếp ra công viên bến Bạch Đằng ngắm sông.",
+      "hours": "Cả ngày, vui nhất buổi tối",
+      "open": [
+        0,
+        24
+      ],
+      "best": [
+        "hoang-hon",
+        "toi"
+      ],
+      "dur": 1.5,
+      "cost": [
+        0,
+        100
+      ],
+      "indoor": false,
+      "vibes": [
+        "nao-nhiet",
+        "ngam-canh",
+        "chill"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Gửi xe máy ở hầm các toà nhà quanh đó hoặc bãi trên Tôn Đức Thắng. Tối cuối tuần và lễ rất đông, có đợt cấm xe.",
+      "src": "https://vietnamcoracle.com/the-cafe-apartment-on-saigons-walking-street"
+    },
+    {
+      "id": "chung-cu-42-nguyen-hue",
+      "name": "Chung cư cà phê 42 Nguyễn Huệ",
+      "cat": "fun",
+      "tags": [
+        "chung cư cũ",
+        "cà phê",
+        "ngắm phố đi bộ"
+      ],
+      "area": "Quận 1",
+      "region": "hcm",
+      "dest": null,
+      "address": "42 Nguyễn Huệ, Quận 1",
+      "lat": 10.7739,
+      "lng": 106.7044,
+      "desc": "Chung cư chín tầng thập niên 60 biến thành toà nhà toàn quán cà phê, tiệm thời trang, mỗi ban công một kiểu, nhìn thẳng xuống phố đi bộ.",
+      "hours": "Các quán thường mở 08:00-22:00",
+      "open": [
+        8,
+        22
+      ],
+      "best": [
+        "chieu",
+        "hoang-hon",
+        "toi"
+      ],
+      "dur": 1.5,
+      "cost": [
+        50,
+        120
+      ],
+      "indoor": true,
+      "vibes": [
+        "chill",
+        "song-ao",
+        "ngam-canh"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban"
+      ],
+      "months": null,
+      "tips": "Đi thang máy mất phí nhỏ (nhiều quán trừ lại vào hoá đơn), leo thang bộ thì miễn phí. Nên chọn quán có ban công tầng cao.",
+      "src": "https://vietnamcoracle.com/the-cafe-apartment-on-saigons-walking-street"
+    },
+    {
+      "id": "pho-tay-bui-vien",
+      "name": "Phố Tây Bùi Viện",
+      "cat": "fun",
+      "tags": [
+        "phố tây",
+        "bar",
+        "về đêm"
+      ],
+      "area": "Quận 1",
+      "region": "hcm",
+      "dest": null,
+      "address": "Đường Bùi Viện, Quận 1",
+      "lat": 10.7675,
+      "lng": 106.6935,
+      "desc": "Khu phố ba lô ồn ào nhất Sài Gòn với bar, pub, quán nhậu vỉa hè và nhạc mở hết cỡ. Tới đây để ngồi ghế nhựa uống bia và nhìn đủ kiểu người qua lại.",
+      "hours": "Nhộn nhịp từ tối đến khuya",
+      "open": [
+        18,
+        2
+      ],
+      "best": [
+        "toi",
+        "khuya"
+      ],
+      "dur": 2,
+      "cost": [
+        50,
+        300
+      ],
+      "indoor": false,
+      "vibes": [
+        "nao-nhiet",
+        "an-uong"
+      ],
+      "who": [
+        "ban",
+        "doi"
+      ],
+      "months": null,
+      "tips": "Gửi xe ở các bãi trên Đề Thám, Trần Hưng Đạo rồi đi bộ vào. Giữ kỹ điện thoại, ví; hỏi giá trước khi gọi món.",
+      "src": "https://www.vietnamtourism.com/vi/pho-bui-vien-thanh-pho-ho-chi-minh-gio-mo-cua-gia-ca-an-toan"
+    },
+    {
+      "id": "cong-vien-van-hoa-dam-sen",
+      "name": "Công viên Văn hoá Đầm Sen",
+      "cat": "fun",
+      "tags": [
+        "công viên giải trí",
+        "trò chơi",
+        "gia đình"
+      ],
+      "area": "Quận 11",
+      "region": "hcm",
+      "dest": null,
+      "address": "3 Hoà Bình, Quận 11",
+      "lat": 10.7672,
+      "lng": 106.6394,
+      "desc": "Công viên giải trí lâu đời với hồ nước lớn, tàu lượn, vườn thú nhỏ, thuỷ cung và hàng chục trò cảm giác mạnh. Cây xanh nhiều nên đi bộ cả ngày vẫn dễ chịu.",
+      "hours": "Thứ 2-6 07:30-18:00; thứ 7, CN 07:00-18:00",
+      "open": [
+        7.5,
+        18
+      ],
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 4,
+      "cost": [
+        160,
+        300
+      ],
+      "indoor": false,
+      "vibes": [
+        "nao-nhiet",
+        "van-dong"
+      ],
+      "who": [
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Vé vào cổng khoảng 160k, vé trọn gói trò chơi khoảng 300k. Cuối tuần và lễ rất đông, nên tới lúc mở cửa.",
+      "src": "https://mia.vn/cam-nang-du-lich/dam-sen-kho-13079"
+    },
+    {
+      "id": "cong-vien-nuoc-dam-sen",
+      "name": "Công viên nước Đầm Sen",
+      "cat": "fun",
+      "tags": [
+        "công viên nước",
+        "máng trượt",
+        "giải nhiệt"
+      ],
+      "area": "Quận 11",
+      "region": "hcm",
+      "dest": null,
+      "address": "3 Hoà Bình, Quận 11",
+      "lat": 10.7689,
+      "lng": 106.6362,
+      "desc": "Công viên nước giữa nội thành với hồ tạo sóng, dòng sông lười và nhiều máng trượt từ nhẹ đến thót tim. Lựa chọn nhanh gọn cho ngày nóng.",
+      "hours": "08:30-18:00 (bán vé đến 16:30)",
+      "open": [
+        8.5,
+        18
+      ],
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 4,
+      "cost": [
+        160,
+        200
+      ],
+      "indoor": false,
+      "vibes": [
+        "van-dong",
+        "nao-nhiet",
+        "mao-hiem"
+      ],
+      "who": [
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Vé tính theo chiều cao (trên 1m4 khoảng 200k). Mang đồ bơi, thuê tủ khoá tại chỗ; trò chơi dừng khoảng 17:30.",
+      "src": "https://www.vietnamtourism.com/vi/cong-vien-nuoc-dam-sen-o-tp-hcm-gia-ve-duong-truot-va-gio-mo"
+    },
+    {
+      "id": "khu-du-lich-suoi-tien",
+      "name": "Khu du lịch Văn hoá Suối Tiên",
+      "cat": "fun",
+      "tags": [
+        "công viên giải trí",
+        "biển nhân tạo",
+        "metro"
+      ],
+      "area": "Thủ Đức",
+      "region": "hcm",
+      "dest": null,
+      "address": "120 Xa lộ Hà Nội, Thủ Đức",
+      "lat": 10.866,
+      "lng": 106.803,
+      "desc": "Công viên chủ đề truyền thuyết Việt với tượng khổng lồ, biển Tiên Đồng nhân tạo, hồ cá sấu và nhiều trò chơi. Hơi sến nhưng vui kiểu rất riêng.",
+      "hours": "Thứ 2-6 08:30-17:30; thứ 7, CN 08:00-18:00",
+      "open": [
+        8,
+        17.5
+      ],
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 5,
+      "cost": [
+        150,
+        400
+      ],
+      "indoor": false,
+      "vibes": [
+        "nao-nhiet",
+        "van-dong"
+      ],
+      "who": [
+        "ban",
+        "gia-dinh",
+        "doi"
+      ],
+      "months": null,
+      "tips": "Chạy xe máy theo Xa lộ Hà Nội hoặc đi metro số 1 về cuối tuyến (hỏi nhân viên ga nên xuống ga nào gần cổng nhất). Vé cổng khoảng 150k, từng trò tính thêm 20-60k.",
+      "src": "https://www.vietnamtourism.com/vi/cong-vien-suoi-tien-ve-tro-choi-ho-ca-sau-va-chuyen-metro-tu"
+    },
+    {
+      "id": "thao-cam-vien-sai-gon",
+      "name": "Thảo Cầm Viên Sài Gòn",
+      "cat": "fun",
+      "tags": [
+        "sở thú",
+        "cây cổ thụ",
+        "gia đình"
+      ],
+      "area": "Quận 1",
+      "region": "hcm",
+      "dest": null,
+      "address": "2 Nguyễn Bỉnh Khiêm, Quận 1",
+      "lat": 10.7875,
+      "lng": 106.7053,
+      "desc": "Vườn thú và vườn bách thảo hơn 160 năm tuổi ngay trung tâm, cây cổ thụ rợp bóng. Người Sài Gòn hay trải bạt picnic dưới gốc cây vào cuối tuần.",
+      "hours": "07:00-17:00",
+      "open": [
+        7,
+        17
+      ],
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 2.5,
+      "cost": [
+        60,
+        60
+      ],
+      "indoor": false,
+      "vibes": [
+        "thien-nhien",
+        "chill"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Vé người lớn khoảng 60k. Gửi xe ở cổng Nguyễn Bỉnh Khiêm; mang theo bạt và đồ ăn nhẹ nếu muốn picnic.",
+      "src": "https://mia.vn/cam-nang-du-lich/thao-cam-vien-sai-gon-12439"
+    },
+    {
+      "id": "landmark-81-skyview",
+      "name": "Landmark 81 SkyView",
+      "cat": "fun",
+      "tags": [
+        "đài quan sát",
+        "ngắm thành phố",
+        "hoàng hôn"
+      ],
+      "area": "Bình Thạnh",
+      "region": "hcm",
+      "dest": null,
+      "address": "720A Điện Biên Phủ, Bình Thạnh (tầng 79-81)",
+      "lat": 10.795,
+      "lng": 106.7219,
+      "desc": "Đài quan sát cao nhất Việt Nam ở tầng 79-81, nhìn trọn khúc sông Sài Gòn uốn quanh Thủ Thiêm, có thêm trò thực tế ảo và sân ngoài trời.",
+      "hours": "Khoảng 09:00-22:00",
+      "open": [
+        9,
+        22
+      ],
+      "best": [
+        "hoang-hon",
+        "toi"
+      ],
+      "dur": 1.5,
+      "cost": [
+        420,
+        500
+      ],
+      "indoor": true,
+      "vibes": [
+        "ngam-canh",
+        "lang-man",
+        "song-ao"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Giá ghi nhận là vé combo (khoảng 420k ngày thường, 500k cuối tuần), nên xem lại trước khi đi. Lên lúc 17h để xem cả hoàng hôn lẫn thành phố lên đèn; gửi xe hầm Vincom.",
+      "src": "https://mia.vn/cam-nang-du-lich/landmark-81-skyview-19792"
+    },
+    {
+      "id": "bitexco-saigon-skydeck",
+      "name": "Saigon Skydeck (Bitexco)",
+      "cat": "fun",
+      "tags": [
+        "đài quan sát",
+        "trung tâm",
+        "ngắm thành phố"
+      ],
+      "area": "Quận 1",
+      "region": "hcm",
+      "dest": null,
+      "address": "36 Hồ Tùng Mậu, Quận 1 (tầng 49)",
+      "lat": 10.7717,
+      "lng": 106.7043,
+      "desc": "Đài quan sát tầng 49 toà tháp búp sen, nhìn rất gần phố đi bộ Nguyễn Huệ, sông Sài Gòn và các mái nhà cũ của Quận 1.",
+      "hours": "09:30-21:30",
+      "open": [
+        9.5,
+        21.5
+      ],
+      "best": [
+        "hoang-hon",
+        "toi"
+      ],
+      "dur": 1,
+      "cost": [
+        240,
+        240
+      ],
+      "indoor": true,
+      "vibes": [
+        "ngam-canh",
+        "lang-man"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Vé người lớn khoảng 240k (ghi nhận tháng 10/2026). Thấp hơn Landmark 81 nhưng ở ngay trung tâm, nhìn phố rõ hơn.",
+      "src": "https://www.vietnamtourism.com/vi/thap-bitexco-va-saigon-skydeck-lich-su-tam-nhin-ve-va-danh"
+    },
+    {
+      "id": "saigon-waterbus",
+      "name": "Buýt sông Saigon Waterbus",
+      "cat": "fun",
+      "tags": [
+        "đi tàu",
+        "sông sài gòn",
+        "giá rẻ"
+      ],
+      "area": "Quận 1",
+      "region": "hcm",
+      "dest": null,
+      "address": "Ga tàu thuỷ Bạch Đằng, 10B Tôn Đức Thắng, Quận 1",
+      "lat": 10.7748,
+      "lng": 106.7069,
+      "desc": "Tàu buýt vàng chạy trên sông Sài Gòn từ bến Bạch Đằng qua Bình An, Thanh Đa, Hiệp Bình Chánh tới Linh Đông, mỗi chiều khoảng 45 phút. Cách rẻ nhất để ngắm thành phố từ mặt nước.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "chieu",
+        "hoang-hon"
+      ],
+      "dur": 2,
+      "cost": [
+        15,
+        30
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "ngam-canh",
+        "chill",
+        "lang-man"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Khoảng 15k một lượt. Chuyến hoàng hôn cuối tuần hay hết vé, nên mua online hoặc ra quầy sớm; nhớ xem giờ chuyến về. Vé không đổi trả.",
+      "src": "https://vinwonders.com/vi/wonderpedia/news/xe-buyt-song-sai-gon-review-lich-trinh-gia-ve-moi-nhat/"
+    },
+    {
+      "id": "metro-so-1-ben-thanh-suoi-tien",
+      "name": "Metro số 1 Bến Thành - Suối Tiên",
+      "cat": "fun",
+      "tags": [
+        "metro",
+        "trải nghiệm",
+        "ngắm thành phố"
+      ],
+      "area": "Quận 1",
+      "region": "hcm",
+      "dest": null,
+      "address": "Ga Bến Thành, Quận 1",
+      "lat": 10.7718,
+      "lng": 106.6983,
+      "desc": "Tuyến metro đầu tiên của thành phố, dài gần 20 km với 14 ga. Đoạn trên cao qua Thảo Điền, sông Sài Gòn nhìn rất đã; ghé được ga Nhà hát Thành phố, Ba Son, Thảo Điền, Suối Tiên.",
+      "hours": "Khoảng 05:00-23:00",
+      "open": [
+        5,
+        23
+      ],
+      "best": [
+        "chieu",
+        "hoang-hon"
+      ],
+      "dur": 1.5,
+      "cost": [
+        7,
+        20
+      ],
+      "indoor": true,
+      "vibes": [
+        "kham-pha",
+        "ngam-canh"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Gửi xe máy ở bãi ga Bến Thành hoặc các ga trên cao. Vé lượt khoảng 7-20k tuỳ quãng, có vé ngày đi không giới hạn; trả bằng thẻ hoặc mã QR nhanh hơn.",
+      "src": "https://mia.vn/cam-nang-du-lich/tuyen-metro-so-1-ben-thanh-suoi-tien-17298"
+    },
+    {
+      "id": "xe-buyt-hai-tang-ngam-canh",
+      "name": "Xe buýt hai tầng ngắm cảnh Sài Gòn",
+      "cat": "fun",
+      "tags": [
+        "xe buýt mui trần",
+        "ngắm phố",
+        "trung tâm"
+      ],
+      "area": "Quận 1",
+      "region": "hcm",
+      "dest": null,
+      "address": "Điểm đón trước Bưu điện Trung tâm, Công xã Paris, Quận 1",
+      "lat": 10.78,
+      "lng": 106.6996,
+      "desc": "Xe buýt hai tầng mui trần chạy vòng qua các công trình trung tâm, có thuyết minh tự động. Hợp lúc có người thân từ quê lên muốn ngắm phố mà không phải đi bộ.",
+      "hours": "Khoảng 09:00-22:00",
+      "open": [
+        9,
+        22
+      ],
+      "best": [
+        "chieu",
+        "toi"
+      ],
+      "dur": 1,
+      "cost": null,
+      "indoor": "mixed",
+      "vibes": [
+        "ngam-canh",
+        "chill"
+      ],
+      "who": [
+        "doi",
+        "gia-dinh",
+        "ban"
+      ],
+      "months": null,
+      "tips": "Giá tham khảo từ khoảng 150k một lượt, mua tại điểm đón hoặc online; tháng 7/2026 thành phố có thêm tuyến xe hai tầng mới. Đi chuyến chiều tối cho mát.",
+      "src": "https://mia.vn/cam-nang-du-lich/xe-buyt-2-tang-hop-on-hop-off-sai-gon-14240"
+    },
+    {
+      "id": "cho-ben-thanh",
+      "name": "Chợ Bến Thành",
+      "cat": "fun",
+      "tags": [
+        "chợ",
+        "biểu tượng",
+        "ăn vặt"
+      ],
+      "area": "Quận 1",
+      "region": "hcm",
+      "dest": null,
+      "address": "Đường Lê Lợi, Quận 1",
+      "lat": 10.7725,
+      "lng": 106.698,
+      "desc": "Ngôi chợ biểu tượng với tháp đồng hồ cửa Nam. Bên trong bán đủ thứ từ vải, đồ khô, quà lưu niệm đến khu hàng ăn với chè, bún, gỏi cuốn.",
+      "hours": "Khoảng 07:00-22:00 (khu hàng ăn mở sớm hơn)",
+      "open": [
+        7,
+        22
+      ],
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 1.5,
+      "cost": [
+        30,
+        200
+      ],
+      "indoor": true,
+      "vibes": [
+        "an-uong",
+        "nao-nhiet",
+        "kham-pha"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Giá nói thách cho khách du lịch, cứ trả giá thoải mái. Ga metro Bến Thành ở ngay trước chợ, tiện đi tiếp tuyến số 1.",
+      "src": "https://vinwonders.com/vi/wonderpedia/news/cho-ben-thanh-thien-duong-mua-sam-am-thuc/"
+    },
+    {
+      "id": "cho-binh-tay",
+      "name": "Chợ Bình Tây (Chợ Lớn mới)",
+      "cat": "fun",
+      "tags": [
+        "chợ lớn",
+        "người hoa",
+        "kiến trúc"
+      ],
+      "area": "Quận 6",
+      "region": "hcm",
+      "dest": null,
+      "address": "57A Tháp Mười, Quận 6",
+      "lat": 10.7497,
+      "lng": 106.6508,
+      "desc": "Chợ đầu mối gần trăm tuổi do ông Quách Đàm xây, mái ngói kiểu Hoa và sân trong có tháp đồng hồ. Đi một vòng xem đồ khô, bánh mứt rồi ăn sáng kiểu Chợ Lớn.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang"
+      ],
+      "dur": 1.5,
+      "cost": [
+        30,
+        150
+      ],
+      "indoor": true,
+      "vibes": [
+        "kham-pha",
+        "an-uong",
+        "van-hoa"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Chợ chủ yếu bán sỉ và họp ban ngày, đi buổi sáng là vui nhất. Từ đây chạy vài phút là tới cụm hội quán người Hoa ở Quận 5.",
+      "src": "https://vinwonders.com/vi/wonderpedia/news/china-town-sai-gon/"
+    },
+    {
+      "id": "cho-hoa-ho-thi-ky",
+      "name": "Chợ hoa và phố ẩm thực Hồ Thị Kỷ",
+      "cat": "fun",
+      "tags": [
+        "chợ hoa",
+        "ăn vặt",
+        "về đêm"
+      ],
+      "area": "Quận 10",
+      "region": "hcm",
+      "dest": null,
+      "address": "Hẻm 52 Hồ Thị Kỷ, Quận 10",
+      "lat": 10.764,
+      "lng": 106.6772,
+      "desc": "Chợ hoa sỉ lớn nhất thành phố họp gần như suốt ngày đêm, sát bên là con hẻm ăn vặt đủ món Việt, Campuchia, Hàn với giá sinh viên.",
+      "hours": "Chợ hoa gần như cả ngày đêm; phố ăn vặt đông từ chiều tối",
+      "open": [
+        0,
+        24
+      ],
+      "best": [
+        "toi",
+        "khuya"
+      ],
+      "dur": 1.5,
+      "cost": [
+        30,
+        150
+      ],
+      "indoor": false,
+      "vibes": [
+        "an-uong",
+        "nao-nhiet",
+        "kham-pha"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Hẻm hẹp và rất đông, gửi xe ở bãi đầu hẻm rồi đi bộ. Sau 22h là lúc hoa về nhiều và rẻ.",
+      "src": "https://www.vietnamairlines.com/kh/vi/useful-information/travel-guide/cho-ho-thi-ky"
+    },
+    {
+      "id": "pho-nhat-le-thanh-ton",
+      "name": "Phố Nhật Lê Thánh Tôn (Little Japan)",
+      "cat": "fun",
+      "tags": [
+        "phố nhật",
+        "ramen",
+        "hẻm nhỏ"
+      ],
+      "area": "Quận 1",
+      "region": "hcm",
+      "dest": null,
+      "address": "Hẻm 15B và 8A Lê Thánh Tôn - Thái Văn Lung, Quận 1",
+      "lat": 10.781,
+      "lng": 106.7048,
+      "desc": "Mấy con hẻm treo đèn lồng với hàng chục quán ramen, izakaya, sushi, bar nhỏ do người Nhật mở. Đi lạc trong hẻm đã là một trải nghiệm.",
+      "hours": "Nhộn nhịp 17:00-22:00, bar mở khuya hơn",
+      "open": [
+        17,
+        22
+      ],
+      "best": [
+        "toi"
+      ],
+      "dur": 2,
+      "cost": [
+        100,
+        400
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "an-uong",
+        "kham-pha",
+        "chill"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban"
+      ],
+      "months": null,
+      "tips": "Hẻm không có chỗ đậu xe, nên gửi ở đường Thi Sách hoặc hầm toà nhà gần đó rồi đi bộ. Ramen từ khoảng 100k một tô.",
+      "src": "https://vinwonders.com/vi/wonderpedia/news/pho-nhat-sai-gon/"
+    },
+    {
+      "id": "ho-ban-nguyet-cau-anh-sao",
+      "name": "Hồ Bán Nguyệt, cầu Ánh Sao và phố Hàn Phú Mỹ Hưng",
+      "cat": "fun",
+      "tags": [
+        "dạo hồ",
+        "phố hàn",
+        "phú mỹ hưng"
+      ],
+      "area": "Quận 7",
+      "region": "hcm",
+      "dest": null,
+      "address": "Tôn Dật Tiên, Phú Mỹ Hưng, Quận 7",
+      "lat": 10.7236,
+      "lng": 106.7185,
+      "desc": "Bờ hồ rộng thoáng với cầu đi bộ Ánh Sao lên đèn mỗi tối, sát Crescent Mall. Chạy thêm vài phút là khu Sky Garden với cả dãy quán nướng, gà rán, cà phê kiểu Hàn.",
+      "hours": "Cả ngày, đẹp nhất chiều tối",
+      "open": [
+        0,
+        24
+      ],
+      "best": [
+        "hoang-hon",
+        "toi"
+      ],
+      "dur": 2,
+      "cost": [
+        0,
+        300
+      ],
+      "indoor": false,
+      "vibes": [
+        "chill",
+        "lang-man",
+        "ngam-canh",
+        "an-uong"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Gửi xe ở hầm Crescent Mall. Từ trung tâm chạy đường Nguyễn Hữu Thọ hoặc cầu Kênh Tẻ - Nguyễn Văn Linh, khoảng 25-30 phút.",
+      "src": "https://mia.vn/cam-nang-du-lich/ho-ban-nguyet-sai-gon-12308"
+    },
+    {
+      "id": "khu-thao-dien",
+      "name": "Dạo khu Thảo Điền",
+      "cat": "fun",
+      "tags": [
+        "khu phố tây",
+        "cà phê",
+        "ven sông"
+      ],
+      "area": "Thủ Đức",
+      "region": "hcm",
+      "dest": null,
+      "address": "Đường Xuân Thuỷ - Thảo Điền - Quốc Hương, Thảo Điền, Thủ Đức",
+      "lat": 10.804,
+      "lng": 106.734,
+      "desc": "Khu phố ven sông đông người nước ngoài, dày đặc quán cà phê trong biệt thự sân vườn, tiệm bánh, nhà hàng đủ các nước, tiệm đồ thủ công và vài bar ẩn.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang",
+        "chieu",
+        "toi"
+      ],
+      "dur": 3,
+      "cost": [
+        80,
+        400
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "chill",
+        "an-uong",
+        "kham-pha"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Đi metro tới ga Thảo Điền hoặc chạy xe qua cầu Sài Gòn. Đường trong khu nhỏ, giờ tan tầm hay kẹt và mùa mưa dễ ngập khi triều cường.",
+      "src": "https://vietcetera.com/en/a-day-in-thao-dien-saigons-cool-neighborhood"
+    },
+    {
+      "id": "city-park-the-global-city",
+      "name": "City Park - The Global City",
+      "cat": "fun",
+      "tags": [
+        "nhạc nước",
+        "khu vui chơi",
+        "mới"
+      ],
+      "area": "Thủ Đức",
+      "region": "hcm",
+      "dest": null,
+      "address": "Đường Đỗ Xuân Hợp, An Phú, Thủ Đức",
+      "lat": 10.796,
+      "lng": 106.773,
+      "desc": "Tổ hợp vui chơi ngoài trời ở khu đô thị The Global City với kênh đào nhạc nước, khu trò chơi, đường đua go-kart và dãy nhà phố thương mại để dạo, ăn uống.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "chieu",
+        "toi"
+      ],
+      "dur": 3,
+      "cost": [
+        50,
+        100
+      ],
+      "indoor": false,
+      "vibes": [
+        "nao-nhiet",
+        "song-ao",
+        "chill"
+      ],
+      "who": [
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Vé cổng tham khảo khoảng 50k ngày thường, 100k sau 17h và cuối tuần; trò chơi tính riêng. Nhạc nước diễn buổi tối, xem lịch trên fanpage. Đi Mai Chí Thọ rồi rẽ Đỗ Xuân Hợp.",
+      "src": "https://mia.vn/cam-nang-du-lich/city-park-the-global-city-co-gi-21348"
+    },
+    {
+      "id": "cong-vien-vinhomes-grand-park",
+      "name": "Công viên Vinhomes Grand Park và VinWonders",
+      "cat": "fun",
+      "tags": [
+        "công viên lớn",
+        "khu vui chơi",
+        "thủ đức"
+      ],
+      "area": "Thủ Đức",
+      "region": "hcm",
+      "dest": null,
+      "address": "Nguyễn Xiển, Long Bình, Thủ Đức",
+      "lat": 10.842,
+      "lng": 106.838,
+      "desc": "Công viên 36 ha trong khu đô thị Vinhomes Grand Park với hồ, vườn Nhật, khu thể thao ngoài trời, công viên ánh sáng buổi tối và khu trò chơi VinWonders.",
+      "hours": "Công viên 05:30-21:30; VinWonders mở từ chiều (16:00 ngày thường, 13:00 cuối tuần) đến 21:00",
+      "open": [
+        5.5,
+        21.5
+      ],
+      "best": [
+        "chieu",
+        "toi"
+      ],
+      "dur": 3,
+      "cost": null,
+      "indoor": false,
+      "vibes": [
+        "chill",
+        "nao-nhiet",
+        "thien-nhien"
+      ],
+      "who": [
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Cách trung tâm khoảng 25 km, ghép được với chùa Bửu Long cùng đường Nguyễn Xiển. Khách ngoài có thể phải mua vé một số khu, giá thay đổi theo mùa sự kiện.",
+      "src": "https://vinwonders.com/vi/grand-park/"
+    },
+    {
+      "id": "cinestar-quoc-thanh",
+      "name": "Rạp Cinestar Quốc Thanh",
+      "cat": "fun",
+      "tags": [
+        "rạp phim",
+        "sinh viên",
+        "trung tâm"
+      ],
+      "area": "Quận 1",
+      "region": "hcm",
+      "dest": null,
+      "address": "271 Nguyễn Trãi, Quận 1",
+      "lat": 10.7634,
+      "lng": 106.687,
+      "desc": "Rạp phim quen thuộc của học sinh sinh viên Sài Gòn, vé mềm hơn các cụm rạp trong trung tâm thương mại và hay chiếu phim Việt sớm.",
+      "hours": "08:00-23:00",
+      "open": [
+        8,
+        23
+      ],
+      "best": [
+        "chieu",
+        "toi"
+      ],
+      "dur": 2.5,
+      "cost": null,
+      "indoor": true,
+      "vibes": [
+        "chill"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Có bãi xe máy ngay tại rạp. Cuối tuần nên đặt vé trước qua app; xem xong có cả dãy quán ăn trên Nguyễn Trãi.",
+      "src": "https://momo.vn/cinema/rap/cinestar/cinestar-quoc-thanh-201"
+    },
+    {
+      "id": "hao-si-phuong",
+      "name": "Hẻm Hào Sĩ Phường",
+      "cat": "fun",
+      "tags": [
+        "hẻm người hoa",
+        "chợ lớn",
+        "hoài cổ"
+      ],
+      "area": "Quận 5",
+      "region": "hcm",
+      "dest": null,
+      "address": "206 Trần Hưng Đạo, Quận 5",
+      "lat": 10.7527,
+      "lng": 106.665,
+      "desc": "Con hẻm chung cư hơn trăm năm của người Hoa, tường sơn màu, cầu thang xoắn và bàn thờ trước cửa nhà, như một cảnh phim Hồng Kông cũ.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 0.5,
+      "cost": [
+        0,
+        0
+      ],
+      "indoor": false,
+      "vibes": [
+        "van-hoa",
+        "kham-pha",
+        "yen-tinh"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban"
+      ],
+      "months": null,
+      "tips": "Người dân vẫn sống ở đây và đã treo bảng hạn chế chụp ảnh, nên chỉ đi dạo nhẹ nhàng, nói nhỏ. Kết hợp ăn hủ tiếu, chè ở Chợ Lớn ngay quanh đó.",
+      "src": "https://mia.vn/cam-nang-du-lich/hao-si-phuong-sai-gon-18313"
+    },
+    {
+      "id": "pho-long-den-luong-nhu-hoc",
+      "name": "Phố lồng đèn Lương Nhữ Học",
+      "cat": "fun",
+      "tags": [
+        "trung thu",
+        "lồng đèn",
+        "chợ lớn"
+      ],
+      "area": "Quận 5",
+      "region": "hcm",
+      "dest": null,
+      "address": "Đường Lương Nhữ Học, Quận 5",
+      "lat": 10.753,
+      "lng": 106.661,
+      "desc": "Con phố ở Chợ Lớn bán đồ trang trí lễ hội quanh năm, riêng khoảng một tháng trước Trung thu thì treo kín lồng đèn, tối nào cũng đông nghịt người chụp ảnh.",
+      "hours": "Mùa Trung thu đông nhất buổi tối",
+      "open": null,
+      "best": [
+        "toi"
+      ],
+      "dur": 1.5,
+      "cost": [
+        0,
+        100
+      ],
+      "indoor": false,
+      "vibes": [
+        "nao-nhiet",
+        "song-ao",
+        "van-hoa"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": [
+        8,
+        9
+      ],
+      "tips": "Chỉ rực rỡ vào mùa Trung thu (tháng 8 âm lịch). Rất đông, gửi xe ở đường lân cận rồi đi bộ và giữ kỹ đồ.",
+      "src": "https://tuoitre.vn/pho-long-den-ron-rang-don-trung-thu-som-ban-tre-va-gia-dinh-no-nuc-check-in-20250914140122406.htm"
+    },
+    {
+      "id": "khu-du-lich-binh-quoi-1",
+      "name": "Khu du lịch Bình Quới 1",
+      "cat": "fun",
+      "tags": [
+        "buffet miền tây",
+        "ven sông",
+        "đờn ca tài tử"
+      ],
+      "area": "Bình Thạnh",
+      "region": "hcm",
+      "dest": null,
+      "address": "1147 Bình Quới, Bình Thạnh",
+      "lat": 10.8312,
+      "lng": 106.7335,
+      "desc": "Khu vườn dừa nước ven sông Sài Gòn trên bán đảo Thanh Đa, nổi tiếng với buffet Khẩn hoang Nam Bộ gồm cả trăm món quê và đờn ca tài tử.",
+      "hours": "Buffet buổi tối cuối tuần, khoảng 17:00-20:30",
+      "open": [
+        17,
+        20.5
+      ],
+      "best": [
+        "hoang-hon",
+        "toi"
+      ],
+      "dur": 2.5,
+      "cost": [
+        280,
+        440
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "an-uong",
+        "chill",
+        "thien-nhien"
+      ],
+      "who": [
+        "gia-dinh",
+        "ban",
+        "doi"
+      ],
+      "months": null,
+      "tips": "Buffet khoảng 439k người lớn, chưa gồm nước; nên gọi đặt bàn và hỏi lại lịch. Đường Bình Quới là đường cụt một lối vào, cuối tuần hay kẹt ở cầu Kinh.",
+      "src": "https://mia.vn/cam-nang-du-lich/co-gi-tai-khu-du-lich-binh-quoi-12468"
+    },
+    {
+      "id": "push-climbing-cwall",
+      "name": "Push Climbing - CWALL (Crescent Wall)",
+      "cat": "activity",
+      "tags": [
+        "leo tường",
+        "bouldering",
+        "trong nhà"
+      ],
+      "area": "Quận 7",
+      "region": "hcm",
+      "dest": null,
+      "address": "101 Tôn Dật Tiên, Phú Mỹ Hưng, Quận 7",
+      "lat": 10.7289,
+      "lng": 106.7189,
+      "desc": "Phòng leo núi trong nhà của Push Climbing, đơn vị đứng sau giải Rocktober hằng năm, có tường leo dây cao và khu bouldering, nhận cả người mới.",
+      "hours": "10:00-22:00",
+      "open": [
+        10,
+        22
+      ],
+      "best": [
+        "chieu",
+        "toi"
+      ],
+      "dur": 2,
+      "cost": [
+        285,
+        385
+      ],
+      "indoor": true,
+      "vibes": [
+        "van-dong",
+        "mao-hiem"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban"
+      ],
+      "months": null,
+      "tips": "Vé lượt tham khảo khoảng 285k đã gồm thuê đồ. Lần đầu nên đăng ký buổi có hướng dẫn; mặc đồ thể thao co giãn.",
+      "src": "https://www.pushclimbing.vn/"
+    },
+    {
+      "id": "vertical-academy",
+      "name": "Vertical Academy",
+      "cat": "activity",
+      "tags": [
+        "leo tường",
+        "bouldering",
+        "lớp cho người mới"
+      ],
+      "area": "Thủ Đức",
+      "region": "hcm",
+      "dest": null,
+      "address": "789D đường số 1, Bình An, Quận 2 cũ",
+      "lat": 10.7915,
+      "lng": 106.73,
+      "desc": "Phòng leo núi lâu năm của cộng đồng leo núi Sài Gòn, có tường leo dây và hai khu bouldering, không khí thân thiện với người mới.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "chieu",
+        "toi"
+      ],
+      "dur": 2,
+      "cost": [
+        180,
+        180
+      ],
+      "indoor": true,
+      "vibes": [
+        "van-dong",
+        "mao-hiem"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban"
+      ],
+      "months": null,
+      "tips": "Vé ngày tham khảo khoảng 180k. Phòng từng chuyển địa điểm và các nguồn ghi giờ mở khác nhau, nên nhắn fanpage hỏi địa chỉ, giờ trước khi chạy qua.",
+      "src": "https://vinwonders.com/vi/wonderpedia/news/leo-nui-trong-nha-tphcm/"
+    },
+    {
+      "id": "vincom-ice-rink-landmark-81",
+      "name": "Sân trượt băng Vincom Ice Rink Landmark 81",
+      "cat": "activity",
+      "tags": [
+        "trượt băng",
+        "trong nhà",
+        "mát lạnh"
+      ],
+      "area": "Bình Thạnh",
+      "region": "hcm",
+      "dest": null,
+      "address": "Tầng B1 Landmark 81, 720A Điện Biên Phủ, Bình Thạnh",
+      "lat": 10.795,
+      "lng": 106.7219,
+      "desc": "Sân băng trong nhà lớn và chuẩn nhất thành phố, có thuê giày, đồ bảo hộ và xe hải cẩu, chim cánh cụt cho người chưa biết trượt.",
+      "hours": "10:00-22:00",
+      "open": [
+        10,
+        22
+      ],
+      "best": [
+        "chieu",
+        "toi"
+      ],
+      "dur": 2,
+      "cost": null,
+      "indoor": true,
+      "vibes": [
+        "van-dong",
+        "lang-man"
+      ],
+      "who": [
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Bắt buộc mang vớ dài (bán tại quầy khoảng 20k) và nên mặc áo khoác mỏng. Giá vé đổi theo ngày thường, cuối tuần, xem tại quầy; gửi xe hầm Vincom.",
+      "src": "https://vinpearl.com/vi/vincom-ice-rink-diem-truot-bang-o-sai-gon-dat-chuan-quoc-te"
+    },
+    {
+      "id": "megabowl-bowling",
+      "name": "Megabowl Bowling Center",
+      "cat": "activity",
+      "tags": [
+        "bowling",
+        "trong nhà",
+        "nhóm bạn"
+      ],
+      "area": "Thủ Đức",
+      "region": "hcm",
+      "dest": null,
+      "address": "Tầng 2 The CBD Premium Home, 125 Đồng Văn Cống, Quận 2 cũ",
+      "lat": 10.777,
+      "lng": 106.766,
+      "desc": "Sân bowling 16 làn chuẩn thi đấu, hay tổ chức giải phong trào. Nhân viên chỉ cách cầm và thả bóng cho người mới.",
+      "hours": "Thứ 2-5 12:30-22:30; thứ 6-CN 10:00-22:30",
+      "open": [
+        12.5,
+        22.5
+      ],
+      "best": [
+        "chieu",
+        "toi"
+      ],
+      "dur": 2,
+      "cost": [
+        70,
+        150
+      ],
+      "indoor": true,
+      "vibes": [
+        "van-dong",
+        "nao-nhiet"
+      ],
+      "who": [
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Giá tham khảo khoảng 70k một ván, chưa gồm thuê giày. Cuối tuần nên gọi giữ làn trước.",
+      "src": "https://vinwonders.com/vi/wonderpedia/news/choi-bowling-o-sai-gon/"
+    },
+    {
+      "id": "dream-games-aeon-binh-tan",
+      "name": "Dream Games Bowling - Aeon Mall Bình Tân",
+      "cat": "activity",
+      "tags": [
+        "bowling",
+        "khu game",
+        "trung tâm thương mại"
+      ],
+      "area": "Bình Tân",
+      "region": "hcm",
+      "dest": null,
+      "address": "Tầng 1 Aeon Mall Bình Tân, 1 đường số 17A, Bình Tân",
+      "lat": 10.743,
+      "lng": 106.6118,
+      "desc": "Khu giải trí trong Aeon Mall Bình Tân với các làn bowling và cả dãy máy game thùng, tiện ghép với ăn uống, xem phim trong cùng toà nhà.",
+      "hours": "Ngày thường 10:00-22:30; cuối tuần 09:00-22:30",
+      "open": [
+        10,
+        22.5
+      ],
+      "best": [
+        "chieu",
+        "toi"
+      ],
+      "dur": 2,
+      "cost": null,
+      "indoor": true,
+      "vibes": [
+        "van-dong",
+        "nao-nhiet"
+      ],
+      "who": [
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Gửi xe máy trong bãi Aeon. Tối cuối tuần đông, phải chờ làn.",
+      "src": "https://vinwonders.com/vi/wonderpedia/news/choi-bowling-o-sai-gon/"
+    },
+    {
+      "id": "go-kart-city-park-global-city",
+      "name": "Đua go-kart TGC Speedway (City Park)",
+      "cat": "activity",
+      "tags": [
+        "go-kart",
+        "tốc độ",
+        "ngoài trời"
+      ],
+      "area": "Thủ Đức",
+      "region": "hcm",
+      "dest": null,
+      "address": "City Park, The Global City, Đỗ Xuân Hợp, An Phú, Thủ Đức",
+      "lat": 10.7965,
+      "lng": 106.774,
+      "desc": "Đường đua go-kart dài khoảng 1,4 km gồm đoạn trong nhà hơn 400 m và đoạn ngoài trời hơn 900 m, có xe điện và xe xăng, kèm nón và đồ bảo hộ.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "chieu",
+        "toi"
+      ],
+      "dur": 1.5,
+      "cost": null,
+      "indoor": "mixed",
+      "vibes": [
+        "mao-hiem",
+        "van-dong",
+        "nao-nhiet"
+      ],
+      "who": [
+        "doi",
+        "ban"
+      ],
+      "months": null,
+      "tips": "Giá tham khảo từ khoảng 300k một lượt, chưa gồm vé cổng City Park. Muốn lái xe xăng đường ngoài trời nên mang bằng lái; mang giày bít mũi.",
+      "src": "https://mia.vn/cam-nang-du-lich/city-park-the-global-city-co-gi-21348"
+    },
+    {
+      "id": "infinity-racing-vincom-thao-dien",
+      "name": "Infinity Racing (go-kart nhiều tầng)",
+      "cat": "activity",
+      "tags": [
+        "go-kart",
+        "trong nhà",
+        "tốc độ"
+      ],
+      "area": "Thủ Đức",
+      "region": "hcm",
+      "dest": null,
+      "address": "Tầng 5 Vincom Mega Mall Thảo Điền, 161 Võ Nguyên Giáp, Thảo Điền",
+      "lat": 10.8023,
+      "lng": 106.7405,
+      "desc": "Đường đua go-kart điện trong nhà ba tầng đầu tiên ở Việt Nam, dài khoảng 300 m với nhiều khúc cua gắt và dốc; có đường riêng cho trẻ em.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "chieu",
+        "toi"
+      ],
+      "dur": 1,
+      "cost": [
+        300,
+        300
+      ],
+      "indoor": true,
+      "vibes": [
+        "mao-hiem",
+        "van-dong"
+      ],
+      "who": [
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Giá lúc khai trương (5/2025) khoảng 300k một lượt, nay có thể khác. Trời mưa vẫn chơi được; gửi xe hầm Vincom, ga metro Thảo Điền ngay gần.",
+      "src": "https://news.tuoitre.vn/vietnams-first-indoor-multi-level-go-kart-track-opens-in-ho-chi-minh-city-mall-103250531153634252.htm"
+    },
+    {
+      "id": "ban-cung-tinh-vo",
+      "name": "CLB bắn cung Tinh Võ",
+      "cat": "activity",
+      "tags": [
+        "bắn cung",
+        "tính giờ",
+        "người mới"
+      ],
+      "area": "Quận 5",
+      "region": "hcm",
+      "dest": null,
+      "address": "1108 Võ Văn Kiệt, Quận 5",
+      "lat": 10.751,
+      "lng": 106.668,
+      "desc": "Sân bắn cung thể thao tính tiền theo giờ, có huấn luyện viên chỉnh tư thế và cho mượn cung, hợp thử một môn lạ trong buổi chiều.",
+      "hours": "Thứ 2-6 13:00-21:00; thứ 7, CN 09:00-21:00",
+      "open": [
+        13,
+        21
+      ],
+      "best": [
+        "chieu",
+        "toi"
+      ],
+      "dur": 1,
+      "cost": [
+        50,
+        80
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "van-dong",
+        "kham-pha"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban"
+      ],
+      "months": null,
+      "tips": "Giá tham khảo khoảng 50k cho 30 phút, 80k cho 60 phút. Mang áo tay gọn, tóc dài nên buộc lại. Gọi trước để chắc sân đang mở.",
+      "src": "https://vinwonders.com/vi/wonderpedia/news/ban-cung-o-sai-gon/"
+    },
+    {
+      "id": "tran-quan-brother-archery",
+      "name": "Trần Quan Brother Archery Club",
+      "cat": "activity",
+      "tags": [
+        "bắn cung",
+        "ven kênh",
+        "lớp học"
+      ],
+      "area": "Quận 3",
+      "region": "hcm",
+      "dest": null,
+      "address": "946 Trường Sa, Quận 3",
+      "lat": 10.7865,
+      "lng": 106.6775,
+      "desc": "Câu lạc bộ bắn cung ven kênh Nhiêu Lộc, vừa có lượt trải nghiệm cho người mới vừa có lớp dài hạn. Có thêm cơ sở ở 6 Dương Quang Đông, Quận 8.",
+      "hours": "Thứ 2-6 09:30-20:45; thứ 7, CN 09:00-20:45",
+      "open": [
+        9.5,
+        20.75
+      ],
+      "best": [
+        "chieu",
+        "toi"
+      ],
+      "dur": 1,
+      "cost": null,
+      "indoor": "mixed",
+      "vibes": [
+        "van-dong",
+        "kham-pha"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban"
+      ],
+      "months": null,
+      "tips": "Nhắn trước để giữ bia bắn vào cuối tuần và hỏi giá lượt trải nghiệm.",
+      "src": "https://vinwonders.com/vi/wonderpedia/news/ban-cung-o-sai-gon/"
+    },
+    {
+      "id": "ace-escape-room",
+      "name": "ACE Escape Room",
+      "cat": "activity",
+      "tags": [
+        "escape room",
+        "giải đố",
+        "nhóm bạn"
+      ],
+      "area": "Bình Thạnh",
+      "region": "hcm",
+      "dest": null,
+      "address": "285A Nguyễn Văn Đậu, Bình Thạnh",
+      "lat": 10.812,
+      "lng": 106.6945,
+      "desc": "Phòng thoát hiểm nhiều chủ đề từ trinh thám đến kinh dị, điểm riêng là có diễn viên nhập vai (NPC) tương tác trong phòng.",
+      "hours": "09:00-22:30",
+      "open": [
+        9,
+        22.5
+      ],
+      "best": [
+        "chieu",
+        "toi"
+      ],
+      "dur": 1.5,
+      "cost": [
+        150,
+        179
+      ],
+      "indoor": true,
+      "vibes": [
+        "kham-pha",
+        "mao-hiem",
+        "nao-nhiet"
+      ],
+      "who": [
+        "doi",
+        "ban"
+      ],
+      "months": null,
+      "tips": "Mỗi lượt 60 phút, giá theo đầu người và khung giờ. Đi 4-6 người là vừa; đặt lịch trước qua fanpage.",
+      "src": "https://www.greensm.com/vn-vi/news/escape-room-sai-gon"
+    },
+    {
+      "id": "master-escape",
+      "name": "Master Escape Room",
+      "cat": "activity",
+      "tags": [
+        "escape room",
+        "giải đố",
+        "kinh dị"
+      ],
+      "area": "Quận 5",
+      "region": "hcm",
+      "dest": null,
+      "address": "226 Trần Phú, Quận 5",
+      "lat": 10.7585,
+      "lng": 106.6745,
+      "desc": "Hệ thống phòng thoát hiểm đầu tư bối cảnh kỹ, có phòng kinh dị nặng đô lẫn phòng phiêu lưu nhẹ nhàng cho người mới.",
+      "hours": "09:00-23:15",
+      "open": [
+        9,
+        23.25
+      ],
+      "best": [
+        "chieu",
+        "toi"
+      ],
+      "dur": 1.5,
+      "cost": [
+        159,
+        289
+      ],
+      "indoor": true,
+      "vibes": [
+        "kham-pha",
+        "mao-hiem",
+        "nao-nhiet"
+      ],
+      "who": [
+        "doi",
+        "ban"
+      ],
+      "months": null,
+      "tips": "Hỏi kỹ độ khó và mức kinh dị khi đặt. Giá cao hơn vào buổi tối và cuối tuần.",
+      "src": "https://www.greensm.com/vn-vi/news/escape-room-sai-gon"
+    },
+    {
+      "id": "the-guild-boardgame-cafe",
+      "name": "The Guild - Boardgame Cafe & Escape Room",
+      "cat": "activity",
+      "tags": [
+        "board game",
+        "escape room",
+        "cà phê"
+      ],
+      "area": "Quận 10",
+      "region": "hcm",
+      "dest": null,
+      "address": "429 Hoà Hảo, Quận 10",
+      "lat": 10.7612,
+      "lng": 106.665,
+      "desc": "Quán board game có kho trò chơi lớn và nhân viên hướng dẫn luật, kèm vài phòng escape room trong cùng địa chỉ.",
+      "hours": "09:00-23:00",
+      "open": [
+        9,
+        23
+      ],
+      "best": [
+        "chieu",
+        "toi"
+      ],
+      "dur": 3,
+      "cost": [
+        30,
+        270
+      ],
+      "indoor": true,
+      "vibes": [
+        "chill",
+        "nao-nhiet",
+        "kham-pha"
+      ],
+      "who": [
+        "doi",
+        "ban"
+      ],
+      "months": null,
+      "tips": "Chỉ chơi board game thì tính tiền nước (khoảng 20-40k); escape room khoảng 189-269k một người. Tối cuối tuần nên đặt bàn.",
+      "src": "https://mia.vn/cam-nang-du-lich/quan-cafe-board-game-sai-gon-15469"
+    },
+    {
+      "id": "boardgame-era-cafe",
+      "name": "Boardgame Era Cafe",
+      "cat": "activity",
+      "tags": [
+        "board game",
+        "cà phê",
+        "cư xá đô thành"
+      ],
+      "area": "Quận 3",
+      "region": "hcm",
+      "dest": null,
+      "address": "13 đường số 7, Cư xá Đô Thành, Quận 3",
+      "lat": 10.774,
+      "lng": 106.681,
+      "desc": "Quán board game trong cư xá Đô Thành yên tĩnh, là điểm tụ tập của cộng đồng chơi board game và hay tổ chức sự kiện giao lưu.",
+      "hours": "07:00-24:00",
+      "open": [
+        7,
+        24
+      ],
+      "best": [
+        "chieu",
+        "toi"
+      ],
+      "dur": 3,
+      "cost": [
+        25,
+        55
+      ],
+      "indoor": true,
+      "vibes": [
+        "chill",
+        "nao-nhiet"
+      ],
+      "who": [
+        "doi",
+        "ban",
+        "solo"
+      ],
+      "months": null,
+      "tips": "Đi một mình vẫn dễ ghép bàn vào các buổi sự kiện, theo dõi fanpage. Đường trong cư xá nhỏ, chạy chậm.",
+      "src": "https://luma.com/xoz14brq?locale=vi"
+    },
+    {
+      "id": "jump-arena-him-lam",
+      "name": "Jump Arena Him Lam (trampoline)",
+      "cat": "activity",
+      "tags": [
+        "trampoline",
+        "nhún bật",
+        "trong nhà"
+      ],
+      "area": "Quận 7",
+      "region": "hcm",
+      "dest": null,
+      "address": "2-4 đường số 9, khu đô thị Him Lam, Quận 7",
+      "lat": 10.7415,
+      "lng": 106.6965,
+      "desc": "Khu nhà nhún bật lò xo trong nhà với sàn nhún liên hoàn, hồ xốp, bóng rổ nhún và tường leo. Rất tốn sức nhưng vui cho cả người lớn.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "chieu",
+        "toi"
+      ],
+      "dur": 2,
+      "cost": [
+        170,
+        210
+      ],
+      "indoor": true,
+      "vibes": [
+        "van-dong",
+        "nao-nhiet"
+      ],
+      "who": [
+        "ban",
+        "gia-dinh",
+        "doi"
+      ],
+      "months": null,
+      "tips": "Phải mang vớ chống trượt của khu (bán tại quầy). Các nguồn ghi giờ mở khác nhau, nên gọi hotline trước; Jump Arena còn cơ sở ở StarMart Gò Vấp.",
+      "src": "https://jumparena.vn/"
+    },
+    {
+      "id": "saigon-paddle-station-thanh-da",
+      "name": "Chèo SUP Thanh Đa (Saigon Paddle Station)",
+      "cat": "activity",
+      "tags": [
+        "chèo sup",
+        "sông sài gòn",
+        "bình minh"
+      ],
+      "area": "Bình Thạnh",
+      "region": "hcm",
+      "dest": null,
+      "address": "1017 Bình Quới, Bình Thạnh",
+      "lat": 10.829,
+      "lng": 106.732,
+      "desc": "Điểm chèo SUP lâu năm trên sông Sài Gòn và kênh Thanh Đa, có tour bình minh, hoàng hôn kèm hướng dẫn viên và áo phao cho người mới.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang-som",
+        "hoang-hon"
+      ],
+      "dur": 2.5,
+      "cost": null,
+      "indoor": false,
+      "vibes": [
+        "van-dong",
+        "thien-nhien",
+        "ngam-canh"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban"
+      ],
+      "months": null,
+      "tips": "Phải đặt trước, tour chạy theo con nước. Giá tour bán trên các trang đặt chỗ khoảng 800-900k một người. Mang đồ thay, túi chống nước cho điện thoại.",
+      "src": "https://vietnamisawesome.com/product/sunrise-stand-up-paddle-sup-on-saigon-river-tour/"
+    },
+    {
+      "id": "swin-pickleball-quan-7",
+      "name": "Swin Pickleball Quận 7",
+      "cat": "activity",
+      "tags": [
+        "pickleball",
+        "thuê sân",
+        "có mái che"
+      ],
+      "area": "Quận 7",
+      "region": "hcm",
+      "dest": null,
+      "address": "555 Trần Xuân Soạn, Tân Hưng, Quận 7",
+      "lat": 10.752,
+      "lng": 106.699,
+      "desc": "Cụm 26 sân pickleball có mái che, sân trung tâm từng tổ chức giải châu Á mở rộng 2026. Thuê sân theo giờ hoặc đăng ký chơi ghép.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang-som",
+        "toi"
+      ],
+      "dur": 2,
+      "cost": null,
+      "indoor": "mixed",
+      "vibes": [
+        "van-dong",
+        "nao-nhiet"
+      ],
+      "who": [
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Giờ vàng 17h-21h kín sân, nên đặt qua app hoặc fanpage trước vài ngày. Thuê được vợt tại sân.",
+      "src": "https://tienphong.vn/cum-san-pickleball-nao-duoc-quang-duong-danh-gia-la-the-best-o-viet-nam-hien-nay-post1859965.tpo"
+    },
+    {
+      "id": "d-joy-thu-thiem",
+      "name": "D-Joy Thủ Thiêm (pickleball và trò chơi)",
+      "cat": "activity",
+      "tags": [
+        "pickleball",
+        "trò chơi ngoài trời",
+        "ven sông"
+      ],
+      "area": "Thủ Đức",
+      "region": "hcm",
+      "dest": null,
+      "address": "Dưới chân cầu Ba Son, cuối đường N12, Thủ Thiêm",
+      "lat": 10.783,
+      "lng": 106.714,
+      "desc": "Tổ hợp vui chơi gần 2 ha ngay chân cầu Ba Son phía Thủ Thiêm, có 11 sân pickleball chuẩn thi đấu và hơn 20 trò vận động, nhìn sang trung tâm Quận 1.",
+      "hours": "07:00-23:00",
+      "open": [
+        7,
+        23
+      ],
+      "best": [
+        "sang-som",
+        "toi"
+      ],
+      "dur": 2,
+      "cost": [
+        100,
+        220
+      ],
+      "indoor": false,
+      "vibes": [
+        "van-dong",
+        "nao-nhiet",
+        "ngam-canh"
+      ],
+      "who": [
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Giá thuê sân khoảng 100-220k một giờ tuỳ khung giờ. Từ Quận 1 qua cầu Ba Son là tới; chơi tối cho mát.",
+      "src": "https://mia.vn/cam-nang-du-lich/san-pickleball-quan-2-dang-cap-20368"
+    },
+    {
+      "id": "san-tap-golf-him-lam",
+      "name": "Sân tập golf Him Lam",
+      "cat": "activity",
+      "tags": [
+        "golf",
+        "sân tập",
+        "ven sông"
+      ],
+      "area": "Bình Thạnh",
+      "region": "hcm",
+      "dest": null,
+      "address": "234 Ngô Tất Tố, Bình Thạnh",
+      "lat": 10.7885,
+      "lng": 106.718,
+      "desc": "Sân tập golf nhiều tầng, hơn trăm làn phát bóng nhìn ra sông Sài Gòn, có học viện dạy người mới và cho thuê gậy.",
+      "hours": "06:00-21:30",
+      "open": [
+        6,
+        21.5
+      ],
+      "best": [
+        "sang-som",
+        "toi"
+      ],
+      "dur": 1.5,
+      "cost": null,
+      "indoor": "mixed",
+      "vibes": [
+        "van-dong",
+        "chill"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban"
+      ],
+      "months": null,
+      "tips": "Người chưa từng chơi nên đặt một buổi học thử với huấn luyện viên. Mang giày thể thao là đủ.",
+      "src": "https://mia.vn/cam-nang-du-lich/san-tap-golf-tai-tphcm-20373"
+    },
+    {
+      "id": "san-tap-golf-rach-chiec",
+      "name": "Sân tập golf Rạch Chiếc",
+      "cat": "activity",
+      "tags": [
+        "golf",
+        "sân tập"
+      ],
+      "area": "Thủ Đức",
+      "region": "hcm",
+      "dest": null,
+      "address": "150 Võ Nguyên Giáp (Xa lộ Hà Nội), An Phú, Quận 2 cũ",
+      "lat": 10.8075,
+      "lng": 106.7565,
+      "desc": "Sân tập golf lâu năm sát Xa lộ Hà Nội, khoảng phát bóng xa, giá mềm hơn các sân trong trung tâm.",
+      "hours": "07:00-22:00",
+      "open": [
+        7,
+        22
+      ],
+      "best": [
+        "sang-som",
+        "toi"
+      ],
+      "dur": 1.5,
+      "cost": null,
+      "indoor": "mixed",
+      "vibes": [
+        "van-dong",
+        "chill"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban"
+      ],
+      "months": null,
+      "tips": "Lối vào nằm trên đường song hành Xa lộ Hà Nội, chú ý đi làn xe máy.",
+      "src": "https://mia.vn/cam-nang-du-lich/san-tap-golf-tai-tphcm-20373"
+    },
+    {
+      "id": "vietgangz-glamping-long-phuoc",
+      "name": "Vietgangz Glamping & Horse Club",
+      "cat": "activity",
+      "tags": [
+        "cắm trại",
+        "cưỡi ngựa",
+        "ven sông"
+      ],
+      "area": "Thủ Đức",
+      "region": "hcm",
+      "dest": null,
+      "address": "169 đường số 5, Long Phước, Thủ Đức",
+      "lat": 10.82,
+      "lng": 106.87,
+      "desc": "Khu cắm trại ven sông ở Long Phước, có lều dựng sẵn, BBQ, lửa trại, chèo SUP, bắn cung và trải nghiệm cưỡi ngựa. Đi trong buổi chiều tối hoặc ngủ lại một đêm đều được.",
+      "hours": "Khách không ngủ lại: nhận từ 16:00, về trước 22:30",
+      "open": [
+        16,
+        22.5
+      ],
+      "best": [
+        "hoang-hon",
+        "toi"
+      ],
+      "dur": 5,
+      "cost": [
+        299,
+        699
+      ],
+      "indoor": false,
+      "vibes": [
+        "thien-nhien",
+        "van-dong",
+        "chill"
+      ],
+      "who": [
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Gói BBQ trong ngày khoảng 299k, qua đêm khoảng 699k một người; cưỡi ngựa tính riêng. Cách trung tâm khoảng 24 km, đường Long Phước tối ít đèn, chạy chậm. Phải đặt trước.",
+      "src": "https://mia.vn/cam-nang-du-lich/vietgangz-glamping-sai-gon-13204"
+    },
+    {
+      "id": "bopbi-house-lam-gom",
+      "name": "Bopbi House (workshop làm gốm)",
+      "cat": "activity",
+      "tags": [
+        "làm gốm",
+        "workshop",
+        "hẹn hò"
+      ],
+      "area": "Quận 3",
+      "region": "hcm",
+      "dest": null,
+      "address": "6C Tú Xương, Quận 3",
+      "lat": 10.78,
+      "lng": 106.688,
+      "desc": "Xưởng gốm nhỏ trong con đường rợp cây, cho tự nặn hoặc xoay bàn xoay làm ly, đĩa của riêng mình; xưởng nung và tráng men rồi gửi lại sau.",
+      "hours": "Thứ 2-5 09:00-18:00; thứ 6-CN 09:00-21:00",
+      "open": [
+        9,
+        18
+      ],
+      "best": [
+        "chieu",
+        "toi"
+      ],
+      "dur": 2.5,
+      "cost": [
+        450,
+        450
+      ],
+      "indoor": true,
+      "vibes": [
+        "chill",
+        "kham-pha",
+        "lang-man"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban"
+      ],
+      "months": null,
+      "tips": "Giá tham khảo khoảng 450k một buổi. Sản phẩm cần 15-20 ngày nung mới nhận được. Đặt chỗ trước, mặc đồ không ngại dính đất.",
+      "src": "https://www.finhay.com.vn/workshop-o-tphcm"
+    },
+    {
+      "id": "diy-house-workshop",
+      "name": "DIY House (nến, thêu, vẽ túi)",
+      "cat": "activity",
+      "tags": [
+        "workshop",
+        "nến thơm",
+        "thủ công"
+      ],
+      "area": "Quận 3",
+      "region": "hcm",
+      "dest": null,
+      "address": "187/3 Hai Bà Trưng, Quận 3",
+      "lat": 10.7865,
+      "lng": 106.6925,
+      "desc": "Tiệm workshop nhiều món để chọn: làm nến thơm, thêu nổi, vẽ túi vải, vẽ tranh. Hợp nhóm bạn mỗi người thích một thứ.",
+      "hours": "Thứ 3-CN 09:30-21:30",
+      "open": [
+        9.5,
+        21.5
+      ],
+      "best": [
+        "chieu",
+        "toi"
+      ],
+      "dur": 2,
+      "cost": null,
+      "indoor": true,
+      "vibes": [
+        "chill",
+        "kham-pha"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban"
+      ],
+      "months": null,
+      "tips": "Nghỉ thứ Hai. Giá tuỳ món, nhắn fanpage hỏi và giữ chỗ trước.",
+      "src": "https://www.finhay.com.vn/workshop-o-tphcm"
+    },
+    {
+      "id": "timeo-tuft-club",
+      "name": "Timeo Tuft Club (tufting)",
+      "cat": "activity",
+      "tags": [
+        "tufting",
+        "làm thảm len",
+        "workshop"
+      ],
+      "area": "Quận 1",
+      "region": "hcm",
+      "dest": null,
+      "address": "10F Nguyễn Thị Minh Khai, Đa Kao, Quận 1",
+      "lat": 10.7885,
+      "lng": 106.7025,
+      "desc": "Studio tufting dùng súng bắn len để tự làm thảm, gương, túi theo hình mình vẽ. Mất vài tiếng nhưng thành phẩm mang về dùng thật.",
+      "hours": "Thứ 3-CN 10:00-19:30",
+      "open": [
+        10,
+        19.5
+      ],
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 4,
+      "cost": null,
+      "indoor": true,
+      "vibes": [
+        "chill",
+        "kham-pha"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban"
+      ],
+      "months": null,
+      "tips": "Giá tính theo kích thước khung, hỏi trước khi đặt. Một tấm thường mất 3-5 tiếng nên đi từ đầu buổi.",
+      "src": "https://www.finhay.com.vn/workshop-o-tphcm"
+    },
+    {
+      "id": "the-open-space-lam-banh",
+      "name": "The Open Space (workshop làm bánh)",
+      "cat": "activity",
+      "tags": [
+        "làm bánh",
+        "workshop",
+        "hẹn hò"
+      ],
+      "area": "Quận 3",
+      "region": "hcm",
+      "dest": null,
+      "address": "232/13 Võ Thị Sáu, Quận 3",
+      "lat": 10.784,
+      "lng": 106.686,
+      "desc": "Bếp bánh tự làm: chọn công thức, có sẵn nguyên liệu và dụng cụ, nhân viên hỗ trợ từng bước rồi mang bánh về.",
+      "hours": "08:00-22:30",
+      "open": [
+        8,
+        22.5
+      ],
+      "best": [
+        "chieu",
+        "toi"
+      ],
+      "dur": 2.5,
+      "cost": null,
+      "indoor": true,
+      "vibes": [
+        "chill",
+        "an-uong",
+        "lang-man"
+      ],
+      "who": [
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Giá tuỳ loại bánh. Dịp lễ tình nhân, 8/3, Giáng sinh kín lịch sớm, đặt trước vài ngày.",
+      "src": "https://www.finhay.com.vn/workshop-o-tphcm"
+    },
+    {
+      "id": "tipsy-art",
+      "name": "Tipsy Art (vẽ tranh và đồ uống)",
+      "cat": "activity",
+      "tags": [
+        "vẽ tranh",
+        "workshop",
+        "hẹn hò"
+      ],
+      "area": "Quận 1",
+      "region": "hcm",
+      "dest": null,
+      "address": "6B Nguyễn Cảnh Chân, Quận 1",
+      "lat": 10.7605,
+      "lng": 106.6905,
+      "desc": "Buổi vẽ tranh acrylic theo chủ đề có hoạ sĩ hướng dẫn từng bước, vừa vẽ vừa nhâm nhi đồ uống. Không cần biết vẽ, màu và toan đã chuẩn bị sẵn.",
+      "hours": "09:00-22:00",
+      "open": [
+        9,
+        22
+      ],
+      "best": [
+        "chieu",
+        "toi"
+      ],
+      "dur": 2.5,
+      "cost": null,
+      "indoor": true,
+      "vibes": [
+        "chill",
+        "lang-man",
+        "kham-pha"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban"
+      ],
+      "months": null,
+      "tips": "Mua vé theo từng buổi trên tipsyart.vn, mỗi tuần một chủ đề khác nhau.",
+      "src": "https://tipsyart.vn/"
+    },
+    {
+      "id": "fresh-home-lab-nen-thom",
+      "name": "Fresh Home Lab (workshop nến thơm)",
+      "cat": "activity",
+      "tags": [
+        "nến thơm",
+        "workshop",
+        "mùi hương"
+      ],
+      "area": "Quận 1",
+      "region": "hcm",
+      "dest": null,
+      "address": "Tầng 1, 158/17 Nguyễn Công Trứ, Quận 1",
+      "lat": 10.7695,
+      "lng": 106.701,
+      "desc": "Workshop tự phối mùi và đổ nến sáp thơm, nhiều khung giờ trong ngày, làm xong mang nến về.",
+      "hours": "09:00-18:30",
+      "open": [
+        9,
+        18.5
+      ],
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 1.5,
+      "cost": null,
+      "indoor": true,
+      "vibes": [
+        "chill",
+        "kham-pha"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban"
+      ],
+      "months": null,
+      "tips": "Mỗi ngày có khoảng 6 khung giờ, đặt trước để chọn khung. Chỗ gửi xe ở khu này hạn chế.",
+      "src": "https://vinwonders.com/vi/wonderpedia/news/workshop-lam-nen-thom-tphcm/"
+    },
+    {
+      "id": "hoa-tuc-cooking-class",
+      "name": "Lớp nấu ăn Hoa Túc",
+      "cat": "activity",
+      "tags": [
+        "lớp nấu ăn",
+        "món việt",
+        "trải nghiệm"
+      ],
+      "area": "Quận 1",
+      "region": "hcm",
+      "dest": null,
+      "address": "74 Hai Bà Trưng, Quận 1",
+      "lat": 10.779,
+      "lng": 106.7038,
+      "desc": "Lớp nấu món Việt lâu năm trong khuôn viên xưởng thuốc phiện cũ, mỗi buổi khoảng 3 tiếng tự tay làm ba món và một món tráng miệng rồi ngồi ăn tại chỗ.",
+      "hours": "Lớp 09:00 và 14:30",
+      "open": null,
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 3,
+      "cost": [
+        950,
+        950
+      ],
+      "indoor": true,
+      "vibes": [
+        "an-uong",
+        "kham-pha",
+        "van-hoa"
+      ],
+      "who": [
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Giá khoảng 37 USD một người. Hợp dẫn bạn nước ngoài hoặc người thân mê nấu ăn; đặt trước ít nhất một ngày.",
+      "src": "https://www.klook.com/activity/12084-the-vietnamese-cooking-class-ho-chi-minh-city/"
+    },
+    {
+      "id": "lacaph-coffee-experiences",
+      "name": "Lacàph Coffee Experiences Space",
+      "cat": "activity",
+      "tags": [
+        "cà phê",
+        "workshop pha chế",
+        "cà phê trứng"
+      ],
+      "area": "Quận 1",
+      "region": "hcm",
+      "dest": null,
+      "address": "220 Nguyễn Công Trứ, Quận 1",
+      "lat": 10.7688,
+      "lng": 106.7,
+      "desc": "Không gian trải nghiệm cà phê Việt với các lớp 60-90 phút: pha phin, bạc xỉu, cà phê muối, cà phê trứng hay cocktail cà phê, kèm phần kể chuyện hạt cà phê.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 1.5,
+      "cost": [
+        500,
+        500
+      ],
+      "indoor": true,
+      "vibes": [
+        "an-uong",
+        "kham-pha",
+        "chill"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban"
+      ],
+      "months": null,
+      "tips": "Giá khoảng 20 USD một người tuỳ lớp, đặt qua trang đặt chỗ. Gửi xe máy ở bãi 97 Phó Đức Chính, cách chừng 300 m.",
+      "src": "https://www.headout.com/workshops/hands-on-discovery-of-vietnamese-coffee-culture-e-48683/"
+    },
+    {
+      "id": "khu-du-lich-sinh-thai-binh-my",
+      "name": "Khu du lịch sinh thái Bình Mỹ",
+      "cat": "activity",
+      "tags": [
+        "câu cá",
+        "tát đìa",
+        "miệt vườn"
+      ],
+      "area": "Củ Chi",
+      "region": "hcm",
+      "dest": null,
+      "address": "Đường Hà Duy Phiên, ấp 4A, xã Bình Mỹ, Củ Chi",
+      "lat": 10.93,
+      "lng": 106.66,
+      "desc": "Khu miệt vườn ven sông Sài Gòn không thu vé cổng, chơi gì trả nấy: câu cá, tát đìa bắt cá, chèo xuồng, đạp vịt, hồ bơi và ăn bò tơ Củ Chi.",
+      "hours": "08:00-21:00",
+      "open": [
+        8,
+        21
+      ],
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 4,
+      "cost": [
+        50,
+        300
+      ],
+      "indoor": false,
+      "vibes": [
+        "thien-nhien",
+        "van-dong",
+        "an-uong"
+      ],
+      "who": [
+        "ban",
+        "gia-dinh",
+        "doi"
+      ],
+      "months": null,
+      "tips": "Cách trung tâm khoảng 25-30 km, đi qua Hóc Môn theo Đặng Thúc Vịnh, cầu Rạch Tra rồi Tỉnh lộ 9, chừng một tiếng xe máy. Thuê cần câu khoảng 50k, cá câu được tính tiền theo ký.",
+      "src": "https://mia.vn/cam-nang-du-lich/kdl-sinh-thai-ven-song-binh-my-19510"
+    },
+    {
+      "id": "cong-vien-bo-song-sai-gon",
+      "name": "Chạy bộ, đạp xe Công viên bờ sông Sài Gòn (Thủ Thiêm)",
+      "cat": "activity",
+      "tags": [
+        "chạy bộ",
+        "đạp xe",
+        "ngắm skyline"
+      ],
+      "area": "Thủ Đức",
+      "region": "hcm",
+      "dest": null,
+      "address": "Bờ đông sông Sài Gòn, Thủ Thiêm (từ nóc hầm Thủ Thiêm đến cầu Ba Son)",
+      "lat": 10.7755,
+      "lng": 106.7105,
+      "desc": "Dải công viên ven sông đối diện bến Bạch Đằng, có đường chạy bộ, đường xe đạp, sân thể thao và cánh đồng hoa hướng dương theo mùa. Nhìn sang dãy cao ốc Quận 1 rất đã.",
+      "hours": "Cả ngày",
+      "open": [
+        0,
+        24
+      ],
+      "best": [
+        "sang-som",
+        "hoang-hon",
+        "toi"
+      ],
+      "dur": 1.5,
+      "cost": [
+        0,
+        10
+      ],
+      "indoor": false,
+      "vibes": [
+        "van-dong",
+        "ngam-canh",
+        "chill"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Bãi xe gần chân cầu Ba Son, xe máy khoảng 5k. Ban ngày gần như không có bóng râm, nên đi sáng sớm hoặc sau 16h30. Hoa hướng dương thường rộ dịp Tết.",
+      "src": "https://tuoitre.vn/hoa-huong-duong-no-vang-ruc-bo-song-sai-gon-20250215172017467.htm"
+    },
+    {
+      "id": "cong-vien-sala",
+      "name": "Chạy bộ, đạp xe khu đô thị Sala",
+      "cat": "activity",
+      "tags": [
+        "chạy bộ",
+        "đạp xe",
+        "khu đô thị"
+      ],
+      "area": "Thủ Đức",
+      "region": "hcm",
+      "dest": null,
+      "address": "1 Hoàng Thế Thiện, khu đô thị Sala, Thủ Thiêm",
+      "lat": 10.7715,
+      "lng": 106.722,
+      "desc": "Khu đô thị đường rộng, ít xe, có công viên ven hồ và mảng rừng ngập nước, là sân tập quen của dân chạy bộ, đạp xe cuối tuần với vòng khoảng 5 km.",
+      "hours": "Cả ngày",
+      "open": [
+        0,
+        24
+      ],
+      "best": [
+        "sang-som",
+        "hoang-hon"
+      ],
+      "dur": 1.5,
+      "cost": [
+        0,
+        10
+      ],
+      "indoor": false,
+      "vibes": [
+        "van-dong",
+        "chill",
+        "thien-nhien"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Gửi xe máy ở hầm các toà nhà hoặc Thiso Mall, khoảng 5k. Sáng thứ Bảy, Chủ nhật có nhiều nhóm chạy, dễ nhập hội.",
+      "src": "https://www.greensm.com/vn-vi/news/cong-vien-sa-la-ho-chi-minh"
+    },
+    {
+      "id": "chay-bo-kenh-nhieu-loc",
+      "name": "Chạy bộ ven kênh Nhiêu Lộc - Thị Nghè",
+      "cat": "activity",
+      "tags": [
+        "chạy bộ",
+        "ven kênh",
+        "miễn phí"
+      ],
+      "area": "Quận 3",
+      "region": "hcm",
+      "dest": null,
+      "address": "Đường Hoàng Sa - Trường Sa (Quận 1, Quận 3, Phú Nhuận, Tân Bình)",
+      "lat": 10.787,
+      "lng": 106.68,
+      "desc": "Hai con đường Hoàng Sa, Trường Sa ôm theo kênh Nhiêu Lộc dài cả chục cây số, vỉa hè rợp cây, là cung chạy bộ quen thuộc nhất nội thành.",
+      "hours": "Cả ngày",
+      "open": [
+        0,
+        24
+      ],
+      "best": [
+        "sang-som",
+        "hoang-hon"
+      ],
+      "dur": 1.5,
+      "cost": [
+        0,
+        0
+      ],
+      "indoor": false,
+      "vibes": [
+        "van-dong",
+        "chill"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban"
+      ],
+      "months": null,
+      "tips": "Đoạn Quận 3 quanh chùa Pháp Hoa đẹp và mát nhất, chạy vòng qua các cầu là được 4-5 km. Tránh giờ tan tầm vì xe đông và phải băng qua nhiều ngã tư.",
+      "src": "https://thesmartlocal.com/vietnam/running-trails-ho-chi-minh-city/"
+    },
+    {
+      "id": "xe-dap-cong-cong-tngo",
+      "name": "Đạp xe công cộng TNGo quanh trung tâm",
+      "cat": "activity",
+      "tags": [
+        "xe đạp công cộng",
+        "đạp xe",
+        "trung tâm"
+      ],
+      "area": "Quận 1",
+      "region": "hcm",
+      "dest": null,
+      "address": null,
+      "lat": 10.7765,
+      "lng": 106.7,
+      "desc": "Mạng xe đạp và xe đạp điện công cộng mở khoá bằng app, trạm rải quanh trung tâm và gần các ga metro. Thuê một chiếc đạp vòng Nhà thờ Đức Bà, bến Bạch Đằng, cầu Ba Son rất thú.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang-som",
+        "hoang-hon",
+        "toi"
+      ],
+      "dur": 1.5,
+      "cost": null,
+      "indoor": false,
+      "vibes": [
+        "van-dong",
+        "kham-pha",
+        "ngam-canh"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban"
+      ],
+      "months": null,
+      "tips": "Tải app TNGo, nạp tiền rồi quét mã ở trạm; phải trả xe đúng trạm. Sáng Chủ nhật đường vắng, đạp dễ chịu nhất.",
+      "src": "https://news.tuoitre.vn/ho-chi-minh-city-launches-public-e-bike-service-with-free-trial-rides-103260315095350025.htm"
+    },
+    {
+      "id": "ho-boi-yet-kieu",
+      "name": "Hồ bơi Yết Kiêu",
+      "cat": "activity",
+      "tags": [
+        "bơi lội",
+        "hồ công cộng",
+        "giá rẻ"
+      ],
+      "area": "Quận 1",
+      "region": "hcm",
+      "dest": null,
+      "address": "1 Nguyễn Thị Minh Khai, Quận 1",
+      "lat": 10.788,
+      "lng": 106.704,
+      "desc": "Hồ bơi công cộng 50 m lâu đời ngay trung tâm, bơi theo suất, giá bình dân.",
+      "hours": "Theo suất, khoảng 05:30-19:30 (nghỉ giữa các suất)",
+      "open": [
+        5.5,
+        19.5
+      ],
+      "best": [
+        "sang-som",
+        "chieu"
+      ],
+      "dur": 1.5,
+      "cost": [
+        35,
+        40
+      ],
+      "indoor": false,
+      "vibes": [
+        "van-dong"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban"
+      ],
+      "months": null,
+      "tips": "Vé khoảng 35-40k theo ghi nhận cuối 2024. Bắt buộc mặc đồ bơi; giờ suất hay đổi theo lịch dạy bơi nên xem bảng tại cổng.",
+      "src": "https://vietnamcoracle.com/top-5-public-swimming-pools-saigon"
+    },
+    {
+      "id": "ho-boi-phu-tho",
+      "name": "Hồ bơi Phú Thọ",
+      "cat": "activity",
+      "tags": [
+        "bơi lội",
+        "hồ công cộng",
+        "chuẩn thi đấu"
+      ],
+      "area": "Quận 11",
+      "region": "hcm",
+      "dest": null,
+      "address": "215A Lý Thường Kiệt, Quận 11",
+      "lat": 10.77,
+      "lng": 106.657,
+      "desc": "Cụm hồ bơi chuẩn thi đấu trong khu thể thao Phú Thọ, hồ rộng và sâu, hợp người bơi nghiêm túc.",
+      "hours": "Ngày thường 05:30-11:30, 13:30-18:30; cuối tuần 05:30-12:00, 13:00-19:00",
+      "open": [
+        5.5,
+        18.5
+      ],
+      "best": [
+        "sang-som",
+        "chieu"
+      ],
+      "dur": 1.5,
+      "cost": [
+        35,
+        35
+      ],
+      "indoor": false,
+      "vibes": [
+        "van-dong"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban"
+      ],
+      "months": null,
+      "tips": "Vé khoảng 35k theo ghi nhận cuối 2024. Hồ sâu, người mới tập nên ở khu nông; đi sáng sớm cho vắng.",
+      "src": "https://vietnamcoracle.com/top-5-public-swimming-pools-saigon"
+    }
+  ]
+}

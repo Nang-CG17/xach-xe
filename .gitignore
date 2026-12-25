@@ -1,0 +1,21 @@
+node_modules
+dist
+dev-dist
+*.tsbuildinfo
+.DS_Store
+*.local
+
+# Cài đặt và bộ nhớ riêng của máy này
+.claude/settings.local.json
+.claude/worktrees/
+.claude/agent-memory-local/
+.code-review-graph/
+
+# File làm việc tạm: heartbeat, prompt, ảnh chụp kiểm tra
+.work/
+
+# Có mô tả về người dùng hoặc đường dẫn máy: chỉ để trên máy, không đưa lên repo công khai
+docs/xach-xe-tom-tat.html
+docs/prompt-setup-source.md
+
+data/geocode-cache.json

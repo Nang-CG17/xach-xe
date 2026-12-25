@@ -1,0 +1,4933 @@
+{
+  "destinations": [
+    {
+      "id": "vung-tau",
+      "name": "Vũng Tàu",
+      "region": "near",
+      "lat": 10.346,
+      "lng": 107.084,
+      "km": 100,
+      "rideH": 2.75,
+      "desc": "Biển gần Sài Gòn nhất mà vẫn đủ trò: leo núi Nhỏ ngắm toàn cảnh, tắm biển, ăn bánh khọt và hải sản rồi kịp về trong ngày.",
+      "months": [
+        11,
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "motoNote": "Xe máy KHÔNG được vào cao tốc TP.HCM - Long Thành - Dầu Giây và cao tốc Biên Hòa - Vũng Tàu (thông xe 2026, có rào chặn xe máy). Ba cách đi: (1) Xa lộ Hà Nội - cầu Đồng Nai - ngã ba Vũng Tàu - QL51, khoảng 110 km; (2) phà Cát Lái sang Nhơn Trạch rồi ra QL51, ngắn hơn chừng 20 km nhưng cuối tuần và lễ thường phải chờ phà rất lâu; (3) phà Bình Khánh - đường Rừng Sác - bến Tắc Suất (Cần Giờ) rồi lên phà biển Cần Giờ - Vũng Tàu khoảng 30 phút (tham khảo: 70k/khách + 50k/xe máy, chuyến phụ thuộc thời tiết, nên gọi hỏi giờ chạy). Cầu Nhơn Trạch (Vành đai 3) giai đoạn đầu chưa cho xe máy qua, kiểm tra lại trước khi tính đi đường này. QL51 rất nhiều xe tải, container: đi đúng làn xe máy, tránh chạy đêm, về trước khi trời tối.",
+      "stayNote": null
+    },
+    {
+      "id": "long-hai-phuoc-hai",
+      "name": "Long Hải - Phước Hải",
+      "region": "near",
+      "lat": 10.385,
+      "lng": 107.24,
+      "km": 105,
+      "rideH": 2.75,
+      "desc": "Biển làng chài vắng và rẻ hơn Vũng Tàu, có đèo Nước Ngọt ven biển, núi Minh Đạm và chợ hải sản mua tại thuyền.",
+      "months": [
+        10,
+        11,
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "motoNote": "Đi QL51 tới Bà Rịa rồi theo ĐT44A qua Long Điền về Long Hải (xe máy không vào được cao tốc Long Thành và cao tốc Biên Hòa - Vũng Tàu); qua phà Cát Lái - Nhơn Trạch ra QL51 thì ngắn hơn khoảng 20 km nhưng phải chờ phà. Đèo Nước Ngọt chỉ dài khoảng 5 km, cua vừa phải nhưng gió biển tạt ngang. QL51 nhiều xe tải, container, nên về trước khi tối.",
+      "stayNote": null
+    },
+    {
+      "id": "ho-tram-binh-chau",
+      "name": "Hồ Tràm - Hồ Cốc - Bình Châu",
+      "region": "near",
+      "lat": 10.474,
+      "lng": 107.418,
+      "km": 125,
+      "rideH": 3.25,
+      "desc": "Dải biển hoang sơ kẹp giữa rừng nguyên sinh ven biển, có trekking nhẹ trong khu bảo tồn và suối khoáng nóng Bình Châu để ngâm chân, tắm bùn.",
+      "months": [
+        11,
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "motoNote": "Tuyến xe máy: Xa lộ Hà Nội - cầu Đồng Nai - QL51 tới Bà Rịa, rẽ QL55 qua Đất Đỏ, Xuyên Mộc rồi xuống Hồ Tràm; hoặc từ Long Hải - Phước Hải chạy tiếp đường ven biển qua Lộc An ra Hồ Tràm, Hồ Cốc, Bình Châu (vắng xe, gió ngang mạnh, ít cây xăng nên đổ đầy ở Bà Rịa). Không đi được cao tốc Long Thành - Dầu Giây và Biên Hòa - Vũng Tàu. Đi về trong ngày là 6-7 tiếng ngồi xe: xuất phát trước 6h, rời biển trước 15h30.",
+      "stayNote": null
+    },
+    {
+      "id": "nui-dinh-ba-ria",
+      "name": "Núi Dinh - Thị Vải - Long Sơn",
+      "region": "near",
+      "lat": 10.53,
+      "lng": 107.13,
+      "km": 80,
+      "rideH": 2.25,
+      "desc": "Cụm núi thấp dọc QL51 hợp cho ngày vận động: leo bậc đá núi Thị Vải, trekking tắm suối núi Dinh rồi ghé đảo Long Sơn ăn hàu trên bè.",
+      "months": null,
+      "motoNote": "Đi QL51 (Xa lộ Hà Nội - cầu Đồng Nai, hoặc phà Cát Lái - Nhơn Trạch); xe máy không lên được cao tốc Long Thành - Dầu Giây và Biên Hòa - Vũng Tàu. Núi Thị Vải: tới Phú Mỹ rẽ trái khoảng 3 km vào chân núi. Núi Dinh, Suối Tiên - Suối Đá: rẽ từ QL51 theo biển chỉ dẫn lên núi (khu Tân Hải - Phước Tân). Long Sơn: rẽ phải ở ngã ba Long Sơn theo đường Hoàng Sa. Đồng cừu Suối Nghệ: rẽ từ QL51 ở Mỹ Xuân theo đường Hắc Dịch - Tóc Tiên. QL51 dày xe container; đường lên núi Dinh hẹp và dốc, trơn khi mưa.",
+      "stayNote": null
+    },
+    {
+      "id": "nui-ba-den-tay-ninh",
+      "name": "Núi Bà Đen - Tây Ninh",
+      "region": "near",
+      "lat": 11.375,
+      "lng": 106.17,
+      "km": 105,
+      "rideH": 2.75,
+      "desc": "Nóc nhà Nam Bộ 986 m: leo bộ nửa ngày hoặc đi cáp treo lên đỉnh săn mây, rồi ghé Tòa Thánh Cao Đài và ăn bánh canh Trảng Bàng.",
+      "months": [
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "motoNote": "Đi QL22 từ ngã tư An Sương qua Hóc Môn, Củ Chi tới Trảng Bàng. Từ đây hoặc rẽ phải ĐT782 - ĐT784 chạy thẳng tới chân núi (ngắn hơn), hoặc đi tiếp QL22 tới Gò Dầu rồi QL22B vào Tây Ninh (rộng, dễ chạy, dài hơn một chút và tiện ghé Gò Kén, Tòa Thánh). Tuyến này không có phà. QL22 đoạn An Sương - Củ Chi đông và nhiều container. Leo núi thì nên có mặt ở chân núi trước 7h.",
+      "stayNote": null
+    },
+    {
+      "id": "ho-dau-tieng",
+      "name": "Hồ Dầu Tiếng - Núi Cậu",
+      "region": "near",
+      "lat": 11.32,
+      "lng": 106.35,
+      "km": 90,
+      "rideH": 2.5,
+      "desc": "Hồ nhân tạo mênh mông như biển, bên cạnh là núi Cậu với chùa Thái Sơn và hơn nghìn bậc đá, hợp cắm trại, chèo SUP và leo núi nhẹ.",
+      "months": [
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "motoNote": "Tới núi Cậu: QL13 lên Thủ Dầu Một rồi theo ĐT744 qua Bến Cát về Dầu Tiếng, khoảng 85 km; QL13 đang mở rộng nên hay kẹt và bụi. Tới bờ hồ phía Tây Ninh (Dương Minh Châu): QL22 qua Củ Chi, Trảng Bàng rồi rẽ lên Dương Minh Châu, khoảng 90-100 km. Không có cao tốc hay phà trên hai tuyến này. ĐT744 nhiều xe tải, có đoạn giữa rừng cao su vắng người: đổ xăng đầy ở Bến Cát.",
+      "stayNote": null
+    },
+    {
+      "id": "thu-dau-mot",
+      "name": "Thủ Dầu Một",
+      "region": "near",
+      "lat": 10.98,
+      "lng": 106.652,
+      "km": 30,
+      "rideH": 1.0,
+      "desc": "Đất Thủ xưa cách Sài Gòn chưa đầy một giờ: chùa cổ, nhà cổ, làng gốm sơn mài thủ công và khu Đại Nam cho ngày đi chơi nhẹ nhàng.",
+      "months": null,
+      "motoNote": "Đi QL13 (Đại lộ Bình Dương) từ cầu Bình Triệu hoặc ngã tư Bình Phước, mất 45-90 phút tùy giao thông; đường đang mở rộng nên có đoạn rào chắn, kẹt giờ cao điểm. Đại Nam nằm trên QL13 phía bắc trung tâm; làng tre Phú An theo ĐT744 cách Thủ Dầu Một gần 20 km. Không có cao tốc hay phà trên tuyến này.",
+      "stayNote": null
+    },
+    {
+      "id": "lai-thieu-di-an",
+      "name": "Lái Thiêu - Dĩ An",
+      "region": "near",
+      "lat": 10.92,
+      "lng": 106.72,
+      "km": 22,
+      "rideH": 0.75,
+      "desc": "Miệt vườn sát vách Sài Gòn: mùa trái chín vào vườn ăn măng cụt, sầu riêng tại gốc, ăn bánh bèo bì chợ Búng, leo chùa núi Châu Thới.",
+      "months": [
+        5,
+        6,
+        7
+      ],
+      "motoNote": "Đi QL13 qua cầu Bình Triệu, ngã tư Bình Phước tới Lái Thiêu, không có cao tốc hay phà. Khu cầu Ngang đường nhỏ, cuối tuần mùa trái cây khá đông. Chùa núi Châu Thới nằm gần QL1K (Dĩ An), đoạn này nhiều xe tải, đi chậm.",
+      "stayNote": null
+    },
+    {
+      "id": "bien-hoa",
+      "name": "Biên Hòa",
+      "region": "near",
+      "lat": 10.95,
+      "lng": 106.822,
+      "km": 32,
+      "rideH": 1.0,
+      "desc": "Đô thị hơn 300 năm bên sông Đồng Nai: hồ đá Bửu Long, Văn miếu Trấn Biên, chùa cổ Cù lao Phố và bữa trưa gỏi bưởi Tân Triều, gỏi cá Tân Mai.",
+      "months": null,
+      "motoNote": "Đi Xa lộ Hà Nội (Võ Nguyên Giáp) rồi QL1K vào khu Bửu Long, hoặc đi thẳng qua cầu Đồng Nai vào trung tâm; mất 45-60 phút tùy giao thông. Đoạn cầu Đồng Nai - ngã ba Vũng Tàu dày đặc xe tải, container, giữ đúng làn xe máy. Cù lao Tân Triều cách Biên Hòa khoảng 8 km. Không cần cao tốc hay phà.",
+      "stayNote": null
+    },
+    {
+      "id": "tri-an-ma-da",
+      "name": "Hồ Trị An - Rừng Mã Đà",
+      "region": "near",
+      "lat": 11.105,
+      "lng": 107.04,
+      "km": 70,
+      "rideH": 2.25,
+      "desc": "Lòng hồ thủy điện rộng 32.000 ha với thảo nguyên cỏ mùa nước cạn, bên kia là rừng Mã Đà - Chiến khu Đ để đạp xe, đi bộ dưới tán rừng.",
+      "months": [
+        12,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "motoNote": "Tuyến dễ nhất: Xa lộ Hà Nội - Biên Hòa - QL1A tới ngã ba Trị An rẽ trái ĐT767 khoảng 18 km là tới Vĩnh An. Xe máy không đi được cao tốc Long Thành - Dầu Giây; QL1A đoạn Hố Nai đông xe khách, xe tải. Đường từ Vĩnh An sang rừng Mã Đà là đường rừng vắng (chưa xác minh được số hiệu tuyến): đổ đầy xăng ở Vĩnh An, bật bản đồ dẫn đường và quay ra trước 15h.",
+      "stayNote": null
+    },
+    {
+      "id": "trang-bom-giang-dien",
+      "name": "Giang Điền - Trảng Bom - Hố Nai",
+      "region": "near",
+      "lat": 10.93,
+      "lng": 106.99,
+      "km": 50,
+      "rideH": 1.5,
+      "desc": "Thác Giang Điền dễ đi nhất gần Sài Gòn để dã ngoại, tắm suối; tháng 12 thêm cả dãy nhà thờ Hố Nai lên đèn Giáng sinh.",
+      "months": null,
+      "motoNote": "Đi Xa lộ Hà Nội - cầu Đồng Nai - QL1A qua ngã ba Vũng Tàu, Hố Nai tới Trảng Bom; thác Giang Điền (cách TP.HCM khoảng 45 km) rẽ từ QL1A theo biển chỉ dẫn, bật bản đồ cho chắc. Xe máy không được lên cao tốc TP.HCM - Long Thành - Dầu Giây. QL1A đoạn Hố Nai - Trảng Bom đông xe khách, xe tải và nhiều đèn đỏ; tối Giáng sinh khu Hố Nai rất đông, nên gửi xe rồi đi bộ.",
+      "stayNote": null
+    },
+    {
+      "id": "long-khanh-chua-chan",
+      "name": "Long Khánh - Núi Chứa Chan",
+      "region": "near",
+      "lat": 10.935,
+      "lng": 107.33,
+      "km": 100,
+      "rideH": 2.75,
+      "desc": "Vựa trái cây miền Đông kết hợp núi Chứa Chan 837 m, ngọn núi cao nhất Đồng Nai: sáng vào vườn hái chôm chôm, chiều leo núi hoặc đi cáp treo lên chùa Gia Lào.",
+      "months": [
+        5,
+        6,
+        7,
+        12,
+        1,
+        2
+      ],
+      "motoNote": "Đi QL1A qua Biên Hòa, Trảng Bom, ngã tư Dầu Giây tới Long Khánh, chạy tiếp QL1A khoảng 25 km tới ngã ba Ông Đồn rồi rẽ trái vào ĐT766 (đường Hùng Vương) về Gia Ray, đi một đoạn là thấy biển chỉ vào khu du lịch núi Chứa Chan; tổng khoảng 110 km, gần 3 giờ. Xe máy không được lên cao tốc TP.HCM - Long Thành - Dầu Giây và Phan Thiết - Dầu Giây. QL1A nhiều xe khách, xe tải chạy nhanh, khu Dầu Giây hay kẹt. Leo núi thì nên rời Sài Gòn trước 5h30.",
+      "stayNote": null
+    },
+    {
+      "id": "dinh-quan-cat-tien",
+      "name": "Định Quán - Nam Cát Tiên",
+      "region": "near",
+      "lat": 11.195,
+      "lng": 107.35,
+      "km": 115,
+      "rideH": 3.0,
+      "desc": "Dọc QL20 có đá Ba Chồng, làng bè sông La Ngà và xa hơn là rừng Nam Cát Tiên; hợp người thích chạy xe đường dài, ngắm cảnh là chính.",
+      "months": [
+        11,
+        12,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "motoNote": "Đi QL1A tới ngã tư Dầu Giây rồi rẽ trái vào QL20 (hướng Đà Lạt) tới Định Quán. Xe máy không lên được cao tốc Long Thành - Dầu Giây. QL20 chỉ hai làn, xe khách và xe tải tuyến Đà Lạt chạy nhanh, vượt ẩu. Nam Cát Tiên: chạy QL20 khoảng 58 km từ Dầu Giây tới ngã ba Tà Lài (km 125) rồi rẽ trái thêm khoảng 24 km là tới cổng vườn; tổng cộng chừng 150 km, 3,5-4 tiếng một chiều nên ngủ lại một đêm.",
+      "stayNote": null
+    },
+    {
+      "id": "nhon-trach-long-thanh",
+      "name": "Nhơn Trạch - Phước Tân",
+      "region": "near",
+      "lat": 10.72,
+      "lng": 106.85,
+      "km": 30,
+      "rideH": 1.25,
+      "desc": "Bên kia phà Cát Lái và dọc QL51 là mấy khu sinh thái kiểu miệt vườn để chơi trò vận động, chèo xuồng, ăn uống cả ngày với nhóm bạn hoặc gia đình có trẻ nhỏ.",
+      "months": null,
+      "motoNote": "Đi phà Cát Lái (chạy 24/7 nhưng cuối tuần và lễ thường ùn dài) sang Nhơn Trạch. Cầu Nhơn Trạch (Vành đai 3) thông xe từ 8/2025 nhưng giai đoạn đầu KHÔNG cho xe máy qua, kiểm tra lại trước khi tính đi cầu. Riêng khu Vườn Xoài (Phước Tân) thì đi Xa lộ Hà Nội - cầu Đồng Nai - QL51, không qua phà. Đường trong Nhơn Trạch nhiều xe container.",
+      "stayNote": null
+    },
+    {
+      "id": "my-tho",
+      "name": "Mỹ Tho - Cù lao Thới Sơn",
+      "region": "near",
+      "lat": 10.355,
+      "lng": 106.365,
+      "km": 72,
+      "rideH": 2.0,
+      "desc": "Cửa ngõ miền Tây gần nhất: ngồi thuyền qua sông Tiền ra cù lao, đi xuồng ba lá trong rạch, ăn hủ tiếu Mỹ Tho và ghé chùa Vĩnh Tràng.",
+      "months": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "motoNote": "Xe máy cấm vào cao tốc TP.HCM - Trung Lương nên đi QL1A qua Bình Chánh, Bến Lức, Tân An tới ngã ba Trung Lương rồi rẽ vào Mỹ Tho, khoảng 70 km. QL1A đông xe tải, xe khách, nhiều đèn đỏ; sáng nên đi trước 6h hoặc sau 9h. Không có phà trên tuyến này; ra cù lao thì gửi xe ở cảng du thuyền.",
+      "stayNote": null
+    },
+    {
+      "id": "ben-tre",
+      "name": "Bến Tre",
+      "region": "near",
+      "lat": 10.24,
+      "lng": 106.375,
+      "km": 87,
+      "rideH": 2.5,
+      "desc": "Xứ dừa bên kia cầu Rạch Miễu: ra cồn Phụng, xem làm kẹo dừa, bánh tráng, đạp xe dưới bóng dừa và ăn trái cây miệt vườn mùa hè.",
+      "months": [
+        6,
+        7,
+        8
+      ],
+      "motoNote": "Đi QL1A (xe máy không vào cao tốc TP.HCM - Trung Lương) tới ngã ba Trung Lương, rẽ QL60 qua cầu Rạch Miễu, sau cầu rẽ phải là vào trung tâm Bến Tre. Cầu Rạch Miễu 2 (thông xe 8/2025) cho xe máy chạy chung làn bên phải với ô tô, cầm chắc tay lái vì gió ngang. Nên khởi hành sớm hoặc sau 9h vì khoảng 6-8h QL1A rất đông.",
+      "stayNote": null
+    },
+    {
+      "id": "go-cong",
+      "name": "Gò Công - Biển Tân Thành",
+      "region": "near",
+      "lat": 10.34,
+      "lng": 106.72,
+      "km": 70,
+      "rideH": 2.0,
+      "desc": "Thị xã cổ với nhà Đốc phủ Hải, lăng Hoàng Gia thời Nguyễn và bãi biển Tân Thành để lội bãi cào nghêu, ăn hải sản rẻ.",
+      "months": null,
+      "motoNote": "Đi QL50 từ phía nam TP.HCM qua Cần Giuộc, Cần Đước, cầu Mỹ Lợi sang Gò Công; không có cao tốc nào trên tuyến. QL50 hẹp, đông xe máy lẫn xe tải nên chạy chậm. Từ trung tâm Gò Công ra biển Tân Thành thêm khoảng 15 km theo tỉnh lộ 862.",
+      "stayNote": null
+    },
+    {
+      "id": "tan-lap-moc-hoa",
+      "name": "Làng nổi Tân Lập - Đồng Tháp Mười",
+      "region": "near",
+      "lat": 10.72,
+      "lng": 106.03,
+      "km": 100,
+      "rideH": 2.75,
+      "desc": "Con đường bê tông xuyên rừng tràm ngập nước dài 5 km giữa Đồng Tháp Mười, đẹp nhất mùa nước nổi khi sen súng nở.",
+      "months": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "motoNote": "Xe máy không vào được cao tốc TP.HCM - Trung Lương nên đi QL1A khoảng 40 km tới Tân An, rẽ QL62 chạy tiếp là tới làng nổi nằm sát quốc lộ; tổng khoảng 100 km, 2,5-3 giờ. QL62 thẳng, vắng, nắng gắt: nghỉ giữa chặng và đổ xăng ở Tân An. Mùa nước lên vài đoạn đường xuyên rừng có thể ngập, gọi hỏi ban quản lý trước.",
+      "stayNote": null
+    },
+    {
+      "id": "cai-be",
+      "name": "Cái Bè",
+      "region": "near",
+      "lat": 10.335,
+      "lng": 106.035,
+      "km": 105,
+      "rideH": 3.0,
+      "desc": "Làng cổ Đông Hòa Hiệp với những nhà gỗ trăm năm giữa vườn trái cây, thêm cù lao Tân Phong; chợ nổi nay gần như không còn.",
+      "months": null,
+      "motoNote": "Đi QL1A qua Tân An, Trung Lương, Cai Lậy tới Cái Bè (cách Mỹ Tho gần 50 km); xe máy không vào được cao tốc TP.HCM - Trung Lương - Mỹ Thuận. QL1A đông xe khách, xe tải chạy nhanh. Sang cù lao Tân Phong: từ Cai Lậy rẽ ĐT875B xuống bến Hiệp Đức, nay đã có cầu Tân Phong (thông xe 4/2025) thay cho phà. Đi về trong ngày là khoảng 6 tiếng trên xe, nên xuất phát trước 6h.",
+      "stayNote": null
+    },
+    {
+      "id": "sa-dec",
+      "name": "Sa Đéc",
+      "region": "near",
+      "lat": 10.295,
+      "lng": 105.76,
+      "km": 135,
+      "rideH": 3.5,
+      "desc": "Làng hoa nổi tiếng nhất miền Tây, rực rỡ nhất trước Tết, cùng khu phố cổ ven sông với nhà cổ Huỳnh Thủy Lê và tô hủ tiếu Sa Đéc.",
+      "months": [
+        12,
+        1
+      ],
+      "motoNote": "Điểm xa nhất còn gắng đi về trong ngày được (khoảng 130 km, 3 giờ ô tô, xe máy lâu hơn): đại lộ Võ Văn Kiệt - QL1A qua Tân An, Trung Lương, Cai Lậy, qua cầu Mỹ Thuận rồi rẽ phải theo QL80 thêm 20-30 km là tới Sa Đéc. Cao tốc TP.HCM - Trung Lương - Mỹ Thuận (gồm cầu Mỹ Thuận 2) cấm xe máy, xe máy đi QL1A và cầu Mỹ Thuận cũ. QL80 hẹp, mỗi chiều gần như một làn, hay ùn và nhiều xe tải. Tổng cộng khoảng 7 tiếng ngồi xe cả đi lẫn về, chỉ hợp người quen chạy đường dài; nên ngủ lại một đêm cho thong thả. Cận Tết đường rất đông.",
+      "stayNote": null
+    }
+  ],
+  "places": [
+    {
+      "id": "tuong-chua-kito-vua-vung-tau",
+      "name": "Tượng Chúa Kitô Vua (Núi Nhỏ)",
+      "cat": "culture",
+      "tags": [
+        "leo bậc thang",
+        "ngắm toàn cảnh",
+        "biểu tượng vũng tàu"
+      ],
+      "area": "Vũng Tàu",
+      "region": "near",
+      "dest": "vung-tau",
+      "address": "Núi Nhỏ (Tao Phùng), lối lên ở cuối đường Hạ Long - Thùy Vân, Vũng Tàu",
+      "lat": 10.3264,
+      "lng": 107.0845,
+      "desc": "Tượng cao 32 m trên đỉnh Núi Nhỏ; leo vài trăm bậc đá là lên tới chân tượng, vào trong còn 133 bậc xoắn dẫn ra hai cánh tay nhìn trọn Bãi Sau.",
+      "hours": "07:00-17:00",
+      "open": [
+        7,
+        17
+      ],
+      "best": [
+        "sang-som",
+        "chieu"
+      ],
+      "dur": 1.5,
+      "cost": [
+        0,
+        0
+      ],
+      "indoor": false,
+      "vibes": [
+        "van-dong",
+        "ngam-canh",
+        "van-hoa"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Muốn vào bên trong tượng phải mặc kín đáo (không quần short, váy ngắn). Leo buổi sáng sớm cho mát, mang nước.",
+      "src": "https://vnexpress.net/48-gio-o-vung-tau-4740996.html"
+    },
+    {
+      "id": "hai-dang-vung-tau",
+      "name": "Hải đăng Vũng Tàu",
+      "cat": "culture",
+      "tags": [
+        "hải đăng cổ",
+        "ngắm biển",
+        "chụp ảnh"
+      ],
+      "area": "Vũng Tàu",
+      "region": "near",
+      "dest": "vung-tau",
+      "address": "Đỉnh Núi Nhỏ, đường Hải Đăng, Vũng Tàu",
+      "lat": 10.334,
+      "lng": 107.0775,
+      "desc": "Ngọn hải đăng trắng trên đỉnh Núi Nhỏ, chạy xe máy lên tận nơi được; từ đây nhìn thấy cả Bãi Trước lẫn Bãi Sau.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "chieu",
+        "hoang-hon"
+      ],
+      "dur": 1,
+      "cost": null,
+      "indoor": false,
+      "vibes": [
+        "ngam-canh",
+        "song-ao",
+        "lang-man"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Đường lên dốc và nhiều cua tay áo, về số thấp khi xuống. Nên lên cuối chiều để ngắm thành phố lên đèn.",
+      "src": "https://vnexpress.net/cam-nang-du-lich-vung-tau-4476318.html"
+    },
+    {
+      "id": "bach-dinh-vung-tau",
+      "name": "Bạch Dinh",
+      "cat": "culture",
+      "tags": [
+        "kiến trúc pháp",
+        "bảo tàng",
+        "hàng sứ trắng"
+      ],
+      "area": "Vũng Tàu",
+      "region": "near",
+      "dest": "vung-tau",
+      "address": "Đường Trần Phú, sườn Núi Lớn, Phường 1, Vũng Tàu",
+      "lat": 10.3508,
+      "lng": 107.0683,
+      "desc": "Dinh thự kiểu Âu cuối thế kỷ 19 nằm trên sườn Núi Lớn, nay là bảo tàng nhỏ, khuôn viên rợp bóng cây và còn giữ dàn thần công cổ.",
+      "hours": "07:30-17:30 (có nguồn ghi 07:00-17:00)",
+      "open": [
+        8,
+        17
+      ],
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 1,
+      "cost": [
+        15,
+        15
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "van-hoa",
+        "yen-tinh",
+        "song-ao"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Vé khoảng 15k/lượt. Đi bộ từ cổng lên dinh qua con dốc rợp cây sứ khá đẹp, đáng thong thả.",
+      "src": "https://vinwonders.com/vi/wonderpedia/news/bach-dinh-vung-tau/"
+    },
+    {
+      "id": "doi-con-heo-vung-tau",
+      "name": "Đồi Con Heo",
+      "cat": "nature",
+      "tags": [
+        "bình minh",
+        "ngắm biển",
+        "chụp ảnh"
+      ],
+      "area": "Vũng Tàu",
+      "region": "near",
+      "dest": "vung-tau",
+      "address": "Lối lên từ hẻm đường Phan Chu Trinh, Phường 2, Vũng Tàu",
+      "lat": 10.329,
+      "lng": 107.088,
+      "desc": "Mỏm đồi đá từng là mỏ khai thác, nay là chỗ đón bình minh và ngắm Bãi Sau quen thuộc của dân phượt.",
+      "hours": "Cả ngày",
+      "open": [
+        0,
+        24
+      ],
+      "best": [
+        "sang-som",
+        "hoang-hon"
+      ],
+      "dur": 1,
+      "cost": [
+        0,
+        0
+      ],
+      "indoor": false,
+      "vibes": [
+        "ngam-canh",
+        "song-ao",
+        "chill"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban"
+      ],
+      "months": null,
+      "tips": "Đường lên khoảng 500 m, hẹp và dốc; gửi xe dưới hẻm rồi đi bộ sẽ an toàn hơn. Không có bóng mát, tránh giữa trưa.",
+      "src": "https://vnexpress.net/cam-nang-du-lich-vung-tau-4476318.html"
+    },
+    {
+      "id": "mui-nghinh-phong",
+      "name": "Mũi Nghinh Phong",
+      "cat": "nature",
+      "tags": [
+        "mũi đất",
+        "gió biển",
+        "cổng trời"
+      ],
+      "area": "Vũng Tàu",
+      "region": "near",
+      "dest": "vung-tau",
+      "address": "Cuối đường Hạ Long, dưới chân Núi Nhỏ, Vũng Tàu",
+      "lat": 10.3215,
+      "lng": 107.0845,
+      "desc": "Mũi đất vươn dài nhất phía nam bán đảo, gió lồng lộng quanh năm, có lối bậc thang xuống sát mép biển và điểm chụp \"cổng trời\".",
+      "hours": "Cả ngày",
+      "open": [
+        0,
+        24
+      ],
+      "best": [
+        "sang-som",
+        "chieu",
+        "hoang-hon"
+      ],
+      "dur": 1,
+      "cost": [
+        0,
+        0
+      ],
+      "indoor": false,
+      "vibes": [
+        "ngam-canh",
+        "thien-nhien",
+        "song-ao"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Lối xuống gập ghềnh, mang giày bám tốt, tránh váy và mang áo khoác mỏng vì gió mạnh.",
+      "src": "https://vnexpress.net/cam-nang-du-lich-vung-tau-4476318.html"
+    },
+    {
+      "id": "ho-may-park-vung-tau",
+      "name": "Hồ Mây Park (cáp treo Núi Lớn)",
+      "cat": "fun",
+      "tags": [
+        "cáp treo",
+        "khu vui chơi",
+        "trên núi"
+      ],
+      "area": "Vũng Tàu",
+      "region": "near",
+      "dest": "vung-tau",
+      "address": "Ga cáp treo trên đường Trần Phú, Phường 1, Vũng Tàu",
+      "lat": 10.3555,
+      "lng": 107.0655,
+      "desc": "Khu vui chơi trên đỉnh Núi Lớn, cáp treo là lối lên duy nhất và ngắm được cả vịnh; trên núi có trò chơi, hồ nước và khá mát.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 4,
+      "cost": null,
+      "indoor": "mixed",
+      "vibes": [
+        "nao-nhiet",
+        "ngam-canh",
+        "kham-pha"
+      ],
+      "who": [
+        "ban",
+        "gia-dinh",
+        "doi"
+      ],
+      "months": null,
+      "tips": "Vé bán trọn gói đã gồm cáp treo khứ hồi và tính theo chiều cao; giá đổi theo mùa nên xem trang chính thức trước khi đi.",
+      "src": "https://www.greensm.com/vn-vi/news/ho-may-park-vung-tau"
+    },
+    {
+      "id": "banh-khot-goc-vu-sua",
+      "name": "Bánh khọt Gốc Vú Sữa",
+      "cat": "food",
+      "tags": [
+        "bánh khọt",
+        "đặc sản",
+        "quán lâu năm"
+      ],
+      "area": "Vũng Tàu",
+      "region": "near",
+      "dest": "vung-tau",
+      "address": "14 Nguyễn Trường Tộ, Phường 2, Vũng Tàu",
+      "lat": 10.3437,
+      "lng": 107.079,
+      "desc": "Quán bánh khọt nổi tiếng nhất Vũng Tàu, chỉ bán bánh khọt nhân tôm giòn rụm ăn kèm rau sống và đu đủ ngâm.",
+      "hours": "Khoảng 07:00-14:00, Chủ nhật bán tới tối (nên kiểm tra lại)",
+      "open": [
+        7,
+        14
+      ],
+      "best": [
+        "sang",
+        "trua"
+      ],
+      "dur": 1,
+      "cost": [
+        60,
+        120
+      ],
+      "indoor": true,
+      "vibes": [
+        "an-uong",
+        "nao-nhiet"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Cuối tuần rất đông, đến trước 10h hoặc sau 13h để khỏi chờ bàn.",
+      "src": "https://vnexpress.net/cam-nang-du-lich-vung-tau-4476318.html"
+    },
+    {
+      "id": "lau-ca-duoi-nguyen-truong-to",
+      "name": "Phố lẩu cá đuối Nguyễn Trường Tộ",
+      "cat": "food",
+      "tags": [
+        "lẩu cá đuối",
+        "đặc sản",
+        "quán lâu năm"
+      ],
+      "area": "Vũng Tàu",
+      "region": "near",
+      "dest": "vung-tau",
+      "address": "Dãy quán trên đường Nguyễn Trường Tộ, Vũng Tàu",
+      "lat": 10.347,
+      "lng": 107.08,
+      "desc": "Cả dãy quán lẩu cá đuối hơn 30 năm tuổi (7 Lượm, Út Mười, Hoàng Minh...), nước lẩu chua cay ăn với bún.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "trua",
+        "toi"
+      ],
+      "dur": 1.5,
+      "cost": [
+        100,
+        200
+      ],
+      "indoor": true,
+      "vibes": [
+        "an-uong",
+        "nao-nhiet"
+      ],
+      "who": [
+        "ban",
+        "gia-dinh",
+        "doi"
+      ],
+      "months": null,
+      "tips": "Hỏi giá nồi theo số người trước khi gọi. Nếu về Sài Gòn trong ngày thì nên ăn trưa ở đây thay vì ăn tối.",
+      "src": "https://vnexpress.net/cam-nang-du-lich-vung-tau-4476318.html"
+    },
+    {
+      "id": "dinh-co-long-hai",
+      "name": "Dinh Cô Long Hải",
+      "cat": "culture",
+      "tags": [
+        "tín ngưỡng ngư dân",
+        "lễ hội nghinh cô",
+        "sát biển"
+      ],
+      "area": "Long Hải",
+      "region": "near",
+      "dest": "long-hai-phuoc-hai",
+      "address": "Bãi biển Dinh Cô, thị trấn Long Hải, Long Điền",
+      "lat": 10.378,
+      "lng": 107.237,
+      "desc": "Đền thờ Cô của ngư dân nằm trên đồi sát mép sóng, bên dưới là bãi cát rộng; lễ hội Nghinh Cô diễn ra 10-12 tháng 2 âm lịch.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 1,
+      "cost": [
+        0,
+        0
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "van-hoa",
+        "ngam-canh",
+        "yen-tinh"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Dịp lễ hội tháng 2 âm lịch rất đông và kẹt xe; ngày thường thì yên tĩnh.",
+      "src": "https://vinwonders.com/vi/wonderpedia/news/dinh-co-long-hai/"
+    },
+    {
+      "id": "deo-nuoc-ngot",
+      "name": "Đèo Nước Ngọt",
+      "cat": "nature",
+      "tags": [
+        "đường ven biển",
+        "hoa anh đào",
+        "chạy xe ngắm cảnh"
+      ],
+      "area": "Long Hải",
+      "region": "near",
+      "dest": "long-hai-phuoc-hai",
+      "address": "ĐT44A đoạn Long Hải - Phước Hải, Long Điền",
+      "lat": 10.393,
+      "lng": 107.26,
+      "desc": "Con đèo ven biển dài chừng 5 km, một bên núi Minh Đạm một bên biển; quanh Tết rừng anh đào trên sườn núi nở hồng.",
+      "hours": "Cả ngày",
+      "open": [
+        0,
+        24
+      ],
+      "best": [
+        "sang-som",
+        "chieu",
+        "hoang-hon"
+      ],
+      "dur": 0.5,
+      "cost": [
+        0,
+        0
+      ],
+      "indoor": false,
+      "vibes": [
+        "ngam-canh",
+        "lang-man",
+        "thien-nhien"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban"
+      ],
+      "months": [
+        12,
+        1,
+        2
+      ],
+      "tips": "Dừng chụp ảnh thì tấp hẳn vào lề chỗ đường rộng, đèo có khúc cua khuất tầm nhìn.",
+      "src": "https://vnexpress.net/cam-nang-du-lich-bien-long-hai-3098240.html"
+    },
+    {
+      "id": "nui-minh-dam",
+      "name": "Khu di tích căn cứ Minh Đạm",
+      "cat": "culture",
+      "tags": [
+        "di tích kháng chiến",
+        "hang đá",
+        "ngắm biển từ núi"
+      ],
+      "area": "Long Hải",
+      "region": "near",
+      "dest": "long-hai-phuoc-hai",
+      "address": "Núi Minh Đạm, giữa Long Hải và Phước Hải",
+      "lat": 10.405,
+      "lng": 107.265,
+      "desc": "Căn cứ kháng chiến trên dãy Minh Đạm; đường nhựa lên gần đỉnh, một bên nhìn xuống biển một bên là rừng.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 1.5,
+      "cost": null,
+      "indoor": false,
+      "vibes": [
+        "van-hoa",
+        "kham-pha",
+        "ngam-canh"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Mang thuốc chống muỗi. Đường lên dốc, về số thấp khi đổ xuống.",
+      "src": "https://vnexpress.net/cam-nang-du-lich-ba-ria-vung-tau-4479713.html"
+    },
+    {
+      "id": "thien-vien-truc-lam-chan-nguyen",
+      "name": "Thiền viện Trúc Lâm Chân Nguyên (chùa Khỉ)",
+      "cat": "culture",
+      "tags": [
+        "thiền viện",
+        "đàn khỉ",
+        "chân núi"
+      ],
+      "area": "Long Hải",
+      "region": "near",
+      "dest": "long-hai-phuoc-hai",
+      "address": "Chân núi Minh Đạm, Long Hải, Long Điền",
+      "lat": 10.4,
+      "lng": 107.252,
+      "desc": "Thiền viện khai sơn năm 1987 dưới chân núi Minh Đạm, nổi tiếng vì đàn khỉ hàng trăm con sống quanh chùa.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 1,
+      "cost": [
+        0,
+        0
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "yen-tinh",
+        "van-hoa",
+        "thien-nhien"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Cất kỹ điện thoại, kính, đồ ăn vì khỉ giật rất nhanh; đừng trêu hay cho khỉ ăn bằng tay.",
+      "src": "https://vnexpress.net/cam-nang-du-lich-bien-long-hai-3098240.html"
+    },
+    {
+      "id": "lang-chai-phuoc-hai",
+      "name": "Làng chài và chợ hải sản Phước Hải",
+      "cat": "food",
+      "tags": [
+        "hải sản tươi",
+        "làng chài trăm tuổi",
+        "bờ kè"
+      ],
+      "area": "Phước Hải",
+      "region": "near",
+      "dest": "long-hai-phuoc-hai",
+      "address": "Chợ Phước Hải và bờ kè đường Trần Hưng Đạo, thị trấn Phước Hải, Đất Đỏ",
+      "lat": 10.408,
+      "lng": 107.279,
+      "desc": "Làng chài hơn trăm năm tuổi: chợ đối diện bãi bán hàu, cua, nghêu, sò và nhận chế biến tại chỗ, dọc bờ kè san sát hàng quán.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang-som",
+        "sang",
+        "hoang-hon"
+      ],
+      "dur": 1.5,
+      "cost": [
+        50,
+        200
+      ],
+      "indoor": false,
+      "vibes": [
+        "an-uong",
+        "kham-pha",
+        "nao-nhiet"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": [
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "tips": "Mua hải sản rẻ nhất khoảng 6-8h sáng. Bãi là bãi làng chài nên có rác, muốn tắm thì qua Long Hải hoặc Lộc An.",
+      "src": "https://mia.vn/cam-nang-du-lich/lang-chai-phuoc-hai-vung-tau-18838"
+    },
+    {
+      "id": "ke-da-bien-loc-an",
+      "name": "Kè đá biển Lộc An",
+      "cat": "nature",
+      "tags": [
+        "kè đá",
+        "chụp ảnh",
+        "biển vắng"
+      ],
+      "area": "Phước Hải",
+      "region": "near",
+      "dest": "long-hai-phuoc-hai",
+      "address": "Bãi biển Lộc An, Đất Đỏ (cách Phước Hải khoảng 10 km)",
+      "lat": 10.456,
+      "lng": 107.337,
+      "desc": "Hai dãy khối đá chắn sóng chạy thẳng ra biển, xe máy chạy ra tận nơi được, là chỗ chụp ảnh và hóng gió vắng người.",
+      "hours": "Cả ngày",
+      "open": [
+        0,
+        24
+      ],
+      "best": [
+        "sang-som",
+        "hoang-hon"
+      ],
+      "dur": 1,
+      "cost": [
+        0,
+        0
+      ],
+      "indoor": false,
+      "vibes": [
+        "song-ao",
+        "yen-tinh",
+        "ngam-canh"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban"
+      ],
+      "months": null,
+      "tips": "Khối đá trơn khi ướt, đừng leo ra mép ngoài lúc sóng lớn. Ít hàng quán, mang theo nước.",
+      "src": "https://vnexpress.net/diem-chup-anh-moi-cung-ke-da-bien-loc-an-4601166.html"
+    },
+    {
+      "id": "bai-bien-ho-tram",
+      "name": "Bãi biển Hồ Tràm",
+      "cat": "nature",
+      "tags": [
+        "tắm biển",
+        "biển vắng",
+        "đường ven biển"
+      ],
+      "area": "Hồ Tràm",
+      "region": "near",
+      "dest": "ho-tram-binh-chau",
+      "address": "Đường ven biển Hồ Tràm, Xuyên Mộc",
+      "lat": 10.472,
+      "lng": 107.417,
+      "desc": "Bãi cát dài, sạch và ít người hơn hẳn Vũng Tàu; con đường ven biển vắng xe chạy xe máy rất đã.",
+      "hours": "Cả ngày",
+      "open": [
+        0,
+        24
+      ],
+      "best": [
+        "sang-som",
+        "chieu"
+      ],
+      "dur": 2,
+      "cost": [
+        0,
+        50
+      ],
+      "indoor": false,
+      "vibes": [
+        "thien-nhien",
+        "chill",
+        "lang-man"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": [
+        11,
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "tips": "Nhiều đoạn bờ đã thuộc resort, tìm các bãi công cộng gần làng chài để xuống tắm; chỗ vắng không có cứu hộ.",
+      "src": "https://vnexpress.net/cam-nang-du-lich-ho-tram-5082140.html"
+    },
+    {
+      "id": "bai-bien-ho-coc",
+      "name": "Bãi biển Hồ Cốc",
+      "cat": "nature",
+      "tags": [
+        "biển hoang sơ",
+        "cạnh rừng",
+        "tắm biển"
+      ],
+      "area": "Hồ Cốc",
+      "region": "near",
+      "dest": "ho-tram-binh-chau",
+      "address": "Ven biển Hồ Cốc, Xuyên Mộc",
+      "lat": 10.499,
+      "lng": 107.476,
+      "desc": "Bãi biển yên tĩnh nằm sát bìa rừng nguyên sinh Bình Châu - Phước Bửu, còn giữ được vẻ hoang sơ.",
+      "hours": "Cả ngày",
+      "open": [
+        0,
+        24
+      ],
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 2,
+      "cost": [
+        0,
+        50
+      ],
+      "indoor": false,
+      "vibes": [
+        "thien-nhien",
+        "yen-tinh",
+        "chill"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": [
+        11,
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "tips": "Cách Hồ Tràm khoảng 10 km về phía đông bắc. Sóng có lúc khá lớn, đừng bơi xa.",
+      "src": "https://vnexpress.net/cam-nang-du-lich-ba-ria-vung-tau-4479713.html"
+    },
+    {
+      "id": "trekking-rung-binh-chau-phuoc-buu",
+      "name": "Trekking rừng Bình Châu - Phước Bửu (đỉnh Tầm Bồ)",
+      "cat": "activity",
+      "tags": [
+        "trekking",
+        "rừng ven biển",
+        "đỉnh tầm bồ"
+      ],
+      "area": "Bình Châu",
+      "region": "near",
+      "dest": "ho-tram-binh-chau",
+      "address": "Khu bảo tồn thiên nhiên Bình Châu - Phước Bửu, Xuyên Mộc",
+      "lat": 10.53,
+      "lng": 107.49,
+      "desc": "Cánh rừng nguyên sinh ven biển rộng gần 11.000 ha; tuyến ngắn khoảng 3 km có biển chỉ dẫn, lên đỉnh Tầm Bồ cao 114 m chừng một giờ.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang-som",
+        "sang"
+      ],
+      "dur": 3,
+      "cost": null,
+      "indoor": false,
+      "vibes": [
+        "van-dong",
+        "thien-nhien",
+        "kham-pha"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban"
+      ],
+      "months": [
+        11,
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "tips": "Tuyến dài khoảng 10 km bắt buộc đi cùng hướng dẫn viên của khu bảo tồn; nên liên hệ ban quản lý trước. Mang nước và thuốc chống côn trùng.",
+      "src": "https://vnexpress.net/cam-nang-du-lich-ho-tram-5082140.html"
+    },
+    {
+      "id": "suoi-khoang-nong-binh-chau",
+      "name": "Suối khoáng nóng Bình Châu (Minera Hot Springs)",
+      "cat": "activity",
+      "tags": [
+        "suối khoáng nóng",
+        "tắm bùn",
+        "ngâm chân"
+      ],
+      "area": "Bình Châu",
+      "region": "near",
+      "dest": "ho-tram-binh-chau",
+      "address": "Quốc lộ 55, xã Bình Châu, Xuyên Mộc",
+      "lat": 10.603,
+      "lng": 107.556,
+      "desc": "Hơn 70 điểm phun nước khoáng lộ thiên nóng 64-84 độ nằm giữa rừng; tới đây để ngâm chân, tắm khoáng và tắm bùn.",
+      "hours": "09:00-18:00 (có nguồn ghi mở tới 22:00)",
+      "open": [
+        9,
+        18
+      ],
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 3,
+      "cost": null,
+      "indoor": "mixed",
+      "vibes": [
+        "chill",
+        "thien-nhien",
+        "kham-pha"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Vé cơ bản tham khảo từ khoảng 165k/người lớn, các gói tắm bùn và combo ăn trưa đắt hơn nhiều: xem giá chính thức trước khi đi. Chỉ nên ngâm 15-30 phút mỗi lượt.",
+      "src": "https://mia.vn/cam-nang-du-lich/trai-nghiem-suoi-nuoc-nong-binh-chau-nguon-khoang-nong-tu-nhien-duy-nhat-tai-mien-nam-1225"
+    },
+    {
+      "id": "hai-san-lang-chai-ho-tram",
+      "name": "Hải sản Hồ Tràm",
+      "cat": "food",
+      "tags": [
+        "hải sản",
+        "lẩu súng",
+        "chả giò cá trích"
+      ],
+      "area": "Hồ Tràm",
+      "region": "near",
+      "dest": "ho-tram-binh-chau",
+      "address": "Khu làng chài Hồ Tràm, Xuyên Mộc",
+      "lat": 10.468,
+      "lng": 107.408,
+      "desc": "Các quán hải sản quen tên với khách Sài Gòn (Kim Hương, Duy Sương, Mỹ Lệ): ghẹ, mực, gỏi cá mai, lẩu súng, chả giò cá trích.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "trua",
+        "toi"
+      ],
+      "dur": 1.5,
+      "cost": [
+        150,
+        400
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "an-uong",
+        "nao-nhiet"
+      ],
+      "who": [
+        "ban",
+        "gia-dinh",
+        "doi"
+      ],
+      "months": null,
+      "tips": "Giá hải sản ở đây cao hơn một số vùng biển khác, hỏi rõ giá theo ký trước khi gọi.",
+      "src": "https://vnexpress.net/cam-nang-du-lich-ho-tram-5082140.html"
+    },
+    {
+      "id": "quan-canh-dong-gio-ho-tram",
+      "name": "Quán Cánh Đồng Gió",
+      "cat": "food",
+      "tags": [
+        "món đồng quê",
+        "gà nướng",
+        "lẩu"
+      ],
+      "area": "Hồ Tràm",
+      "region": "near",
+      "dest": "ho-tram-binh-chau",
+      "address": "Ấp Xóm Rẫy, xã Hồ Tràm, Xuyên Mộc",
+      "lat": 10.49,
+      "lng": 107.4,
+      "desc": "Quán ăn dân dã: lẩu, gà nướng, ếch rang sả, đổi vị sau mấy bữa hải sản.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "trua",
+        "toi"
+      ],
+      "dur": 1.5,
+      "cost": [
+        100,
+        300
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "an-uong",
+        "chill",
+        "yen-tinh"
+      ],
+      "who": [
+        "ban",
+        "gia-dinh",
+        "doi"
+      ],
+      "months": null,
+      "tips": "Món tính theo dĩa/nồi khoảng 100-500k, đi nhóm 3-4 người chia nhau là vừa.",
+      "src": "https://vnexpress.net/cam-nang-du-lich-ho-tram-5082140.html"
+    },
+    {
+      "id": "trekking-nui-dinh",
+      "name": "Trekking núi Dinh (đỉnh La Bàn, chùa Hang Mai)",
+      "cat": "activity",
+      "tags": [
+        "trekking",
+        "cắm trại",
+        "đỉnh la bàn"
+      ],
+      "area": "Bà Rịa",
+      "region": "near",
+      "dest": "nui-dinh-ba-ria",
+      "address": "Núi Dinh, phía bắc Bà Rịa (lối lên từ QL51)",
+      "lat": 10.535,
+      "lng": 107.128,
+      "desc": "Ngọn núi cao hơn 500 m phủ rừng, nhiều suối nhỏ; đỉnh La Bàn từng là bãi đáp trực thăng, nay là chỗ cắm trại nhìn về phía biển Vũng Tàu.",
+      "hours": "Cả ngày",
+      "open": [
+        0,
+        24
+      ],
+      "best": [
+        "sang-som",
+        "sang"
+      ],
+      "dur": 4,
+      "cost": [
+        0,
+        30
+      ],
+      "indoor": false,
+      "vibes": [
+        "van-dong",
+        "mao-hiem",
+        "thien-nhien"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban"
+      ],
+      "months": [
+        11,
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "tips": "Đường lên đỉnh La Bàn khó và dễ lạc, nên đi cùng người rành đường. Gửi xe khi đường hẹp dần; mang giày bám tốt, nước và đồ ăn vì trên núi ít hàng quán. Tránh ngày mưa.",
+      "src": "https://vnexpress.net/nui-dinh-diem-trekking-cuoi-tuan-tai-vung-tau-4817440.html"
+    },
+    {
+      "id": "suoi-tien-suoi-da-nui-dinh",
+      "name": "Suối Tiên - Suối Đá (núi Dinh)",
+      "cat": "nature",
+      "tags": [
+        "tắm suối",
+        "dã ngoại",
+        "mùa mưa"
+      ],
+      "area": "Phú Mỹ",
+      "region": "near",
+      "dest": "nui-dinh-ba-ria",
+      "address": "Thôn Chu Hải, Tân Hải, Phú Mỹ (chân núi Dinh)",
+      "lat": 10.516,
+      "lng": 107.118,
+      "desc": "Hai tầng của cùng một dòng suối chảy từ đỉnh núi Dinh, có hồ đá tự nhiên để ngâm mình; đường vào dễ hơn nhiều so với lên đỉnh.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang",
+        "trua"
+      ],
+      "dur": 2.5,
+      "cost": null,
+      "indoor": false,
+      "vibes": [
+        "thien-nhien",
+        "chill",
+        "van-dong"
+      ],
+      "who": [
+        "ban",
+        "gia-dinh",
+        "doi"
+      ],
+      "months": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "tips": "Mùa khô suối gần như cạn, nên đi mùa mưa nhưng chọn ngày tạnh ráo vì đá rất trơn. Mang đồ thay.",
+      "src": "https://vnexpress.net/nui-dinh-diem-trekking-cuoi-tuan-tai-vung-tau-4817440.html"
+    },
+    {
+      "id": "nui-thi-vai",
+      "name": "Leo núi Thị Vải (ba chùa Linh Sơn)",
+      "cat": "activity",
+      "tags": [
+        "leo bậc thang",
+        "chùa trên núi",
+        "săn mây"
+      ],
+      "area": "Phú Mỹ",
+      "region": "near",
+      "dest": "nui-dinh-ba-ria",
+      "address": "Núi Thị Vải, Phú Mỹ (rẽ khoảng 3 km từ QL51)",
+      "lat": 10.585,
+      "lng": 107.093,
+      "desc": "Lối bậc đá rợp bóng cây dẫn qua ba ngôi chùa Hạ, Trung, Thượng; khoảng 1.340 bậc, leo chừng một giờ là tới chùa Thượng và \"Cửa Trời\" hai phiến đá chữ V.",
+      "hours": "Cả ngày",
+      "open": [
+        0,
+        24
+      ],
+      "best": [
+        "sang-som",
+        "sang"
+      ],
+      "dur": 3,
+      "cost": [
+        0,
+        10
+      ],
+      "indoor": false,
+      "vibes": [
+        "van-dong",
+        "van-hoa",
+        "ngam-canh"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban"
+      ],
+      "months": null,
+      "tips": "Gửi xe ở nhà dân dưới chân núi. Ăn mặc lịch sự vì là đường lên chùa; mang ít nhất 1 lít nước mỗi người.",
+      "src": "https://vnexpress.net/nui-thi-vai-diem-phuot-cuoi-tuan-ly-tuong-o-vung-tau-3754170.html"
+    },
+    {
+      "id": "nha-lon-long-son",
+      "name": "Nhà Lớn Long Sơn (đền Ông Trần)",
+      "cat": "culture",
+      "tags": [
+        "kiến trúc gỗ",
+        "đạo ông trần",
+        "xã đảo"
+      ],
+      "area": "Long Sơn",
+      "region": "near",
+      "dest": "nui-dinh-ba-ria",
+      "address": "Xã đảo Long Sơn, Vũng Tàu",
+      "lat": 10.456,
+      "lng": 107.088,
+      "desc": "Quần thể nhà gỗ xây đầu thế kỷ 20 của đạo Ông Trần, còn giữ chiếc ghe Sấm và nhiều đồ gỗ quý; lễ lớn vào 20/2 và 9/9 âm lịch.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 1,
+      "cost": [
+        0,
+        0
+      ],
+      "indoor": true,
+      "vibes": [
+        "van-hoa",
+        "yen-tinh",
+        "kham-pha"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Ăn mặc kín đáo và giữ yên lặng; hỏi người trông đền trước khi chụp ảnh.",
+      "src": "https://vnexpress.net/mot-ngay-an-choi-tai-dao-hau-long-son-4402384.html"
+    },
+    {
+      "id": "lang-be-long-son",
+      "name": "Làng bè hàu Long Sơn",
+      "cat": "food",
+      "tags": [
+        "hàu nướng",
+        "cháo hàu",
+        "ăn trên bè"
+      ],
+      "area": "Long Sơn",
+      "region": "near",
+      "dest": "nui-dinh-ba-ria",
+      "address": "Khu bè nổi trên sông quanh đảo Long Sơn, Vũng Tàu",
+      "lat": 10.434,
+      "lng": 107.1,
+      "desc": "Hơn trăm bè nuôi hàu, sò huyết trên sông; khách tự chọn hải sản tại bè, nằm võng chờ chế biến, nổi tiếng nhất là cháo hàu.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "trua",
+        "chieu"
+      ],
+      "dur": 2,
+      "cost": [
+        150,
+        350
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "an-uong",
+        "chill",
+        "kham-pha"
+      ],
+      "who": [
+        "ban",
+        "gia-dinh",
+        "doi"
+      ],
+      "months": null,
+      "tips": "Các bè đông khách: Hàu Hải Lựu, Làng Bè Long Sơn, Hàu Đức Nhỏ. Hỏi giá theo ký và phí đò ra bè trước khi lên.",
+      "src": "https://vnexpress.net/mot-ngay-an-choi-tai-dao-hau-long-son-4402384.html"
+    },
+    {
+      "id": "doi-cuu-suoi-nghe",
+      "name": "Đồng cừu Suối Nghệ",
+      "cat": "fun",
+      "tags": [
+        "đồi cừu",
+        "chụp ảnh",
+        "cho cừu ăn"
+      ],
+      "area": "Châu Đức",
+      "region": "near",
+      "dest": "nui-dinh-ba-ria",
+      "address": "Xã Suối Nghệ, Châu Đức",
+      "lat": 10.585,
+      "lng": 107.2,
+      "desc": "Bãi cỏ rộng thả hàng trăm con cừu trắng, hợp chụp ảnh và cho trẻ con chơi với cừu.",
+      "hours": "Mở từ khoảng 06:00",
+      "open": null,
+      "best": [
+        "sang-som",
+        "chieu"
+      ],
+      "dur": 1,
+      "cost": [
+        20,
+        30
+      ],
+      "indoor": false,
+      "vibes": [
+        "song-ao",
+        "chill",
+        "thien-nhien"
+      ],
+      "who": [
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Vé tham khảo 20k, cỏ cho cừu ăn 10k/phần. Khoảng 10h trở đi rất đông và nắng gắt, nên tới thật sớm.",
+      "src": "https://vnexpress.net/cam-nang-du-lich-ba-ria-vung-tau-4479713.html"
+    },
+    {
+      "id": "banh-canh-long-huong",
+      "name": "Bánh canh Long Hương",
+      "cat": "food",
+      "tags": [
+        "bánh canh",
+        "đặc sản bà rịa",
+        "ăn dọc đường"
+      ],
+      "area": "Bà Rịa",
+      "region": "near",
+      "dest": "nui-dinh-ba-ria",
+      "address": "Đường Bà Triệu, gần cổng chào Bà Rịa (khu Long Hương)",
+      "lat": 10.502,
+      "lng": 107.156,
+      "desc": "Món bánh canh trứ danh của Bà Rịa, điểm dừng ăn sáng quen thuộc trên đường ra biển.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang",
+        "trua"
+      ],
+      "dur": 0.75,
+      "cost": [
+        40,
+        70
+      ],
+      "indoor": true,
+      "vibes": [
+        "an-uong"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Tiện ghé cả lượt đi lẫn lượt về vì nằm ngay trục đường qua Bà Rịa.",
+      "src": "https://vnexpress.net/cam-nang-du-lich-ba-ria-vung-tau-4479713.html"
+    },
+    {
+      "id": "cap-treo-dinh-nui-ba-den",
+      "name": "Cáp treo lên đỉnh núi Bà Đen (Sun World)",
+      "cat": "nature",
+      "tags": [
+        "cáp treo",
+        "săn mây",
+        "tượng phật bà"
+      ],
+      "area": "Tây Ninh",
+      "region": "near",
+      "dest": "nui-ba-den-tay-ninh",
+      "address": "Khu du lịch núi Bà Đen, Thạnh Tân, Tây Ninh",
+      "lat": 11.366,
+      "lng": 106.175,
+      "desc": "Ba tuyến cáp treo đưa lên chùa Bà và đỉnh 986 m, nơi có tượng Phật Bà bằng đồng cao 72 m, vườn hoa và ban công ngắm mây.",
+      "hours": "Cáp treo khoảng 07:00-17:00, cuối tuần mở sớm và đóng muộn hơn",
+      "open": [
+        7,
+        17
+      ],
+      "best": [
+        "sang-som",
+        "sang",
+        "chieu"
+      ],
+      "dur": 4,
+      "cost": [
+        250,
+        600
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "ngam-canh",
+        "van-hoa",
+        "song-ao"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Giá vé đổi theo tuyến, mùa và combo (tham khảo 250-450k khứ hồi tuyến lên đỉnh, có đợt khuyến mãi), vé cổng 10-16k: xem bảng giá chính thức. Săn mây đẹp nhất 5-6h sáng, nhất là mùa mưa.",
+      "src": "https://vnexpress.net/cam-nang-du-lich-nui-ba-den-4994626.html"
+    },
+    {
+      "id": "leo-nui-ba-den",
+      "name": "Leo bộ núi Bà Đen (đường chùa, đường cột điện)",
+      "cat": "activity",
+      "tags": [
+        "leo núi",
+        "986 m",
+        "thử thách"
+      ],
+      "area": "Tây Ninh",
+      "region": "near",
+      "dest": "nui-ba-den-tay-ninh",
+      "address": "Xuất phát từ khu chùa Bà hoặc chân đường cột điện, núi Bà Đen",
+      "lat": 11.372,
+      "lng": 106.17,
+      "desc": "Cung leo núi kinh điển của dân Sài Gòn: đường chùa có bậc thang dễ nhất, đường cột điện dốc hơn, riêng chặng leo khoảng 3-4 tiếng.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang-som"
+      ],
+      "dur": 6,
+      "cost": [
+        10,
+        50
+      ],
+      "indoor": false,
+      "vibes": [
+        "van-dong",
+        "mao-hiem",
+        "thien-nhien"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban"
+      ],
+      "months": [
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "tips": "Phải đăng ký với kiểm lâm trước khi leo, người mới nên thuê dẫn đường. Bắt đầu trước 7h, xuống núi trước 15h; mỗi người mang 2-3 lít nước, găng tay, đèn pin. Các đường Ma Thiên Lãnh, đá trắng chỉ dành cho người có kinh nghiệm.",
+      "src": "https://vnexpress.net/cam-nang-du-lich-nui-ba-den-4994626.html"
+    },
+    {
+      "id": "chua-ba-den-linh-son-tien-thach",
+      "name": "Chùa Bà (Linh Sơn Tiên Thạch Tự)",
+      "cat": "culture",
+      "tags": [
+        "chùa cổ",
+        "điện bà",
+        "hành hương"
+      ],
+      "area": "Tây Ninh",
+      "region": "near",
+      "dest": "nui-ba-den-tay-ninh",
+      "address": "Lưng chừng núi Bà Đen (độ cao khoảng 250 m)",
+      "lat": 11.369,
+      "lng": 106.169,
+      "desc": "Ngôi chùa cổ nhất trên núi, cạnh Điện Bà; quanh đó còn chùa Hang, động Ba Cô, động Kim Quang.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 1.5,
+      "cost": [
+        10,
+        250
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "van-hoa",
+        "yen-tinh",
+        "van-dong"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Lên bằng cáp treo tuyến Chùa Hang (khoảng 5 phút) hoặc leo bậc thang. Tháng Giêng và dịp vía Bà (tháng 5 âm lịch) cực đông.",
+      "src": "https://vnexpress.net/cam-nang-du-lich-nui-ba-den-4994626.html"
+    },
+    {
+      "id": "toa-thanh-tay-ninh",
+      "name": "Tòa Thánh Cao Đài Tây Ninh",
+      "cat": "culture",
+      "tags": [
+        "đạo cao đài",
+        "kiến trúc độc đáo",
+        "giờ cúng"
+      ],
+      "area": "Tây Ninh",
+      "region": "near",
+      "dest": "nui-ba-den-tay-ninh",
+      "address": "Đường Phạm Hộ Pháp, Hòa Thành, Tây Ninh",
+      "lat": 11.304,
+      "lng": 106.1335,
+      "desc": "Thánh địa của đạo Cao Đài với ngôi đền thánh rực rỡ màu sắc; ấn tượng nhất là lúc tín đồ áo trắng hành lễ.",
+      "hours": "Khoảng 07:00-22:00; giờ lễ 06:00, 12:00, 18:00 và 00:00",
+      "open": [
+        7,
+        22
+      ],
+      "best": [
+        "sang",
+        "trua"
+      ],
+      "dur": 1.5,
+      "cost": [
+        0,
+        0
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "van-hoa",
+        "yen-tinh",
+        "kham-pha"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Canh tới trước 12h để xem lễ trưa. Để giày dép bên ngoài, ăn mặc kín đáo và không chụp người với phông nền Thánh nhãn.",
+      "src": "https://vnexpress.net/cam-nang-du-lich-tay-ninh-4795506.html"
+    },
+    {
+      "id": "chua-go-ken",
+      "name": "Chùa Gò Kén (Thiền Lâm)",
+      "cat": "culture",
+      "tags": [
+        "chùa",
+        "tượng quan âm",
+        "bảo tháp"
+      ],
+      "area": "Tây Ninh",
+      "region": "near",
+      "dest": "nui-ba-den-tay-ninh",
+      "address": "Quốc lộ 22B, Long Thành Trung, Hòa Thành, Tây Ninh",
+      "lat": 11.264,
+      "lng": 106.147,
+      "desc": "Ngôi chùa lớn nằm ngay QL22B với tượng Quan Âm cao 25 m, tượng Phật nhập niết bàn và bảo tháp chín tầng.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 0.75,
+      "cost": [
+        0,
+        0
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "van-hoa",
+        "yen-tinh"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Nằm đúng tuyến QL22B từ Gò Dầu vào Tây Ninh, ghé nghỉ chân 30-45 phút là vừa.",
+      "src": "https://vnexpress.net/cam-nang-du-lich-tay-ninh-4795506.html"
+    },
+    {
+      "id": "cho-long-hoa",
+      "name": "Chợ Long Hoa và khu ẩm thực chay",
+      "cat": "food",
+      "tags": [
+        "đồ chay",
+        "đặc sản tây ninh",
+        "mua quà"
+      ],
+      "area": "Tây Ninh",
+      "region": "near",
+      "dest": "nui-ba-den-tay-ninh",
+      "address": "Đường Huỳnh Thanh Mừng, trung tâm Hòa Thành, Tây Ninh",
+      "lat": 11.29,
+      "lng": 106.13,
+      "desc": "Ngôi chợ vùng thánh địa nổi tiếng với dãy hàng ăn chay và đủ thứ quà Tây Ninh: muối tôm, bánh tráng phơi sương, mãng cầu.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang",
+        "trua"
+      ],
+      "dur": 1,
+      "cost": [
+        30,
+        100
+      ],
+      "indoor": true,
+      "vibes": [
+        "an-uong",
+        "nao-nhiet",
+        "van-hoa"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Gần Tòa Thánh, hợp ăn trưa chay rồi mua bánh tráng, muối tôm mang về.",
+      "src": "https://vnexpress.net/cam-nang-du-lich-tay-ninh-4795506.html"
+    },
+    {
+      "id": "banh-canh-trang-bang",
+      "name": "Bánh canh Trảng Bàng (Năm Dung)",
+      "cat": "food",
+      "tags": [
+        "bánh canh",
+        "bánh tráng phơi sương",
+        "ăn dọc đường"
+      ],
+      "area": "Trảng Bàng",
+      "region": "near",
+      "dest": "nui-ba-den-tay-ninh",
+      "address": "Dọc QL22 qua Trảng Bàng (Năm Dung số 29, Bé Năm số 45 QL22)",
+      "lat": 11.033,
+      "lng": 106.36,
+      "desc": "Đặc sản làm nên tên tuổi Trảng Bàng: bánh canh ăn kèm bánh tráng phơi sương cuốn thịt luộc và rau rừng.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang-som",
+        "sang",
+        "trua"
+      ],
+      "dur": 0.75,
+      "cost": [
+        40,
+        100
+      ],
+      "indoor": true,
+      "vibes": [
+        "an-uong"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Nằm ngay trên đường đi: điểm dừng ăn sáng lý tưởng trước khi rẽ lên núi.",
+      "src": "https://vnexpress.net/cam-nang-du-lich-tay-ninh-4795506.html"
+    },
+    {
+      "id": "ma-thien-lanh",
+      "name": "Thung lũng Ma Thiên Lãnh và hồ Núi Đá",
+      "cat": "nature",
+      "tags": [
+        "thung lũng",
+        "dã ngoại",
+        "ít người"
+      ],
+      "area": "Tây Ninh",
+      "region": "near",
+      "dest": "nui-ba-den-tay-ninh",
+      "address": "Phía sau núi Bà Đen, giữa núi Bà, núi Heo và núi Phụng",
+      "lat": 11.39,
+      "lng": 106.15,
+      "desc": "Thung lũng yên tĩnh kẹp giữa ba ngọn núi, có hồ Núi Đá dưới chân, hợp đi dạo, picnic nhẹ thay vì leo đỉnh.",
+      "hours": "Cả ngày",
+      "open": [
+        0,
+        24
+      ],
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 2,
+      "cost": [
+        0,
+        20
+      ],
+      "indoor": false,
+      "vibes": [
+        "thien-nhien",
+        "yen-tinh",
+        "kham-pha"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban"
+      ],
+      "months": [
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "tips": "Chỉ nên dạo quanh thung lũng; tuyến leo từ đây lên đỉnh là đường khó nhất của núi Bà, bắt buộc có người dẫn.",
+      "src": "https://vnexpress.net/cam-nang-du-lich-nui-ba-den-4994626.html"
+    },
+    {
+      "id": "chua-thai-son-nui-cau",
+      "name": "Chùa Thái Sơn núi Cậu",
+      "cat": "culture",
+      "tags": [
+        "chùa trên núi",
+        "tháp chín tầng",
+        "nhìn ra hồ"
+      ],
+      "area": "Dầu Tiếng",
+      "region": "near",
+      "dest": "ho-dau-tieng",
+      "address": "Ấp Tha La, xã Định Thành, Dầu Tiếng",
+      "lat": 11.322,
+      "lng": 106.348,
+      "desc": "Ngôi chùa nằm lưng chừng núi Cậu với bảo tháp chín tầng cao 36 m, nhìn ra mặt hồ Dầu Tiếng.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 1,
+      "cost": [
+        0,
+        0
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "van-hoa",
+        "yen-tinh",
+        "ngam-canh"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Cách trung tâm Dầu Tiếng khoảng 7 km.",
+      "src": "https://mia.vn/cam-nang-du-lich/nui-cau-dau-tieng-21010"
+    },
+    {
+      "id": "leo-nui-cau",
+      "name": "Leo núi Cậu và suối Trúc",
+      "cat": "activity",
+      "tags": [
+        "leo núi nhẹ",
+        "nghìn bậc đá",
+        "rừng phòng hộ"
+      ],
+      "area": "Dầu Tiếng",
+      "region": "near",
+      "dest": "ho-dau-tieng",
+      "address": "Núi Cậu, xã Định Thành, Dầu Tiếng",
+      "lat": 11.326,
+      "lng": 106.35,
+      "desc": "Hơn 1.000 bậc tam cấp xuyên rừng phòng hộ lên miếu Cậu Bảy và đỉnh núi, leo khoảng 45-60 phút, trên cao thấy cả lòng hồ.",
+      "hours": "Cả ngày",
+      "open": [
+        0,
+        24
+      ],
+      "best": [
+        "sang-som",
+        "sang"
+      ],
+      "dur": 2.5,
+      "cost": [
+        0,
+        10
+      ],
+      "indoor": false,
+      "vibes": [
+        "van-dong",
+        "thien-nhien",
+        "ngam-canh"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban"
+      ],
+      "months": [
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "tips": "Mùa mưa suối Trúc nhiều nước nhưng bậc đá trơn. Bám đường mòn có sẵn, không đốt lửa trong rừng, xuống núi trước khi tối.",
+      "src": "https://mia.vn/cam-nang-du-lich/nui-cau-dau-tieng-21010"
+    },
+    {
+      "id": "cam-trai-sup-ho-dau-tieng",
+      "name": "Cắm trại và chèo SUP hồ Dầu Tiếng",
+      "cat": "activity",
+      "tags": [
+        "cắm trại",
+        "chèo sup",
+        "hoàng hôn"
+      ],
+      "area": "Dầu Tiếng",
+      "region": "near",
+      "dest": "ho-dau-tieng",
+      "address": "Bãi ven hồ Dầu Tiếng",
+      "lat": 11.33,
+      "lng": 106.335,
+      "desc": "Dựng lều sát mép hồ, nướng đồ và chèo SUP lúc hoàng hôn là trải nghiệm chính ở đây; khi nước cạn lộ ra những bãi cỏ rộng.",
+      "hours": "Cả ngày",
+      "open": [
+        0,
+        24
+      ],
+      "best": [
+        "chieu",
+        "hoang-hon",
+        "sang-som"
+      ],
+      "dur": 4,
+      "cost": [
+        0,
+        300
+      ],
+      "indoor": false,
+      "vibes": [
+        "chill",
+        "thien-nhien",
+        "van-dong"
+      ],
+      "who": [
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": [
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "tips": "Hồ không thu vé; thuê SUP tham khảo 200-300k/bộ, lều 40-80k. Hồ rộng và gió mạnh: luôn mặc áo phao, đừng chèo xa bờ. Mang rác về.",
+      "src": "https://www.momo.vn/blog/cam-trai-ho-dau-tieng-c101dt918"
+    },
+    {
+      "id": "bo-ho-dau-tieng-duong-minh-chau",
+      "name": "Bờ hồ Dầu Tiếng phía Dương Minh Châu",
+      "cat": "nature",
+      "tags": [
+        "ngắm hồ",
+        "bình minh",
+        "hồ nhân tạo"
+      ],
+      "area": "Tây Ninh",
+      "region": "near",
+      "dest": "ho-dau-tieng",
+      "address": "Ven hồ Dầu Tiếng, Dương Minh Châu, Tây Ninh",
+      "lat": 11.372,
+      "lng": 106.255,
+      "desc": "Phía Tây Ninh của hồ rộng 27.000 ha, đẹp nhất lúc bình minh và hoàng hôn.",
+      "hours": "Cả ngày",
+      "open": [
+        0,
+        24
+      ],
+      "best": [
+        "sang-som",
+        "hoang-hon"
+      ],
+      "dur": 1.5,
+      "cost": [
+        0,
+        0
+      ],
+      "indoor": false,
+      "vibes": [
+        "ngam-canh",
+        "yen-tinh",
+        "thien-nhien"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": [
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "tips": "Ghép được với chuyến núi Bà Đen. Mùa nước lên là tháng 8-11.",
+      "src": "https://vnexpress.net/cam-nang-du-lich-tay-ninh-4795506.html"
+    },
+    {
+      "id": "chua-ba-thien-hau-thu-dau-mot",
+      "name": "Chùa Bà Thiên Hậu Thủ Dầu Một",
+      "cat": "culture",
+      "tags": [
+        "chùa người hoa",
+        "lễ rằm tháng giêng",
+        "tâm linh"
+      ],
+      "area": "Thủ Dầu Một",
+      "region": "near",
+      "dest": "thu-dau-mot",
+      "address": "4 Nguyễn Du, Thủ Dầu Một",
+      "lat": 10.9793,
+      "lng": 106.6523,
+      "desc": "Ngôi miếu người Hoa nổi tiếng nhất Bình Dương; lễ rước Bà rằm tháng Giêng là lễ hội lớn nhất vùng.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 0.75,
+      "cost": [
+        0,
+        0
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "van-hoa",
+        "nao-nhiet",
+        "song-ao"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Ngày thường khá vắng và dễ chụp ảnh. Dịp 13-15 tháng Giêng đông nghẹt, nên gửi xe xa rồi đi bộ vào.",
+      "src": "https://mia.vn/cam-nang-du-lich/chua-ba-thien-hau-binh-duong-tim-ve-chon-binh-yen-noi-cua-phat-6521"
+    },
+    {
+      "id": "chua-hoi-khanh",
+      "name": "Chùa Hội Khánh",
+      "cat": "culture",
+      "tags": [
+        "chùa cổ 1741",
+        "tượng phật nằm",
+        "tượng gỗ mít"
+      ],
+      "area": "Thủ Dầu Một",
+      "region": "near",
+      "dest": "thu-dau-mot",
+      "address": "35 Yersin, Thủ Dầu Một",
+      "lat": 10.983,
+      "lng": 106.657,
+      "desc": "Cổ tự khai sơn năm 1741 với chánh điện có hàng trăm pho tượng gỗ mít và tượng Phật nhập niết bàn rất lớn.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 0.75,
+      "cost": [
+        0,
+        0
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "van-hoa",
+        "yen-tinh"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Gần chùa Bà, đi luôn một lượt với nhà cổ Trần Văn Hổ.",
+      "src": "https://mia.vn/cam-nang-du-lich/ghe-tham-chua-hoi-khanh-tim-hieu-loi-kien-truc-ton-giao-lau-doi-6392"
+    },
+    {
+      "id": "nha-co-tran-van-ho",
+      "name": "Nhà cổ Trần Văn Hổ",
+      "cat": "culture",
+      "tags": [
+        "nhà cổ 1890",
+        "kiến trúc nam bộ",
+        "di tích quốc gia"
+      ],
+      "area": "Thủ Dầu Một",
+      "region": "near",
+      "dest": "thu-dau-mot",
+      "address": "Phường Phú Cường, Thủ Dầu Một",
+      "lat": 10.977,
+      "lng": 106.65,
+      "desc": "Ngôi nhà gỗ dựng năm 1890, di tích cấp quốc gia từ năm 1993, tiêu biểu cho nhà cổ Nam Bộ.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 0.5,
+      "cost": null,
+      "indoor": true,
+      "vibes": [
+        "van-hoa",
+        "yen-tinh",
+        "kham-pha"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban"
+      ],
+      "months": null,
+      "tips": "Giờ đón khách không rõ; tới giờ hành chính và xin phép trước khi vào.",
+      "src": "https://vnexpress.net/48-gio-o-binh-duong-4671995.html"
+    },
+    {
+      "id": "cho-thu-dau-mot-pho-di-bo-bach-dang",
+      "name": "Chợ Thủ Dầu Một và phố đi bộ Bạch Đằng",
+      "cat": "fun",
+      "tags": [
+        "chợ trăm tuổi",
+        "chợ đêm",
+        "ăn vặt"
+      ],
+      "area": "Thủ Dầu Một",
+      "region": "near",
+      "dest": "thu-dau-mot",
+      "address": "Khu chợ Thủ Dầu Một - đường Bạch Đằng, Phú Cường",
+      "lat": 10.979,
+      "lng": 106.651,
+      "desc": "Ngôi chợ gần trăm tuổi có tháp đồng hồ kiểu Pháp; chiều tối khu Bạch Đằng thành chợ đêm và phố đi bộ đầy hàng ăn vặt.",
+      "hours": "Chợ đêm và phố đi bộ 17:00-23:30",
+      "open": [
+        17,
+        23
+      ],
+      "best": [
+        "chieu",
+        "toi"
+      ],
+      "dur": 1.5,
+      "cost": [
+        30,
+        100
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "nao-nhiet",
+        "an-uong",
+        "kham-pha"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Tối dạo phố đi bộ rồi mới về để tránh giờ kẹt xe QL13.",
+      "src": "https://vnexpress.net/48-gio-o-binh-duong-4671995.html"
+    },
+    {
+      "id": "lo-lu-dai-hung",
+      "name": "Lò lu Đại Hưng",
+      "cat": "culture",
+      "tags": [
+        "làng gốm cổ",
+        "thủ công",
+        "lò nung"
+      ],
+      "area": "Thủ Dầu Một",
+      "region": "near",
+      "dest": "thu-dau-mot",
+      "address": "Tương Bình Hiệp, cách trung tâm Thủ Dầu Một khoảng 3 km về phía bắc",
+      "lat": 11.008,
+      "lng": 106.64,
+      "desc": "Lò gốm thủ công khoảng 150 năm tuổi vẫn làm lu, khạp theo lối xưa, hiếm nơi nào còn giữ.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang"
+      ],
+      "dur": 1,
+      "cost": [
+        0,
+        0
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "van-hoa",
+        "kham-pha",
+        "song-ao"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban"
+      ],
+      "months": null,
+      "tips": "Đây là xưởng đang sản xuất chứ không phải điểm du lịch: xin phép thợ trước khi chụp, tới buổi sáng mới thấy làm.",
+      "src": "https://vnexpress.net/cam-nang-du-lich-binh-duong-4677956.html"
+    },
+    {
+      "id": "lang-son-mai-tuong-binh-hiep",
+      "name": "Làng sơn mài Tương Bình Hiệp",
+      "cat": "culture",
+      "tags": [
+        "làng nghề",
+        "sơn mài",
+        "mua quà"
+      ],
+      "area": "Thủ Dầu Một",
+      "region": "near",
+      "dest": "thu-dau-mot",
+      "address": "Tương Bình Hiệp (phường Chánh Hiệp), Thủ Dầu Một",
+      "lat": 11.005,
+      "lng": 106.633,
+      "desc": "Làng nghề sơn mài hơn 300 năm, ghé các xưởng xem thợ làm tranh và mua đồ thủ công.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 1,
+      "cost": [
+        0,
+        0
+      ],
+      "indoor": true,
+      "vibes": [
+        "van-hoa",
+        "kham-pha"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Chọn mua ở cơ sở lâu đời vì có hàng sơn công nghiệp giả sơn mài. Ghép chung với lò lu Đại Hưng gần đó.",
+      "src": "https://mia.vn/cam-nang-du-lich/lang-son-mai-tuong-binh-hiep-21111"
+    },
+    {
+      "id": "khu-du-lich-dai-nam",
+      "name": "Khu du lịch Đại Nam",
+      "cat": "fun",
+      "tags": [
+        "vườn thú",
+        "biển nhân tạo",
+        "trò chơi"
+      ],
+      "area": "Thủ Dầu Một",
+      "region": "near",
+      "dest": "thu-dau-mot",
+      "address": "Đại lộ Bình Dương (QL13), Hiệp An, Thủ Dầu Một",
+      "lat": 11.042,
+      "lng": 106.627,
+      "desc": "Quần thể giải trí rất rộng gồm vườn thú, biển nhân tạo, khu trò chơi cảm giác mạnh và trường đua.",
+      "hours": "08:00-17:00",
+      "open": [
+        8,
+        17
+      ],
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 5,
+      "cost": [
+        0,
+        300
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "nao-nhiet",
+        "kham-pha",
+        "song-ao"
+      ],
+      "who": [
+        "ban",
+        "gia-dinh",
+        "doi"
+      ],
+      "months": null,
+      "tips": "Vé cổng đang được miễn phí (thông báo tới hết 2026), từng khu như vườn thú, biển, trò chơi bán vé riêng; vườn thú tham khảo khoảng 100k. Khu rất rộng, mang nón.",
+      "src": "https://mia.vn/cam-nang-du-lich/gia-ve-khu-du-lich-dai-nam-binh-duong-16999"
+    },
+    {
+      "id": "lang-tre-phu-an",
+      "name": "Làng tre Phú An",
+      "cat": "nature",
+      "tags": [
+        "bảo tàng tre",
+        "bóng mát",
+        "chụp ảnh"
+      ],
+      "area": "Bến Cát",
+      "region": "near",
+      "dest": "thu-dau-mot",
+      "address": "124 ĐT744, Phú An, Bến Cát",
+      "lat": 11.056,
+      "lng": 106.587,
+      "desc": "Bảo tàng sinh thái tre với khoảng 1.500 bụi tre, lối đi rợp bóng mát.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 1.5,
+      "cost": [
+        20,
+        20
+      ],
+      "indoor": false,
+      "vibes": [
+        "thien-nhien",
+        "yen-tinh",
+        "song-ao"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Vé tham khảo 20k. Chưa xác minh được giờ mở cửa, nên gọi hỏi trước.",
+      "src": "https://mia.vn/cam-nang-du-lich/check-in-lang-tre-phu-an-diem-song-ao-ngay-canh-sai-gon-6482"
+    },
+    {
+      "id": "vuon-trai-cay-lai-thieu",
+      "name": "Vườn trái cây Lái Thiêu (khu cầu Ngang)",
+      "cat": "nature",
+      "tags": [
+        "măng cụt",
+        "sầu riêng",
+        "miệt vườn"
+      ],
+      "area": "Thuận An",
+      "region": "near",
+      "dest": "lai-thieu-di-an",
+      "address": "Khu cầu Ngang, Thuận An",
+      "lat": 10.925,
+      "lng": 106.692,
+      "desc": "Vùng vườn ven rạch nổi tiếng măng cụt, sầu riêng; ngồi trong vườn ăn trái hái tại chỗ và gỏi gà măng cụt.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 2.5,
+      "cost": [
+        0,
+        250
+      ],
+      "indoor": false,
+      "vibes": [
+        "thien-nhien",
+        "an-uong",
+        "chill"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": [
+        5,
+        6,
+        7
+      ],
+      "tips": "Vào vườn thường không mất vé, chỉ trả tiền trái cây và đồ ăn. Khu chân cầu Ngang từng có \"cò vườn\" chèo kéo: hỏi rõ giá theo ký trước khi ngồi.",
+      "src": "https://mia.vn/cam-nang-du-lich/kham-pha-vuon-trai-cay-lai-thieu-gia-re-ngon-nuc-tieng-binh-duong-6624"
+    },
+    {
+      "id": "banh-beo-bi-cho-bung",
+      "name": "Bánh bèo bì chợ Búng (Mỹ Liên)",
+      "cat": "food",
+      "tags": [
+        "bánh bèo bì",
+        "đặc sản bình dương",
+        "quán lâu năm"
+      ],
+      "area": "Thuận An",
+      "region": "near",
+      "dest": "lai-thieu-di-an",
+      "address": "Khu chợ Búng, An Thạnh, Thuận An",
+      "lat": 10.948,
+      "lng": 106.683,
+      "desc": "Món trứ danh của đất Thủ; Mỹ Liên và Dì Tám là hai quán bánh bèo bì có tiếng ở chợ Búng.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang",
+        "trua"
+      ],
+      "dur": 0.75,
+      "cost": [
+        30,
+        70
+      ],
+      "indoor": true,
+      "vibes": [
+        "an-uong"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Nằm giữa Lái Thiêu và Thủ Dầu Một, tiện ghé giữa đường.",
+      "src": "https://vnexpress.net/cam-nang-du-lich-binh-duong-4677956.html"
+    },
+    {
+      "id": "chua-nui-chau-thoi",
+      "name": "Chùa núi Châu Thới",
+      "cat": "culture",
+      "tags": [
+        "chùa cổ",
+        "leo bậc thang",
+        "ngắm cảnh"
+      ],
+      "area": "Dĩ An",
+      "region": "near",
+      "dest": "lai-thieu-di-an",
+      "address": "Núi Châu Thới, Dĩ An (gần QL1K)",
+      "lat": 10.9145,
+      "lng": 106.807,
+      "desc": "Cổ tự hàng trăm năm trên ngọn núi cao 82 m, lên bằng khoảng 220 bậc thang, di tích danh thắng cấp quốc gia.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 1,
+      "cost": [
+        0,
+        0
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "van-hoa",
+        "van-dong",
+        "ngam-canh"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Leo bộ bậc thang mới đúng điệu. Đường QL1K quanh núi nhiều xe tải.",
+      "src": "https://mia.vn/cam-nang-du-lich/chua-chau-thoi-chon-bong-lai-tien-canh-tai-binh-duong-6516"
+    },
+    {
+      "id": "khu-du-lich-buu-long",
+      "name": "Khu du lịch Bửu Long",
+      "cat": "nature",
+      "tags": [
+        "hồ long ẩn",
+        "núi đá",
+        "dã ngoại"
+      ],
+      "area": "Biên Hòa",
+      "region": "near",
+      "dest": "bien-hoa",
+      "address": "Đường Huỳnh Văn Nghệ, Bửu Long, Biên Hòa",
+      "lat": 10.97,
+      "lng": 106.796,
+      "desc": "Cụm hồ Long Ẩn với những đảo đá nhấp nhô được ví như Hạ Long trên cạn, có tượng Quan Âm dát vàng và khu vui chơi trẻ em.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 3,
+      "cost": [
+        60,
+        150
+      ],
+      "indoor": false,
+      "vibes": [
+        "thien-nhien",
+        "chill",
+        "ngam-canh"
+      ],
+      "who": [
+        "gia-dinh",
+        "doi",
+        "ban"
+      ],
+      "months": null,
+      "tips": "Vé cổng tham khảo khoảng 60k người lớn, 40k trẻ em (nguồn không ghi ngày cập nhật), trò chơi tính riêng; nên kiểm tra lại giá.",
+      "src": "https://mia.vn/cam-nang-du-lich/khu-du-lich-buu-long-dong-nai-12394"
+    },
+    {
+      "id": "van-mieu-tran-bien",
+      "name": "Văn miếu Trấn Biên",
+      "cat": "culture",
+      "tags": [
+        "văn miếu",
+        "kiến trúc cổ",
+        "cầu học hành"
+      ],
+      "area": "Biên Hòa",
+      "region": "near",
+      "dest": "bien-hoa",
+      "address": "Phường Bửu Long, Biên Hòa",
+      "lat": 10.964,
+      "lng": 106.795,
+      "desc": "Văn miếu đầu tiên của xứ Đàng Trong, dựng năm 1715 và phục dựng năm 1998.",
+      "hours": "07:00-17:00",
+      "open": [
+        7,
+        17
+      ],
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 1,
+      "cost": [
+        0,
+        0
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "van-hoa",
+        "yen-tinh",
+        "song-ao"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Nằm sát khu Bửu Long, đi chung một buổi. Ăn mặc lịch sự.",
+      "src": "https://mia.vn/cam-nang-du-lich/van-mieu-tran-bien-12092"
+    },
+    {
+      "id": "cu-lao-pho",
+      "name": "Cù lao Phố (chùa Ông, đền Nguyễn Hữu Cảnh)",
+      "cat": "culture",
+      "tags": [
+        "chùa ông 300 năm",
+        "cù lao",
+        "lịch sử khai phá"
+      ],
+      "area": "Biên Hòa",
+      "region": "near",
+      "dest": "bien-hoa",
+      "address": "Cù lao Phố (Hiệp Hòa), Biên Hòa",
+      "lat": 10.937,
+      "lng": 106.825,
+      "desc": "Hòn cù lao giữa sông Đồng Nai còn Chùa Ông hơn 300 năm, đền thờ Nguyễn Hữu Cảnh và chùa Đại Giác.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 2,
+      "cost": [
+        0,
+        0
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "van-hoa",
+        "kham-pha",
+        "yen-tinh"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Ba điểm gần nhau, chạy xe máy vòng quanh cù lao rất dễ. Ghé cầu Ghềnh ngắm sông trước khi vào.",
+      "src": "https://vnexpress.net/48-gio-o-dong-nai-4679909.html"
+    },
+    {
+      "id": "lang-buoi-tan-trieu",
+      "name": "Làng bưởi Tân Triều",
+      "cat": "food",
+      "tags": [
+        "gỏi bưởi",
+        "vườn bưởi",
+        "chòi lá ven kênh"
+      ],
+      "area": "Vĩnh Cửu",
+      "region": "near",
+      "dest": "bien-hoa",
+      "address": "Cù lao Tân Triều, Tân Bình, Vĩnh Cửu (cách Biên Hòa khoảng 8 km)",
+      "lat": 11.005,
+      "lng": 106.81,
+      "desc": "Làng bưởi trứ danh của Đồng Nai: ngồi chòi lá bên kênh ăn gỏi bưởi, gà hấp bưởi, xôi chiên phồng, uống rượu bưởi.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "trua",
+        "chieu"
+      ],
+      "dur": 2,
+      "cost": [
+        100,
+        250
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "an-uong",
+        "thien-nhien",
+        "chill"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Gỏi bưởi tham khảo 100-150k/dĩa.",
+      "src": "https://vnexpress.net/cam-nang-du-lich-dong-nai-4811218.html"
+    },
+    {
+      "id": "goi-ca-lang-be-tan-mai",
+      "name": "Gỏi cá làng bè Tân Mai",
+      "cat": "food",
+      "tags": [
+        "gỏi cá",
+        "quán ven sông",
+        "đặc sản biên hòa"
+      ],
+      "area": "Biên Hòa",
+      "region": "near",
+      "dest": "bien-hoa",
+      "address": "Các quán ven sông Đồng Nai, phường Tân Mai, Biên Hòa",
+      "lat": 10.945,
+      "lng": 106.84,
+      "desc": "Món gỏi cá đặc sản Biên Hòa ăn ở các quán ven sông Đồng Nai, thường làm từ cá chép, điêu hồng, tai tượng 1-2 kg.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "trua",
+        "toi"
+      ],
+      "dur": 1.5,
+      "cost": [
+        150,
+        300
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "an-uong",
+        "chill"
+      ],
+      "who": [
+        "ban",
+        "gia-dinh",
+        "doi"
+      ],
+      "months": null,
+      "tips": "Cá tính nguyên con nên đi nhóm 3-4 người mới vừa; hỏi giá trước.",
+      "src": "https://vnexpress.net/cam-nang-du-lich-dong-nai-4811218.html"
+    },
+    {
+      "id": "cha-lui-huynh-van-nghe",
+      "name": "Phố chả lụi Huỳnh Văn Nghệ",
+      "cat": "food",
+      "tags": [
+        "chả lụi",
+        "ăn vặt",
+        "đặc sản biên hòa"
+      ],
+      "area": "Biên Hòa",
+      "region": "near",
+      "dest": "bien-hoa",
+      "address": "Đường Huỳnh Văn Nghệ, Bửu Long, Biên Hòa",
+      "lat": 10.962,
+      "lng": 106.805,
+      "desc": "Con đường được gọi là \"đường chả lụi\", món ăn vặt đặc trưng của người Biên Hòa.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "chieu",
+        "toi"
+      ],
+      "dur": 0.75,
+      "cost": [
+        25,
+        70
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "an-uong",
+        "nao-nhiet"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Giá từ khoảng 25k/phần. Cùng đường với khu du lịch Bửu Long.",
+      "src": "https://vnexpress.net/cam-nang-du-lich-dong-nai-4811218.html"
+    },
+    {
+      "id": "ho-tri-an-vinh-an",
+      "name": "Hồ Trị An (bờ hồ Vĩnh An)",
+      "cat": "nature",
+      "tags": [
+        "hồ thủy điện",
+        "thảo nguyên mùa cạn",
+        "hoàng hôn"
+      ],
+      "area": "Vĩnh Cửu",
+      "region": "near",
+      "dest": "tri-an-ma-da",
+      "address": "Ven hồ Trị An, thị trấn Vĩnh An, Vĩnh Cửu",
+      "lat": 11.11,
+      "lng": 107.05,
+      "desc": "Mặt hồ rộng ngút mắt; mùa khô nước rút để lại những bãi cỏ xanh như thảo nguyên.",
+      "hours": "Cả ngày",
+      "open": [
+        0,
+        24
+      ],
+      "best": [
+        "sang-som",
+        "chieu",
+        "hoang-hon"
+      ],
+      "dur": 2,
+      "cost": [
+        0,
+        0
+      ],
+      "indoor": false,
+      "vibes": [
+        "thien-nhien",
+        "ngam-canh",
+        "yen-tinh"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": [
+        12,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "tips": "Khu du lịch Đảo Ó - Đồng Trường từng bị buộc tạm dừng hoạt động năm 2025; nếu muốn ra đảo phải gọi xác nhận còn đón khách và giá cano (trước đây khoảng 150k khứ hồi).",
+      "src": "https://vnexpress.net/cam-nang-du-lich-dong-nai-4811218.html"
+    },
+    {
+      "id": "cam-trai-ho-tri-an",
+      "name": "Cắm trại, chèo SUP hồ Trị An",
+      "cat": "activity",
+      "tags": [
+        "cắm trại",
+        "chèo sup",
+        "bbq"
+      ],
+      "area": "Vĩnh Cửu",
+      "region": "near",
+      "dest": "tri-an-ma-da",
+      "address": "Các bãi cắm trại ven hồ Trị An, Vĩnh Cửu",
+      "lat": 11.13,
+      "lng": 107.03,
+      "desc": "Dựng lều sát mép nước, nướng BBQ, chèo SUP; có các điểm cắm trại dịch vụ lo sẵn lều và bữa tối.",
+      "hours": "Cả ngày",
+      "open": [
+        0,
+        24
+      ],
+      "best": [
+        "chieu",
+        "hoang-hon",
+        "sang-som"
+      ],
+      "dur": 5,
+      "cost": [
+        0,
+        1800
+      ],
+      "indoor": false,
+      "vibes": [
+        "chill",
+        "thien-nhien",
+        "van-dong"
+      ],
+      "who": [
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": [
+        12,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "tips": "Gói cắm trại dịch vụ tham khảo 800k-1,8 triệu/người gồm ăn tối. Chèo SUP phải mặc áo phao và có người hướng dẫn.",
+      "src": "https://vnexpress.net/cam-nang-du-lich-dong-nai-4811218.html"
+    },
+    {
+      "id": "rung-ma-da",
+      "name": "Rừng Mã Đà (Khu bảo tồn thiên nhiên - văn hóa Đồng Nai)",
+      "cat": "nature",
+      "tags": [
+        "rừng tự nhiên",
+        "đạp xe đường đất đỏ",
+        "đi bộ rừng"
+      ],
+      "area": "Vĩnh Cửu",
+      "region": "near",
+      "dest": "tri-an-ma-da",
+      "address": "Xã Mã Đà, Vĩnh Cửu",
+      "lat": 11.23,
+      "lng": 107.06,
+      "desc": "Cánh rừng lớn của miền Đông với nhiều cây cổ thụ; đi bộ dưới tán rừng hoặc đạp xe trên đường đất đỏ.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang-som",
+        "sang"
+      ],
+      "dur": 3,
+      "cost": null,
+      "indoor": false,
+      "vibes": [
+        "thien-nhien",
+        "kham-pha",
+        "van-dong"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban"
+      ],
+      "months": [
+        12,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "tips": "Đi sâu hoặc ngủ lại trong rừng phải liên hệ trước với ban quản lý khu bảo tồn. Mang đủ nước, thuốc chống côn trùng; không tự ý rẽ đường mòn.",
+      "src": "https://mia.vn/cam-nang-du-lich/kinh-nghiem-chinh-phuc-rung-ma-12580"
+    },
+    {
+      "id": "di-tich-chien-khu-d",
+      "name": "Di tích Chiến khu Đ - Trung ương Cục miền Nam",
+      "cat": "culture",
+      "tags": [
+        "di tích kháng chiến",
+        "địa đạo",
+        "giữa rừng"
+      ],
+      "area": "Vĩnh Cửu",
+      "region": "near",
+      "dest": "tri-an-ma-da",
+      "address": "Trong rừng Mã Đà, Vĩnh Cửu",
+      "lat": 11.29,
+      "lng": 107.08,
+      "desc": "Cụm căn cứ kháng chiến nằm trong rừng: nhà làm việc lãnh đạo, bếp Hoàng Cầm, địa đạo của Khu ủy miền Đông và Trung ương Cục miền Nam.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang"
+      ],
+      "dur": 2,
+      "cost": null,
+      "indoor": "mixed",
+      "vibes": [
+        "van-hoa",
+        "kham-pha",
+        "thien-nhien"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": [
+        12,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "tips": "Đường rừng dài, mùa mưa lầy; tính dư thời gian và quay ra sớm.",
+      "src": "https://vnexpress.net/48-gio-o-dong-nai-4679909.html"
+    },
+    {
+      "id": "am-thuc-vinh-an",
+      "name": "Bánh canh cá lóc ở Vĩnh An",
+      "cat": "food",
+      "tags": [
+        "bánh canh cá lóc",
+        "mì quảng",
+        "ăn sáng"
+      ],
+      "area": "Vĩnh Cửu",
+      "region": "near",
+      "dest": "tri-an-ma-da",
+      "address": "Khu trung tâm thị trấn Vĩnh An, Vĩnh Cửu",
+      "lat": 11.086,
+      "lng": 107.033,
+      "desc": "Thị trấn sát hồ Trị An có các quán bánh canh cá lóc, mì Quảng cho bữa sáng trước khi ra hồ hay vào rừng.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang",
+        "trua"
+      ],
+      "dur": 1,
+      "cost": [
+        30,
+        80
+      ],
+      "indoor": true,
+      "vibes": [
+        "an-uong"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Là chỗ ăn uống và đổ xăng cuối cùng trước khi vào rừng Mã Đà. Khô cá kìm là quà đặc trưng của Đồng Nai.",
+      "src": "https://vnexpress.net/48-gio-o-dong-nai-4679909.html"
+    },
+    {
+      "id": "thac-giang-dien",
+      "name": "Khu du lịch thác Giang Điền",
+      "cat": "nature",
+      "tags": [
+        "thác nước",
+        "dã ngoại",
+        "tắm suối"
+      ],
+      "area": "Trảng Bom",
+      "region": "near",
+      "dest": "trang-bom-giang-dien",
+      "address": "Xã Giang Điền, Trảng Bom",
+      "lat": 10.918,
+      "lng": 106.982,
+      "desc": "Khu dã ngoại quanh ngọn thác thấp giữa công viên rợp cây, có hồ Tuyền Tâm chèo thuyền và khu vườn Nam Bộ.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 4,
+      "cost": [
+        40,
+        120
+      ],
+      "indoor": false,
+      "vibes": [
+        "thien-nhien",
+        "chill",
+        "nao-nhiet"
+      ],
+      "who": [
+        "gia-dinh",
+        "ban",
+        "doi"
+      ],
+      "months": null,
+      "tips": "Vé ngày thường tham khảo 40k người lớn, 25k trẻ em (2024), cuối tuần và lễ cao hơn. Bơi, chèo thuyền phải theo hướng dẫn của nhân viên.",
+      "src": "https://vnexpress.net/cam-nang-du-lich-dong-nai-4811218.html"
+    },
+    {
+      "id": "xom-dao-ho-nai-giang-sinh",
+      "name": "Xóm đạo Hố Nai mùa Giáng sinh",
+      "cat": "culture",
+      "tags": [
+        "giáng sinh",
+        "nhà thờ",
+        "hang đá"
+      ],
+      "area": "Biên Hòa",
+      "region": "near",
+      "dest": "trang-bom-giang-dien",
+      "address": "Dọc QL1A qua khu Hố Nai, Biên Hòa",
+      "lat": 10.962,
+      "lng": 106.89,
+      "desc": "Chừng 4 km quốc lộ có tới 17 nhà thờ nối nhau; tháng 12 cả khu rực đèn và tiểu cảnh Giáng sinh.",
+      "hours": "Đẹp nhất buổi tối trong tháng 12",
+      "open": [
+        18,
+        23
+      ],
+      "best": [
+        "toi"
+      ],
+      "dur": 2,
+      "cost": [
+        0,
+        0
+      ],
+      "indoor": false,
+      "vibes": [
+        "van-hoa",
+        "nao-nhiet",
+        "song-ao"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": [
+        12
+      ],
+      "tips": "Đêm 24/12 rất đông: tới sớm, gửi xe một chỗ rồi đi bộ dọc các giáo xứ. Về khuya QL1A nhiều xe tải, chạy chậm.",
+      "src": "https://mia.vn/cam-nang-du-lich/xom-dao-ho-nai-dong-nai-22431"
+    },
+    {
+      "id": "duc-me-nui-cui",
+      "name": "Trung tâm hành hương Đức Mẹ Núi Cúi",
+      "cat": "culture",
+      "tags": [
+        "hành hương",
+        "hang đá giáng sinh",
+        "công giáo"
+      ],
+      "area": "Thống Nhất",
+      "region": "near",
+      "dest": "trang-bom-giang-dien",
+      "address": "Xã Thống Nhất (huyện Thống Nhất cũ), Đồng Nai",
+      "lat": 10.993,
+      "lng": 107.17,
+      "desc": "Trung tâm hành hương Công giáo lớn của Đồng Nai; mùa Giáng sinh có hang đá dài hơn 9 m hút rất đông khách.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 1.5,
+      "cost": [
+        0,
+        0
+      ],
+      "indoor": false,
+      "vibes": [
+        "van-hoa",
+        "yen-tinh",
+        "ngam-canh"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Ăn mặc kín đáo, giữ trật tự trong khu thánh. Dịp Noel đông, tính dư thời gian gửi xe.",
+      "src": "https://www.vietnamplus.vn/dong-nai-hang-da-giang-sinh-dai-hon-9m-hut-khach-tham-quan-dip-le-post1156095.vnp"
+    },
+    {
+      "id": "vuon-cao-su-bau-ham",
+      "name": "Rừng cao su mùa thay lá (Lô 9 Bàu Hàm)",
+      "cat": "nature",
+      "tags": [
+        "rừng cao su",
+        "mùa thay lá",
+        "chụp ảnh"
+      ],
+      "area": "Thống Nhất",
+      "region": "near",
+      "dest": "trang-bom-giang-dien",
+      "address": "Xã Bàu Hàm 2, Thống Nhất",
+      "lat": 10.97,
+      "lng": 107.14,
+      "desc": "Vườn cao su trồng từ năm 1906 của nông trường An Lộc; đầu mùa khô cây rụng lá, lên hình rất đẹp.",
+      "hours": "Cả ngày",
+      "open": [
+        0,
+        24
+      ],
+      "best": [
+        "sang-som",
+        "chieu"
+      ],
+      "dur": 1,
+      "cost": [
+        0,
+        0
+      ],
+      "indoor": false,
+      "vibes": [
+        "song-ao",
+        "thien-nhien",
+        "yen-tinh"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban"
+      ],
+      "months": [
+        12,
+        1,
+        2
+      ],
+      "tips": "Đây là vườn đang khai thác mủ: không đụng vào chén mủ, không đốt lửa, không xả rác. Vị trí lô nên hỏi người dân địa phương.",
+      "src": "https://vnexpress.net/cam-nang-du-lich-dong-nai-4811218.html"
+    },
+    {
+      "id": "leo-nui-chua-chan",
+      "name": "Leo núi Chứa Chan (Gia Lào)",
+      "cat": "activity",
+      "tags": [
+        "leo núi",
+        "cắm trại đỉnh",
+        "837 m"
+      ],
+      "area": "Xuân Lộc",
+      "region": "near",
+      "dest": "long-khanh-chua-chan",
+      "address": "Núi Chứa Chan, Xuân Lộc",
+      "lat": 10.94,
+      "lng": 107.38,
+      "desc": "Ngọn núi cao nhất Đồng Nai; leo theo đường mòn hoặc lối 400 bậc thang mất khoảng 2 tiếng, trên đỉnh có thể cắm trại.",
+      "hours": "Cả ngày",
+      "open": [
+        0,
+        24
+      ],
+      "best": [
+        "sang-som",
+        "chieu"
+      ],
+      "dur": 5,
+      "cost": [
+        0,
+        30
+      ],
+      "indoor": false,
+      "vibes": [
+        "van-dong",
+        "mao-hiem",
+        "thien-nhien"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban"
+      ],
+      "months": [
+        12,
+        1,
+        2,
+        3,
+        4
+      ],
+      "tips": "Mang 2 lít nước/người, nón, găng tay. Muốn ngắm hoàng hôn thì leo đầu giờ chiều nhưng phải có đèn pin để xuống.",
+      "src": "https://vnexpress.net/cam-nang-du-lich-dong-nai-4811218.html"
+    },
+    {
+      "id": "cap-treo-chua-gia-lao",
+      "name": "Cáp treo núi Chứa Chan và chùa Bửu Quang (Gia Lào)",
+      "cat": "culture",
+      "tags": [
+        "cáp treo",
+        "chùa gia lào",
+        "cây đa ba gốc"
+      ],
+      "area": "Xuân Lộc",
+      "region": "near",
+      "dest": "long-khanh-chua-chan",
+      "address": "Ga cáp treo chân núi Chứa Chan, Xuân Lộc",
+      "lat": 10.93,
+      "lng": 107.385,
+      "desc": "Cáp treo đưa lên núi, từ đó thăm chùa Bửu Quang, cây đa ba gốc, vườn trà và nhà nghỉ mát xưa; trên núi bán bánh xèo, bánh khoai mì.",
+      "hours": "Khoảng 06:00-17:00, cuối tuần và lễ có thể khác",
+      "open": [
+        6,
+        17
+      ],
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 3,
+      "cost": [
+        160,
+        220
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "van-hoa",
+        "ngam-canh",
+        "van-dong"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Vé khứ hồi tham khảo 160-200k người lớn tùy nguồn và thời điểm; nên gọi hỏi trước.",
+      "src": "https://www.greensm.com/vn-vi/news/cap-treo-nui-chua-chan-dong-nai"
+    },
+    {
+      "id": "ho-nui-le",
+      "name": "Hồ Núi Le",
+      "cat": "nature",
+      "tags": [
+        "hồ nước",
+        "ăn trưa",
+        "nhìn núi"
+      ],
+      "area": "Xuân Lộc",
+      "region": "near",
+      "dest": "long-khanh-chua-chan",
+      "address": "Thị trấn Gia Ray, Xuân Lộc",
+      "lat": 10.923,
+      "lng": 107.405,
+      "desc": "Hồ nước yên ả ngay thị trấn Gia Ray dưới chân núi Chứa Chan, chỗ nghỉ và ăn trưa trước hoặc sau khi lên núi.",
+      "hours": "Cả ngày",
+      "open": [
+        0,
+        24
+      ],
+      "best": [
+        "trua",
+        "chieu"
+      ],
+      "dur": 1,
+      "cost": [
+        0,
+        150
+      ],
+      "indoor": false,
+      "vibes": [
+        "chill",
+        "ngam-canh",
+        "an-uong"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Điểm ăn trưa hợp lý giữa buổi vườn trái cây và buổi lên núi.",
+      "src": "https://vnexpress.net/48-gio-o-dong-nai-4679909.html"
+    },
+    {
+      "id": "vuon-trai-cay-long-khanh",
+      "name": "Vườn trái cây Long Khánh",
+      "cat": "nature",
+      "tags": [
+        "chôm chôm",
+        "sầu riêng",
+        "hái tại vườn"
+      ],
+      "area": "Long Khánh",
+      "region": "near",
+      "dest": "long-khanh-chua-chan",
+      "address": "Các nhà vườn ở xã Bình Lộc, Xuân Lập, Long Khánh",
+      "lat": 10.98,
+      "lng": 107.23,
+      "desc": "Thủ phủ chôm chôm, sầu riêng, măng cụt, mít tố nữ của miền Đông; vào vườn tự hái ăn tại chỗ, mua mang về tính theo ký.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 2.5,
+      "cost": [
+        30,
+        150
+      ],
+      "indoor": false,
+      "vibes": [
+        "thien-nhien",
+        "an-uong",
+        "chill"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "tips": "Vé vào vườn tùy nơi khoảng 30-120k, nhiều vườn không thu vé. Cuối tuần mùa trái chín rất đông, nên gọi đặt trước với chủ vườn.",
+      "src": "https://vnexpress.net/cam-nang-du-lich-dong-nai-4811218.html"
+    },
+    {
+      "id": "mo-cu-thach-hang-gon",
+      "name": "Mộ Cự thạch Hàng Gòn",
+      "cat": "culture",
+      "tags": [
+        "di tích khảo cổ",
+        "mộ đá cổ",
+        "độc đáo"
+      ],
+      "area": "Long Khánh",
+      "region": "near",
+      "dest": "long-khanh-chua-chan",
+      "address": "Hàng Gòn, Long Khánh",
+      "lat": 10.87,
+      "lng": 107.23,
+      "desc": "Ngôi mộ cổ ghép bằng những phiến đá lớn, di tích khảo cổ độc đáo nằm giữa vùng rừng cao su.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 0.5,
+      "cost": [
+        0,
+        0
+      ],
+      "indoor": false,
+      "vibes": [
+        "van-hoa",
+        "kham-pha",
+        "yen-tinh"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban"
+      ],
+      "months": null,
+      "tips": "Tham quan nhanh 20-30 phút; rừng cao su Hàng Gòn quanh đó đẹp vào mùa thay lá.",
+      "src": "https://vnexpress.net/48-gio-o-dong-nai-4679909.html"
+    },
+    {
+      "id": "da-ba-chong",
+      "name": "Đá Ba Chồng",
+      "cat": "nature",
+      "tags": [
+        "thắng cảnh đá",
+        "ghé dọc đường",
+        "chụp ảnh"
+      ],
+      "area": "Định Quán",
+      "region": "near",
+      "dest": "dinh-quan-cat-tien",
+      "address": "Quốc lộ 20, thị trấn Định Quán",
+      "lat": 11.194,
+      "lng": 107.353,
+      "desc": "Ba khối đá khổng lồ chồng chênh vênh lên nhau ngay bên QL20, biểu tượng của Định Quán.",
+      "hours": "Cả ngày",
+      "open": [
+        0,
+        24
+      ],
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 0.75,
+      "cost": [
+        0,
+        0
+      ],
+      "indoor": false,
+      "vibes": [
+        "ngam-canh",
+        "song-ao",
+        "kham-pha"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Gửi xe ở khu Trung tâm văn hóa Định Quán rồi theo lối mòn phía sau đi bộ lên. Đá trơn khi mưa.",
+      "src": "https://mia.vn/cam-nang-du-lich/da-ba-chong-12854"
+    },
+    {
+      "id": "lang-be-la-nga",
+      "name": "Làng bè sông La Ngà",
+      "cat": "nature",
+      "tags": [
+        "làng bè",
+        "sông la ngà",
+        "hoàng hôn"
+      ],
+      "area": "Định Quán",
+      "region": "near",
+      "dest": "dinh-quan-cat-tien",
+      "address": "Khu vực cầu La Ngà, QL20, Định Quán",
+      "lat": 11.156,
+      "lng": 107.272,
+      "desc": "Hàng chục bè nuôi cá nước ngọt nổi trên sông La Ngà, khung cảnh sông nước đặc trưng dọc QL20.",
+      "hours": "Cả ngày",
+      "open": [
+        0,
+        24
+      ],
+      "best": [
+        "sang-som",
+        "hoang-hon"
+      ],
+      "dur": 0.75,
+      "cost": [
+        0,
+        0
+      ],
+      "indoor": false,
+      "vibes": [
+        "ngam-canh",
+        "yen-tinh",
+        "song-ao"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Không đỗ xe trên cầu; tìm chỗ tấp an toàn ở đầu cầu rồi đi bộ ra ngắm.",
+      "src": "https://mia.vn/cam-nang-du-lich/kham-pha-dinh-quan-dong-nai-20548"
+    },
+    {
+      "id": "khu-du-lich-suoi-mo",
+      "name": "Khu du lịch sinh thái Suối Mơ",
+      "cat": "fun",
+      "tags": [
+        "tắm suối",
+        "dã ngoại",
+        "gia đình"
+      ],
+      "area": "Định Quán",
+      "region": "near",
+      "dest": "dinh-quan-cat-tien",
+      "address": "Khu vực Định Quán - Tân Phú (rẽ từ QL20)",
+      "lat": 11.243,
+      "lng": 107.395,
+      "desc": "Khu vui chơi dựng quanh dòng suối tự nhiên với các hồ tắm và chỗ nghỉ, hợp gia đình đi dã ngoại cả ngày.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang",
+        "trua"
+      ],
+      "dur": 4,
+      "cost": null,
+      "indoor": false,
+      "vibes": [
+        "chill",
+        "thien-nhien",
+        "nao-nhiet"
+      ],
+      "who": [
+        "gia-dinh",
+        "ban",
+        "doi"
+      ],
+      "months": null,
+      "tips": "Giá vé thay đổi theo ngày thường, cuối tuần và lễ: xem trang chính thức của khu du lịch trước khi đi.",
+      "src": "https://mia.vn/cam-nang-du-lich/mot-ngay-tai-suoi-mo-dong-nai-co-gi-dac-sac-12157"
+    },
+    {
+      "id": "vuon-quoc-gia-nam-cat-tien",
+      "name": "Vườn quốc gia Nam Cát Tiên",
+      "cat": "nature",
+      "tags": [
+        "rừng nhiệt đới",
+        "xem thú đêm",
+        "cắm trại"
+      ],
+      "area": "Tân Phú",
+      "region": "near",
+      "dest": "dinh-quan-cat-tien",
+      "address": "Nam Cát Tiên, Tân Phú",
+      "lat": 11.423,
+      "lng": 107.429,
+      "desc": "Khu rừng nhiệt đới hơn 70.000 ha; có tour xem thú đêm cùng hướng dẫn viên và cắm trại qua đêm trong rừng.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang-som",
+        "sang",
+        "toi"
+      ],
+      "dur": 6,
+      "cost": null,
+      "indoor": false,
+      "vibes": [
+        "thien-nhien",
+        "kham-pha",
+        "van-dong"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban"
+      ],
+      "months": [
+        11,
+        12,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "tips": "Cách Sài Gòn khoảng 150 km, đi về trong ngày rất đuối: nên ngủ lại 1 đêm. Cắm trại tham khảo 100k/người, tự mang lều. Mùa khô (tháng 11-5) dễ đi nhất.",
+      "src": "https://vnexpress.net/cam-nang-du-lich-dong-nai-4811218.html"
+    },
+    {
+      "id": "khu-du-lich-bo-cap-vang",
+      "name": "Khu du lịch Bò Cạp Vàng",
+      "cat": "fun",
+      "tags": [
+        "trò chơi vận động",
+        "ven sông",
+        "team building"
+      ],
+      "area": "Nhơn Trạch",
+      "region": "near",
+      "dest": "nhon-trach-long-thanh",
+      "address": "Ấp 3, xã Phước Khánh, Nhơn Trạch",
+      "lat": 10.678,
+      "lng": 106.81,
+      "desc": "Khu sinh thái ven sông với cầu dừa, cầu dây, bắt cá, zipline, chèo SUP, quen thuộc với các nhóm dã ngoại.",
+      "hours": "07:00-17:00",
+      "open": [
+        7,
+        17
+      ],
+      "best": [
+        "sang",
+        "trua"
+      ],
+      "dur": 5,
+      "cost": [
+        80,
+        250
+      ],
+      "indoor": false,
+      "vibes": [
+        "nao-nhiet",
+        "van-dong",
+        "chill"
+      ],
+      "who": [
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Vé tham khảo 80k người lớn, 40k trẻ em (2024), ăn uống và một số trò tính riêng. Mang đồ thay vì dễ ướt.",
+      "src": "https://vnexpress.net/cam-nang-du-lich-dong-nai-4811218.html"
+    },
+    {
+      "id": "khu-du-lich-vuon-xoai",
+      "name": "Khu du lịch sinh thái Vườn Xoài",
+      "cat": "fun",
+      "tags": [
+        "vườn thú",
+        "cưỡi đà điểu",
+        "trượt cỏ"
+      ],
+      "area": "Biên Hòa",
+      "region": "near",
+      "dest": "nhon-trach-long-thanh",
+      "address": "Ấp Tân Cang, Phước Tân, Biên Hòa",
+      "lat": 10.893,
+      "lng": 106.93,
+      "desc": "Khu vui chơi rộng: cưỡi đà điểu, trượt cỏ, kayak, thuyền thúng, xem thú, hồ bơi và khu cắm trại.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 5,
+      "cost": [
+        100,
+        300
+      ],
+      "indoor": false,
+      "vibes": [
+        "nao-nhiet",
+        "van-dong",
+        "kham-pha"
+      ],
+      "who": [
+        "gia-dinh",
+        "ban"
+      ],
+      "months": null,
+      "tips": "Vé tham khảo từ 100k (2024), nhiều trò tính thêm. Bật bản đồ dẫn đường khi rẽ từ QL51.",
+      "src": "https://vnexpress.net/cam-nang-du-lich-dong-nai-4811218.html"
+    },
+    {
+      "id": "cu-lao-thoi-son",
+      "name": "Cù lao Thới Sơn (cồn Lân)",
+      "cat": "nature",
+      "tags": [
+        "xuồng ba lá",
+        "vườn trái cây",
+        "đờn ca tài tử"
+      ],
+      "area": "Mỹ Tho",
+      "region": "near",
+      "dest": "my-tho",
+      "address": "Lên thuyền tại Cảng du thuyền Mỹ Tho ra cù lao Thới Sơn",
+      "lat": 10.335,
+      "lng": 106.345,
+      "desc": "Tour sông nước kinh điển: thuyền qua sông Tiền, xuồng ba lá trên rạch, thăm lò kẹo dừa, trại ong, vườn trái cây và nghe đờn ca tài tử.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 3.5,
+      "cost": [
+        150,
+        450
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "kham-pha",
+        "thien-nhien",
+        "an-uong"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "tips": "Tour từ cảng du thuyền khoảng 150-450k/khách; chốt rõ giá và các điểm ghé trước khi xuống thuyền. Tháng 7-10 là mùa trái chín.",
+      "src": "https://vnexpress.net/cam-nang-du-lich-con-thoi-son-5103568.html"
+    },
+    {
+      "id": "chua-vinh-trang",
+      "name": "Chùa Vĩnh Tràng",
+      "cat": "culture",
+      "tags": [
+        "chùa cổ",
+        "kiến trúc á âu",
+        "tượng phật lớn"
+      ],
+      "area": "Mỹ Tho",
+      "region": "near",
+      "dest": "my-tho",
+      "address": "Đường Nguyễn Trung Trực, Mỹ Phong, Mỹ Tho",
+      "lat": 10.364,
+      "lng": 106.376,
+      "desc": "Ngôi chùa nổi tiếng nhất Tiền Giang, kiến trúc pha trộn Á - Âu, khuôn viên rộng khoảng 20.000 m² có tượng Di Lặc cao 20 m.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 1,
+      "cost": [
+        0,
+        0
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "van-hoa",
+        "yen-tinh",
+        "song-ao"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Nên đi trước hoặc sau tour cù lao.",
+      "src": "https://vnexpress.net/cam-nang-du-lich-tien-giang-4799532.html"
+    },
+    {
+      "id": "hu-tieu-my-tho",
+      "name": "Hủ tiếu Mỹ Tho",
+      "cat": "food",
+      "tags": [
+        "hủ tiếu",
+        "đặc sản",
+        "ăn sáng"
+      ],
+      "area": "Mỹ Tho",
+      "region": "near",
+      "dest": "my-tho",
+      "address": "Các quán trên đường Nguyễn An Ninh, Hùng Vương, Mỹ Tho",
+      "lat": 10.36,
+      "lng": 106.362,
+      "desc": "Đặc sản làm nên tên tuổi Mỹ Tho; vài quán có tiếng: Tư Lùn (21/1 Nguyễn An Ninh), Hạnh (Nguyễn An Ninh), cô Dung (37A Hùng Vương).",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang-som",
+        "sang"
+      ],
+      "dur": 0.75,
+      "cost": [
+        30,
+        70
+      ],
+      "indoor": true,
+      "vibes": [
+        "an-uong"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Giá khoảng 30-70k/tô. Buổi tối có khu ẩm thực đêm trên đường 30/4, Ấp Bắc.",
+      "src": "https://vnexpress.net/cam-nang-du-lich-tien-giang-4799532.html"
+    },
+    {
+      "id": "trai-ran-dong-tam",
+      "name": "Trại rắn Đồng Tâm",
+      "cat": "fun",
+      "tags": [
+        "trại rắn",
+        "vườn thú nhỏ",
+        "trẻ em thích"
+      ],
+      "area": "Mỹ Tho",
+      "region": "near",
+      "dest": "my-tho",
+      "address": "Cách Mỹ Tho khoảng 8 km (xã Bình Đức cũ, Châu Thành)",
+      "lat": 10.348,
+      "lng": 106.295,
+      "desc": "Trại nuôi rắn lớn nhất miền Tây, vẫn đón khách và mới có thêm khu trải nghiệm dịp Tết 2026.",
+      "hours": "07:00-17:00",
+      "open": [
+        7,
+        17
+      ],
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 1.5,
+      "cost": [
+        30,
+        70
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "kham-pha",
+        "nao-nhiet"
+      ],
+      "who": [
+        "gia-dinh",
+        "ban",
+        "doi"
+      ],
+      "months": null,
+      "tips": "Giá vé các nguồn ghi 30-70k người lớn, chưa thống nhất. Làm theo hướng dẫn của nhân viên, không thò tay qua rào.",
+      "src": "https://mia.vn/cam-nang-du-lich/mot-ngay-tai-trai-ran-dong-tam-tien-giang-lon-nhat-viet-nam-5242"
+    },
+    {
+      "id": "khu-bao-ton-dong-thap-muoi-tan-phuoc",
+      "name": "Khu bảo tồn sinh thái Đồng Tháp Mười (Tân Phước)",
+      "cat": "nature",
+      "tags": [
+        "rừng tràm",
+        "chim nước",
+        "đi xuồng"
+      ],
+      "area": "Tân Phước",
+      "region": "near",
+      "dest": "my-tho",
+      "address": "Xã Thạnh Tân, Tân Phước",
+      "lat": 10.515,
+      "lng": 106.13,
+      "desc": "Mảnh Đồng Tháp Mười nguyên sơ còn giữ được: rừng tràm bạt ngàn, nhiều loài chim nước, tham quan bằng xuồng.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang-som",
+        "chieu"
+      ],
+      "dur": 2.5,
+      "cost": null,
+      "indoor": false,
+      "vibes": [
+        "thien-nhien",
+        "yen-tinh",
+        "kham-pha"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": [
+        9,
+        10,
+        11
+      ],
+      "tips": "Từ ngã ba Trung Lương đi tiếp QL1A tới Long Định rồi rẽ lên Mỹ Phước, Thạnh Tân. Phí tham quan, giá xuồng và giờ mở cửa chưa xác minh, hỏi tại chỗ.",
+      "src": "https://mia.vn/cam-nang-du-lich/kham-pha-khu-bao-ton-sinh-thai-dong-thap-muoi-tien-giang-5355"
+    },
+    {
+      "id": "thien-vien-truc-lam-chanh-giac",
+      "name": "Thiền viện Trúc Lâm Chánh Giác",
+      "cat": "culture",
+      "tags": [
+        "thiền viện",
+        "khuôn viên rộng",
+        "yên tĩnh"
+      ],
+      "area": "Tân Phước",
+      "region": "near",
+      "dest": "my-tho",
+      "address": "Ấp 1, xã Thạnh Tân, Tân Phước",
+      "lat": 10.535,
+      "lng": 106.15,
+      "desc": "Thiền viện lớn nhất Tiền Giang, rộng khoảng 50 ha giữa vùng Đồng Tháp Mười.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 1.5,
+      "cost": [
+        0,
+        0
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "van-hoa",
+        "yen-tinh"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Cùng xã với Khu bảo tồn sinh thái Đồng Tháp Mười, đi chung một buổi. Ăn mặc kín đáo.",
+      "src": "https://mia.vn/cam-nang-du-lich/van-canh-thien-vien-truc-lam-chanh-giac-ngoi-chua-lon-nhat-tien-giang-5232"
+    },
+    {
+      "id": "con-phung",
+      "name": "Cồn Phụng",
+      "cat": "fun",
+      "tags": [
+        "đạo dừa",
+        "kẹo dừa",
+        "xuồng ba lá"
+      ],
+      "area": "Châu Thành",
+      "region": "near",
+      "dest": "ben-tre",
+      "address": "Xã Tân Thạch, Châu Thành, Bến Tre",
+      "lat": 10.325,
+      "lng": 106.362,
+      "desc": "Cồn nhỏ giữa sông Tiền với di tích Đạo Dừa, lò kẹo dừa, xe ngựa, xuồng ba lá, đờn ca tài tử và mấy trò câu cá sấu, tát mương bắt cá.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 3.5,
+      "cost": [
+        100,
+        250
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "kham-pha",
+        "nao-nhiet",
+        "an-uong"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": [
+        6,
+        7,
+        8
+      ],
+      "tips": "Tour trọn gói tham khảo 85-150k/khách khi đi nhóm, nhóm 1-3 người khoảng 600k cả đoàn (chưa gồm ăn trưa và trò phát sinh). Chốt giá rõ ràng trước khi xuống tàu.",
+      "src": "https://mia.vn/cam-nang-du-lich/khu-du-lich-con-phung-12810"
+    },
+    {
+      "id": "lang-banh-trang-my-long",
+      "name": "Làng bánh tráng Mỹ Lồng",
+      "cat": "culture",
+      "tags": [
+        "làng nghề",
+        "bánh tráng",
+        "mua quà"
+      ],
+      "area": "Giồng Trôm",
+      "region": "near",
+      "dest": "ben-tre",
+      "address": "Mỹ Lồng, Giồng Trôm",
+      "lat": 10.22,
+      "lng": 106.43,
+      "desc": "Làng nghề bánh tráng lâu đời của xứ dừa; xem làm bánh và ăn bánh nướng than tại chỗ.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang"
+      ],
+      "dur": 1,
+      "cost": [
+        0,
+        50
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "van-hoa",
+        "kham-pha",
+        "an-uong"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Xa hơn có làng bánh phồng Sơn Đốc (Hưng Nhượng), nghề hơn 100 năm. Bánh tráng, bánh phồng là quà để được lâu.",
+      "src": "https://vnexpress.net/cam-nang-du-lich-ben-tre-4447138.html"
+    },
+    {
+      "id": "vuon-trai-cay-cai-mon",
+      "name": "Vườn trái cây Cái Mơn",
+      "cat": "nature",
+      "tags": [
+        "sầu riêng",
+        "măng cụt",
+        "miệt vườn"
+      ],
+      "area": "Chợ Lách",
+      "region": "near",
+      "dest": "ben-tre",
+      "address": "Cái Mơn, Chợ Lách",
+      "lat": 10.24,
+      "lng": 106.21,
+      "desc": "Vùng vườn nổi tiếng nhất Bến Tre với sầu riêng, măng cụt, chôm chôm; mùa hè vào vườn ăn trái tại gốc.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 2.5,
+      "cost": null,
+      "indoor": false,
+      "vibes": [
+        "thien-nhien",
+        "an-uong",
+        "chill"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": [
+        6,
+        7,
+        8
+      ],
+      "tips": "Vé vườn thường đã gồm ăn trái cây thoải mái tại chỗ, mang về trả thêm. Chợ Lách cách cầu Rạch Miễu khá xa, tính thêm ít nhất 45 phút chạy xe.",
+      "src": "https://vnexpress.net/cam-nang-du-lich-ben-tre-4447138.html"
+    },
+    {
+      "id": "san-chim-vam-ho",
+      "name": "Sân chim Vàm Hồ",
+      "cat": "nature",
+      "tags": [
+        "sân chim",
+        "ngắm chim",
+        "yên tĩnh"
+      ],
+      "area": "Ba Tri",
+      "region": "near",
+      "dest": "ben-tre",
+      "address": "Khu vực Ba Tri, Bến Tre",
+      "lat": 10.135,
+      "lng": 106.57,
+      "desc": "Sân chim tự nhiên với hơn 100 loài chim.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang-som",
+        "hoang-hon"
+      ],
+      "dur": 1.5,
+      "cost": null,
+      "indoor": false,
+      "vibes": [
+        "thien-nhien",
+        "yen-tinh",
+        "ngam-canh"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban"
+      ],
+      "months": null,
+      "tips": "Nằm xa trung tâm Bến Tre về hướng Ba Tri, khá xa cho chuyến đi về trong ngày: chỉ nên ghép nếu xuất phát thật sớm.",
+      "src": "https://vnexpress.net/cam-nang-du-lich-ben-tre-4447138.html"
+    },
+    {
+      "id": "lang-mo-nguyen-dinh-chieu",
+      "name": "Khu lăng mộ Nguyễn Đình Chiểu",
+      "cat": "culture",
+      "tags": [
+        "di tích",
+        "cụ đồ chiểu",
+        "ba tri"
+      ],
+      "area": "Ba Tri",
+      "region": "near",
+      "dest": "ben-tre",
+      "address": "Xã An Đức, Ba Tri",
+      "lat": 10.05,
+      "lng": 106.58,
+      "desc": "Nơi yên nghỉ của nhà thơ Nguyễn Đình Chiểu; lễ hội truyền thống tổ chức ngày 1/7 hằng năm.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 1,
+      "cost": [
+        0,
+        0
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "van-hoa",
+        "yen-tinh"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Ba Tri khá xa, hợp ghép với sân chim Vàm Hồ thành một ngày riêng.",
+      "src": "https://vnexpress.net/cam-nang-du-lich-ben-tre-4447138.html"
+    },
+    {
+      "id": "bien-tan-thanh",
+      "name": "Biển Tân Thành",
+      "cat": "nature",
+      "tags": [
+        "cào nghêu",
+        "biển phù sa",
+        "lội bãi"
+      ],
+      "area": "Gò Công",
+      "region": "near",
+      "dest": "go-cong",
+      "address": "Tân Thành, Gò Công Đông",
+      "lat": 10.303,
+      "lng": 106.778,
+      "desc": "Bãi biển của Gò Công, nơi khách thuê dụng cụ lội ra bãi tự cào nghêu, không giới hạn thời gian.",
+      "hours": "Cả ngày",
+      "open": [
+        0,
+        24
+      ],
+      "best": [
+        "sang-som",
+        "chieu",
+        "hoang-hon"
+      ],
+      "dur": 3,
+      "cost": [
+        0,
+        100
+      ],
+      "indoor": false,
+      "vibes": [
+        "thien-nhien",
+        "kham-pha",
+        "chill"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Tới đây để lội bãi và ăn uống là chính. Phải lúc triều rút mới cào nghêu được, nên hỏi con nước trước.",
+      "src": "https://vnexpress.net/cam-nang-du-lich-tien-giang-4799532.html"
+    },
+    {
+      "id": "hai-san-bien-tan-thanh",
+      "name": "Nghêu và hải sản biển Tân Thành",
+      "cat": "food",
+      "tags": [
+        "nghêu",
+        "hải sản rẻ",
+        "quán ven biển"
+      ],
+      "area": "Gò Công",
+      "region": "near",
+      "dest": "go-cong",
+      "address": "Khu bãi biển Tân Thành, Gò Công Đông",
+      "lat": 10.304,
+      "lng": 106.777,
+      "desc": "Ra Tân Thành là ăn nghêu Gò Công; nghêu bán ngay tại bãi rất rẻ.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "trua",
+        "chieu"
+      ],
+      "dur": 1.5,
+      "cost": [
+        100,
+        250
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "an-uong",
+        "chill"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Nghêu tham khảo khoảng 30k/kg tại bãi. Hỏi giá từng món trước khi gọi; mắm tôm chà, lạp xưởng Gò Công là quà đặc sản.",
+      "src": "https://vnexpress.net/cam-nang-du-lich-tien-giang-4799532.html"
+    },
+    {
+      "id": "lang-hoang-gia-go-cong",
+      "name": "Lăng Hoàng Gia",
+      "cat": "culture",
+      "tags": [
+        "lăng mộ thời nguyễn",
+        "dòng họ phạm đăng",
+        "kiến trúc cổ"
+      ],
+      "area": "Gò Công",
+      "region": "near",
+      "dest": "go-cong",
+      "address": "Giồng Sơn Quy, ấp Hoàng Gia, Long Hưng, Gò Công",
+      "lat": 10.378,
+      "lng": 106.64,
+      "desc": "Khu lăng mộ và nhà thờ dòng họ Phạm Đăng có từ năm 1826, mang dấu ấn kiến trúc thời Nguyễn.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 1,
+      "cost": null,
+      "indoor": "mixed",
+      "vibes": [
+        "van-hoa",
+        "yen-tinh"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Nằm ngoài trung tâm thị xã, ghé trước khi vào chợ Gò Công.",
+      "src": "https://mia.vn/cam-nang-du-lich/kham-pha-di-tich-lang-mo-hoang-gia-mang-dam-dau-an-kien-truc-thoi-nguyen-5417"
+    },
+    {
+      "id": "nha-doc-phu-hai",
+      "name": "Nhà Đốc phủ Hải",
+      "cat": "culture",
+      "tags": [
+        "nhà cổ",
+        "kiến trúc đông tây",
+        "trung tâm gò công"
+      ],
+      "area": "Gò Công",
+      "region": "near",
+      "dest": "go-cong",
+      "address": "49 Hai Bà Trưng, Phường 1, Gò Công",
+      "lat": 10.362,
+      "lng": 106.678,
+      "desc": "Dinh thự cổ pha trộn kiến trúc Đông - Tây, một trong những nhà cổ đẹp nhất Tiền Giang.",
+      "hours": "08:00-16:00",
+      "open": [
+        8,
+        16
+      ],
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 0.75,
+      "cost": [
+        0,
+        0
+      ],
+      "indoor": true,
+      "vibes": [
+        "van-hoa",
+        "song-ao",
+        "yen-tinh"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Vào cửa miễn phí theo nguồn tham khảo. Nằm ngay trung tâm thị xã.",
+      "src": "https://mia.vn/cam-nang-du-lich/nha-doc-phu-hai-noi-giao-thoa-day-an-tuong-cua-kien-truc-dong-tay-5416"
+    },
+    {
+      "id": "dinh-tan-dong-go-tao",
+      "name": "Đình Tân Đông (đình Gò Táo)",
+      "cat": "culture",
+      "tags": [
+        "đình cổ",
+        "ghé dọc đường",
+        "chụp ảnh"
+      ],
+      "area": "Gò Công",
+      "region": "near",
+      "dest": "go-cong",
+      "address": "Ấp Gò Táo, Tân Đông, Gò Công Đông (trên QL50)",
+      "lat": 10.405,
+      "lng": 106.7,
+      "desc": "Ngôi đình cổ nằm ngay trên QL50 từ TP.HCM đi Gò Công, được trùng tu từ năm 2020.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 0.5,
+      "cost": [
+        0,
+        0
+      ],
+      "indoor": false,
+      "vibes": [
+        "song-ao",
+        "van-hoa",
+        "yen-tinh"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban"
+      ],
+      "months": null,
+      "tips": "Tạt vào 20-30 phút trên đường đi là đủ.",
+      "src": "https://vnexpress.net/cam-nang-du-lich-tien-giang-4799532.html"
+    },
+    {
+      "id": "nha-tram-cot",
+      "name": "Nhà Trăm Cột",
+      "cat": "culture",
+      "tags": [
+        "nhà cổ",
+        "ghé dọc đường",
+        "kiến trúc gỗ"
+      ],
+      "area": "Cần Đước",
+      "region": "near",
+      "dest": "go-cong",
+      "address": "Xã Long Hựu Đông, Cần Đước (bờ sông Vàm Cỏ Đông)",
+      "lat": 10.495,
+      "lng": 106.675,
+      "desc": "Ngôi nhà gỗ cổ nổi tiếng của Long An bên bờ sông Vàm Cỏ Đông.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 0.75,
+      "cost": null,
+      "indoor": true,
+      "vibes": [
+        "van-hoa",
+        "yen-tinh",
+        "kham-pha"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Rẽ từ QL50 ở Cần Đước, tiện ghép lượt đi hoặc lượt về Gò Công. Giờ mở cửa và phí chưa xác minh.",
+      "src": "https://vnexpress.net/cam-nang-du-lich-long-an-4796307.html"
+    },
+    {
+      "id": "lang-noi-tan-lap",
+      "name": "Làng nổi Tân Lập",
+      "cat": "nature",
+      "tags": [
+        "rừng tràm",
+        "đường xuyên rừng",
+        "tháp quan sát"
+      ],
+      "area": "Mộc Hóa",
+      "region": "near",
+      "dest": "tan-lap-moc-hoa",
+      "address": "Quốc lộ 62, xã Tân Lập, Mộc Hóa",
+      "lat": 10.72,
+      "lng": 106.03,
+      "desc": "Khu rừng tràm 135 ha ngập nước quanh năm: đi xuồng chèo hoặc vỏ lãi vào sâu, rồi dạo bộ trên đường bê tông giữa tán tràm và leo tháp canh 38 m.",
+      "hours": "07:00-17:00",
+      "open": [
+        7,
+        17
+      ],
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 3.5,
+      "cost": [
+        70,
+        250
+      ],
+      "indoor": false,
+      "vibes": [
+        "thien-nhien",
+        "song-ao",
+        "yen-tinh"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": [
+        9,
+        10,
+        11
+      ],
+      "tips": "Vé cổng tham khảo 70k; xuồng ba lá khoảng 80k, vỏ lãi khoảng 90k/người, có combo kèm ăn trưa đắt hơn. Mang áo dài tay và thuốc chống côn trùng.",
+      "src": "https://vnexpress.net/cam-nang-du-lich-long-an-4796307.html"
+    },
+    {
+      "id": "cho-bien-gioi-binh-hiep",
+      "name": "Cửa khẩu Bình Hiệp và chợ vùng biên",
+      "cat": "fun",
+      "tags": [
+        "cửa khẩu",
+        "chợ biên giới",
+        "cột mốc"
+      ],
+      "area": "Mộc Hóa",
+      "region": "near",
+      "dest": "tan-lap-moc-hoa",
+      "address": "Cửa khẩu quốc tế Bình Hiệp, Kiến Tường",
+      "lat": 10.83,
+      "lng": 105.93,
+      "desc": "Cửa khẩu sang Campuchia, cách đó vài trăm mét là khu chợ vùng biên và cột mốc biên giới.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 1,
+      "cost": [
+        0,
+        100
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "kham-pha",
+        "nao-nhiet"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban"
+      ],
+      "months": null,
+      "tips": "Mang giấy tờ tùy thân và làm theo hướng dẫn của biên phòng.",
+      "src": "https://vnexpress.net/cam-nang-du-lich-long-an-4796307.html"
+    },
+    {
+      "id": "lang-co-dong-hoa-hiep",
+      "name": "Làng cổ Đông Hòa Hiệp (nhà cổ ông Kiệt, Ba Đức)",
+      "cat": "culture",
+      "tags": [
+        "nhà cổ",
+        "vườn trái cây",
+        "kiến trúc nam bộ"
+      ],
+      "area": "Cái Bè",
+      "region": "near",
+      "dest": "cai-be",
+      "address": "Xã Đông Hòa Hiệp, Cái Bè",
+      "lat": 10.33,
+      "lng": 106.05,
+      "desc": "Ngôi làng có 7 căn nhà cổ 150-200 năm và 29 căn 80-100 năm; đáng xem nhất là nhà ông Kiệt, ông Ba Đức, ông Xoát.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang",
+        "trua"
+      ],
+      "dur": 2.5,
+      "cost": null,
+      "indoor": "mixed",
+      "vibes": [
+        "van-hoa",
+        "yen-tinh",
+        "kham-pha"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Giá vé từng nhà cổ chưa xác minh; muốn ăn trưa tại nhà cổ nên gọi đặt trước. Tháng 11 thường có lễ hội làng cổ.",
+      "src": "https://tienphong.vn/dong-thap-danh-thuc-sac-mau-di-san-lang-co-dong-hoa-hiep-post1891950.html"
+    },
+    {
+      "id": "ben-cho-noi-cai-be",
+      "name": "Bến sông chợ nổi Cái Bè",
+      "cat": "nature",
+      "tags": [
+        "chợ nổi xưa",
+        "dạo sông",
+        "thuê xuồng"
+      ],
+      "area": "Cái Bè",
+      "region": "near",
+      "dest": "cai-be",
+      "address": "Ven sông Cái Bè, thị trấn Cái Bè",
+      "lat": 10.337,
+      "lng": 106.033,
+      "desc": "Khúc sông từng là chợ nổi nổi tiếng; nay vắng ghe thuyền nhưng vẫn có thể thuê xuồng dạo sông, ghé vườn và làng nghề.",
+      "hours": "Cả ngày",
+      "open": [
+        0,
+        24
+      ],
+      "best": [
+        "sang-som",
+        "sang"
+      ],
+      "dur": 1.5,
+      "cost": [
+        0,
+        300
+      ],
+      "indoor": false,
+      "vibes": [
+        "ngam-canh",
+        "yen-tinh",
+        "kham-pha"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Chợ nổi gần như không còn họp, đừng kỳ vọng cảnh ghe xuồng tấp nập. Thuê xuồng ba lá tham khảo 250-300k/chiếc cho 3-5 người.",
+      "src": "https://vov.vn/thuong-tru-nhap/bao-gio-cho-noi-cai-be-dong-thap-duoc-hoi-sinh-post1359595.vov"
+    },
+    {
+      "id": "cu-lao-tan-phong",
+      "name": "Cù lao Tân Phong",
+      "cat": "nature",
+      "tags": [
+        "cù lao",
+        "vườn trái cây",
+        "sông tiền"
+      ],
+      "area": "Cai Lậy",
+      "region": "near",
+      "dest": "cai-be",
+      "address": "Cù lao Tân Phong giữa sông Tiền, Cai Lậy (qua cầu Tân Phong, phía bến Hiệp Đức)",
+      "lat": 10.31,
+      "lng": 106.06,
+      "desc": "Hòn cù lao giữa sông Tiền phủ kín vườn cây ăn trái, đường làng nhỏ hợp chạy xe chậm ghé nhà vườn.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 2.5,
+      "cost": [
+        0,
+        150
+      ],
+      "indoor": false,
+      "vibes": [
+        "thien-nhien",
+        "chill",
+        "kham-pha"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Từ Cai Lậy theo ĐT875B tới bến Hiệp Đức rồi qua cầu Tân Phong (thông xe 4/2025, trước đây phải đi phà). Đường trên cù lao nhỏ, chạy chậm.",
+      "src": "https://vnexpress.net/cam-nang-du-lich-tien-giang-4799532.html"
+    },
+    {
+      "id": "lang-hoa-sa-dec",
+      "name": "Làng hoa Sa Đéc",
+      "cat": "nature",
+      "tags": [
+        "làng hoa",
+        "hoa tết",
+        "đi xuồng giữa luống hoa"
+      ],
+      "area": "Sa Đéc",
+      "region": "near",
+      "dest": "sa-dec",
+      "address": "Làng hoa Tân Quy Đông, Sa Đéc",
+      "lat": 10.32,
+      "lng": 105.75,
+      "desc": "Làng hoa hình thành từ cuối thế kỷ 19 bên sông Tiền, hoa trồng trên giàn giữa ruộng nước; có tháp quan sát cao 18 m và xe điện tham quan.",
+      "hours": "Cả ngày, đẹp nhất buổi sáng và xế chiều",
+      "open": [
+        6,
+        18
+      ],
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 2.5,
+      "cost": [
+        0,
+        100
+      ],
+      "indoor": false,
+      "vibes": [
+        "song-ao",
+        "thien-nhien",
+        "lang-man"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": [
+        12,
+        1
+      ],
+      "tips": "Phần lớn vườn vào tự do hoặc thu 10-50k; tháp quan sát khoảng 20k, xe điện 20-100k. Rực rỡ và đông nhất là cận Tết.",
+      "src": "https://vnexpress.net/cam-nang-du-lich-lang-hoa-sa-dec-5003954.html"
+    },
+    {
+      "id": "nha-co-huynh-thuy-le",
+      "name": "Nhà cổ Huỳnh Thủy Lê",
+      "cat": "culture",
+      "tags": [
+        "nhà cổ",
+        "người tình",
+        "ven sông"
+      ],
+      "area": "Sa Đéc",
+      "region": "near",
+      "dest": "sa-dec",
+      "address": "Đường Nguyễn Huệ, trung tâm Sa Đéc",
+      "lat": 10.296,
+      "lng": 105.766,
+      "desc": "Ngôi nhà cổ gắn với tiểu thuyết \"Người tình\", từng là bối cảnh quay phim.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 0.75,
+      "cost": null,
+      "indoor": true,
+      "vibes": [
+        "van-hoa",
+        "lang-man",
+        "song-ao"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Gần chợ Sa Đéc, đi bộ sang chùa Kiến An Cung được. Giá vé và giờ mở cửa chưa xác minh.",
+      "src": "https://vnexpress.net/cam-nang-du-lich-lang-hoa-sa-dec-5003954.html"
+    },
+    {
+      "id": "kien-an-cung",
+      "name": "Chùa Kiến An Cung (chùa Ông Quách)",
+      "cat": "culture",
+      "tags": [
+        "chùa người hoa",
+        "di tích quốc gia",
+        "kiến trúc cổ"
+      ],
+      "area": "Sa Đéc",
+      "region": "near",
+      "dest": "sa-dec",
+      "address": "Trung tâm Sa Đéc",
+      "lat": 10.295,
+      "lng": 105.764,
+      "desc": "Ngôi chùa do người Hoa xây dựng, di tích quốc gia từ năm 1990.",
+      "hours": "06:00-18:00",
+      "open": [
+        6,
+        18
+      ],
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 0.5,
+      "cost": [
+        0,
+        0
+      ],
+      "indoor": true,
+      "vibes": [
+        "van-hoa",
+        "yen-tinh"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Vào cửa tự do. Cách đó khoảng 500 m còn chùa Bà Thiên Hậu.",
+      "src": "https://vnexpress.net/cam-nang-du-lich-lang-hoa-sa-dec-5003954.html"
+    },
+    {
+      "id": "hu-tieu-sa-dec",
+      "name": "Hủ tiếu Sa Đéc",
+      "cat": "food",
+      "tags": [
+        "hủ tiếu",
+        "đặc sản",
+        "bánh tằm bì"
+      ],
+      "area": "Sa Đéc",
+      "region": "near",
+      "dest": "sa-dec",
+      "address": "Các quán ở trung tâm Sa Đéc (đường Trần Phú, Hoàng Diệu, Trần Hưng Đạo)",
+      "lat": 10.297,
+      "lng": 105.76,
+      "desc": "Đặc sản trứ danh của Sa Đéc; vài quán quen tên: cô Liên (Trần Phú), Phú Thành (Trần Hưng Đạo), Ông Bảy (Lê Thị Hồng Gấm).",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang-som",
+        "sang",
+        "trua"
+      ],
+      "dur": 0.75,
+      "cost": [
+        30,
+        50
+      ],
+      "indoor": true,
+      "vibes": [
+        "an-uong"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Giá 30-50k/tô. Ghé thêm chợ Sa Đéc ăn bánh tằm bì và kem xiêm Dì Mai trên đường Trần Phú.",
+      "src": "https://vnexpress.net/cam-nang-du-lich-lang-hoa-sa-dec-5003954.html"
+    },
+    {
+      "id": "khu-am-thuc-lang-bot-sa-dec",
+      "name": "Khu ẩm thực Làng bột Sa Đéc",
+      "cat": "food",
+      "tags": [
+        "làng bột",
+        "món từ bột gạo",
+        "ăn trưa"
+      ],
+      "area": "Sa Đéc",
+      "region": "near",
+      "dest": "sa-dec",
+      "address": "Khu làng bột Sa Đéc",
+      "lat": 10.285,
+      "lng": 105.74,
+      "desc": "Không gian ẩm thực giới thiệu các món làm từ bột gạo của làng bột Sa Đéc.",
+      "hours": "09:00-19:00",
+      "open": [
+        9,
+        19
+      ],
+      "best": [
+        "trua",
+        "chieu"
+      ],
+      "dur": 1.5,
+      "cost": [
+        100,
+        200
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "an-uong",
+        "van-hoa",
+        "kham-pha"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Chi phí khoảng 100-200k/người.",
+      "src": "https://vnexpress.net/cam-nang-du-lich-lang-hoa-sa-dec-5003954.html"
+    }
+  ]
+}

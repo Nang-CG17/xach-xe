@@ -1,0 +1,181 @@
+# Xách Xe — plan triển khai
+
+Viết ngày 25/12/2026. Trạng thái: **đã duyệt, đang làm** (tiến độ ở mục 7).
+Requirement và các quyết định đã chốt giữ nguyên, không nhắc lại ở đây. File này chỉ nói làm thế nào.
+
+## 0. Đã kiểm tra gì trước khi viết plan
+
+| Việc | Kết quả | Mức chắc |
+| --- | --- | --- |
+| Đọc tóm tắt, SCHEMA, GHI-CHU, 5 file thô, toàn bộ code nháp | Xong | Đã đọc hết |
+| Code nháp có biên dịch không | `tsc --noEmit` (TypeScript 7.1) không báo lỗi nào | Đã chạy. Chưa chạy logic, chưa có test |
+| Vite 8.4, Vitest 5.1, Node 24 | Gọi được | Mới gọi `--version`, chưa build |
+| Dữ liệu thô | 436 chỗ, 40 vùng đến, đúng schema, không sai giá trị enum. 11 mã trùng hẳn + 7 cặp gần trùng. Thiếu giờ mở cửa 198 chỗ, thiếu giá 128 chỗ | Đã chạy script thống kê |
+| Open-Meteo | 1 lần gọi cho 41 điểm, 8 ngày theo giờ, 258 KB, 1,4 giây, cho phép gọi từ web | Đã chạy |
+| **ntfy.sh** | **Đọc được, nhưng mọi lượt GỬI có header `Origin` (tức là từ trình duyệt) đều bị 403 "blocked"**. Thử 8 biến thể, chỉ lượt không có `Origin` mới qua. Lượt "đọc lại rỗng" ở session trước nhiều khả năng do tin chưa hề được gửi thành công | Đã chạy bằng curl giả lập trình duyệt |
+| MQTT công cộng qua WebSocket | `broker.emqx.io` và `broker.hivemq.com`: kết nối kèm `Origin`, gửi tin giữ lại, người vào sau đọc được. `test.mosquitto.org` và `mqtt.eclipseprojects.io` không kết nối được | Đã chạy từ Node, **chưa chạy trong trình duyệt thật** |
+| Đối chiếu toạ độ bằng Nominatim (OpenStreetMap) | 12 chỗ mẫu: chỉ 3-4 chỗ khớp tốt, tìm theo tên có lúc lệch hàng trăm km | Đã chạy. Kết luận: không đủ, phải kết hợp nguồn khác |
+| GitHub | `gh` đang ở tài khoản Nang-CG17, repo `xach-xe` chưa tồn tại (tên còn trống) | Đã chạy |
+| Danh tính git | Email trong cấu hình git hiện là địa chỉ cá nhân, nếu commit sẽ lộ ra kho công khai | Đã xem, xử lý ở giai đoạn 0 |
+
+## 1. Năm việc bạn giao mình tự quyết
+
+### 1.1 Code nháp: dùng lại, có sửa
+Giữ `types.ts`, `geo.ts`, `time.ts`, `weather.ts`, `query.ts` gần như nguyên. `engine.ts` (795 dòng) giữ thuật toán nhưng tách thành nhiều file nhỏ và viết test trước khi tin nó. Lý do: biên dịch sạch, cách chấm điểm hợp lý, viết lại tốn công mà không hơn gì. Những lỗ hổng phải vá:
+
+1. Vùng không chạy xe máy tới được (Côn Đảo, Phú Quốc, Phú Quý, Nam Du, Hòn Sơn, Nha Trang, Cam Ranh) đang bị tính `rideH` như giờ chạy xe máy. Thêm trường `access` cho vùng đến; mặc định Bốc kèo chỉ lấy vùng chạy xe máy tới được, các vùng kia chỉ hiện ở Khám phá hoặc khi bạn gõ đúng tên.
+2. 198 chỗ không rõ giờ mở cửa đang được coi là "luôn mở". Sửa: dùng khung giờ mặc định theo loại (bảo tàng 8-17h, công viên 5-21h...) và ghi rõ trên thẻ "giờ mở cửa chưa chắc, xem Google Maps trước khi đi".
+3. Chưa có ngày nghỉ trong tuần (nhiều bảo tàng nghỉ thứ 2). Thêm trường `closedDays`.
+4. Chưa có sự kiện. Thêm kho sự kiện có ngày bắt đầu, ngày kết thúc; sự kiện đúng ngày được cộng điểm và ghi lý do "chỉ có cuối tuần này".
+5. Kèo qua đêm quá 6,5 tiếng chạy xe một chiều (Đà Lạt, Phan Rang, Hà Tiên) vẫn cho ra nhưng bị trừ điểm và ghi "nên đi 3 ngày".
+
+### 1.2 Kiểm tra chất lượng dữ liệu
+Chi tiết ở giai đoạn 1. Nguyên tắc: không chắc thì để trống hoặc bỏ, không đoán. Mỗi chỗ mang nhãn `geo` (chính xác hay ước lượng) và `checkedAt` (ngày kiểm tra gần nhất).
+
+### 1.3 Cập nhật hằng tuần bằng AI
+- **Ngày chạy: thứ 5, 20:00.** Kịp cho cuối tuần, còn thứ 6 để chạy bù. Tác vụ của app Claude chỉ chạy khi app mở và máy thức; lỡ giờ thì chạy bù lần mở app kế tiếp.
+- **Phạm vi mỗi lần (có trần):** sự kiện cuối tuần này và tuần sau (8-15 cái); soát lại 30 chỗ lâu chưa kiểm tra nhất, ưu tiên cơ sở kinh doanh; tối đa 5 chỗ mới, mỗi chỗ phải có 2 nguồn độc lập trong 12 tháng; cập nhật ghi chú đường xe máy nếu có tin đèo, phà, cầu.
+- **Cổng kiểm tra trước khi đẩy, sai một cái là không đẩy:** đúng schema; không mất mã cũ (chỗ đóng cửa chỉ đánh dấu `closed`, không xoá, để link cũ và hộ chiếu vẫn mở được); toạ độ nằm đúng tỉnh, quận; link nguồn mở được; thay đổi không vượt trần (5 chỗ mới, 40 chỗ sửa); test bộ gợi ý qua; build qua.
+- **Ai duyệt:** không ai, đúng yêu cầu "không động tay". Bù lại: trần thay đổi nhỏ, mọi thay đổi đều đảo ngược được bằng git, app có mục "Mới tuần này" để bạn nhìn là biết tuần đó thêm bớt gì.
+- Chạy tay trọn một vòng trước. Thành công thì tạo tác vụ hẹn giờ thứ 5, 20:00 luôn, không cần hỏi (chủ dự án đã đồng ý ngày 25/12/2026).
+
+### 1.4 Phòng chơi chung: bỏ ntfy.sh, đổi sang MQTT, có hai đường lui
+- **Kênh chính:** MQTT qua WebSocket, kết nối đồng thời hai máy chủ công cộng (EMQX và HiveMQ), gửi cả hai, bên nào tới trước thì nhận. Tự viết client khoảng 150 dòng thay vì kéo thư viện 300 KB.
+- **Dữ liệu gửi đi:** mỗi người gửi một "ảnh chụp" phiếu của mình (biệt danh, mã các chỗ đã thích), mã hoá bằng khoá nằm trong link phòng. Máy chủ trung gian chỉ thấy chuỗi vô nghĩa. Gửi lại nhiều lần cũng không sai vì luôn là ảnh chụp đầy đủ.
+- **Đường lui 1, chuyền máy:** cả nhóm quẹt lần lượt trên một điện thoại, kết quả giấu tới khi người cuối quẹt xong. Không cần mạng. Hợp nhất cho hai người ngồi cạnh nhau.
+- **Đường lui 2, phiếu bằng link:** quẹt xong bấm "Gửi phiếu", ra một link hoặc QR chứa phiếu, gửi qua Zalo cho chủ phòng; chủ phòng mở là phiếu được gộp. Chủ phòng chốt rồi gửi lại link kèo.
+- App tự đề nghị đường lui khi kết nối thất bại quá 8 giây.
+- Việc đầu tiên của giai đoạn 0 là thử MQTT trong trình duyệt thật. Nếu cả hai máy chủ đều hỏng thì phòng chơi chung chạy bằng hai đường lui, mình báo lại chứ không giấu.
+
+### 1.5 Tên: giữ "Xách Xe", repo `xach-xe`
+Ngắn, đúng chất, tên repo còn trống. Địa chỉ sẽ là `https://nang-cg17.github.io/xach-xe/`.
+
+## 2. Điều chỉnh so với đề xuất kỹ thuật cũ
+
+| Đề xuất cũ | Đổi thành | Vì sao |
+| --- | --- | --- |
+| ntfy.sh | MQTT công cộng, mã hoá, hai đường lui | ntfy.sh chặn gửi từ trang web |
+| Kho khoảng 350 chỗ | Khoảng 420-460 chỗ | Sau gộp trùng còn khoảng 418, lại phải bổ sung chỗ ăn và cà phê cho vùng xa |
+| Dữ liệu đóng gói trong mã | File riêng `public/data/*.json`, app tải lúc mở và lưu sẵn để dùng khi mất mạng | Cập nhật hằng tuần chỉ đụng file dữ liệu, không đụng mã |
+| Đối chiếu toạ độ (chưa nói cách) | Ba lớp: Nominatim, nguồn do agent tìm, kiểm tra tự động đúng quận | Nominatim một mình chỉ khớp khoảng 1/3 |
+
+Giữ nguyên: Vite, React, TypeScript, Tailwind, Leaflet với nền CARTO, phông Be Vietnam Pro (tự chứa trong app để mất mạng vẫn hiện), PWA, Open-Meteo, chỉ đường Google Maps theo tên và địa chỉ với chế độ xe hai bánh.
+
+## 3. Quy tắc riêng tư cho kho công khai
+
+- Commit bằng tên `Nang-CG17` và địa chỉ noreply của GitHub, đặt riêng cho repo này. Email cá nhân không xuất hiện trong lịch sử.
+- Không commit `docs/xach-xe-tom-tat.html` (có mô tả về bạn). File vẫn nằm trên máy.
+- Nơi ở không bao giờ nằm trong mã. Lần đầu mở app bạn chọn khu mình ở trong danh sách quận, hoặc bấm dùng vị trí hiện tại; chỉ lưu trên máy.
+- Không gắn công cụ theo dõi hay thống kê nào.
+- Trước mỗi lần đẩy: quét tự động tìm email, đường dẫn máy, tên riêng.
+
+## 4. Các giai đoạn
+
+Cách kiểm tra chung: chạy app thật trong trình duyệt ở khổ 375×812, bấm qua từng luồng, chụp màn hình, xem console không có lỗi. Giờ và thời tiết giả lập được bằng tham số chỉ có ở bản dev (`?now=...`, `?wx=mua`) để thử các tình huống mưa, nắng, đêm khuya mà không phải chờ.
+
+### Giai đoạn 0 — Nền móng và đường đẩy lên mạng
+- **Làm:** đặt danh tính git; `.gitignore`; thử MQTT trong trình duyệt; khung app (`src/main.tsx`, `App.tsx`, `index.css`, 5 trang rỗng có thanh điều hướng dưới); biểu tượng app trong `public/`; `.github/workflows/deploy.yml`; tạo repo công khai, bật Pages.
+- **Kiểm tra:** `npm run build` qua; mở link Pages ở khổ điện thoại thấy khung app, đúng phông tiếng Việt; tải lại khi tắt mạng vẫn lên.
+- **Xong khi:** link Pages sống, mỗi lần đẩy lên là tự cập nhật.
+- **Rủi ro:** Vite 8, Tailwind 4, vite-plugin-pwa 2 khác tài liệu cũ. Vì vậy đẩy lên mạng ngay từ đầu, hỏng thì biết sớm.
+- Lưu ý: từ lúc này kho mã và trang web đã công khai (bạn đã đồng ý), dù app mới chỉ có khung.
+
+### Giai đoạn 1 — Kho dữ liệu (rủi ro lớn nhất, chạy song song với giai đoạn 2)
+- **1a. Gộp:** `scripts/data/merge.mjs` gộp 5 file thô. Gộp 11 mã trùng và các cặp gần trùng (Waterbus, công viên bờ sông, Vietgangz, Bình Mỹ, chợ Hàng Dương...). Không gộp nhầm cặp chỉ giống tên (Huynh Hoa và Hòa Mã; bãi Bàng và bãi Bấc). Gộp vùng trùng: Nam Cát Tiên có ở hai file; Sa Đéc nằm trong cả `sa-dec` lẫn `dong-thap`. Đánh dấu điểm "tiện đường" cho chỗ cách tâm vùng trên 40 km (bánh canh Trảng Bàng).
+- **1b. Xác minh bằng nhiều agent chạy song song,** mỗi agent khoảng 25 chỗ, trả về: còn mở hay không, địa chỉ, giờ, giá, toạ độ kèm nguồn, 1-2 nguồn 2025-2026.
+  - Bắt buộc: khoảng 35 cơ sở kinh doanh nội thành bị đánh dấu; toàn bộ 112 chỗ đi qua đêm (trước đó chỉ đọc tiêu đề kết quả tìm kiếm); các chỗ bị đánh dấu ở file đi trong ngày; ghi chú đường xe máy của cả 40 vùng (đèo Bảo Lộc, đèo Gia Bắc, cầu Nhơn Trạch, các cao tốc cấm xe máy, lịch phà).
+  - Còn lại: đối chiếu toạ độ và bổ sung giờ mở cửa.
+  - Đã đóng hoặc không xác minh nổi thì bỏ.
+- **1c. Toạ độ, ba lớp:** Nominatim theo địa chỉ (nhận khi lệch dưới 300 m so với ước lượng); toạ độ agent lấy từ Wikidata, trang chính thức; cuối cùng kiểm tra tự động **mọi** chỗ có nằm đúng quận hoặc tỉnh đã ghi không. Chỗ nào chỉ qua lớp cuối thì gắn nhãn "ước lượng".
+- **1d. Bổ sung chỗ thiếu:** chỗ ăn cho 9 vùng đi trong ngày và 6 vùng qua đêm đang không có; cà phê cho vùng xa (hiện 0); nội thành ngoài trung tâm (Nhà Bè, Quận 8, Quận 12, Tân Phú, Bình Tân, Tân Bình, Gò Vấp); cắm trại quanh TP.HCM; vùng dưới 4 chỗ thì bổ sung cho đủ hoặc gộp vào vùng bên cạnh. Sự kiện đợt đầu: cuối tuần đầu năm và mùa Tết 2027.
+- **1e. Cổng kiểm tra:** `scripts/data/check.mjs` (schema, mã duy nhất, toạ độ trong vùng, vùng đến tồn tại, giờ hợp lệ) chạy cả trên máy lẫn trên GitHub. Xuất `public/data/places.json`, `destinations.json`, `events.json` và `data/BAO-CAO.md` (đã kiểm gì, bằng cách nào, còn chưa chắc gì).
+- **Xong khi:** 100% chỗ đúng quận hoặc tỉnh; ít nhất 85% chỗ nội thành có toạ độ đối chiếu được trong 300 m; mọi vùng đến có ít nhất 4 chỗ và 1 chỗ ăn; không còn cơ sở kinh doanh nào thiếu nguồn 2025-2026; mọi ghi chú đường xe máy có nguồn hoặc ghi rõ "chưa xác nhận".
+- **Rủi ro:** agent có thể bịa. Chống bằng: bắt buộc có link nguồn, script tự mở link kiểm tra còn sống, và mình rút ngẫu nhiên 30 chỗ tự mở nguồn đối chiếu. Nếu không đạt 85% thì báo con số thật.
+
+### Giai đoạn 2 — Bộ máy gợi ý
+- **Làm:** tách `src/lib/engine.ts` thành `src/engine/` (`score.ts`, `city.ts`, `trip.ts`, `overnight.ts`, `diverse.ts`, `deck.ts`, `index.ts`); vá 5 lỗ hổng ở mục 1.1; `src/lib/catalog.ts` (tải và lưu sẵn dữ liệu); test cho `time`, `geo`, `query`, `weather` và engine.
+- **Test mô phỏng:** 500 yêu cầu ngẫu nhiên (đủ thời lượng, giờ, người đi, nơi ở, thời tiết), mỗi yêu cầu kiểm tra: đủ 3 kèo khác nhau; không có chỗ đóng cửa; không trùng điểm dừng; giờ các chặng tăng dần; kèo vừa thời lượng đã chọn; trời mưa thì kèo đầu không phải ngoài trời; đổi kèo ra bộ khác.
+- **Kiểm tra trên trình duyệt:** trang `#/lab` chỉ có ở bản dev, nhập yêu cầu và xem điểm số, lý do của từng kèo.
+- **Xong khi:** test xanh; mình đọc tay 20 bộ kèo ở các tình huống khác nhau và thấy hợp lý.
+
+### Giai đoạn 3 — Bốc kèo và trang lịch trình (lõi sản phẩm)
+- **Làm:** `src/store/` (zustand, lưu IndexedDB); màn hình chọn nhanh; hiệu ứng lật 3 thẻ; thẻ kèo (giờ từng chặng, thời tiết, km, chi phí, lý do); bộ đếm 3 lượt đổi; trang lịch trình (bản đồ, nút chỉ đường từng chặng và cả tuyến, đồ nên mang theo thời tiết, ghi chú xe máy, chỗ ngủ lại); chia sẻ bằng link nén trong URL và QR; màn hình chọn nơi ở lần đầu.
+- **Kiểm tra ở khổ điện thoại:** bốc kèo ở 8 tình huống (ngay bây giờ lúc trưa nắng, tối nay trời mưa, thứ 7 cả ngày, qua đêm, có ngân sách, có câu gõ tự do...); đổi đủ 3 lần thấy bị khoá; mở link chia sẻ ở tab ẩn danh ra đúng lịch trình; bấm chỉ đường mở đúng Google Maps chế độ xe máy; tắt mạng vẫn bốc được (không có thời tiết thì ghi rõ).
+- **Xong khi:** từ mở app tới chốt kèo dưới 30 giây, không lỗi console, đẩy lên Pages.
+
+### Giai đoạn 4 — Khám phá
+- **Làm:** danh sách và bản đồ toàn kho; tìm kiếm không dấu; lọc theo loại, khu vực, tầm xa, trong nhà hay ngoài trời, đang mở cửa; trang chi tiết một chỗ (nguồn, nút Google Maps, "bốc kèo quanh chỗ này"); lưu muốn đi; tự thêm chỗ riêng; ẩn chỗ.
+- **Kiểm tra:** tìm "ca phe yen tinh" ra kết quả đúng; lưu muốn đi một chỗ rồi bốc kèo thấy nó được ưu tiên kèm lý do; thêm chỗ riêng rồi bốc ra được; ẩn một chỗ thì không bao giờ thấy lại; bản đồ hơn 400 điểm kéo mượt.
+
+### Giai đoạn 5 — Hộ chiếu
+- **Làm:** đóng dấu (từ kèo đã chốt hoặc từ trang chi tiết), chấm sao, ghi chú, ảnh (thu nhỏ rồi lưu trên máy); nhắc "đi chưa?" khi mở app sau giờ kết thúc kèo; cấp độ; khoảng 16 huy hiệu (sành ăn, cú đêm, phượt thủ...); thử thách tuần lấy từ khoảng 20 mẫu; bản đồ nơi đã đi; xuất và nhập file sao lưu; xin trình duyệt giữ dữ liệu lâu dài.
+- **Kiểm tra:** đóng dấu 3 chỗ thấy lên điểm, mở huy hiệu; chỗ chấm 2 sao không bị gợi ý lại, chỗ 5 sao quay lại sau 45 ngày (thử bằng `?now=`); xuất file, xoá sạch dữ liệu, nhập lại thấy đủ cả ảnh.
+
+### Giai đoạn 6 — Chơi chung
+- **Làm:** `src/room/` (`mqtt.ts`, `crypto.ts`, `protocol.ts`, `fallback.ts`); tạo phòng với link và QR; quẹt thẻ; tiến độ từng người (chỉ thấy ai đã xong, không thấy họ chọn gì); màn hình kết quả (chỗ cả nhóm thích; không có thì lấy chỗ nhiều phiếu nhất); chủ phòng chốt, cả nhóm nhận cùng lịch trình; chuyền máy; phiếu bằng link.
+- **Kiểm tra:** hai tab (chủ phòng và khách) chơi trọn một ván; tải lại giữa chừng không mất phiếu; khách vào muộn vẫn thấy trạng thái; chặn kết nối MQTT xem app có tự đề nghị đường lui; chơi trọn một ván bằng chuyền máy và một ván bằng phiếu link.
+- **Rủi ro:** máy chủ công cộng không cam kết gì về độ ổn định. Hai đường lui tồn tại vì lý do đó.
+
+### Giai đoạn 7 — Hoàn thiện
+- **Làm:** bố cục máy tính (hai cột, bản đồ bên phải); hướng dẫn cài ra màn hình chính cho iPhone và Android; trạng thái rỗng và trạng thái lỗi; trang cài đặt (nơi ở, sao lưu, mục "Mới tuần này", nguồn dữ liệu và ghi công bản đồ); tối ưu dung lượng.
+- **Kiểm tra:** chạy lại toàn bộ danh sách kiểm tra các giai đoạn trước ở khổ 375, 768 và 1280; bản build mở khi tắt mạng; dung lượng tải lần đầu dưới khoảng 400 KB nén (không tính dữ liệu và ô bản đồ).
+
+### Giai đoạn 8 — Cập nhật hằng tuần
+- **Làm:** `scripts/weekly/` (bản hướng dẫn cho Claude, `check.mjs`, `apply.mjs`); chạy tay một vòng thật và ghi kết quả vào mục 7.
+- Vòng chạy tay thành công thì tự tạo tác vụ hẹn giờ thứ 5 lúc 20:00, không cần hỏi.
+
+### Giai đoạn 9 — Nghiệm thu
+- Chạy trọn năm phần trên link Pages thật ở khổ điện thoại, kèm chụp màn hình.
+- Báo cáo: cái gì đã chạy thử và chạy thế nào, cái gì chưa, dữ liệu còn chưa chắc ở đâu.
+- **Mình không cầm được điện thoại của bạn.** Mình giả lập khổ màn hình và trình duyệt di động; cài ra màn hình chính và nút chỉ đường trên máy thật cần bạn thử 2 phút.
+
+## 5. Rủi ro chung
+
+| Rủi ro | Xử lý |
+| --- | --- |
+| Dữ liệu sai (đã đóng, sai giờ, sai chỗ) | Giai đoạn 1; nhãn "chưa chắc" trên thẻ; nút Google Maps và nút ẩn ở mọi chỗ; soát xoay vòng hằng tuần |
+| MQTT công cộng chập chờn | Hai máy chủ song song, hai đường lui |
+| iPhone tự xoá dữ liệu web sau 7 ngày không dùng nếu chưa cài ra màn hình chính | Hướng dẫn cài; xin quyền lưu lâu dài; nhắc sao lưu định kỳ |
+| Thư viện quá mới | Đẩy lên mạng từ giai đoạn 0, mỗi giai đoạn đều build và chạy thật |
+| Bản đồ khi mất mạng | Chỉ có những ô đã xem. Lịch trình vẫn đọc được dạng chữ |
+| Dự báo quá 8 ngày hoặc đang mất mạng | Kèo vẫn ra, ghi "chưa có dự báo" |
+| Máy tắt vào giờ cập nhật | Chạy bù lần mở app kế tiếp; trễ quá 7 ngày thì bỏ lượt đó |
+| Việc dài, ngữ cảnh làm việc bị tóm tắt giữa chừng | File này là mốc; mỗi giai đoạn xong thì commit và ghi tiến độ vào cuối file |
+
+## 6. Khi nào dừng lại hỏi
+Không dừng để hỏi. Chủ dự án đã cho toàn quyền ngày 25/12/2026, kể cả việc tạo tác vụ hẹn giờ hằng tuần.
+Hướng nào cần trả tiền hoặc cần tài khoản dịch vụ mới thì không chọn, tìm hướng miễn phí khác và ghi lý do ở mục 7.
+Việc bị công cụ chặn quyền thì không tìm cách lách: ghi lại ở mục 7, làm tiếp phần khác, báo chủ dự án quyết.
+
+## 7. Tiến độ
+
+Cách ghi: `[x]` xong và đã kiểm tra, `[~]` đang làm, `[ ]` chưa làm.
+
+### Giai đoạn 0: Nền móng và đường đẩy lên mạng
+- [x] 0.1 Danh tính git noreply riêng cho repo, `.gitignore`, script quét riêng tư `npm run check:privacy`
+- [x] 0.2 Biome (lint và format), bộ test đầu tiên, ghim múi giờ cho test
+- [x] 0.3 Thử MQTT trong trình duyệt thật
+- [x] 0.4 Khung app: token màu sáng tối, 5 trang tải lười, thanh điều hướng, error boundary, dải báo mất mạng, biểu tượng
+- [~] 0.5 CI, repo công khai, GitHub Pages
+- [ ] 0.6 Cổng kiểm tra: link thật, phông tiếng Việt, mở lại khi mất mạng
+- [ ] 0.7 Tác vụ canh gác mỗi giờ: **bị chặn quyền**, xem "Vướng mắc"
+
+### Quyết định đã thêm hoặc đổi so với plan
+- **Biome thay cho ESLint + Prettier.** `typescript-eslint` chỉ hỗ trợ TypeScript dưới 6.1, dự án dùng 7.1. Biome là một gói, bắt được lỗi dùng hook sai.
+- **Màu:** nhận nguyên bảng ở `docs/DESIGN.md`. Sáng, tối hoặc theo máy, đổi được trong Cài đặt (`data-theme` trên thẻ `html`). Sáu loại địa điểm phân biệt bằng icon và nhãn, không có màu riêng. Xưng "mình" và "bạn". Phông 400, 500, 600, 700. Không dùng rung.
+- **Cấu trúc thư mục:** `src/app` (khung, định tuyến), `src/features/{keo,explore,room,passport,settings}`, `src/ui` (thành phần chung), `src/lib` (hàm thuần chung), `src/engine` (giai đoạn 2).
+- **Trang:** `#/`, `#/kham-pha`, `#/choi-chung`, `#/ho-chieu`, `#/cai-dat`.
+
+### Kết quả thử MQTT (26/12/2026, trình duyệt trong app Claude, trang chạy ở localhost)
+Mỗi vòng: người A nghe, B gửi tin giữ lại, C vào sau đọc tin. Chạy 5 vòng cho mỗi máy chủ, cả hai đạt 5/5.
+- EMQX `wss://broker.emqx.io:8084/mqtt`: nối trong khoảng 1 giây.
+- HiveMQ `wss://broker.hivemq.com:8884/mqtt`: 3 lần dưới 1 giây, 2 lần mất 8 đến 9 giây.
+- Lượt thử đầu tiên trước đó cả hai đều hỏng (một báo lỗi kết nối, một quá 8 giây). Vậy phải nối song song hai máy chủ và tự nối lại, đúng như mục 1.4.
+
+### Bẫy đã gặp
+- Tailwind 4: `--color-*: initial` phải đứng TRƯỚC khối khai báo token màu. Đứng sau là mất hết màu mà build vẫn sạch, nhìn ảnh chụp mới thấy.
+- Ở 320px năm nhãn thanh dưới chỉ vừa khi chia bề rộng theo nội dung (`flex-auto`), chia đều là đè chữ.
+- Script chạy trong khung trình duyệt giới hạn 45 giây.
+
+### Vướng mắc
+- **Tác vụ canh gác mỗi giờ:** đã gọi công cụ tạo tác vụ một lần, chế độ tự động từ chối. Không lách. Hệ quả: hết hạn mức hoặc session dừng thì việc không tự chạy tiếp, chủ dự án cần mở lại session. Muốn có thì chủ dự án tự cho phép công cụ tạo tác vụ hẹn giờ. `scripts/work/heartbeat.mjs` vẫn được ghi đều để tác vụ này dùng nếu sau này được tạo.

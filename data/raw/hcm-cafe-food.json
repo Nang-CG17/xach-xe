@@ -1,0 +1,3612 @@
+{
+  "destinations": [],
+  "places": [
+    {
+      "id": "chung-cu-42-nguyen-hue",
+      "name": "Chung cư cà phê 42 Nguyễn Huệ",
+      "cat": "cafe",
+      "tags": [
+        "chung cư cũ",
+        "view phố đi bộ",
+        "nhiều quán",
+        "chụp ảnh"
+      ],
+      "area": "Quận 1",
+      "region": "hcm",
+      "dest": null,
+      "address": "42 Nguyễn Huệ, Quận 1",
+      "lat": 10.7741,
+      "lng": 106.704,
+      "desc": "Toà chung cư cũ 9 tầng ngay phố đi bộ, mỗi căn hộ là một quán cà phê, tiệm trà hay shop nhỏ. Ban công nào cũng nhìn thẳng xuống Nguyễn Huệ, đẹp nhất lúc lên đèn.",
+      "hours": "Tuỳ quán, đa số khoảng 09:00-22:00",
+      "open": [
+        9,
+        22
+      ],
+      "best": [
+        "chieu",
+        "hoang-hon",
+        "toi"
+      ],
+      "dur": 1.5,
+      "cost": [
+        45,
+        90
+      ],
+      "indoor": true,
+      "vibes": [
+        "song-ao",
+        "ngam-canh",
+        "chill"
+      ],
+      "who": [
+        "doi",
+        "ban",
+        "solo"
+      ],
+      "months": null,
+      "tips": "Thang máy thu phí vài nghìn (thường được trừ vào hoá đơn), đi thang bộ thì miễn phí và ngắm được từng tầng. Cuối tuần rất đông, muốn có chỗ ban công nên tới trước 17h. Gửi xe ở bãi quanh Nguyễn Huệ, Tôn Thất Thiệp.",
+      "src": "https://www.vietnamtourism.com/vi/nhung-quan-ca-phe-ngon-nhat-thanh-pho-ho-chi-minh-uong-ca"
+    },
+    {
+      "id": "chung-cu-14-ton-that-dam",
+      "name": "Chung cư 14 Tôn Thất Đạm",
+      "cat": "cafe",
+      "tags": [
+        "chung cư cũ",
+        "quán ẩn",
+        "hoài cổ"
+      ],
+      "area": "Quận 1",
+      "region": "hcm",
+      "dest": null,
+      "address": "14 Tôn Thất Đạm, Quận 1",
+      "lat": 10.7695,
+      "lng": 106.7046,
+      "desc": "Chung cư hơn trăm tuổi với cầu thang tối và hành lang loang lổ, bên trong giấu vài quán cà phê, quán rượu nhỏ rất có gu. Ít ồn ào hơn 42 Nguyễn Huệ, hợp ai thích lang thang tìm quán.",
+      "hours": "Tuỳ quán, khoảng 09:30-22:00",
+      "open": [
+        9,
+        22
+      ],
+      "best": [
+        "chieu",
+        "toi"
+      ],
+      "dur": 1.5,
+      "cost": [
+        50,
+        80
+      ],
+      "indoor": true,
+      "vibes": [
+        "kham-pha",
+        "song-ao",
+        "yen-tinh"
+      ],
+      "who": [
+        "doi",
+        "ban",
+        "solo"
+      ],
+      "months": null,
+      "tips": "Không có biển lớn, cứ đi vào cổng số 14 rồi leo thang bộ lên lầu 1-2. Các quán thay đổi theo thời gian nên xem trước quán đang mở (ví dụ Somewhere in Saigon). Gửi xe ở vỉa hè Tôn Thất Đạm hoặc chợ Cũ.",
+      "src": "https://mia.vn/cam-nang-du-lich/top-tiem-cafe-yen-tinh-20522"
+    },
+    {
+      "id": "cheo-leo-cafe",
+      "name": "Cà phê vợt Cheo Leo",
+      "cat": "cafe",
+      "tags": [
+        "cà phê vợt",
+        "lâu đời",
+        "trong hẻm"
+      ],
+      "area": "Quận 3",
+      "region": "hcm",
+      "dest": null,
+      "address": "109/36 Nguyễn Thiện Thuật, Quận 3",
+      "lat": 10.769,
+      "lng": 106.679,
+      "desc": "Quán cà phê vợt bán từ năm 1938 trong hẻm khu Bàn Cờ, vẫn nấu nước bằng siêu đất và lược cà phê bằng vợt vải. Tới đây để uống một ly cà phê kiểu Sài Gòn xưa và nghe nhạc vàng.",
+      "hours": "06:00-18:00",
+      "open": [
+        6,
+        18
+      ],
+      "best": [
+        "sang-som",
+        "sang"
+      ],
+      "dur": 1,
+      "cost": [
+        20,
+        35
+      ],
+      "indoor": true,
+      "vibes": [
+        "van-hoa",
+        "chill",
+        "kham-pha"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban"
+      ],
+      "months": null,
+      "tips": "Hẻm nhỏ, chạy xe máy vào được và dựng xe ngay trước quán. Đi buổi sáng mới thấy cảnh pha vợt đông vui nhất.",
+      "src": "https://saigoneer.com/saigon-street-food-restaurants/8085-hem-gems-a-cuppa-in-saigon-s-oldest-cafe"
+    },
+    {
+      "id": "ca-phe-vot-phan-dinh-phung",
+      "name": "Cà phê vợt Phan Đình Phùng",
+      "cat": "cafe",
+      "tags": [
+        "cà phê vợt",
+        "mở xuyên đêm",
+        "vỉa hè"
+      ],
+      "area": "Phú Nhuận",
+      "region": "hcm",
+      "dest": null,
+      "address": "330/2 Phan Đình Phùng, Phú Nhuận",
+      "lat": 10.7972,
+      "lng": 106.6812,
+      "desc": "Tiệm cà phê vợt hơn 70 năm của một gia đình, lò than đỏ lửa gần như suốt ngày đêm. Khách ngồi ghế nhựa kín đầu hẻm, đông nhất lại là lúc nửa đêm.",
+      "hours": "Mở cả ngày đêm",
+      "open": [
+        0,
+        24
+      ],
+      "best": [
+        "sang-som",
+        "toi",
+        "khuya"
+      ],
+      "dur": 0.75,
+      "cost": [
+        15,
+        25
+      ],
+      "indoor": false,
+      "vibes": [
+        "van-hoa",
+        "chill",
+        "nao-nhiet"
+      ],
+      "who": [
+        "solo",
+        "ban",
+        "doi"
+      ],
+      "months": null,
+      "tips": "Quán nằm ngay đầu hẻm 330, không có chỗ ngồi máy lạnh. Cà phê đậm, ai uống yếu nên gọi bạc xỉu. Xe dựng dọc hẻm, có người trông.",
+      "src": "https://vietnamnet.vn/ngoi-kin-via-he-uong-ca-phe-vot-gia-15-000-dong-thau-dem-o-tp-hcm-2171130.html"
+    },
+    {
+      "id": "ca-phe-vot-ba-lu",
+      "name": "Cà phê vợt Ba Lù",
+      "cat": "cafe",
+      "tags": [
+        "cà phê vợt",
+        "chợ lớn",
+        "người hoa"
+      ],
+      "area": "Quận 5",
+      "region": "hcm",
+      "dest": null,
+      "address": "193 Phùng Hưng (trong chợ Phùng Hưng), Quận 5",
+      "lat": 10.753,
+      "lng": 106.657,
+      "desc": "Xe cà phê vợt lâu đời của người Hoa nép trong chợ Phùng Hưng, tự rang xay và pha rất đậm. Chỉ có vài cái ghế đẩu giữa chợ nhưng là một mảnh Chợ Lớn nguyên bản.",
+      "hours": "06:00-16:00",
+      "open": [
+        6,
+        16
+      ],
+      "best": [
+        "sang-som",
+        "sang"
+      ],
+      "dur": 0.5,
+      "cost": [
+        15,
+        30
+      ],
+      "indoor": false,
+      "vibes": [
+        "van-hoa",
+        "kham-pha",
+        "nao-nhiet"
+      ],
+      "who": [
+        "solo",
+        "ban"
+      ],
+      "months": null,
+      "tips": "Chợ đông và hẹp, nên gửi xe ở đầu đường Phùng Hưng rồi đi bộ vào. Uống xong tiện ăn sáng luôn trong chợ.",
+      "src": "https://thesmartlocal.com/vietnam/ba-lu-cafe/"
+    },
+    {
+      "id": "ca-phe-do-phu",
+      "name": "Cà phê Đỗ Phủ - Cơm tấm Đại Hàn",
+      "cat": "cafe",
+      "tags": [
+        "di tích biệt động",
+        "hoài cổ",
+        "cơm tấm"
+      ],
+      "area": "Quận 1",
+      "region": "hcm",
+      "dest": null,
+      "address": "113A Đặng Dung, Tân Định, Quận 1",
+      "lat": 10.7925,
+      "lng": 106.689,
+      "desc": "Ngôi nhà từng là cơ sở bí mật của Biệt động Sài Gòn, nay là quán cà phê kiêm cơm tấm giữ nguyên hầm nổi và các ngăn giấu tài liệu. Vừa uống cà phê vừa được xem một câu chuyện lịch sử ít người biết.",
+      "hours": "07:00-22:00",
+      "open": [
+        7,
+        22
+      ],
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 1.25,
+      "cost": [
+        30,
+        70
+      ],
+      "indoor": true,
+      "vibes": [
+        "van-hoa",
+        "kham-pha",
+        "yen-tinh"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Nhờ nhân viên chỉ chỗ hầm bí mật trên lầu. Có thể đi kèm chợ Tân Định và nhà thờ Tân Định cách vài trăm mét.",
+      "src": "https://vinwonders.com/vi/wonderpedia/news/cafe-sai-gon-xua/"
+    },
+    {
+      "id": "bang-khuang-cafe",
+      "name": "Bâng Khuâng Café",
+      "cat": "cafe",
+      "tags": [
+        "chung cư cũ",
+        "hoài cổ",
+        "yên tĩnh"
+      ],
+      "area": "Quận 1",
+      "region": "hcm",
+      "dest": null,
+      "address": "Lầu 2, 9 Thái Văn Lung, Quận 1",
+      "lat": 10.7795,
+      "lng": 106.7045,
+      "desc": "Quán nhỏ trên lầu một khu nhà cũ, bày đồ gỗ và vật dụng thời bao cấp, cửa sổ nhìn xuống hàng cây. Hợp ngồi đọc sách hay nói chuyện nhỏ nhẹ giữa trung tâm.",
+      "hours": "08:00-23:00",
+      "open": [
+        8,
+        23
+      ],
+      "best": [
+        "sang",
+        "chieu",
+        "toi"
+      ],
+      "dur": 1.5,
+      "cost": [
+        45,
+        80
+      ],
+      "indoor": true,
+      "vibes": [
+        "yen-tinh",
+        "chill",
+        "lang-man"
+      ],
+      "who": [
+        "solo",
+        "doi"
+      ],
+      "months": null,
+      "tips": "Lối lên là cầu thang cũ cạnh mấy quán ăn, để ý biển nhỏ. Gửi xe ở bãi trên đường Thái Văn Lung.",
+      "src": "https://vinwonders.com/vi/wonderpedia/news/cafe-sai-gon-xua/"
+    },
+    {
+      "id": "the-workshop-coffee",
+      "name": "The Workshop Coffee",
+      "cat": "cafe",
+      "tags": [
+        "cà phê đặc sản",
+        "rang xay",
+        "làm việc"
+      ],
+      "area": "Quận 1",
+      "region": "hcm",
+      "dest": null,
+      "address": "Lầu 2, 27 Ngô Đức Kế, Quận 1",
+      "lat": 10.7735,
+      "lng": 106.7055,
+      "desc": "Một trong những quán cà phê đặc sản đầu tiên của Sài Gòn, nằm trên tầng cao của toà nhà cũ với trần cao và quầy pha thủ công ở giữa. Nơi để thử pour-over, cold brew từ hạt Việt rang tại chỗ.",
+      "hours": "08:00-21:00",
+      "open": [
+        8,
+        21
+      ],
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 1.5,
+      "cost": [
+        70,
+        130
+      ],
+      "indoor": true,
+      "vibes": [
+        "chill",
+        "yen-tinh"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban"
+      ],
+      "months": null,
+      "tips": "Lối lên là cầu thang hẹp bên hông, không có biển to. Giá cao hơn mặt bằng, đổi lại ngồi lâu thoải mái và có ổ điện.",
+      "src": "https://www.bestcoffee.guide/pages/cafe-the-workshop-coffee-vn-5473"
+    },
+    {
+      "id": "lusine-le-thanh-ton",
+      "name": "L'Usine Lê Thánh Tôn",
+      "cat": "cafe",
+      "tags": [
+        "brunch",
+        "bánh ngọt",
+        "concept store"
+      ],
+      "area": "Quận 1",
+      "region": "hcm",
+      "dest": null,
+      "address": "19 Lê Thánh Tôn, Quận 1",
+      "lat": 10.7815,
+      "lng": 106.7045,
+      "desc": "Thương hiệu cà phê kiêm cửa hàng phong cách sống quen thuộc của Sài Gòn, không gian kiểu xưởng công nghiệp Pháp. Nổi tiếng với brunch, bánh và cà phê ngồi được cả buổi.",
+      "hours": "07:30-21:30",
+      "open": [
+        7.5,
+        21.5
+      ],
+      "best": [
+        "sang",
+        "trua"
+      ],
+      "dur": 1.5,
+      "cost": [
+        90,
+        250
+      ],
+      "indoor": true,
+      "vibes": [
+        "chill",
+        "song-ao"
+      ],
+      "who": [
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Cuối tuần giờ brunch dễ hết bàn, nên tới trước 9h30. Gần khu phố Nhật nên có thể ghép lịch.",
+      "src": "https://vinwonders.com/en/wonderpedia/news/best-cafe-in-saigon/"
+    },
+    {
+      "id": "cafe-slow",
+      "name": "Café Slow",
+      "cat": "cafe",
+      "tags": [
+        "yên tĩnh",
+        "trong hẻm",
+        "ngồi lâu"
+      ],
+      "area": "Quận 3",
+      "region": "hcm",
+      "dest": null,
+      "address": "27/63A Huỳnh Tịnh Của, Quận 3",
+      "lat": 10.7885,
+      "lng": 106.6855,
+      "desc": "Quán nhỏ trong hẻm sâu, đúng như tên gọi là nơi để chậm lại: nhạc nhẹ, ánh sáng dịu, khách phần lớn đọc sách hoặc làm việc một mình.",
+      "hours": "08:00-20:30",
+      "open": [
+        8,
+        20.5
+      ],
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 2,
+      "cost": [
+        50,
+        80
+      ],
+      "indoor": true,
+      "vibes": [
+        "yen-tinh",
+        "chill"
+      ],
+      "who": [
+        "solo",
+        "doi"
+      ],
+      "months": null,
+      "tips": "Hẻm ngoằn ngoèo, bật bản đồ và chạy chậm. Quán nhỏ nên không hợp nhóm đông.",
+      "src": "https://mia.vn/cam-nang-du-lich/top-tiem-cafe-yen-tinh-20522"
+    },
+    {
+      "id": "ca-chep-book-coffee",
+      "name": "Cá Chép Book Coffee",
+      "cat": "cafe",
+      "tags": [
+        "cà phê sách",
+        "nhà sách",
+        "yên tĩnh"
+      ],
+      "area": "Quận 3",
+      "region": "hcm",
+      "dest": null,
+      "address": "211-213 Võ Văn Tần, Quận 3",
+      "lat": 10.7745,
+      "lng": 106.687,
+      "desc": "Nhà sách Cá Chép nhiều tầng có quầy cà phê bên trong, lựa sách xong ngồi đọc luôn tại chỗ. Giá nước mềm, không gian sáng và trật tự.",
+      "hours": "08:00-22:00",
+      "open": [
+        8,
+        22
+      ],
+      "best": [
+        "sang",
+        "chieu",
+        "toi"
+      ],
+      "dur": 2,
+      "cost": [
+        25,
+        50
+      ],
+      "indoor": true,
+      "vibes": [
+        "yen-tinh",
+        "van-hoa",
+        "chill"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Có chỗ gửi xe ngay trước nhà sách. Buổi tối trong tuần vắng và dễ có bàn hơn cuối tuần.",
+      "src": "https://mia.vn/cam-nang-du-lich/cafe-sach-tai-sai-gon-12645"
+    },
+    {
+      "id": "duong-sach-nguyen-van-binh",
+      "name": "Cà phê sách ở Đường sách Nguyễn Văn Bình",
+      "cat": "cafe",
+      "tags": [
+        "đường sách",
+        "cà phê sách",
+        "ngoài trời"
+      ],
+      "area": "Quận 1",
+      "region": "hcm",
+      "dest": null,
+      "address": "Đường Nguyễn Văn Bình, Quận 1",
+      "lat": 10.7805,
+      "lng": 106.6997,
+      "desc": "Con phố đi bộ rợp cây ngay hông Bưu điện Thành phố, hai bên là các gian sách và mấy quán cà phê sách như Phương Nam Book Coffee. Ngồi ngoài hiên uống nước, lật sách và nhìn người qua lại.",
+      "hours": "08:30-21:00",
+      "open": [
+        8.5,
+        21
+      ],
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 1.5,
+      "cost": [
+        30,
+        60
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "van-hoa",
+        "chill",
+        "yen-tinh"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "gia-dinh",
+        "ban"
+      ],
+      "months": null,
+      "tips": "Gửi xe ở bãi trên đường Hai Bà Trưng hoặc cạnh Bưu điện. Cuối tuần hay có giao lưu tác giả, hội sách nhỏ.",
+      "src": "https://mia.vn/cam-nang-du-lich/cafe-sach-tai-sai-gon-12645"
+    },
+    {
+      "id": "nha-nam-books-n-coffee",
+      "name": "Nhã Nam Books N' Coffee",
+      "cat": "cafe",
+      "tags": [
+        "cà phê sách",
+        "ngồi lâu",
+        "yên tĩnh"
+      ],
+      "area": "Bình Thạnh",
+      "region": "hcm",
+      "dest": null,
+      "address": "24A đường D5, Bình Thạnh",
+      "lat": 10.8055,
+      "lng": 106.7155,
+      "desc": "Quán cà phê sách của Nhã Nam, tường phủ kín kệ sách văn học và có bàn dài cho người ngồi học, làm việc. Sách đọc tại chỗ thoải mái, thích thì mua về.",
+      "hours": "07:00-22:00",
+      "open": [
+        7,
+        22
+      ],
+      "best": [
+        "sang",
+        "chieu",
+        "toi"
+      ],
+      "dur": 2.5,
+      "cost": [
+        25,
+        55
+      ],
+      "indoor": true,
+      "vibes": [
+        "yen-tinh",
+        "van-hoa",
+        "chill"
+      ],
+      "who": [
+        "solo",
+        "doi"
+      ],
+      "months": null,
+      "tips": "Khu D2-D5 đông sinh viên, giờ tan học kẹt xe. Mang theo tai nghe nếu cần tập trung vào cuối tuần.",
+      "src": "https://www.greensm.com/vn-vi/news/cafe-sach-tp-hcm"
+    },
+    {
+      "id": "soo-kafe-ben-thanh",
+      "name": "Soo Kafe Bến Thành",
+      "cat": "cafe",
+      "tags": [
+        "acoustic",
+        "view chợ bến thành",
+        "sách"
+      ],
+      "area": "Quận 1",
+      "region": "hcm",
+      "dest": null,
+      "address": "Lầu 2, 35 Phan Chu Trinh, Quận 1",
+      "lat": 10.7728,
+      "lng": 106.6975,
+      "desc": "Quán trên lầu nhìn thẳng sang cửa Tây chợ Bến Thành, có kệ sách và các đêm nhạc acoustic. Ban ngày yên, tối ấm cúng kiểu phòng khách.",
+      "hours": "08:00-23:00",
+      "open": [
+        8,
+        23
+      ],
+      "best": [
+        "chieu",
+        "toi"
+      ],
+      "dur": 2,
+      "cost": [
+        40,
+        80
+      ],
+      "indoor": true,
+      "vibes": [
+        "chill",
+        "lang-man",
+        "ngam-canh"
+      ],
+      "who": [
+        "doi",
+        "ban",
+        "solo"
+      ],
+      "months": null,
+      "tips": "Đêm có nhạc thường phụ thu, nên xem lịch diễn trên trang của quán. Gửi xe ở bãi quanh chợ.",
+      "src": "https://mia.vn/cam-nang-du-lich/cafe-sach-tai-sai-gon-12645"
+    },
+    {
+      "id": "vung-oi-mo-ra",
+      "name": "Cafe Vừng Ơi Mở Ra",
+      "cat": "cafe",
+      "tags": [
+        "nhạc sống",
+        "biệt thự",
+        "lãng mạn"
+      ],
+      "area": "Quận 3",
+      "region": "hcm",
+      "dest": null,
+      "address": "61 Trần Quốc Thảo, Quận 3",
+      "lat": 10.7835,
+      "lng": 106.6885,
+      "desc": "Quán trong biệt thự có sân vườn, nhiều năm nay nổi tiếng với các đêm nhạc trữ tình, hoà tấu. Không gian chỉn chu, hợp một buổi hẹn tối nghe nhạc.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "toi"
+      ],
+      "dur": 2,
+      "cost": [
+        100,
+        200
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "lang-man",
+        "chill"
+      ],
+      "who": [
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Nhạc sống diễn buổi tối, nên gọi đặt bàn gần sân khấu. Giá nước giờ nhạc cao hơn ban ngày.",
+      "src": "https://www.greensm.com/vn-vi/news/cafe-nhac-song-sai-gon"
+    },
+    {
+      "id": "yoko-cafe",
+      "name": "Yoko Cafe",
+      "cat": "cafe",
+      "tags": [
+        "nhạc sống",
+        "rock acoustic",
+        "lâu năm"
+      ],
+      "area": "Quận 3",
+      "region": "hcm",
+      "dest": null,
+      "address": "22A Nguyễn Thị Diệu, Quận 3",
+      "lat": 10.7775,
+      "lng": 106.6905,
+      "desc": "Quán nhạc sống có từ đầu những năm 2000, sân khấu nhỏ sát khán giả, chuyên rock, pop quốc tế và các ban nhạc indie. Dân mê nhạc Sài Gòn hầu như ai cũng từng ghé.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "toi"
+      ],
+      "dur": 2,
+      "cost": [
+        80,
+        200
+      ],
+      "indoor": true,
+      "vibes": [
+        "nao-nhiet",
+        "chill"
+      ],
+      "who": [
+        "ban",
+        "doi",
+        "solo"
+      ],
+      "months": null,
+      "tips": "Nhạc thường bắt đầu khoảng 21h, đêm có ban nhạc khách mời sẽ bán vé riêng. Xem lịch trên fanpage trước khi đi.",
+      "src": "https://saigoneer.com/saigon-events/28244-solo-sessions-yoko-café"
+    },
+    {
+      "id": "acoustic-bar",
+      "name": "Acoustic Bar",
+      "cat": "cafe",
+      "tags": [
+        "nhạc sống",
+        "ban nhạc",
+        "lâu năm"
+      ],
+      "area": "Quận 3",
+      "region": "hcm",
+      "dest": null,
+      "address": "6E1 Ngô Thời Nhiệm, Quận 3",
+      "lat": 10.779,
+      "lng": 106.6895,
+      "desc": "Tụ điểm nhạc sống lâu năm trong con hẻm cụt, ban nhạc chơi hết mình với pop rock quen tai. Không khí sôi động, khán giả hát theo cả quán.",
+      "hours": "19:00-24:00",
+      "open": [
+        19,
+        24
+      ],
+      "best": [
+        "toi",
+        "khuya"
+      ],
+      "dur": 2,
+      "cost": [
+        100,
+        250
+      ],
+      "indoor": true,
+      "vibes": [
+        "nao-nhiet",
+        "chill"
+      ],
+      "who": [
+        "ban",
+        "doi"
+      ],
+      "months": null,
+      "tips": "Tới trước 20h30 để có bàn gần sân khấu, cuối tuần rất chật. Gửi xe ngay trong hẻm.",
+      "src": "https://tuoitre.vn/di-ca-phe-nhac-song-de-giam-stress-de-ngan-nga-hat-20231001101416319.htm"
+    },
+    {
+      "id": "phong-tra-dong-dao",
+      "name": "Phòng trà Đồng Dao",
+      "cat": "cafe",
+      "tags": [
+        "phòng trà",
+        "nhạc trữ tình",
+        "ca sĩ nổi tiếng"
+      ],
+      "area": "Quận 1",
+      "region": "hcm",
+      "dest": null,
+      "address": "164 Pasteur, Quận 1",
+      "lat": 10.7785,
+      "lng": 106.6975,
+      "desc": "Phòng trà kỳ cựu của Sài Gòn, mỗi đêm một chương trình với các giọng ca tên tuổi hát nhạc xưa, nhạc trữ tình. Khán phòng nhỏ nên nghe rất gần và rõ.",
+      "hours": "18:00-23:00",
+      "open": [
+        18,
+        23
+      ],
+      "best": [
+        "toi"
+      ],
+      "dur": 2.5,
+      "cost": null,
+      "indoor": true,
+      "vibes": [
+        "lang-man",
+        "van-hoa"
+      ],
+      "who": [
+        "doi",
+        "gia-dinh",
+        "ban"
+      ],
+      "months": null,
+      "tips": "Giá vé thay đổi theo ca sĩ từng đêm, nên xem lịch và đặt chỗ trước. Ăn mặc lịch sự một chút.",
+      "src": "https://mia.vn/cam-nang-du-lich/top-phong-tra-sai-gon-lang-man-18370"
+    },
+    {
+      "id": "phong-tra-khong-ten",
+      "name": "Phòng trà Không Tên",
+      "cat": "cafe",
+      "tags": [
+        "phòng trà",
+        "nhạc xưa",
+        "sân khấu lớn"
+      ],
+      "area": "Quận 1",
+      "region": "hcm",
+      "dest": null,
+      "address": "112 Lê Thánh Tôn, Quận 1",
+      "lat": 10.7738,
+      "lng": 106.6995,
+      "desc": "Phòng trà có tiếng lâu năm, sân khấu và dàn nhạc đầu tư, chuyên các đêm nhạc Trịnh, nhạc tiền chiến, liveshow của ca sĩ gạo cội.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "toi"
+      ],
+      "dur": 2.5,
+      "cost": null,
+      "indoor": true,
+      "vibes": [
+        "lang-man",
+        "van-hoa"
+      ],
+      "who": [
+        "doi",
+        "gia-dinh",
+        "ban"
+      ],
+      "months": null,
+      "tips": "Chương trình thường bắt đầu sau 21h. Vé theo từng đêm diễn, đặt trước qua điện thoại hoặc fanpage.",
+      "src": "https://mia.vn/cam-nang-du-lich/top-phong-tra-sai-gon-lang-man-18370"
+    },
+    {
+      "id": "chill-skybar",
+      "name": "Chill Skybar",
+      "cat": "cafe",
+      "tags": [
+        "rooftop bar",
+        "view thành phố",
+        "cocktail"
+      ],
+      "area": "Quận 1",
+      "region": "hcm",
+      "dest": null,
+      "address": "Tầng thượng AB Tower, 76A Lê Lai, Quận 1",
+      "lat": 10.7707,
+      "lng": 106.6938,
+      "desc": "Skybar nổi tiếng bậc nhất Sài Gòn với quầy bar tròn ngoài trời nhìn xuống công viên 23/9 và cả trung tâm. Lên đây ngắm hoàng hôn rồi ở lại tới khi thành phố lên đèn.",
+      "hours": "17:30-01:30",
+      "open": [
+        17.5,
+        1.5
+      ],
+      "best": [
+        "hoang-hon",
+        "toi",
+        "khuya"
+      ],
+      "dur": 2,
+      "cost": [
+        250,
+        500
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "ngam-canh",
+        "lang-man",
+        "nao-nhiet"
+      ],
+      "who": [
+        "doi",
+        "ban"
+      ],
+      "months": null,
+      "tips": "Có quy định trang phục: không dép lê, quần đùi, áo ba lỗ. Khung giờ đầu buổi tối thường có giảm giá đồ uống. Gửi xe ở hầm AB Tower.",
+      "src": "https://mia.vn/cam-nang-du-lich/quan-rooftop-bar-sai-gon-17622"
+    },
+    {
+      "id": "saigon-saigon-rooftop-bar",
+      "name": "Saigon Saigon Rooftop Bar",
+      "cat": "cafe",
+      "tags": [
+        "rooftop bar",
+        "khách sạn caravelle",
+        "nhạc sống"
+      ],
+      "area": "Quận 1",
+      "region": "hcm",
+      "dest": null,
+      "address": "Tầng 9, khách sạn Caravelle, 19-23 Công trường Lam Sơn, Quận 1",
+      "lat": 10.7762,
+      "lng": 106.7033,
+      "desc": "Quán bar trên nóc Caravelle, nơi phóng viên quốc tế tụ họp thời chiến. Không cao bằng các skybar mới nhưng nhìn thẳng xuống Nhà hát Thành phố và Đồng Khởi, tối có ban nhạc.",
+      "hours": "17:00-23:45",
+      "open": [
+        17,
+        23.75
+      ],
+      "best": [
+        "hoang-hon",
+        "toi"
+      ],
+      "dur": 1.5,
+      "cost": [
+        200,
+        400
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "ngam-canh",
+        "lang-man",
+        "van-hoa"
+      ],
+      "who": [
+        "doi",
+        "ban"
+      ],
+      "months": null,
+      "tips": "Đi thang máy khách sạn lên tầng 9. Tới khoảng 17h30 để có bàn sát lan can.",
+      "src": "https://mia.vn/cam-nang-du-lich/quan-rooftop-bar-sai-gon-17622"
+    },
+    {
+      "id": "rex-rooftop-garden-bar",
+      "name": "Rooftop Garden Bar khách sạn Rex",
+      "cat": "cafe",
+      "tags": [
+        "rooftop bar",
+        "lịch sử",
+        "view nguyễn huệ"
+      ],
+      "area": "Quận 1",
+      "region": "hcm",
+      "dest": null,
+      "address": "Sân thượng khách sạn Rex, 141 Nguyễn Huệ, Quận 1",
+      "lat": 10.7758,
+      "lng": 106.7012,
+      "desc": "Sân thượng có chiếc vương miện biểu tượng của khách sạn Rex, nhìn xuống UBND Thành phố và phố đi bộ. Một chỗ ngồi mang nhiều ký ức Sài Gòn hơn là để ngắm từ trên cao.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "hoang-hon",
+        "toi"
+      ],
+      "dur": 1.5,
+      "cost": [
+        150,
+        350
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "ngam-canh",
+        "van-hoa",
+        "lang-man"
+      ],
+      "who": [
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Giờ mở cửa các nguồn ghi khác nhau, nên gọi khách sạn hỏi trước. Buổi tối thường có nhạc sống.",
+      "src": "https://mia.vn/cam-nang-du-lich/quan-rooftop-bar-sai-gon-17622"
+    },
+    {
+      "id": "level-23-wine-bar",
+      "name": "Level 23 Wine Bar",
+      "cat": "cafe",
+      "tags": [
+        "rooftop bar",
+        "view sông",
+        "sheraton"
+      ],
+      "area": "Quận 1",
+      "region": "hcm",
+      "dest": null,
+      "address": "Tầng 23, Sheraton Saigon, 88 Đồng Khởi, Quận 1",
+      "lat": 10.7755,
+      "lng": 106.7038,
+      "desc": "Quầy bar trên tầng 23 của Sheraton với sân ngoài trời nhìn ra sông Sài Gòn và dãy cao ốc Đồng Khởi. Không khí nhẹ nhàng hơn các skybar nhạc mạnh.",
+      "hours": "17:00-24:00",
+      "open": [
+        17,
+        24
+      ],
+      "best": [
+        "hoang-hon",
+        "toi"
+      ],
+      "dur": 1.5,
+      "cost": [
+        200,
+        400
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "ngam-canh",
+        "lang-man"
+      ],
+      "who": [
+        "doi",
+        "ban"
+      ],
+      "months": null,
+      "tips": "Vào sảnh khách sạn rồi đổi thang máy lên tầng 23. Ăn mặc gọn gàng.",
+      "src": "https://mia.vn/cam-nang-du-lich/quan-rooftop-bar-sai-gon-17622"
+    },
+    {
+      "id": "social-club-rooftop",
+      "name": "Social Club Rooftop",
+      "cat": "cafe",
+      "tags": [
+        "rooftop bar",
+        "hồ bơi",
+        "sang trọng"
+      ],
+      "area": "Quận 3",
+      "region": "hcm",
+      "dest": null,
+      "address": "Tầng 24, Hôtel des Arts Saigon, 76-78 Nguyễn Thị Minh Khai, Quận 3",
+      "lat": 10.7808,
+      "lng": 106.696,
+      "desc": "Rooftop trên nóc Hôtel des Arts với hồ bơi vô cực và tầm nhìn về phía trung tâm. Buổi chiều yên ắng, tối có DJ, hợp một buổi hẹn chỉn chu.",
+      "hours": "15:00-24:00",
+      "open": [
+        15,
+        24
+      ],
+      "best": [
+        "hoang-hon",
+        "toi"
+      ],
+      "dur": 2,
+      "cost": [
+        250,
+        450
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "ngam-canh",
+        "lang-man",
+        "song-ao"
+      ],
+      "who": [
+        "doi",
+        "ban"
+      ],
+      "months": null,
+      "tips": "Hồ bơi chỉ dành cho khách lưu trú, khách ngoài chỉ ngồi bar. Giờ thứ Sáu, thứ Bảy có thể khác, nên xem trang khách sạn.",
+      "src": "https://www.therooftopguide.com/rooftop-bars-in-ho-chi-minh/social-club-at-hotel-des-arts-saigon"
+    },
+    {
+      "id": "blank-lounge-landmark-81",
+      "name": "Blank Lounge Landmark 81",
+      "cat": "cafe",
+      "tags": [
+        "view cao nhất",
+        "landmark 81",
+        "cà phê"
+      ],
+      "area": "Bình Thạnh",
+      "region": "hcm",
+      "dest": null,
+      "address": "Tầng 75-76, Landmark 81, 720A Điện Biên Phủ, Bình Thạnh",
+      "lat": 10.795,
+      "lng": 106.7219,
+      "desc": "Quán cà phê kiêm lounge ở tầng 75-76 toà nhà cao nhất Việt Nam. Ngồi sát kính nhìn sông Sài Gòn uốn quanh Thủ Thiêm và cả thành phố bé xíu dưới chân.",
+      "hours": "09:30-24:00",
+      "open": [
+        9.5,
+        24
+      ],
+      "best": [
+        "chieu",
+        "hoang-hon",
+        "toi"
+      ],
+      "dur": 1.5,
+      "cost": [
+        150,
+        350
+      ],
+      "indoor": true,
+      "vibes": [
+        "ngam-canh",
+        "lang-man",
+        "song-ao"
+      ],
+      "who": [
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Vào sảnh khách sạn Vinpearl Landmark 81 để lên thang. Ngày mù hoặc mưa lớn tầm nhìn kém, nên chọn chiều quang mây. Gửi xe ở hầm Vincom.",
+      "src": "https://www.therooftopguide.com/rooftop-bars-in-ho-chi-minh/blank-lounge"
+    },
+    {
+      "id": "the-deck-saigon",
+      "name": "The Deck Saigon",
+      "cat": "cafe",
+      "tags": [
+        "ven sông",
+        "thảo điền",
+        "hoàng hôn"
+      ],
+      "area": "Thủ Đức",
+      "region": "hcm",
+      "dest": null,
+      "address": "38 Nguyễn Ư Dĩ, Thảo Điền, Thủ Đức",
+      "lat": 10.8068,
+      "lng": 106.7445,
+      "desc": "Nhà hàng kiêm bar có sàn gỗ vươn ra sông Sài Gòn, một trong những chỗ ngắm hoàng hôn trên sông đẹp nhất thành phố. Ngồi uống ly nước, nhìn lục bình trôi và ghe chạy.",
+      "hours": "08:00-24:00",
+      "open": [
+        8,
+        24
+      ],
+      "best": [
+        "chieu",
+        "hoang-hon",
+        "toi"
+      ],
+      "dur": 2,
+      "cost": [
+        120,
+        500
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "ngam-canh",
+        "lang-man",
+        "chill"
+      ],
+      "who": [
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Giá thuộc hàng cao, nếu chỉ uống nước thì đi tầm 16h30-18h. Cuối tuần nên đặt bàn sát mép sông.",
+      "src": "https://www.greensm.com/vn-vi/news/cafe-view-song-sai-gon"
+    },
+    {
+      "id": "bistro-song-vie",
+      "name": "Bistro Sông Vie",
+      "cat": "cafe",
+      "tags": [
+        "ven sông",
+        "thảo điền",
+        "biệt thự"
+      ],
+      "area": "Thủ Đức",
+      "region": "hcm",
+      "dest": null,
+      "address": "197/2 Nguyễn Văn Hưởng, Thảo Điền, Thủ Đức",
+      "lat": 10.815,
+      "lng": 106.729,
+      "desc": "Quán trong khuôn viên villa sát mép sông Sài Gòn, bàn ghế kê dưới tán cây và trên hiên nước. Buổi sáng mát, vắng, rất hợp ăn sáng chậm hoặc cà phê cuối tuần.",
+      "hours": "06:30-23:00",
+      "open": [
+        6.5,
+        23
+      ],
+      "best": [
+        "sang-som",
+        "sang",
+        "hoang-hon"
+      ],
+      "dur": 2,
+      "cost": [
+        60,
+        250
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "ngam-canh",
+        "chill",
+        "lang-man"
+      ],
+      "who": [
+        "doi",
+        "gia-dinh",
+        "ban"
+      ],
+      "months": null,
+      "tips": "Đường vào là hẻm nhỏ cuối Nguyễn Văn Hưởng, có chỗ để xe máy bên trong. Chiều tối mang thuốc chống muỗi.",
+      "src": "https://www.greensm.com/vn-vi/news/cafe-view-song-sai-gon"
+    },
+    {
+      "id": "katinat-ben-bach-dang",
+      "name": "Katinat Bến Bạch Đằng",
+      "cat": "cafe",
+      "tags": [
+        "view sông",
+        "bến bạch đằng",
+        "ngoài trời"
+      ],
+      "area": "Quận 1",
+      "region": "hcm",
+      "dest": null,
+      "address": "10B Tôn Đức Thắng (công viên bến Bạch Đằng), Quận 1",
+      "lat": 10.7745,
+      "lng": 106.7068,
+      "desc": "Ki-ốt Katinat nằm ngay mép sông ở bến Bạch Đằng, bàn ghế ngoài trời nhìn sang Thủ Thiêm và cầu Ba Son. Mua ly nước rồi ngồi hóng gió, xong đi bộ dọc công viên.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang-som",
+        "hoang-hon",
+        "toi"
+      ],
+      "dur": 1,
+      "cost": [
+        40,
+        75
+      ],
+      "indoor": false,
+      "vibes": [
+        "ngam-canh",
+        "chill"
+      ],
+      "who": [
+        "doi",
+        "ban",
+        "solo",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Mở từ sáng sớm tới khuya. Gửi xe ở bãi trong công viên bến Bạch Đằng. Trưa nắng gắt, nên đi sáng sớm hoặc sau 17h.",
+      "src": "https://www.greensm.com/vn-vi/news/cafe-view-song-sai-gon"
+    },
+    {
+      "id": "tiem-ca-phe-duoi-tan-cay",
+      "name": "Tiệm Cà Phê Dưới Tán Cây (Sunset View)",
+      "cat": "cafe",
+      "tags": [
+        "ven sông",
+        "thanh đa",
+        "view landmark 81"
+      ],
+      "area": "Bình Thạnh",
+      "region": "hcm",
+      "dest": null,
+      "address": "353/7A Bình Quới, Thanh Đa, Bình Thạnh",
+      "lat": 10.817,
+      "lng": 106.72,
+      "desc": "Quán sân vườn sát sông trên bán đảo Thanh Đa, ghế kê dưới tán cây nhìn thẳng sang Landmark 81. Chiều xuống gió sông mát, tối có hôm hát acoustic.",
+      "hours": "08:00-22:30",
+      "open": [
+        8,
+        22.5
+      ],
+      "best": [
+        "chieu",
+        "hoang-hon",
+        "toi"
+      ],
+      "dur": 2,
+      "cost": [
+        35,
+        75
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "ngam-canh",
+        "chill",
+        "lang-man"
+      ],
+      "who": [
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Chạy qua cầu Kinh vào đường Bình Quới rồi rẽ hẻm 353, đường hẻm nhỏ nhưng xe máy đi tốt. Ghép được với cháo vịt Thanh Đa gần đó.",
+      "src": "https://www.greensm.com/vn-vi/news/cafe-view-song-sai-gon"
+    },
+    {
+      "id": "du-mien-garden-cafe",
+      "name": "Du Miên Garden Cafe",
+      "cat": "cafe",
+      "tags": [
+        "sân vườn",
+        "thác nước",
+        "rộng"
+      ],
+      "area": "Gò Vấp",
+      "region": "hcm",
+      "dest": null,
+      "address": "7 Phan Văn Trị, Gò Vấp",
+      "lat": 10.8343,
+      "lng": 106.6672,
+      "desc": "Khu vườn khoảng 6.000 m² với thác nước, suối nhân tạo, cây cổ thụ và mấy căn nhà gỗ trên cây. Rộng, mát, có cả phòng lạnh lẫn chỗ ngoài trời nên đi nhóm đông hay gia đình đều tiện.",
+      "hours": "07:00-23:00",
+      "open": [
+        7,
+        23
+      ],
+      "best": [
+        "sang",
+        "chieu",
+        "toi"
+      ],
+      "dur": 2,
+      "cost": [
+        50,
+        100
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "thien-nhien",
+        "chill",
+        "song-ao"
+      ],
+      "who": [
+        "gia-dinh",
+        "ban",
+        "doi"
+      ],
+      "months": null,
+      "tips": "Có bãi giữ xe riêng. Cuối tuần chỗ nhà trên cây hết sớm, nên tới trước 9h hoặc gọi giữ chỗ.",
+      "src": "https://mia.vn/cam-nang-du-lich/top-quan-cafe-go-vap-20948"
+    },
+    {
+      "id": "mien-dong-thao",
+      "name": "Cà phê Miền Đồng Thảo",
+      "cat": "cafe",
+      "tags": [
+        "sân vườn",
+        "suối",
+        "lâu năm"
+      ],
+      "area": "Phú Nhuận",
+      "region": "hcm",
+      "dest": null,
+      "address": "221A Nguyễn Trọng Tuyển, Phú Nhuận",
+      "lat": 10.7985,
+      "lng": 106.6745,
+      "desc": "Quán sân vườn lâu năm dựng quanh một con suối nhân tạo, cây leo và cầu gỗ phủ kín lối đi. Giữa khu phố chật mà ngồi vào thấy mát và êm hẳn.",
+      "hours": "07:00-22:00",
+      "open": [
+        7,
+        22
+      ],
+      "best": [
+        "sang",
+        "chieu",
+        "toi"
+      ],
+      "dur": 1.5,
+      "cost": [
+        50,
+        80
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "thien-nhien",
+        "chill",
+        "lang-man"
+      ],
+      "who": [
+        "doi",
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Có bán cơm trưa văn phòng nên giờ trưa đông và phục vụ chậm hơn. Gửi xe ngay trước quán.",
+      "src": "https://toplist.vn/top-list/quan-ca-phe-dep-nhat-quan-phu-nhuan-tp-ho-chi-minh-15149.htm"
+    },
+    {
+      "id": "ca-phe-san-vuon-dong-ho",
+      "name": "Cà phê sân vườn Đông Hồ",
+      "cat": "cafe",
+      "tags": [
+        "sân vườn",
+        "chòi gỗ",
+        "hồ sen"
+      ],
+      "area": "Quận 10",
+      "region": "hcm",
+      "dest": null,
+      "address": "197 Cao Thắng (nối dài), Quận 10",
+      "lat": 10.776,
+      "lng": 106.674,
+      "desc": "Khuôn viên rộng hiếm thấy ở khu trung tâm với cây cổ thụ, đồi cỏ, hồ sen và các chòi gỗ riêng có quạt, ổ điện. Hợp cà phê sáng hoặc ngồi làm việc ngoài trời.",
+      "hours": "06:00-21:00",
+      "open": [
+        6,
+        21
+      ],
+      "best": [
+        "sang-som",
+        "sang",
+        "chieu"
+      ],
+      "dur": 1.5,
+      "cost": [
+        35,
+        70
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "thien-nhien",
+        "chill",
+        "yen-tinh"
+      ],
+      "who": [
+        "ban",
+        "gia-dinh",
+        "doi",
+        "solo"
+      ],
+      "months": null,
+      "tips": "Có hai bãi xe lớn. Quán cũng nhận tiệc cưới, sự kiện nên cuối tuần có hôm đóng một phần sân.",
+      "src": "https://mia.vn/cam-nang-du-lich/ca-phe-san-vuon-dong-ho-21743"
+    },
+    {
+      "id": "zen-tea-an-yen",
+      "name": "Thiền trà An Yên (Zen Tea)",
+      "cat": "cafe",
+      "tags": [
+        "trà đạo",
+        "tự pha trà",
+        "thiền"
+      ],
+      "area": "Bình Thạnh",
+      "region": "hcm",
+      "dest": null,
+      "address": "236/43/13 Điện Biên Phủ, Bình Thạnh",
+      "lat": 10.7975,
+      "lng": 106.706,
+      "desc": "Trà thất trong hẻm yên, khách ngồi chiếu tự tay pha trà theo hướng dẫn và giữ im lặng như một buổi thiền nhỏ. Quán theo mô hình tự phục vụ, trả tiền tuỳ tâm.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang",
+        "chieu",
+        "toi"
+      ],
+      "dur": 1.5,
+      "cost": null,
+      "indoor": true,
+      "vibes": [
+        "yen-tinh",
+        "van-hoa",
+        "chill"
+      ],
+      "who": [
+        "solo",
+        "doi"
+      ],
+      "months": null,
+      "tips": "Hẻm nhiều nhánh, bật bản đồ và đi chậm. Nên nhắn hỏi giờ mở trước khi tới, và giữ yên lặng khi ngồi.",
+      "src": "https://mytour.vn/vi/blog/xep-hang/top-5-quan-tra-tuyet-voi-tai-tphcm-voi-khong-gian-yen-binh-va-dep-mat-mytour.html"
+    },
+    {
+      "id": "okkio-caffe-thao-dien",
+      "name": "OKKIO Caffe Thảo Điền",
+      "cat": "cafe",
+      "tags": [
+        "cà phê đặc sản",
+        "yên tĩnh",
+        "thảo điền"
+      ],
+      "area": "Thủ Đức",
+      "region": "hcm",
+      "dest": null,
+      "address": "110 Xuân Thủy, Thảo Điền, Thủ Đức",
+      "lat": 10.804,
+      "lng": 106.733,
+      "desc": "Chi nhánh Thảo Điền của thương hiệu cà phê đặc sản OKKIO, tông gỗ trầm và nhạc nhỏ. Hợp ngồi một mình với ly pour-over hoặc hẹn nói chuyện nghiêm túc.",
+      "hours": "07:30-21:00",
+      "open": [
+        7.5,
+        21
+      ],
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 1.5,
+      "cost": [
+        50,
+        100
+      ],
+      "indoor": true,
+      "vibes": [
+        "yen-tinh",
+        "chill"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban"
+      ],
+      "months": null,
+      "tips": "Xuân Thủy hay ngập khi mưa lớn và triều cường, mùa mưa nên xem trời trước khi qua.",
+      "src": "https://mia.vn/cam-nang-du-lich/top-tiem-cafe-yen-tinh-20522"
+    },
+    {
+      "id": "bosgaurus-coffee-roasters",
+      "name": "Bosgaurus Coffee Roasters",
+      "cat": "cafe",
+      "tags": [
+        "cà phê đặc sản",
+        "ven sông",
+        "saigon pearl"
+      ],
+      "area": "Bình Thạnh",
+      "region": "hcm",
+      "dest": null,
+      "address": "Villa 1D5, Saigon Pearl, 92 Nguyễn Hữu Cảnh, Bình Thạnh",
+      "lat": 10.789,
+      "lng": 106.7195,
+      "desc": "Tiệm rang xay Arabica Việt nằm trong căn biệt thự kính sát sông ở khu Saigon Pearl. Cà phê pha kỹ, không gian trắng sáng và thoáng nhìn ra mặt nước.",
+      "hours": "07:00-21:00",
+      "open": [
+        7,
+        21
+      ],
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 1.5,
+      "cost": [
+        60,
+        110
+      ],
+      "indoor": true,
+      "vibes": [
+        "chill",
+        "ngam-canh",
+        "yen-tinh"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "ban"
+      ],
+      "months": null,
+      "tips": "Phải đi vào trong khu Saigon Pearl, hỏi bảo vệ dãy villa ven sông. Xe máy gửi ở bãi khu dân cư.",
+      "src": "https://vietcetera.com/en/bosgaurus-coffee-specialty-coffee-and-craft-beer/"
+    },
+    {
+      "id": "ca-phe-bet-cong-vien-30-4",
+      "name": "Cà phê bệt công viên 30/4",
+      "cat": "cafe",
+      "tags": [
+        "cà phê bệt",
+        "vỉa hè",
+        "nhà thờ đức bà"
+      ],
+      "area": "Quận 1",
+      "region": "hcm",
+      "dest": null,
+      "address": "Công viên 30/4, đường Hàn Thuyên - Lê Duẩn, Quận 1",
+      "lat": 10.779,
+      "lng": 106.6975,
+      "desc": "Kiểu cà phê rất Sài Gòn: trải tờ báo ngồi bệt dưới hàng dầu cao giữa Nhà thờ Đức Bà và Dinh Độc Lập, gọi ly cà phê đá từ xe đẩy rồi tán gẫu cả buổi.",
+      "hours": "Sáng sớm tới tối",
+      "open": [
+        6,
+        22
+      ],
+      "best": [
+        "sang-som",
+        "sang",
+        "chieu"
+      ],
+      "dur": 1,
+      "cost": [
+        15,
+        30
+      ],
+      "indoor": false,
+      "vibes": [
+        "chill",
+        "van-hoa",
+        "nao-nhiet"
+      ],
+      "who": [
+        "ban",
+        "solo",
+        "doi"
+      ],
+      "months": null,
+      "tips": "Gửi xe ở bãi Nhà văn hoá Thanh niên hoặc dọc Alexandre de Rhodes. Mưa là hết chỗ ngồi, và những dịp lễ lớn khu này có thể bị rào hạn chế.",
+      "src": "https://vnexpress.net/vi-sai-gon-o-ca-phe-bet-3021436.html"
+    },
+    {
+      "id": "tiem-ca-phe-linh",
+      "name": "Tiệm cà phê Linh",
+      "cat": "cafe",
+      "tags": [
+        "hoài cổ",
+        "sài gòn xưa",
+        "thủ đức"
+      ],
+      "area": "Thủ Đức",
+      "region": "hcm",
+      "dest": null,
+      "address": "26 Dân Chủ, Bình Thọ, Thủ Đức",
+      "lat": 10.849,
+      "lng": 106.77,
+      "desc": "Quán dựng theo kiểu Sài Gòn thập niên 80-90 với tivi đèn hình, xe đạp cũ, bàn ghế gỗ thấp. Giá mềm, đông sinh viên, mở từ tờ mờ sáng tới nửa đêm.",
+      "hours": "06:00-24:00",
+      "open": [
+        6,
+        24
+      ],
+      "best": [
+        "sang",
+        "chieu",
+        "toi"
+      ],
+      "dur": 1.5,
+      "cost": [
+        25,
+        50
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "song-ao",
+        "chill"
+      ],
+      "who": [
+        "ban",
+        "doi",
+        "solo"
+      ],
+      "months": null,
+      "tips": "Nằm trong khu biệt thự cũ Bình Thọ, quanh đó có nhiều quán xinh để đi tiếp. Tối cuối tuần đông, gửi xe trước quán.",
+      "src": "https://vinwonders.com/vi/wonderpedia/news/cafe-sai-gon-xua/"
+    },
+    {
+      "id": "pho-am-thuc-ho-thi-ky",
+      "name": "Phố ẩm thực Hồ Thị Kỷ",
+      "cat": "food",
+      "tags": [
+        "ăn vặt",
+        "chợ hoa",
+        "món campuchia",
+        "chợ đêm"
+      ],
+      "area": "Quận 10",
+      "region": "hcm",
+      "dest": null,
+      "address": "Hẻm chợ Hồ Thị Kỷ, đường Hồ Thị Kỷ, Quận 10",
+      "lat": 10.765,
+      "lng": 106.677,
+      "desc": "Khu hẻm cạnh chợ hoa lớn nhất thành phố, tối đến thành mê cung ăn vặt: nem bò nướng sả, há cảo, hải sản nướng, bún Thái và cả mấy món gốc Campuchia. Đi một vòng là no.",
+      "hours": "Khoảng 15:00-23:00",
+      "open": [
+        15,
+        23
+      ],
+      "best": [
+        "toi"
+      ],
+      "dur": 1.5,
+      "cost": [
+        50,
+        150
+      ],
+      "indoor": false,
+      "vibes": [
+        "an-uong",
+        "nao-nhiet",
+        "kham-pha"
+      ],
+      "who": [
+        "ban",
+        "doi",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Hẻm rất hẹp và đông, đừng chạy xe vào. Gửi xe ở các bãi đầu đường Hồ Thị Kỷ hoặc phía Lý Thái Tổ rồi đi bộ. Mang tiền lẻ, đi nhóm để gọi được nhiều món.",
+      "src": "https://mia.vn/cam-nang-du-lich/pho-am-thuc-sai-gon-13338"
+    },
+    {
+      "id": "pho-oc-vinh-khanh",
+      "name": "Phố ốc Vĩnh Khánh",
+      "cat": "food",
+      "tags": [
+        "ốc",
+        "hải sản",
+        "nhậu",
+        "phố ẩm thực"
+      ],
+      "area": "Quận 4",
+      "region": "hcm",
+      "dest": null,
+      "address": "Đường Vĩnh Khánh, Quận 4",
+      "lat": 10.761,
+      "lng": 106.703,
+      "desc": "Con đường chưa tới một cây số mà kín đặc quán ốc, lẩu, nướng, bàn ghế tràn ra vỉa hè và nhạc đường phố inh ỏi. Từng được Time Out xếp vào nhóm đường phố thú vị nhất thế giới.",
+      "hours": "Khoảng 16:00-24:00, vài quán mở từ trưa",
+      "open": [
+        16,
+        24
+      ],
+      "best": [
+        "toi",
+        "khuya"
+      ],
+      "dur": 2,
+      "cost": [
+        100,
+        250
+      ],
+      "indoor": false,
+      "vibes": [
+        "an-uong",
+        "nao-nhiet"
+      ],
+      "who": [
+        "ban",
+        "doi"
+      ],
+      "months": null,
+      "tips": "Quán tên tuổi: Ốc Oanh (534), Ốc Vũ (37), Ốc Thảo (383). Xem bảng giá trước khi gọi, nhất là hải sản tính theo ký. Mỗi quán có chỗ giữ xe riêng trước cửa.",
+      "src": "https://mia.vn/cam-nang-du-lich/pho-am-thuc-vinh-khanh-14606"
+    },
+    {
+      "id": "pho-an-vat-nguyen-thuong-hien",
+      "name": "Phố ăn vặt Nguyễn Thượng Hiền",
+      "cat": "food",
+      "tags": [
+        "ăn vặt",
+        "bánh tráng trộn",
+        "bình dân"
+      ],
+      "area": "Quận 3",
+      "region": "hcm",
+      "dest": null,
+      "address": "Đường Nguyễn Thượng Hiền, Quận 3",
+      "lat": 10.774,
+      "lng": 106.6835,
+      "desc": "Con đường ăn vặt quen của học sinh, sinh viên: bánh tráng trộn, hột vịt lộn chiên, phá lấu, tré trộn, xiên que. Giá rẻ, mỗi món một ít mới vui.",
+      "hours": "Khoảng 10:00-22:00",
+      "open": [
+        10,
+        22
+      ],
+      "best": [
+        "chieu",
+        "toi"
+      ],
+      "dur": 1.25,
+      "cost": [
+        30,
+        80
+      ],
+      "indoor": false,
+      "vibes": [
+        "an-uong",
+        "nao-nhiet"
+      ],
+      "who": [
+        "ban",
+        "doi"
+      ],
+      "months": null,
+      "tips": "Bánh tráng trộn chú Viên ở số 38 thường bán hết trước 18h30. Đường nhỏ, gửi xe ở quán mình ngồi.",
+      "src": "https://mia.vn/cam-nang-du-lich/pho-am-thuc-sai-gon-13338"
+    },
+    {
+      "id": "pho-am-thuc-phan-xich-long",
+      "name": "Phố ẩm thực Phan Xích Long",
+      "cat": "food",
+      "tags": [
+        "phố ẩm thực",
+        "nhà hàng",
+        "lẩu nướng",
+        "trà sữa"
+      ],
+      "area": "Phú Nhuận",
+      "region": "hcm",
+      "dest": null,
+      "address": "Đường Phan Xích Long, Phú Nhuận",
+      "lat": 10.799,
+      "lng": 106.6885,
+      "desc": "Trục đường rộng dài hơn cây số với khoảng 250 hàng quán, từ lẩu nướng, món Hàn, Nhật tới hủ tiếu mực và chè. Dễ chọn chỗ cho nhóm đông vì quán nào cũng rộng, có máy lạnh.",
+      "hours": "Khoảng 10:00-23:00",
+      "open": [
+        10,
+        23
+      ],
+      "best": [
+        "toi"
+      ],
+      "dur": 2,
+      "cost": [
+        80,
+        300
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "an-uong",
+        "nao-nhiet"
+      ],
+      "who": [
+        "ban",
+        "gia-dinh",
+        "doi"
+      ],
+      "months": null,
+      "tips": "Tối cuối tuần đông và khó tìm chỗ gửi xe ở vỉa hè, nên chọn quán có bãi riêng. Ăn xong có thể đi bộ sang Vạn Kiếp ăn vặt tiếp.",
+      "src": "https://vtcnews.vn/diem-danh-nhung-khu-pho-am-thuc-nuc-tieng-o-tp-hcm-ar863912.html"
+    },
+    {
+      "id": "pho-an-vat-van-kiep",
+      "name": "Phố ăn vặt Vạn Kiếp",
+      "cat": "food",
+      "tags": [
+        "ăn vặt",
+        "vỉa hè",
+        "bình dân"
+      ],
+      "area": "Bình Thạnh",
+      "region": "hcm",
+      "dest": null,
+      "address": "Đường Vạn Kiếp, Bình Thạnh",
+      "lat": 10.801,
+      "lng": 106.6935,
+      "desc": "Đường nhỏ giáp ranh Phú Nhuận, hai bên san sát quán vỉa hè: bún, mì, súp cua, bánh tráng nướng, chè, sinh tố. Giá bình dân, đông nhất sau giờ tan tầm.",
+      "hours": "Khoảng 15:00-23:00",
+      "open": [
+        15,
+        23
+      ],
+      "best": [
+        "toi"
+      ],
+      "dur": 1.25,
+      "cost": [
+        30,
+        100
+      ],
+      "indoor": false,
+      "vibes": [
+        "an-uong",
+        "nao-nhiet"
+      ],
+      "who": [
+        "ban",
+        "doi"
+      ],
+      "months": null,
+      "tips": "Đường hẹp, giờ cao điểm kẹt cứng, nên tới trước 18h hoặc sau 20h. Mỗi quán có người dắt xe.",
+      "src": "https://vtcnews.vn/diem-danh-nhung-khu-pho-am-thuc-nuc-tieng-o-tp-hcm-ar863912.html"
+    },
+    {
+      "id": "pho-sui-cao-ha-ton-quyen",
+      "name": "Phố sủi cảo Hà Tôn Quyền",
+      "cat": "food",
+      "tags": [
+        "sủi cảo",
+        "người hoa",
+        "mì vịt tiềm"
+      ],
+      "area": "Quận 11",
+      "region": "hcm",
+      "dest": null,
+      "address": "Đường Hà Tôn Quyền, Quận 11",
+      "lat": 10.7575,
+      "lng": 106.654,
+      "desc": "Dãy quán sủi cảo của người Hoa nằm liền nhau sau lưng Bệnh viện Chợ Rẫy, tối nào cũng sáng đèn. Sủi cảo nhân tôm thịt to, ăn nước hoặc chiên, kèm mì và hoành thánh.",
+      "hours": "Khoảng 15:00-23:00",
+      "open": [
+        15,
+        23
+      ],
+      "best": [
+        "toi"
+      ],
+      "dur": 1,
+      "cost": [
+        50,
+        100
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "an-uong",
+        "van-hoa"
+      ],
+      "who": [
+        "ban",
+        "gia-dinh",
+        "doi"
+      ],
+      "months": null,
+      "tips": "Các quán mời khách khá nhiệt tình, cứ chọn sẵn một quán (Thiên Thiên 195, Ngọc Ý 187) rồi tấp vào. Nhân viên giữ xe ngay trước quán.",
+      "src": "https://mia.vn/cam-nang-du-lich/pho-am-thuc-sai-gon-13338"
+    },
+    {
+      "id": "hem-200-xom-chieu",
+      "name": "Hẻm ăn vặt 200 Xóm Chiếu",
+      "cat": "food",
+      "tags": [
+        "ăn vặt",
+        "chợ chiều",
+        "bình dân"
+      ],
+      "area": "Quận 4",
+      "region": "hcm",
+      "dest": null,
+      "address": "Hẻm 200 Xóm Chiếu, Quận 4",
+      "lat": 10.759,
+      "lng": 106.7095,
+      "desc": "Khu chợ chiều trong hẻm, hàng quán nối nhau bán mì hến, phá lấu, ốc, súp, bánh flan. Món nào cũng nhỏ và rẻ, đúng kiểu ăn vặt Quận 4.",
+      "hours": "Khoảng 14:00-21:00",
+      "open": [
+        14,
+        21
+      ],
+      "best": [
+        "chieu",
+        "toi"
+      ],
+      "dur": 1.25,
+      "cost": [
+        30,
+        100
+      ],
+      "indoor": false,
+      "vibes": [
+        "an-uong",
+        "nao-nhiet",
+        "kham-pha"
+      ],
+      "who": [
+        "ban",
+        "doi"
+      ],
+      "months": null,
+      "tips": "Hẻm rất chật, gửi xe ở đầu hẻm rồi đi bộ. Tới tầm 15h-17h là đủ món nhất.",
+      "src": "https://mia.vn/cam-nang-du-lich/pho-am-thuc-sai-gon-13338"
+    },
+    {
+      "id": "hem-an-vat-76-hai-ba-trung",
+      "name": "Hẻm ăn vặt 76 Hai Bà Trưng",
+      "cat": "food",
+      "tags": [
+        "ăn vặt",
+        "trung tâm",
+        "bún thái"
+      ],
+      "area": "Quận 1",
+      "region": "hcm",
+      "dest": null,
+      "address": "Hẻm 76 Hai Bà Trưng, Quận 1",
+      "lat": 10.779,
+      "lng": 106.7035,
+      "desc": "Con hẻm ăn vặt ngay sau lưng Nhà hát Thành phố, dân văn phòng quanh đó ghé mỗi trưa và chiều. Có bún Thái, bún riêu, bò bía, há cảo, bánh tráng nướng.",
+      "hours": "Khoảng 10:00-20:00",
+      "open": [
+        10,
+        20
+      ],
+      "best": [
+        "trua",
+        "chieu"
+      ],
+      "dur": 1,
+      "cost": [
+        30,
+        80
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "an-uong",
+        "nao-nhiet"
+      ],
+      "who": [
+        "ban",
+        "doi",
+        "solo"
+      ],
+      "months": null,
+      "tips": "Giờ trưa rất đông. Gửi xe ở bãi đầu hẻm, đi bộ vài bước là ra Đồng Khởi, Nguyễn Huệ.",
+      "src": "https://mia.vn/cam-nang-du-lich/pho-am-thuc-sai-gon-13338"
+    },
+    {
+      "id": "cho-tan-dinh-am-thuc",
+      "name": "Khu ăn uống chợ Tân Định",
+      "cat": "food",
+      "tags": [
+        "chợ",
+        "ăn tối",
+        "chè",
+        "cháo"
+      ],
+      "area": "Quận 1",
+      "region": "hcm",
+      "dest": null,
+      "address": "Chợ Tân Định, góc Hai Bà Trưng - Nguyễn Hữu Cầu, Quận 1",
+      "lat": 10.7895,
+      "lng": 106.6905,
+      "desc": "Ngôi chợ trăm tuổi nổi tiếng hàng vải, bên hông và trong chợ có khu hàng ăn với bún mắm, bánh canh cua, chè. Tối xuống, các xe cơm tấm, cháo sườn, cháo ếch bày ra quanh chợ.",
+      "hours": "Chợ 06:00-18:00, hàng ăn tối tới khoảng 22:00",
+      "open": [
+        6,
+        22
+      ],
+      "best": [
+        "sang",
+        "toi"
+      ],
+      "dur": 1.25,
+      "cost": [
+        40,
+        120
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "an-uong",
+        "van-hoa",
+        "nao-nhiet"
+      ],
+      "who": [
+        "ban",
+        "gia-dinh",
+        "doi"
+      ],
+      "months": null,
+      "tips": "Gửi xe ở bãi trên đường Nguyễn Hữu Cầu. Ghép được với nhà thờ Tân Định màu hồng và bánh xèo Đinh Công Tráng gần đó.",
+      "src": "https://mia.vn/cam-nang-du-lich/pho-am-thuc-sai-gon-13338"
+    },
+    {
+      "id": "pho-am-thuc-co-giang",
+      "name": "Phố ẩm thực Cô Giang",
+      "cat": "food",
+      "tags": [
+        "ăn tối",
+        "cơm gà xối mỡ",
+        "bò lá lốt"
+      ],
+      "area": "Quận 1",
+      "region": "hcm",
+      "dest": null,
+      "address": "Đường Cô Giang, Quận 1",
+      "lat": 10.7625,
+      "lng": 106.6935,
+      "desc": "Đoạn đường gần khu Tây ba lô, chiều tối bày đủ món no bụng: cơm gà xối mỡ, bò né, bò nướng lá lốt, mì xào giòn, bánh canh. Ít khách du lịch hơn Bùi Viện.",
+      "hours": "Khoảng 16:00-22:00",
+      "open": [
+        16,
+        22
+      ],
+      "best": [
+        "toi"
+      ],
+      "dur": 1.25,
+      "cost": [
+        50,
+        150
+      ],
+      "indoor": false,
+      "vibes": [
+        "an-uong",
+        "nao-nhiet"
+      ],
+      "who": [
+        "ban",
+        "doi"
+      ],
+      "months": null,
+      "tips": "Nên tới sau 17h khi các quán đã dọn đủ. Quán nào không ghi giá trên thực đơn thì hỏi trước khi gọi.",
+      "src": "https://mia.vn/cam-nang-du-lich/pho-am-thuc-sai-gon-13338"
+    },
+    {
+      "id": "an-vat-ho-con-rua",
+      "name": "Ăn vặt Hồ Con Rùa",
+      "cat": "food",
+      "tags": [
+        "ăn vặt",
+        "vỉa hè",
+        "trà tắc"
+      ],
+      "area": "Quận 3",
+      "region": "hcm",
+      "dest": null,
+      "address": "Công trường Quốc tế (Hồ Con Rùa), Quận 3",
+      "lat": 10.7826,
+      "lng": 106.6959,
+      "desc": "Vòng xoay có hồ nước và cầu đi bộ xoắn ốc, tối đến giới trẻ ngồi quanh hồ ăn bánh tráng trộn, hột gà nướng, uống trà tắc. Rẻ, mát và rất đời thường Sài Gòn.",
+      "hours": "Khoảng 16:00-23:00",
+      "open": [
+        16,
+        23
+      ],
+      "best": [
+        "toi"
+      ],
+      "dur": 1,
+      "cost": [
+        20,
+        60
+      ],
+      "indoor": false,
+      "vibes": [
+        "an-uong",
+        "chill",
+        "nao-nhiet"
+      ],
+      "who": [
+        "ban",
+        "doi"
+      ],
+      "months": null,
+      "tips": "Gửi xe ở các quán cà phê quanh hồ hoặc bãi trên đường Trần Cao Vân. Xung quanh cũng có nhiều quán cà phê lầu nhìn xuống hồ.",
+      "src": "https://mia.vn/cam-nang-du-lich/pho-am-thuc-sai-gon-13338"
+    },
+    {
+      "id": "cho-ben-thanh-am-thuc",
+      "name": "Khu ẩm thực chợ Bến Thành",
+      "cat": "food",
+      "tags": [
+        "chợ",
+        "biểu tượng",
+        "món việt",
+        "chè"
+      ],
+      "area": "Quận 1",
+      "region": "hcm",
+      "dest": null,
+      "address": "Chợ Bến Thành, đường Lê Lợi, Quận 1",
+      "lat": 10.7725,
+      "lng": 106.698,
+      "desc": "Giữa ngôi chợ biểu tượng là dãy sạp ăn uống bán đủ bún, phở, bánh xèo, gỏi cuốn, chè. Tối đến, hàng quán và sạp lưu niệm tràn ra hai đường hông Phan Bội Châu, Phan Chu Trinh.",
+      "hours": "Chợ khoảng 07:00-19:00, hàng đêm quanh chợ từ 19:00",
+      "open": [
+        7,
+        22
+      ],
+      "best": [
+        "sang",
+        "trua",
+        "toi"
+      ],
+      "dur": 1.25,
+      "cost": [
+        50,
+        150
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "an-uong",
+        "van-hoa",
+        "nao-nhiet"
+      ],
+      "who": [
+        "ban",
+        "gia-dinh",
+        "doi"
+      ],
+      "months": null,
+      "tips": "Giá trong chợ cao hơn bên ngoài, xem bảng giá trước khi ngồi. Gửi xe ở bãi quanh chợ trên Phan Chu Trinh hoặc Lê Thánh Tôn.",
+      "src": "https://mia.vn/cam-nang-du-lich/kham-pha-cho-ben-thanh-12521"
+    },
+    {
+      "id": "ben-nghe-street-food",
+      "name": "Bến Nghé Street Food",
+      "cat": "food",
+      "tags": [
+        "khu ẩm thực",
+        "nhiều quầy",
+        "nhạc sống"
+      ],
+      "area": "Quận 1",
+      "region": "hcm",
+      "dest": null,
+      "address": "134 Nam Kỳ Khởi Nghĩa, Quận 1",
+      "lat": 10.7775,
+      "lng": 106.6965,
+      "desc": "Khu ẩm thực đường phố có mái che gần Dinh Độc Lập (tiền thân là Bến Thành Street Food Market), gom mấy chục quầy món Việt, Thái, Hàn, đồ nướng và bia. Cả nhóm mỗi người gọi một kiểu rồi ngồi chung bàn.",
+      "hours": "09:00-24:00",
+      "open": [
+        9,
+        24
+      ],
+      "best": [
+        "trua",
+        "toi"
+      ],
+      "dur": 1.5,
+      "cost": [
+        50,
+        150
+      ],
+      "indoor": true,
+      "vibes": [
+        "an-uong",
+        "nao-nhiet"
+      ],
+      "who": [
+        "ban",
+        "doi",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Buổi tối có nhạc sống nên khá ồn. Có chỗ gửi xe ngay cổng.",
+      "src": "https://mia.vn/cam-nang-du-lich/ben-thanh-street-food-market-19650"
+    },
+    {
+      "id": "an-vat-cho-ba-chieu",
+      "name": "Ăn vặt quanh chợ Bà Chiểu",
+      "cat": "food",
+      "tags": [
+        "chợ",
+        "ăn vặt",
+        "xôi gà",
+        "bánh bèo"
+      ],
+      "area": "Bình Thạnh",
+      "region": "hcm",
+      "dest": null,
+      "address": "Chợ Bà Chiểu, đường Bạch Đằng - Bùi Hữu Nghĩa, Bình Thạnh",
+      "lat": 10.8015,
+      "lng": 106.6985,
+      "desc": "Chợ lớn của Bình Thạnh, chiều tối khu hông chợ đông nghẹt hàng ăn: xôi gà, bánh bèo, bánh nậm, phá lấu, súp, chè. Ăn xong ghé Lăng Ông ngay bên kia đường.",
+      "hours": "Hàng ăn khoảng 15:00-23:00",
+      "open": [
+        15,
+        23
+      ],
+      "best": [
+        "chieu",
+        "toi"
+      ],
+      "dur": 1.25,
+      "cost": [
+        30,
+        100
+      ],
+      "indoor": false,
+      "vibes": [
+        "an-uong",
+        "nao-nhiet",
+        "kham-pha"
+      ],
+      "who": [
+        "ban",
+        "doi"
+      ],
+      "months": null,
+      "tips": "Xôi gà Bà Chiểu ở 318/1 Bùi Hữu Nghĩa bán từ chiều tới khuya. Đường quanh chợ rất kẹt, gửi xe ở bãi rồi đi bộ.",
+      "src": "https://vinwonders.com/vi/wonderpedia/news/binh-thanh-an-gi-tphcm/"
+    },
+    {
+      "id": "pho-dem-cho-lon-binh-tay",
+      "name": "Phố đêm Chợ Lớn (chợ Bình Tây)",
+      "cat": "food",
+      "tags": [
+        "phố đêm",
+        "chợ bình tây",
+        "món hoa",
+        "food truck"
+      ],
+      "area": "Quận 6",
+      "region": "hcm",
+      "dest": null,
+      "address": "Quanh chợ Bình Tây: Tháp Mười, Nguyễn Hữu Thận, Quận 6",
+      "lat": 10.7498,
+      "lng": 106.651,
+      "desc": "Phố đêm ra mắt tháng 4/2026 trên vỉa hè trước chợ Bình Tây, gần 40 gian ẩm thực và xe đẩy bán món Hoa, món Việt, có khu vui chơi cho trẻ. Ngôi chợ cổ của ông Quách Đàm lên đèn làm phông nền rất đẹp.",
+      "hours": "18:00-24:00",
+      "open": [
+        18,
+        24
+      ],
+      "best": [
+        "toi"
+      ],
+      "dur": 1.5,
+      "cost": [
+        50,
+        150
+      ],
+      "indoor": false,
+      "vibes": [
+        "an-uong",
+        "van-hoa",
+        "nao-nhiet"
+      ],
+      "who": [
+        "gia-dinh",
+        "ban",
+        "doi"
+      ],
+      "months": null,
+      "tips": "Gửi xe ở bãi trên đường Trần Bình và Lê Tấn Kế. Nếu tới sớm thì vào chợ Bình Tây ăn chè, sâm bổ lượng trước khi chợ đóng.",
+      "src": "https://tuoitre.vn/tp-hcm-ra-mat-pho-dem-cho-lon-hoat-dong-tu-18g-den-0g-20260424212133604.htm"
+    },
+    {
+      "id": "pho-am-thuc-nguoi-hoa-cho-lon",
+      "name": "Phố ẩm thực người Hoa Chợ Lớn",
+      "cat": "food",
+      "tags": [
+        "người hoa",
+        "dimsum",
+        "chè",
+        "há cảo"
+      ],
+      "area": "Quận 5",
+      "region": "hcm",
+      "dest": null,
+      "address": "Khu Châu Văn Liêm - Nguyễn Trãi - Hải Thượng Lãn Ông, Quận 5",
+      "lat": 10.7545,
+      "lng": 106.659,
+      "desc": "Lõi Chợ Lớn với những tiệm dimsum, há cảo, mì gia truyền, chè Hoa và cà phê vợt đã bán vài chục năm. Vừa ăn vừa dạo qua phố thuốc Bắc, hội quán và các dãy nhà phố cổ.",
+      "hours": "Cả ngày, tuỳ quán",
+      "open": [
+        6,
+        23
+      ],
+      "best": [
+        "sang",
+        "toi"
+      ],
+      "dur": 2.5,
+      "cost": [
+        60,
+        200
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "an-uong",
+        "van-hoa",
+        "kham-pha"
+      ],
+      "who": [
+        "ban",
+        "gia-dinh",
+        "doi"
+      ],
+      "months": null,
+      "tips": "Buổi sáng hợp dimsum, mì; buổi tối hợp chè (Hà Ký, Tường Phong). Đường một chiều nhiều, nên gửi xe một chỗ rồi đi bộ quanh khu Châu Văn Liêm.",
+      "src": "https://vinwonders.com/vi/wonderpedia/news/pho-am-thuc-nguoi-hoa-quan-5/"
+    },
+    {
+      "id": "che-ha-ky",
+      "name": "Chè Hà Ký",
+      "cat": "food",
+      "tags": [
+        "chè hoa",
+        "lâu đời",
+        "tráng miệng"
+      ],
+      "area": "Quận 5",
+      "region": "hcm",
+      "dest": null,
+      "address": "138 Châu Văn Liêm, Quận 5",
+      "lat": 10.7548,
+      "lng": 106.6588,
+      "desc": "Tiệm chè người Hoa hơn 30 năm với thực đơn mấy chục món: chè mè đen, trứng hấp sữa, đu đủ tiềm, cao quy linh. Vị thanh, ít ngọt, ăn nóng hay lạnh đều được.",
+      "hours": "10:00-22:30",
+      "open": [
+        10,
+        22.5
+      ],
+      "best": [
+        "chieu",
+        "toi"
+      ],
+      "dur": 0.75,
+      "cost": [
+        35,
+        60
+      ],
+      "indoor": true,
+      "vibes": [
+        "an-uong",
+        "van-hoa"
+      ],
+      "who": [
+        "ban",
+        "gia-dinh",
+        "doi"
+      ],
+      "months": null,
+      "tips": "Tối cuối tuần phải chờ bàn. Gửi xe mất phí ở trước quán.",
+      "src": "https://toplist.vn/top-list/quan-an-lau-doi-noi-tieng-sai-gon-ma-ban-nhat-dinh-phai-thu-31123.htm"
+    },
+    {
+      "id": "pho-hoa-pasteur",
+      "name": "Phở Hòa Pasteur",
+      "cat": "food",
+      "tags": [
+        "phở bò",
+        "lâu đời",
+        "michelin"
+      ],
+      "area": "Quận 3",
+      "region": "hcm",
+      "dest": null,
+      "address": "260C Pasteur, Quận 3",
+      "lat": 10.787,
+      "lng": 106.689,
+      "desc": "Quán phở bán từ năm 1968, gần như là cái tên đầu tiên được nhắc khi nói về phở Sài Gòn. Nước dùng ngọt đậm kiểu Nam, nhiều lựa chọn nạm, gân, sách, bò viên, bàn bày sẵn quẩy và chả.",
+      "hours": "06:00-22:30",
+      "open": [
+        6,
+        22.5
+      ],
+      "best": [
+        "sang-som",
+        "sang",
+        "toi"
+      ],
+      "dur": 0.75,
+      "cost": [
+        90,
+        130
+      ],
+      "indoor": true,
+      "vibes": [
+        "an-uong",
+        "van-hoa"
+      ],
+      "who": [
+        "gia-dinh",
+        "ban",
+        "doi",
+        "solo"
+      ],
+      "months": null,
+      "tips": "Đồ ăn kèm trên bàn (quẩy, chả, bánh) tính tiền theo món đã dùng. Có nhân viên giữ xe trước cửa.",
+      "src": "https://guide.michelin.com/vn/en/ho-chi-minh/ho-chi-minh_2978179/restaurant/pho-hoa-pasteur"
+    },
+    {
+      "id": "pho-le-nguyen-trai",
+      "name": "Phở Lệ",
+      "cat": "food",
+      "tags": [
+        "phở bò",
+        "vị nam",
+        "michelin"
+      ],
+      "area": "Quận 5",
+      "region": "hcm",
+      "dest": null,
+      "address": "413-415 Nguyễn Trãi, Quận 5",
+      "lat": 10.7555,
+      "lng": 106.6725,
+      "desc": "Quán phở kiểu Nam nổi tiếng hàng chục năm ở Quận 5, tô to, nước dùng béo ngọt, thịt và bò viên đầy đặn. Có tên trong danh sách của Michelin Guide.",
+      "hours": "06:00-22:00",
+      "open": [
+        6,
+        22
+      ],
+      "best": [
+        "sang",
+        "toi"
+      ],
+      "dur": 0.75,
+      "cost": [
+        80,
+        120
+      ],
+      "indoor": true,
+      "vibes": [
+        "an-uong",
+        "van-hoa"
+      ],
+      "who": [
+        "gia-dinh",
+        "ban",
+        "doi",
+        "solo"
+      ],
+      "months": null,
+      "tips": "Giờ cao điểm sáng và tối phải ngồi ghép bàn. Giữ xe miễn phí trước quán.",
+      "src": "https://guide.michelin.com/en/ho-chi-minh/ho-chi-minh_2978179/restaurant/pho-le-district-5"
+    },
+    {
+      "id": "pho-mien-ga-ky-dong",
+      "name": "Phở Miến Gà Kỳ Đồng",
+      "cat": "food",
+      "tags": [
+        "phở gà",
+        "miến gà",
+        "michelin"
+      ],
+      "area": "Quận 3",
+      "region": "hcm",
+      "dest": null,
+      "address": "14/5 Bis Kỳ Đồng, Quận 3",
+      "lat": 10.783,
+      "lng": 106.6815,
+      "desc": "Quán phở gà, miến gà trong con hẻm đường Kỳ Đồng, nước trong, ngọt thanh, thịt gà ta xé hoặc chặt miếng, chấm nước mắm gừng. Michelin xếp vào nhóm Bib Gourmand.",
+      "hours": "05:30-22:30",
+      "open": [
+        5.5,
+        22.5
+      ],
+      "best": [
+        "sang-som",
+        "sang",
+        "toi"
+      ],
+      "dur": 0.75,
+      "cost": [
+        70,
+        110
+      ],
+      "indoor": true,
+      "vibes": [
+        "an-uong",
+        "kham-pha"
+      ],
+      "who": [
+        "gia-dinh",
+        "ban",
+        "doi",
+        "solo"
+      ],
+      "months": null,
+      "tips": "Hẻm ngắn, quán đông từ rất sớm. Gọi thêm gỏi gà hoặc lòng trứng non nếu đi nhóm.",
+      "src": "https://guide.michelin.com/en/article/dining-out/michelin-bib-gourmand-street-food-spots-for-cheap-eats-in-saigon"
+    },
+    {
+      "id": "pho-phuong",
+      "name": "Phở Phượng",
+      "cat": "food",
+      "tags": [
+        "phở bò",
+        "đuôi bò",
+        "michelin"
+      ],
+      "area": "Quận 1",
+      "region": "hcm",
+      "dest": null,
+      "address": "25 Hoàng Sa, Đa Kao, Quận 1",
+      "lat": 10.793,
+      "lng": 106.699,
+      "desc": "Quán phở ven kênh Nhiêu Lộc nổi tiếng với phở đuôi bò hầm mềm, nước dùng đậm. Được Michelin trao Bib Gourmand.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang",
+        "toi"
+      ],
+      "dur": 0.75,
+      "cost": [
+        80,
+        120
+      ],
+      "indoor": true,
+      "vibes": [
+        "an-uong",
+        "kham-pha"
+      ],
+      "who": [
+        "gia-dinh",
+        "ban",
+        "doi",
+        "solo"
+      ],
+      "months": null,
+      "tips": "Đuôi bò hay hết sớm, nên đi buổi sáng. Ăn xong chạy dọc bờ kênh Hoàng Sa hóng mát.",
+      "src": "https://guide.michelin.com/en/article/dining-out/michelin-bib-gourmand-street-food-spots-for-cheap-eats-in-saigon"
+    },
+    {
+      "id": "com-tam-ba-ghien",
+      "name": "Cơm tấm Ba Ghiền",
+      "cat": "food",
+      "tags": [
+        "cơm tấm",
+        "sườn nướng",
+        "michelin"
+      ],
+      "area": "Phú Nhuận",
+      "region": "hcm",
+      "dest": null,
+      "address": "84 Đặng Văn Ngữ, Phú Nhuận",
+      "lat": 10.7955,
+      "lng": 106.67,
+      "desc": "Quán cơm tấm lâu năm với miếng sườn nướng to gần kín dĩa, ướp đậm, nướng than. Nhiều năm liền có tên trong Michelin Guide.",
+      "hours": "09:00-21:30",
+      "open": [
+        9,
+        21.5
+      ],
+      "best": [
+        "trua",
+        "toi"
+      ],
+      "dur": 0.75,
+      "cost": [
+        80,
+        150
+      ],
+      "indoor": true,
+      "vibes": [
+        "an-uong",
+        "van-hoa"
+      ],
+      "who": [
+        "gia-dinh",
+        "ban",
+        "doi",
+        "solo"
+      ],
+      "months": null,
+      "tips": "Chỉ nhận tiền mặt. Giờ trưa và 18h-19h30 rất đông, nên đi lệch giờ. Một dĩa sườn đủ no cho người ăn khoẻ.",
+      "src": "https://guide.michelin.com/en/ho-chi-minh/ho-chi-minh_2978179/restaurant/com-tam-ba-ghien"
+    },
+    {
+      "id": "banh-mi-huynh-hoa",
+      "name": "Bánh mì Huỳnh Hoa",
+      "cat": "food",
+      "tags": [
+        "bánh mì",
+        "thịt nguội",
+        "pate"
+      ],
+      "area": "Quận 1",
+      "region": "hcm",
+      "dest": null,
+      "address": "26 Lê Thị Riêng, Quận 1",
+      "lat": 10.7715,
+      "lng": 106.6925,
+      "desc": "Ổ bánh mì nổi tiếng nhất nhì Sài Gòn: nhân chả, thịt nguội, pate, bơ nhồi dày tới mức phải dùng hai tay cầm. Khách xếp hàng mua mang đi là chính.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "trua",
+        "chieu",
+        "toi"
+      ],
+      "dur": 0.5,
+      "cost": [
+        65,
+        80
+      ],
+      "indoor": false,
+      "vibes": [
+        "an-uong",
+        "nao-nhiet"
+      ],
+      "who": [
+        "ban",
+        "doi",
+        "solo",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Một ổ đủ cho hai người ăn nhẹ. Có nhân viên dắt xe, mua xong mang ra công viên 23/9 gần đó ngồi ăn.",
+      "src": "https://vinwonders.com/vi/wonderpedia/news/quan-an-ngon-sai-gon/"
+    },
+    {
+      "id": "banh-mi-hoa-ma",
+      "name": "Bánh mì Hòa Mã",
+      "cat": "food",
+      "tags": [
+        "bánh mì chảo",
+        "ăn sáng",
+        "lâu đời"
+      ],
+      "area": "Quận 3",
+      "region": "hcm",
+      "dest": null,
+      "address": "53 Cao Thắng, Quận 3",
+      "lat": 10.77,
+      "lng": 106.682,
+      "desc": "Tiệm bánh mì từ năm 1958, nổi tiếng với phần bánh mì chảo: trứng ốp la, chả, xúc xích, pate nóng xèo trên chảo gang, ăn kèm đồ chua. Bàn ghế kê dọc hẻm rất Sài Gòn.",
+      "hours": "06:00-11:00",
+      "open": [
+        6,
+        11
+      ],
+      "best": [
+        "sang-som",
+        "sang"
+      ],
+      "dur": 0.75,
+      "cost": [
+        60,
+        90
+      ],
+      "indoor": false,
+      "vibes": [
+        "an-uong",
+        "van-hoa"
+      ],
+      "who": [
+        "ban",
+        "doi",
+        "gia-dinh",
+        "solo"
+      ],
+      "months": null,
+      "tips": "Chỉ bán buổi sáng, cuối tuần nên tới trước 8h30. Gửi xe ngay đầu hẻm.",
+      "src": "https://vinwonders.com/vi/wonderpedia/news/quan-an-ngon-sai-gon/"
+    },
+    {
+      "id": "banh-mi-bay-ho",
+      "name": "Bánh mì Bảy Hổ",
+      "cat": "food",
+      "tags": [
+        "bánh mì",
+        "gia truyền",
+        "bình dân"
+      ],
+      "area": "Quận 1",
+      "region": "hcm",
+      "dest": null,
+      "address": "19 Huỳnh Khương Ninh, Đa Kao, Quận 1",
+      "lat": 10.7905,
+      "lng": 106.6965,
+      "desc": "Xe bánh mì ba đời hơn 80 năm ở Đa Kao, nhân pate và chả tự làm, giá mềm, ổ nhỏ vừa ăn sáng.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang-som",
+        "sang",
+        "chieu"
+      ],
+      "dur": 0.5,
+      "cost": [
+        25,
+        40
+      ],
+      "indoor": false,
+      "vibes": [
+        "an-uong",
+        "van-hoa"
+      ],
+      "who": [
+        "solo",
+        "ban",
+        "doi"
+      ],
+      "months": null,
+      "tips": "Mua mang đi là chính, không có chỗ ngồi. Tiện ghép với chùa Ngọc Hoàng cách đó vài phút.",
+      "src": "https://toplist.vn/top-list/quan-an-lau-doi-noi-tieng-sai-gon-ma-ban-nhat-dinh-phai-thu-31123.htm"
+    },
+    {
+      "id": "hu-tieu-hong-phat",
+      "name": "Hủ tiếu Nam Vang Hồng Phát",
+      "cat": "food",
+      "tags": [
+        "hủ tiếu nam vang",
+        "lâu đời",
+        "ăn sáng"
+      ],
+      "area": "Quận 3",
+      "region": "hcm",
+      "dest": null,
+      "address": "389-391 Võ Văn Tần, Quận 3",
+      "lat": 10.77,
+      "lng": 106.683,
+      "desc": "Tiệm hủ tiếu Nam Vang mở từ năm 1975, tô đầy tôm, gan, thịt bằm, trứng cút, ăn khô hay nước đều ngon. Quán sạch, có máy lạnh, hợp đi cả nhà.",
+      "hours": "06:30-22:00",
+      "open": [
+        6.5,
+        22
+      ],
+      "best": [
+        "sang",
+        "trua",
+        "toi"
+      ],
+      "dur": 0.75,
+      "cost": [
+        100,
+        150
+      ],
+      "indoor": true,
+      "vibes": [
+        "an-uong",
+        "van-hoa"
+      ],
+      "who": [
+        "gia-dinh",
+        "ban",
+        "doi"
+      ],
+      "months": null,
+      "tips": "Giá thuộc hàng cao so với hủ tiếu bình dân. Thử thêm bánh bao và há cảo của quán.",
+      "src": "https://toplist.vn/top-list/quan-an-lau-doi-noi-tieng-sai-gon-ma-ban-nhat-dinh-phai-thu-31123.htm"
+    },
+    {
+      "id": "hu-tieu-thanh-xuan",
+      "name": "Hủ tiếu Mỹ Tho Thanh Xuân",
+      "cat": "food",
+      "tags": [
+        "hủ tiếu",
+        "gia truyền",
+        "trong hẻm"
+      ],
+      "area": "Quận 1",
+      "region": "hcm",
+      "dest": null,
+      "address": "62 Tôn Thất Thiệp, Quận 1",
+      "lat": 10.7728,
+      "lng": 106.703,
+      "desc": "Xe hủ tiếu hơn 75 năm nép bên hông đền Hindu trên đường Tôn Thất Thiệp. Hủ tiếu khô trộn nước sốt sệt đặc trưng, ăn kèm chén nước lèo và bánh pa-tê-sô.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang-som",
+        "sang"
+      ],
+      "dur": 0.5,
+      "cost": [
+        60,
+        90
+      ],
+      "indoor": false,
+      "vibes": [
+        "an-uong",
+        "van-hoa"
+      ],
+      "who": [
+        "solo",
+        "ban",
+        "doi"
+      ],
+      "months": null,
+      "tips": "Bán chủ yếu buổi sáng tới đầu giờ chiều, hết sớm thì nghỉ. Chỗ ngồi ít, gửi xe ở bãi Tôn Thất Thiệp.",
+      "src": "https://toplist.vn/top-list/quan-an-lau-doi-noi-tieng-sai-gon-ma-ban-nhat-dinh-phai-thu-31123.htm"
+    },
+    {
+      "id": "com-tho-chuyen-ky",
+      "name": "Cơm thố Chuyên Ký",
+      "cat": "food",
+      "tags": [
+        "cơm thố",
+        "món hoa",
+        "chợ cũ"
+      ],
+      "area": "Quận 1",
+      "region": "hcm",
+      "dest": null,
+      "address": "65-67 Tôn Thất Đạm, Quận 1",
+      "lat": 10.7712,
+      "lng": 106.7038,
+      "desc": "Tiệm cơm Hoa hơn 60 năm ở khu Chợ Cũ, cơm hấp trong từng thố sành nhỏ, ăn với sườn non chưng đậu đen, cá hấp, canh tiềm. Bài trí vẫn như mấy chục năm trước.",
+      "hours": "11:00-14:30, 17:00-21:00",
+      "open": [
+        11,
+        21
+      ],
+      "best": [
+        "trua",
+        "toi"
+      ],
+      "dur": 1,
+      "cost": [
+        100,
+        200
+      ],
+      "indoor": true,
+      "vibes": [
+        "an-uong",
+        "van-hoa"
+      ],
+      "who": [
+        "gia-dinh",
+        "ban",
+        "doi"
+      ],
+      "months": null,
+      "tips": "Đi từ hai người trở lên để gọi được vài món. Nghỉ giữa buổi chiều, đừng tới lúc 15h-17h.",
+      "src": "https://toplist.vn/top-list/quan-an-lau-doi-noi-tieng-sai-gon-ma-ban-nhat-dinh-phai-thu-31123.htm"
+    },
+    {
+      "id": "bun-bo-hue-14b",
+      "name": "Bún bò Huế 14B",
+      "cat": "food",
+      "tags": [
+        "bún bò huế",
+        "michelin",
+        "bình dân"
+      ],
+      "area": "Quận 4",
+      "region": "hcm",
+      "dest": null,
+      "address": "14B đường số 46, Quận 4",
+      "lat": 10.7605,
+      "lng": 106.6965,
+      "desc": "Quán bún bò trong khu dân cư Quận 4, tô đầy giò, chả cua, bắp bò, nước dùng thơm sả và mắm ruốc vừa phải. Được Michelin chọn vào nhóm Bib Gourmand.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang",
+        "trua"
+      ],
+      "dur": 0.75,
+      "cost": [
+        60,
+        100
+      ],
+      "indoor": true,
+      "vibes": [
+        "an-uong",
+        "kham-pha"
+      ],
+      "who": [
+        "ban",
+        "solo",
+        "doi",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Đường số 46 nhỏ, rẽ từ Bến Vân Đồn hoặc Hoàng Diệu. Nên gọi hỏi giờ bán trước khi đi buổi tối.",
+      "src": "https://guide.michelin.com/en/article/dining-out/michelin-bib-gourmand-street-food-spots-for-cheap-eats-in-saigon"
+    },
+    {
+      "id": "bun-rieu-yen",
+      "name": "Bún riêu Yến",
+      "cat": "food",
+      "tags": [
+        "bún riêu",
+        "ven kênh",
+        "michelin"
+      ],
+      "area": "Quận 3",
+      "region": "hcm",
+      "dest": null,
+      "address": "1348 Trường Sa, Quận 3",
+      "lat": 10.788,
+      "lng": 106.677,
+      "desc": "Quán bún riêu ven kênh Nhiêu Lộc, tô đầy riêu cua, chả, giò, huyết, ốc, nước dùng chua thanh. Vừa được Michelin đưa vào danh sách Bib Gourmand 2026.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang",
+        "trua",
+        "chieu"
+      ],
+      "dur": 0.75,
+      "cost": [
+        50,
+        90
+      ],
+      "indoor": true,
+      "vibes": [
+        "an-uong",
+        "kham-pha"
+      ],
+      "who": [
+        "ban",
+        "solo",
+        "doi",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Từ khi lên Michelin quán đông hơn hẳn, nên đi lệch giờ trưa. Trường Sa là đường một chiều dọc kênh, xem trước lối rẽ.",
+      "src": "https://guide.michelin.com/en/article/michelin-guide-ceremony/michelin-guide-vietnam-2026"
+    },
+    {
+      "id": "banh-xeo-46a",
+      "name": "Bánh xèo 46A Đinh Công Tráng",
+      "cat": "food",
+      "tags": [
+        "bánh xèo",
+        "miền nam",
+        "michelin"
+      ],
+      "area": "Quận 1",
+      "region": "hcm",
+      "dest": null,
+      "address": "46A Đinh Công Tráng, Tân Định, Quận 1",
+      "lat": 10.7905,
+      "lng": 106.6895,
+      "desc": "Quán bánh xèo miền Nam lâu đời trong con đường nhỏ cạnh nhà thờ Tân Định. Bánh to, vỏ giòn, nhân tôm thịt giá, cuốn với cả rổ rau cải và lá.",
+      "hours": "10:00-14:00, 16:00-21:00",
+      "open": [
+        10,
+        21
+      ],
+      "best": [
+        "trua",
+        "toi"
+      ],
+      "dur": 1,
+      "cost": [
+        100,
+        200
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "an-uong",
+        "van-hoa"
+      ],
+      "who": [
+        "ban",
+        "gia-dinh",
+        "doi"
+      ],
+      "months": null,
+      "tips": "Chỉ nhận tiền mặt và giá khá cao so với bánh xèo bình dân, xem thực đơn trước khi gọi. Một cái đủ cho hai người ăn kèm chả giò.",
+      "src": "https://guide.michelin.com/en/ho-chi-minh/ho-chi-minh_2978179/restaurant/banh-xeo-46a"
+    },
+    {
+      "id": "oc-dao-nguyen-trai",
+      "name": "Ốc Đào Nguyễn Trãi",
+      "cat": "food",
+      "tags": [
+        "ốc",
+        "trong hẻm",
+        "michelin"
+      ],
+      "area": "Quận 1",
+      "region": "hcm",
+      "dest": null,
+      "address": "212B/D48 Nguyễn Trãi, Quận 1",
+      "lat": 10.766,
+      "lng": 106.689,
+      "desc": "Quán ốc lâu năm nằm sâu trong hẻm 212B, nổi tiếng với các món sốt đậm đà như ốc len xào dừa, răng mực rang muối, sò điệp nướng mỡ hành. Có tên trong Michelin Guide.",
+      "hours": "11:00-22:15",
+      "open": [
+        11,
+        22.25
+      ],
+      "best": [
+        "chieu",
+        "toi"
+      ],
+      "dur": 1.5,
+      "cost": [
+        150,
+        300
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "an-uong",
+        "nao-nhiet"
+      ],
+      "who": [
+        "ban",
+        "doi"
+      ],
+      "months": null,
+      "tips": "Hẻm ngoằn ngoèo, chạy theo biển chỉ dẫn và có nhân viên giữ xe. Đừng nhầm với Ốc Đào 2 trên đường Vĩnh Khánh.",
+      "src": "https://guide.michelin.com/en/ho-chi-minh/ho-chi-minh_2978179/restaurant/oc-đao"
+    },
+    {
+      "id": "che-hien-khanh",
+      "name": "Chè Hiển Khánh",
+      "cat": "food",
+      "tags": [
+        "chè",
+        "thạch",
+        "lâu đời"
+      ],
+      "area": "Quận 3",
+      "region": "hcm",
+      "dest": null,
+      "address": "718 Nguyễn Đình Chiểu, Quận 3",
+      "lat": 10.769,
+      "lng": 106.6805,
+      "desc": "Tiệm chè gốc Bắc ba thế hệ, thực đơn gần như không đổi: thạch trắng, thạch đen, chè hạt sen, đậu xanh đánh, bánh cốm. Ngọt nhẹ, mát, ăn kiểu Sài Gòn xưa.",
+      "hours": "09:00-12:30, 14:30-22:00",
+      "open": [
+        9,
+        22
+      ],
+      "best": [
+        "chieu",
+        "toi"
+      ],
+      "dur": 0.5,
+      "cost": [
+        20,
+        40
+      ],
+      "indoor": true,
+      "vibes": [
+        "an-uong",
+        "van-hoa",
+        "yen-tinh"
+      ],
+      "who": [
+        "solo",
+        "doi",
+        "gia-dinh",
+        "ban"
+      ],
+      "months": null,
+      "tips": "Quán nghỉ trưa. Tiệm nhỏ, mua mang về cũng tiện.",
+      "src": "https://www.grab.com/vn/food-blog/talk-of-the-town/tphcm-thach-che-hien-khanh-mot-manh-ky-uc-sai-gon/"
+    },
+    {
+      "id": "thieu-ky-mi-gia",
+      "name": "Thiệu Ký Mì Gia",
+      "cat": "food",
+      "tags": [
+        "mì hoa",
+        "mì tươi tự làm",
+        "trong hẻm"
+      ],
+      "area": "Quận 11",
+      "region": "hcm",
+      "dest": null,
+      "address": "66/5 Lê Đại Hành, Quận 11",
+      "lat": 10.7618,
+      "lng": 106.654,
+      "desc": "Tiệm mì người Hoa gần 90 năm gần chợ Thiếc, sợi mì trứng vẫn làm thủ công mỗi ngày. Mì khô dầu hào, mì xá xíu, hoành thánh là mấy món được gọi nhiều nhất.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "sang-som",
+        "sang"
+      ],
+      "dur": 0.75,
+      "cost": [
+        60,
+        110
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "an-uong",
+        "van-hoa",
+        "kham-pha"
+      ],
+      "who": [
+        "ban",
+        "gia-dinh",
+        "solo",
+        "doi"
+      ],
+      "months": null,
+      "tips": "Hẻm 66 chỉ vừa một xe hơi nhưng lúc nào cũng đông, nhất là sáng cuối tuần. Dễ chịu nhất là tầm 9-10h.",
+      "src": "https://mia.vn/cam-nang-du-lich/thieu-ky-mi-gia-sai-gon-17663"
+    },
+    {
+      "id": "com-ga-dong-nguyen",
+      "name": "Cơm gà Đông Nguyên",
+      "cat": "food",
+      "tags": [
+        "cơm gà hải nam",
+        "món hoa",
+        "lâu đời"
+      ],
+      "area": "Quận 5",
+      "region": "hcm",
+      "dest": null,
+      "address": "801 Nguyễn Trãi, Quận 5",
+      "lat": 10.754,
+      "lng": 106.6575,
+      "desc": "Tiệm cơm gà Hải Nam lâu đời ở Chợ Lớn: gà luộc da vàng, cơm nấu nước luộc gà, kèm xá xíu, canh tiềm. Quán rộng, sạch, hợp bữa cơm gia đình.",
+      "hours": "09:30-20:00",
+      "open": [
+        9.5,
+        20
+      ],
+      "best": [
+        "trua",
+        "toi"
+      ],
+      "dur": 1,
+      "cost": [
+        80,
+        150
+      ],
+      "indoor": true,
+      "vibes": [
+        "an-uong",
+        "van-hoa"
+      ],
+      "who": [
+        "gia-dinh",
+        "ban",
+        "doi"
+      ],
+      "months": null,
+      "tips": "Nằm ngay khu lõi Chợ Lớn, ăn xong đi bộ sang Châu Văn Liêm ăn chè. Có chỗ giữ xe trước quán.",
+      "src": "https://vinwonders.com/vi/wonderpedia/news/com-ga-sai-gon/"
+    },
+    {
+      "id": "pha-lau-co-thao",
+      "name": "Phá lấu bò Cô Thảo",
+      "cat": "food",
+      "tags": [
+        "phá lấu",
+        "ăn vặt",
+        "trong hẻm"
+      ],
+      "area": "Quận 4",
+      "region": "hcm",
+      "dest": null,
+      "address": "243/29G Tôn Đản, Quận 4",
+      "lat": 10.756,
+      "lng": 106.7065,
+      "desc": "Quán phá lấu trong hẻm chung cư Quận 4, nước cốt dừa béo, lòng bò mềm, chấm bánh mì. Ngoài ra có phá lấu xào bơ tỏi, mì phá lấu.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "chieu",
+        "toi"
+      ],
+      "dur": 0.75,
+      "cost": [
+        30,
+        70
+      ],
+      "indoor": false,
+      "vibes": [
+        "an-uong",
+        "kham-pha"
+      ],
+      "who": [
+        "ban",
+        "doi"
+      ],
+      "months": null,
+      "tips": "Đi vào hẻm 243 Tôn Đản rồi hỏi người dân, quán nằm sát chung cư. Ghế nhựa thấp, đông giờ tan học.",
+      "src": "https://vinwonders.com/vi/wonderpedia/news/quan-an-ngon-sai-gon/"
+    },
+    {
+      "id": "chao-vit-thanh-da",
+      "name": "Cháo vịt Thanh Đa",
+      "cat": "food",
+      "tags": [
+        "cháo vịt",
+        "gỏi vịt",
+        "thanh đa"
+      ],
+      "area": "Bình Thạnh",
+      "region": "hcm",
+      "dest": null,
+      "address": "118 Bình Quới, Thanh Đa, Bình Thạnh",
+      "lat": 10.8145,
+      "lng": 106.711,
+      "desc": "Món làm nên tên tuổi bán đảo Thanh Đa: vịt luộc thịt nạc mềm, gỏi bắp chuối, nồi cháo nóng và chén nước mắm gừng. Ngồi quán lá thoáng gió, đi nhóm gọi nguyên con.",
+      "hours": "08:00-22:30",
+      "open": [
+        8,
+        22.5
+      ],
+      "best": [
+        "trua",
+        "toi"
+      ],
+      "dur": 1.25,
+      "cost": [
+        100,
+        200
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "an-uong",
+        "chill"
+      ],
+      "who": [
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Có hai quán cháo vịt nằm sát nhau (số 118 và 120), quán nào cũng đông. Xe máy dựng ngay trước quán.",
+      "src": "https://toplist.vn/top-list/quan-vit-luoc-o-tphcm-ngon-dong-khach-67241.htm"
+    },
+    {
+      "id": "buffet-khan-hoang-nam-bo-binh-quoi",
+      "name": "Buffet Khẩn hoang Nam Bộ - Bình Quới 1",
+      "cat": "food",
+      "tags": [
+        "buffet",
+        "món quê nam bộ",
+        "ven sông"
+      ],
+      "area": "Bình Thạnh",
+      "region": "hcm",
+      "dest": null,
+      "address": "Khu du lịch Bình Quới 1, 1147 Bình Quới, Bình Thạnh",
+      "lat": 10.83,
+      "lng": 106.733,
+      "desc": "Tiệc buffet hơn 80 món dân dã Nam Bộ bày như một phiên chợ quê giữa vườn dừa ven sông: bánh xèo, bánh khọt, cá lóc nướng trui, chè, bánh dân gian. Trẻ con có sân cỏ, ao sen để chạy chơi.",
+      "hours": null,
+      "open": null,
+      "best": [
+        "toi"
+      ],
+      "dur": 2.5,
+      "cost": [
+        320,
+        450
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "an-uong",
+        "thien-nhien",
+        "van-hoa"
+      ],
+      "who": [
+        "gia-dinh",
+        "ban",
+        "doi"
+      ],
+      "months": null,
+      "tips": "Lịch buffet và giá thay đổi (có thời điểm chỉ mở tối cuối tuần), phải gọi khu du lịch xác nhận và đặt chỗ. Đường Bình Quới là đường độc đạo, cuối tuần chạy chậm.",
+      "src": "https://mia.vn/cam-nang-du-lich/co-gi-tai-khu-du-lich-binh-quoi-12468"
+    },
+    {
+      "id": "bo-to-cu-chi",
+      "name": "Bò tơ Củ Chi (dãy quán Quốc lộ 22)",
+      "cat": "food",
+      "tags": [
+        "bò tơ",
+        "đặc sản củ chi",
+        "ngoại thành"
+      ],
+      "area": "Củ Chi",
+      "region": "hcm",
+      "dest": null,
+      "address": "Quốc lộ 22, đoạn Tân Thông Hội - thị trấn Củ Chi, Củ Chi",
+      "lat": 10.958,
+      "lng": 106.515,
+      "desc": "Đặc sản đáng cất công chạy ra ngoại thành: bê tơ luộc cuốn bánh tráng phơi sương với rau rừng, bò nướng mọi, bò xào lá giang, cháo lòng bò. Dọc Quốc lộ 22 có cả dãy quán treo nguyên con bê trước cửa.",
+      "hours": "Khoảng 07:00-22:00",
+      "open": [
+        7,
+        22
+      ],
+      "best": [
+        "trua",
+        "toi"
+      ],
+      "dur": 1.5,
+      "cost": [
+        150,
+        300
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "an-uong",
+        "kham-pha"
+      ],
+      "who": [
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Quán được nhắc nhiều: Xuân Đào, Hồng Đào (171 Quốc lộ 22). Từ trung tâm chạy Trường Chinh ra Quốc lộ 22 khoảng 30 km, đường nhiều xe tải và container nên đi làn trong và tránh giờ tan ca. Hợp ghép với địa đạo Củ Chi.",
+      "src": "https://mia.vn/cam-nang-du-lich/top-quan-bo-to-cu-chi-15071"
+    },
+    {
+      "id": "cho-hai-san-hang-duong",
+      "name": "Chợ hải sản Hàng Dương",
+      "cat": "food",
+      "tags": [
+        "hải sản",
+        "cần giờ",
+        "biển",
+        "chế biến tại chỗ"
+      ],
+      "area": "Cần Giờ",
+      "region": "hcm",
+      "dest": null,
+      "address": "Đường Thạnh Thới, Long Hòa, Cần Giờ",
+      "lat": 10.391,
+      "lng": 106.907,
+      "desc": "Khu chợ sát bãi biển Cần Giờ, hải sản bày trong thau còn bơi: ghẹ, tôm tích, sò, ốc, mực, cá đuối. Chọn mua xong nhờ sạp nướng, hấp rồi ngồi ăn ngay.",
+      "hours": "05:00-18:00",
+      "open": [
+        5,
+        18
+      ],
+      "best": [
+        "sang",
+        "trua",
+        "chieu"
+      ],
+      "dur": 2,
+      "cost": [
+        200,
+        400
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "an-uong",
+        "kham-pha",
+        "thien-nhien"
+      ],
+      "who": [
+        "ban",
+        "gia-dinh",
+        "doi"
+      ],
+      "months": null,
+      "tips": "Cách trung tâm khoảng 50 km: chạy Huỳnh Tấn Phát xuống phà Bình Khánh (xe máy vài nghìn đồng, cuối tuần chờ lâu) rồi đi thẳng đường Rừng Sác rộng và vắng, chạy đúng tốc độ, đổ đầy xăng trước khi qua phà. Hỏi giá theo ký và phí chế biến trước khi mua, đi vòng vài sạp để so.",
+      "src": "https://mia.vn/cam-nang-du-lich/bo-tui-ngay-kinh-nghiem-di-cho-hang-duong-12459"
+    },
+    {
+      "id": "cho-ba-hoa",
+      "name": "Chợ Bà Hoa - ẩm thực xứ Quảng",
+      "cat": "food",
+      "tags": [
+        "mì quảng",
+        "món miền trung",
+        "chợ"
+      ],
+      "area": "Tân Bình",
+      "region": "hcm",
+      "dest": null,
+      "address": "Đường Trần Mai Ninh, khu Bảy Hiền, Tân Bình",
+      "lat": 10.788,
+      "lng": 106.648,
+      "desc": "Ngôi chợ của cộng đồng người Quảng ở khu Bảy Hiền, nơi tìm đúng vị mì Quảng, bánh bèo, bánh xèo, bánh bột lọc, cao lầu và các loại mắm miền Trung. Vừa ăn vừa mua đặc sản mang về.",
+      "hours": "Khoảng 06:00-19:00",
+      "open": [
+        6,
+        19
+      ],
+      "best": [
+        "sang",
+        "chieu"
+      ],
+      "dur": 1.25,
+      "cost": [
+        30,
+        80
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "an-uong",
+        "van-hoa",
+        "kham-pha"
+      ],
+      "who": [
+        "ban",
+        "gia-dinh",
+        "doi"
+      ],
+      "months": null,
+      "tips": "Buổi sáng đông và đủ món nhất, buổi chiều thiên về đồ ăn vặt. Đường quanh chợ hẹp, gửi xe ở bãi đầu chợ.",
+      "src": "https://vinwonders.com/vi/wonderpedia/news/cho-ba-hoa-sai-gon/"
+    },
+    {
+      "id": "cho-dem-hanh-thong-tay",
+      "name": "Chợ đêm Hạnh Thông Tây",
+      "cat": "food",
+      "tags": [
+        "chợ đêm",
+        "ăn vặt",
+        "quần áo giá rẻ"
+      ],
+      "area": "Gò Vấp",
+      "region": "hcm",
+      "dest": null,
+      "address": "10/2 Quang Trung, Gò Vấp",
+      "lat": 10.8368,
+      "lng": 106.66,
+      "desc": "Khu chợ đêm lớn của Gò Vấp, nửa bán quần áo giá rẻ, nửa là hàng ăn vặt: bánh tráng nướng, xiên que, ốc, lẩu, trà sữa. Vừa dạo mua đồ vừa ăn lặt vặt.",
+      "hours": "Chợ đêm khoảng 18:00-23:00",
+      "open": [
+        18,
+        23
+      ],
+      "best": [
+        "toi"
+      ],
+      "dur": 1.5,
+      "cost": [
+        30,
+        120
+      ],
+      "indoor": false,
+      "vibes": [
+        "an-uong",
+        "nao-nhiet"
+      ],
+      "who": [
+        "ban",
+        "doi"
+      ],
+      "months": null,
+      "tips": "Gửi xe khoảng 10 nghìn ở bãi cạnh chợ. Đông người, đeo balo ra trước và trả giá khi mua quần áo.",
+      "src": "https://mia.vn/cam-nang-du-lich/cho-hanh-thong-tay-thu-phu-thoi-trang-gia-re-ngay-tai-sai-gon-12168"
+    },
+    {
+      "id": "khu-am-thuc-trung-son",
+      "name": "Khu ẩm thực Trung Sơn",
+      "cat": "food",
+      "tags": [
+        "phố quán ăn",
+        "ốc",
+        "hải sản",
+        "khu dân cư"
+      ],
+      "area": "Bình Chánh",
+      "region": "hcm",
+      "dest": null,
+      "address": "Đường số 9A, khu dân cư Trung Sơn, Bình Hưng, Bình Chánh",
+      "lat": 10.738,
+      "lng": 106.689,
+      "desc": "Trục đường 9A của khu dân cư Trung Sơn dày đặc quán ốc, hải sản, cơm niêu, bánh canh, lẩu nướng. Đường rộng, quán có sân, là chỗ ăn tối quen của dân Quận 7, Quận 8.",
+      "hours": "Khoảng 10:00-22:00",
+      "open": [
+        10,
+        22
+      ],
+      "best": [
+        "toi"
+      ],
+      "dur": 1.5,
+      "cost": [
+        80,
+        250
+      ],
+      "indoor": "mixed",
+      "vibes": [
+        "an-uong",
+        "nao-nhiet"
+      ],
+      "who": [
+        "ban",
+        "gia-dinh"
+      ],
+      "months": null,
+      "tips": "Qua cầu Him Lam hoặc rẽ từ Nguyễn Văn Linh vào. Quán nào cũng có chỗ để xe rộng trước cửa.",
+      "src": "https://www.foody.vn/ho-chi-minh/khu-vuc-trung-son"
+    },
+    {
+      "id": "pho-nhat-le-thanh-ton",
+      "name": "Phố Nhật Lê Thánh Tôn - Thái Văn Lung",
+      "cat": "food",
+      "tags": [
+        "món nhật",
+        "ramen",
+        "izakaya",
+        "hẻm"
+      ],
+      "area": "Quận 1",
+      "region": "hcm",
+      "dest": null,
+      "address": "Hẻm 15B Lê Thánh Tôn và 8A Thái Văn Lung, Quận 1",
+      "lat": 10.78,
+      "lng": 106.7045,
+      "desc": "Mấy con hẻm đèn lồng được gọi là Little Japan, chen chúc tiệm ramen, sushi, izakaya, quán bánh ngọt. Đi bộ trong hẻm buổi tối có cảm giác như lạc sang một góc Tokyo.",
+      "hours": "Phần lớn quán 11:00-14:00 và 17:00-23:00",
+      "open": [
+        11,
+        23
+      ],
+      "best": [
+        "toi"
+      ],
+      "dur": 1.5,
+      "cost": [
+        150,
+        400
+      ],
+      "indoor": true,
+      "vibes": [
+        "an-uong",
+        "kham-pha",
+        "song-ao"
+      ],
+      "who": [
+        "doi",
+        "ban"
+      ],
+      "months": null,
+      "tips": "Gửi xe ở bãi trên Lê Thánh Tôn hoặc Thái Văn Lung rồi đi bộ vào hẻm. Một số quán trong hẻm là quán bar tiếp khách, chọn quán ăn có thực đơn và giá rõ ràng.",
+      "src": "https://mia.vn/cam-nang-du-lich/pho-nhat-sai-gon-13067"
+    },
+    {
+      "id": "pho-han-sky-garden",
+      "name": "Phố Hàn Sky Garden",
+      "cat": "food",
+      "tags": [
+        "món hàn",
+        "phú mỹ hưng",
+        "bbq",
+        "bingsu"
+      ],
+      "area": "Quận 7",
+      "region": "hcm",
+      "dest": null,
+      "address": "Đường Phạm Văn Nghị, khu Sky Garden, Phú Mỹ Hưng, Quận 7",
+      "lat": 10.732,
+      "lng": 106.707,
+      "desc": "Khu phố của cộng đồng người Hàn ở Phú Mỹ Hưng, biển hiệu toàn tiếng Hàn, dày đặc quán thịt nướng, tokbokki, gà rán, bingsu và siêu thị Hàn. Ăn xong đi dạo hồ Bán Nguyệt, cầu Ánh Sao.",
+      "hours": "Khoảng 10:00-22:00",
+      "open": [
+        10,
+        22
+      ],
+      "best": [
+        "trua",
+        "toi"
+      ],
+      "dur": 1.5,
+      "cost": [
+        120,
+        350
+      ],
+      "indoor": true,
+      "vibes": [
+        "an-uong",
+        "kham-pha"
+      ],
+      "who": [
+        "ban",
+        "gia-dinh",
+        "doi"
+      ],
+      "months": null,
+      "tips": "Tối cuối tuần đông, quán nướng nên đặt bàn. Gửi xe ở vỉa hè trước quán hoặc các bãi trong khu Sky Garden.",
+      "src": "https://vnexpress.net/pho-seoul-o-sai-gon-4060840.html"
+    }
+  ]
+}

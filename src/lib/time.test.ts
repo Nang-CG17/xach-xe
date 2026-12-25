@@ -1,5 +1,18 @@
 import { describe, expect, test } from 'vitest'
-import { isOpenDuring, slotOf } from './time'
+import {
+  atHour,
+  DAY,
+  dayOptions,
+  fmtCost,
+  fmtDay,
+  fmtDuration,
+  fmtKm,
+  fmtTime,
+  resolveStart,
+  slotOf,
+  startOfDay,
+  weekKey,
+} from './time'
 
 const at = (h: number, m = 0) => new Date(2026, 11, 26, h, m).getTime()
 
@@ -22,19 +35,57 @@ describe('slotOf', () => {
   })
 })
 
-describe('isOpenDuring', () => {
-  test('mở cả ngày thì lúc nào cũng vào được', () => {
-    expect(isOpenDuring([0, 24], at(3), 2)).toBe(true)
+describe('chữ hiển thị theo docs/DESIGN.md', () => {
+  test('khoảng thời gian', () => {
+    expect([0.75, 2, 2.25].map(fmtDuration)).toEqual(['45 phút', '2 tiếng', '2 tiếng 15 phút'])
   })
-  test('tới trước giờ mở hoặc sát giờ đóng thì không vào được', () => {
-    expect(isOpenDuring([8, 17], at(7), 1)).toBe(false)
-    expect(isOpenDuring([8, 17], at(16, 30), 1)).toBe(false)
-    expect(isOpenDuring([8, 17], at(15), 1.5)).toBe(true)
+  test('quãng đường', () => {
+    expect([0.8, 4.25, 95.4].map(fmtKm)).toEqual(['800 m', '4,3 km', '95 km'])
   })
-  test('mở qua đêm: vào được cả trước và sau nửa đêm, không vào được buổi trưa', () => {
-    expect(isOpenDuring([18, 2], at(23), 1)).toBe(true)
-    expect(isOpenDuring([18, 2], at(0, 30), 1)).toBe(true)
-    expect(isOpenDuring([18, 2], at(1, 45), 1)).toBe(false)
-    expect(isOpenDuring([18, 2], at(12), 1)).toBe(false)
+  test('tiền: miễn phí khác với chưa rõ giá', () => {
+    expect(fmtCost(null)).toBe('Chưa rõ giá')
+    expect(fmtCost([0, 0])).toBe('Miễn phí')
+    expect(fmtCost([50, 50])).toBe('50k')
+    expect(fmtCost([30, 50])).toBe('30 đến 50k')
+    expect(fmtCost([0, 50])).toBe('Tới 50k')
+    expect(fmtCost([400, 1200])).toBe('400k đến 1,2 triệu')
+    expect(fmtCost([1000, 1500])).toBe('1 đến 1,5 triệu')
   })
+  test('ngày', () => {
+    const now = at(9)
+    expect(fmtDay(at(20), now)).toBe('Hôm nay')
+    expect(fmtDay(at(1) + DAY, now)).toBe('Ngày mai')
+    expect(fmtDay(at(9) + 7 * DAY, now)).toBe('Thứ 7, 2/1')
+  })
+})
+
+describe('dayOptions', () => {
+  test('thứ 7: hôm nay, ngày mai và cuối tuần sau, không trùng', () => {
+    const days = dayOptions(at(9))
+    expect(days.map((d) => d.label)).toEqual(['Hôm nay', 'Ngày mai', 'Thứ 7'])
+  })
+  test('thứ 4: có cả hai ngày cuối tuần', () => {
+    const days = dayOptions(new Date(2026, 11, 23, 9).getTime())
+    expect(days.map((d) => d.label)).toEqual(['Hôm nay', 'Ngày mai', 'Thứ 7', 'Chủ nhật'])
+  })
+})
+
+describe('resolveStart', () => {
+  const today = startOfDay(at(0))
+  test('đi ngay thì chừa 15 phút chuẩn bị, làm tròn lên 15 phút', () => {
+    expect(fmtTime(resolveStart(today, 'now', 'short', at(14, 3)))).toBe('14:30')
+  })
+  test('buổi đã qua trong hôm nay thì đi ngay', () => {
+    expect(fmtTime(resolveStart(today, 'morning', 'short', at(15)))).toBe('15:15')
+  })
+  test('đi cả ngày mà đã quá 9 giờ thì dời sang sáng mai', () => {
+    expect(resolveStart(today, 'now', 'day', at(10))).toBe(atHour(today + DAY, 6.5))
+    expect(resolveStart(today + DAY, 'morning', 'overnight', at(10))).toBe(atHour(today + DAY, 6))
+  })
+})
+
+test('weekKey: qua năm mới vẫn đúng tuần', () => {
+  expect(weekKey(new Date(2026, 11, 31).getTime())).toBe('2026-W53')
+  expect(weekKey(new Date(2027, 0, 3).getTime())).toBe('2026-W53')
+  expect(weekKey(new Date(2027, 0, 4).getTime())).toBe('2027-W01')
 })

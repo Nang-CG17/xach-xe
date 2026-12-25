@@ -1,0 +1,171 @@
+import { hoursFor, isOpenAt } from '../lib/hours'
+import { queryScore } from '../lib/query'
+import { DAY, fmtKm, HOUR, hourOf, SLOT_LABEL, slotDistance, slotOf } from '../lib/time'
+import { briefAt } from '../lib/weather'
+import type { Ask, Cat, Place, Vibe, WeatherBrief } from '../types'
+import type { Prep } from './context'
+
+export interface Reason {
+  w: number
+  text: string
+}
+
+export interface Scored {
+  score: number
+  reasons: Reason[]
+  weather: WeatherBrief | null
+}
+
+/** Từ mức này trở lên thì coi là trời mưa: kèo đầu không được ở ngoài trời. */
+export const RAINY = 50
+/** Chỗ chấm từ 4 sao được gợi ý lại sau từng này ngày. */
+export const REVISIT_DAYS = 45
+
+const MOOD_CAT: Partial<Record<Vibe, Cat[]>> = {
+  'an-uong': ['food', 'cafe'],
+  'van-dong': ['activity'],
+  'mao-hiem': ['activity'],
+  'thien-nhien': ['nature'],
+  'van-hoa': ['culture'],
+  'nao-nhiet': ['fun'],
+  chill: ['cafe'],
+}
+
+export const VIBE_LABEL: Record<Vibe, string> = {
+  chill: 'chill',
+  'lang-man': 'lãng mạn',
+  'van-dong': 'vận động',
+  'kham-pha': 'khám phá',
+  'an-uong': 'ăn uống',
+  'song-ao': 'sống ảo',
+  'yen-tinh': 'yên tĩnh',
+  'nao-nhiet': 'náo nhiệt',
+  'thien-nhien': 'thiên nhiên',
+  'van-hoa': 'văn hóa',
+  'mao-hiem': 'mạo hiểm',
+  'ngam-canh': 'ngắm cảnh',
+}
+
+/** Một phần điểm: cộng trừ bao nhiêu và lý do nói cho người dùng, nếu đáng nói. */
+type Part = [delta: number, reason?: Reason]
+
+function slotPart(p: Place, arrive: number): Part {
+  if (p.best.length === 0) return [0]
+  const slot = slotOf(arrive)
+  const d = Math.min(...p.best.map((b) => slotDistance(b, slot)))
+  if (d === 0) return [14, { w: 9, text: `Đẹp nhất ${SLOT_LABEL[slot]}` }]
+  return [d === 1 ? 4 : -6 - d * 2]
+}
+
+function weatherPart(p: Place, arrive: number, w: WeatherBrief | null): Part {
+  const h = hourOf(arrive)
+  const midday = h >= 10 && h < 15.5
+  const outdoor = p.indoor === false ? 1 : p.indoor === 'mixed' ? 0.5 : 0
+  // Chưa có dự báo thì vẫn né phơi nắng lúc đứng bóng.
+  if (!w) return [outdoor > 0 && h >= 11 && h < 14 ? -8 * outdoor : 0]
+  if (outdoor === 0) {
+    if (w.rainP >= RAINY) return [14, { w: 10, text: `Dễ mưa (${w.rainP}%) nhưng chỗ này có mái che` }]
+    if (midday && w.tempMax >= 34) return [8, { w: 6, text: `Trốn nắng ${w.tempMax}° trong nhà` }]
+    return [0]
+  }
+  let s = 0
+  if (w.rainP >= 70) s -= 45
+  else if (w.rainP >= RAINY) s -= 28
+  else if (w.rainP >= 30) s -= 10
+  else if (w.rainP < 15) s += 6
+  if (midday && (w.tempMax >= 35 || w.uvMax >= 10)) s -= 14
+  else if (midday && (w.tempMax >= 33 || w.uvMax >= 8)) s -= 7
+  const dry = w.rainP < 15 && outdoor === 1
+  return [s * outdoor, dry ? { w: 7, text: `Trời khô ráo, mưa chỉ ${w.rainP}%` } : undefined]
+}
+
+function moodPart(p: Place, moods: Vibe[]): Part {
+  if (moods.length === 0) return [0]
+  const hit = moods.filter((m) => p.vibes.includes(m) || MOOD_CAT[m]?.includes(p.cat))
+  if (hit.length === 0) return [-14]
+  const text = `Hợp tâm trạng: ${hit.map((v) => VIBE_LABEL[v]).join(', ')}`
+  return [Math.min(34, hit.length * 16), { w: 8, text }]
+}
+
+function budgetPart(p: Place, budget: number | null): Part {
+  if (budget === null || !p.cost) return [0]
+  if (p.cost[0] > budget) return [-60]
+  return [p.cost[1] <= budget ? 4 : -4]
+}
+
+function historyPart(p: Place, P: Prep): Part {
+  const v = P.visited.get(p.id)
+  if (!v) return [0, p.custom ? undefined : { w: 2, text: 'Bạn chưa tới lần nào' }]
+  const days = (P.ctx.now - v.lastAt) / DAY
+  if (v.lastRating >= 4 && days > REVISIT_DAYS) return [-8, { w: 3, text: 'Chỗ quen bạn từng chấm cao' }]
+  // Đi rồi mà chưa tới lúc quay lại, hoặc không ưng: gần như không bao giờ hiện nữa.
+  return [-200]
+}
+
+function seasonPart(p: Place, arrive: number): Part {
+  if (!p.months) return [0]
+  const m = new Date(arrive).getMonth() + 1
+  return p.months.includes(m) ? [10, { w: 7, text: 'Đang đúng mùa đẹp' }] : [-18]
+}
+
+/** Chấm một chỗ cho một giờ tới nơi cụ thể. Null nếu lúc đó không vào được. */
+export function scorePlace(
+  p: Place,
+  arrive: number,
+  stay: number,
+  ask: Ask,
+  P: Prep,
+  distance?: { km: number; weight: number },
+): Scored | null {
+  if (!isOpenAt(p, arrive, stay)) return null
+  const event = P.events.get(p.id)
+  if (event && (arrive < event.from || arrive >= event.to)) return null
+
+  const weather = briefAt(P.ctx.weather, p, arrive, arrive + stay * HOUR)
+  const qs = queryScore(p, P.q)
+  const parts: Part[] = [
+    slotPart(p, arrive),
+    weatherPart(p, arrive, weather),
+    moodPart(p, ask.moods),
+    [p.who.includes(ask.who) ? 8 : -12],
+    budgetPart(p, ask.budget ?? P.q.budget),
+    historyPart(p, P),
+    seasonPart(p, arrive),
+    [qs, qs >= 20 ? { w: 12, text: 'Khớp với điều bạn gõ' } : undefined],
+  ]
+  if (P.wish.has(p.id)) parts.push([22, { w: 11, text: 'Bạn đã lưu muốn đi' }])
+  if (event) parts.push([26, { w: 13, text: eventReason(event.end, arrive) }])
+  // Không rõ giờ mở cửa thì vẫn gợi ý, nhưng nhường chỗ đã biết giờ.
+  if (!hoursFor(p).sure) parts.push([-5])
+  if (distance) {
+    const { km, weight } = distance
+    parts.push([-Math.max(0, km - 4) * weight, km <= 5 ? { w: 4, text: `Gần nhà, chỉ ${fmtKm(km)}` } : undefined])
+  }
+
+  let score = 50 + P.rng() * 14 - 7
+  const reasons: Reason[] = []
+  for (const [delta, reason] of parts) {
+    score += delta
+    if (reason) reasons.push(reason)
+  }
+  return { score, reasons, weather }
+}
+
+function eventReason(end: string, arrive: number): string {
+  const [, m = 1, d = 1] = end.split('-').map(Number)
+  const at = new Date(arrive)
+  if (at.getDate() === d && at.getMonth() + 1 === m) return 'Hôm đó là ngày cuối, qua là hết'
+  return `Chỉ có tới ${d}/${m}`
+}
+
+export function topReasons(reasons: Reason[], n = 3): string[] {
+  const sorted = [...reasons].sort((a, b) => b.w - a.w).map((r) => r.text)
+  return [...new Set(sorted)].slice(0, n)
+}
+
+/** Tổng chi phí của những chỗ đã rõ giá. Null nếu không chỗ nào rõ. */
+export function sumCost(places: Place[]): [number, number] | null {
+  const known = places.flatMap((p) => (p.cost ? [p.cost] : []))
+  if (known.length === 0) return null
+  return [known.reduce((a, c) => a + c[0], 0), known.reduce((a, c) => a + c[1], 0)]
+}

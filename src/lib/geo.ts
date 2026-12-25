@@ -26,12 +26,25 @@ export function roadKm(a: LatLng, b: LatLng): number {
  */
 export function rideMinutes(km: number): number {
   if (km <= 0) return 0
-  let speed = 20
-  if (km > 8) speed = 25
-  if (km > 20) speed = 32
-  if (km > 50) speed = 38
-  return Math.round((km / speed) * 60) + 4
+  let hours = 0
+  let from = 0
+  for (const [to, speed] of SPEEDS) {
+    if (km <= from) break
+    hours += (Math.min(km, to) - from) / speed
+    from = to
+  }
+  return Math.round(hours * 60) + PARKING_MIN
 }
+
+/** [tới km thứ mấy, tốc độ km/h của đoạn đó]. */
+const SPEEDS: [number, number][] = [
+  [8, 22],
+  [20, 30],
+  [50, 36],
+  [Number.POSITIVE_INFINITY, 42],
+]
+/** Dắt xe ra, gửi xe. */
+const PARKING_MIN = 4
 
 export const HCM_CENTER: LatLng = { lat: 10.7769, lng: 106.7009 }
 

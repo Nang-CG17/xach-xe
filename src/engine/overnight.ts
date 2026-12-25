@@ -1,0 +1,86 @@
+import { atHour, DAY, HOUR, startOfDay } from '../lib/time'
+import { briefAt } from '../lib/weather'
+import type { Ask, Destination, Keo, Place } from '../types'
+import type { Prep } from './context'
+import { rankPlaces, schedule } from './schedule'
+import { type Reason, sumCost, topReasons } from './score'
+import { destScore, highlights, rideFrom, tripWeather } from './trip'
+
+/** Chạy xa hơn mức này thì hai ngày là quá gấp. */
+export const LONG_RIDE_H = 6.5
+const MAX_RIDE_H = 10
+
+/** Chia chỗ chơi vào hai ngày: bình minh để ngày 2, hoàng hôn và tối để ngày 1, còn lại bù cho ngày rảnh hơn. */
+function splitDays(places: Place[], hours1: number, hours2: number): [Place[], Place[]] {
+  const days: [Place[], Place[]] = [[], []]
+  const load = [0, 0]
+  for (const p of places) {
+    const early = p.best.includes('sang-som')
+    const late = p.best.includes('hoang-hon') || p.best.includes('toi')
+    const day = early !== late ? (early ? 1 : 0) : load[0] / hours1 > load[1] / hours2 ? 1 : 0
+    days[day].push(p)
+    load[day] += Math.min(p.dur, 3)
+  }
+  return days
+}
+
+/** Đi hai ngày một đêm. */
+export function buildOvernight(d: Destination, ask: Ask, P: Prep): Keo | null {
+  const list = P.byDest.get(d.id) ?? []
+  const ride = rideFrom(P.ctx.home, d)
+  if (ride.hours > MAX_RIDE_H) return null
+  const arrive = ask.start + ride.hours * HOUR
+  const day1End = atHour(ask.start, 21.5)
+  const day2 = startOfDay(ask.start) + DAY
+  const day2Start = atHour(day2, 5.25)
+  // Về tới nhà trước 20 giờ; đường càng xa càng phải rời sớm, nhưng vẫn chừa buổi sáng.
+  const day2End = Math.max(atHour(day2, 10.5), atHour(day2, 20) - ride.hours * HOUR)
+
+  const ranked = rankPlaces(list, arrive, ask, P)
+  const foods = ranked.filter((r) => r.p.cat === 'food').slice(0, 2)
+  const others = ranked.filter((r) => r.p.cat !== 'food').slice(0, 5)
+  if (others.length < 2) return null
+
+  const [d1, d2] = splitDays(
+    others.map((r) => r.p),
+    Math.max(1, (day1End - arrive) / HOUR - 1.5),
+    Math.max(1, (day2End - day2Start) / HOUR - 1),
+  )
+  if (foods[0]) d1.push(foods[0].p)
+  if (foods[1]) d2.push(foods[1].p)
+
+  const s1 = schedule(d1, { from: arrive, to: day1End, origin: d, stayCap: 3, day: 1 })
+  const s2 = schedule(d2, { from: day2Start, to: day2End, origin: s1.places.at(-1) ?? d, stayCap: 3, day: 2 })
+  const stops = [...s1.stops, ...s2.stops]
+  if (stops.length < 2) return null
+
+  const reasons: Reason[] = highlights(others.slice(0, 2))
+  const leave = s2.stops.length > 0 ? s2.end : day2End
+  const weather = briefAt(P.ctx.weather, d, arrive, leave)
+  const top = others.slice(0, 4)
+  const mean = top.reduce((a, r) => a + r.s.score, 0) / top.length
+  let score = mean + destScore(d, ride, arrive, P, reasons) + tripWeather(weather, reasons)
+  if (d.region === 'near') score -= 6
+  if (ride.hours > 5) score -= (ride.hours - 5) * 5
+  if (ride.hours > LONG_RIDE_H) {
+    score -= 10
+    reasons.push({ w: 14, text: 'Đường xa, nên đi 3 ngày cho đỡ mệt' })
+  }
+
+  return {
+    id: `o:${d.id}`,
+    kind: 'overnight',
+    destId: d.id,
+    title: d.name,
+    subtitle: `2 ngày 1 đêm · ${Math.round(ride.km)} km`,
+    stops,
+    start: ask.start,
+    end: leave + ride.hours * HOUR,
+    km: ride.km * 2 + s1.km + s2.km,
+    rideMin: Math.round(ride.hours * 120) + s1.rideMin + s2.rideMin,
+    cost: sumCost([...s1.places, ...s2.places]),
+    weather,
+    reasons: topReasons(reasons),
+    score,
+  }
+}

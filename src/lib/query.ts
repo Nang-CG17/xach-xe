@@ -25,7 +25,7 @@ const STOP = new Set(
   (
     'muon di dau cho nao mot co o toi minh la va gan de thi cai chut tui em anh ban hai dua ' +
     'nay hom nay cuoi tuan gi do duoc khong ko k nha a oi voi cung nhau choi kiem tim ' +
-    'thich can noi cho~ chỗ ma lai roi nua qua rat hoi kha it nhieu duoi tren khoang tam'
+    'thich can noi ma lai roi nua qua rat hoi kha it nhieu duoi tren khoang tam'
   ).split(/\s+/),
 )
 
@@ -39,7 +39,11 @@ const PHRASES: { re: RegExp; vibes?: Vibe[]; cats?: Cat[]; slots?: Slot[]; indoo
   { re: /song ao|chup anh|check ?in|chup hinh|dep/, vibes: ['song-ao'] },
   { re: /nao nhiet|dong vui|soi dong|quay|nhon nhip/, vibes: ['nao-nhiet'] },
   { re: /thien nhien|cay xanh|trong lanh|rung|xanh mat/, vibes: ['thien-nhien'], cats: ['nature'] },
-  { re: /van hoa|lich su|bao tang|di tich|chua|nghe thuat|trien lam/, vibes: ['van-hoa'], cats: ['culture'] },
+  {
+    re: /van hoa|lich su|bao tang|di tich|chua(?! (?:biet|di|co|toi|tung|ro|nghi))|nghe thuat|trien lam/,
+    vibes: ['van-hoa'],
+    cats: ['culture'],
+  },
   { re: /ngam canh|view|ngam thanh pho|ngam song|tu tren cao/, vibes: ['ngam-canh'] },
   { re: /an uong|an gi|mon ngon|an vat|doi bung|quan an|an toi|an trua|an sang/, vibes: ['an-uong'], cats: ['food'] },
   { re: /ca ?phe|cafe|coffee|tra sua|quan nuoc|tra chieu/, cats: ['cafe'] },
@@ -50,6 +54,11 @@ const PHRASES: { re: RegExp; vibes?: Vibe[]; cats?: Cat[]; slots?: Slot[]; indoo
   { re: /ngoai troi|hong gio|picnic|cam trai|da ngoai/, indoor: false },
   { re: /vui choi|giai tri|choi game|tro choi/, cats: ['fun'] },
 ]
+
+/** Chỉ khớp nguyên từ, để "trung tâm" không bị hiểu là "rừng". */
+function wholeWords(re: RegExp): RegExp {
+  return new RegExp(`\\b(?:${re.source})\\b`)
+}
 
 function addNew<T>(list: T[], items: T[] = []) {
   for (const x of items) if (!list.includes(x)) list.push(x)
@@ -65,7 +74,7 @@ export function parseQuery(text: string): QueryHints {
 
   let rest = f
   for (const ph of PHRASES) {
-    if (ph.re.test(f)) {
+    if (wholeWords(ph.re).test(f)) {
       addNew(hints.vibes, ph.vibes)
       addNew(hints.cats, ph.cats)
       addNew(hints.slots, ph.slots)
@@ -83,7 +92,7 @@ export function parseQuery(text: string): QueryHints {
     hints.budget = Number(k[1])
     rest = rest.replace(k[0], ' ')
   } else if (/\bre\b|tiet kiem|binh dan|sinh vien|it tien|mien phi|free/.test(f)) {
-    hints.budget = /mien phi|free/.test(f) ? 30 : 120
+    hints.budget = /mien phi|free/.test(f) ? 0 : 120
   }
 
   hints.tokens = rest

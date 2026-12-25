@@ -1,0 +1,116 @@
+import { rideMinutes, roadKm } from '../lib/geo'
+import { clipStay, isOpenAt } from '../lib/hours'
+import { atHour, HOUR, startOfDay } from '../lib/time'
+import type { Ask, LatLng, Place, Slot, Stop } from '../types'
+import type { Prep } from './context'
+import { type Scored, scorePlace } from './score'
+
+const SLOT_HOUR: Record<Slot, number> = {
+  'sang-som': 5.5,
+  sang: 8,
+  trua: 11.5,
+  chieu: 14,
+  'hoang-hon': 16.75,
+  toi: 18.5,
+  khuya: 21.5,
+}
+
+const SLOT_SEQ: Slot[] = ['sang-som', 'sang', 'trua', 'chieu', 'hoang-hon', 'toi', 'khuya']
+const LUNCH = 11.75
+const DINNER = 18.25
+
+export interface Leg {
+  from: number
+  to: number
+  /** Nơi xuất phát trong ngày: tâm vùng hoặc điểm dừng cuối hôm trước. */
+  origin: LatLng
+  stayCap: number
+  day?: 1 | 2
+}
+
+export interface Schedule {
+  stops: Stop[]
+  places: Place[]
+  end: number
+  km: number
+  rideMin: number
+}
+
+/** Giờ muốn có mặt ở một chỗ, trong khung [from, to]. */
+function targetTime(p: Place, meal: number | null, { from, to }: Leg): number {
+  const day = startOfDay(from)
+  if (p.cat === 'food') return meal ?? from
+  const slots = p.best.length > 0 ? p.best : (['sang', 'chieu'] satisfies Slot[])
+  for (const slot of SLOT_SEQ) {
+    if (!slots.includes(slot)) continue
+    const at = atHour(day, SLOT_HOUR[slot])
+    if (at + HOUR <= to && at + 2.5 * HOUR >= from) return Math.max(at, from)
+  }
+  return from
+}
+
+/** Chia bữa cho các quán: bữa nào còn kịp và chưa có quán thì nhận. */
+function assignMeals(foods: Place[], { from, to }: Leg): Map<string, number> {
+  const day = startOfDay(from)
+  const meals = [atHour(day, LUNCH), atHour(day, DINNER)].filter((t) => t >= from - HOUR && t + HOUR <= to)
+  const out = new Map<string, number>()
+  for (const p of foods) {
+    const i = meals.findIndex((t) => isOpenAt(p, Math.max(t, from), p.dur))
+    const [meal] = i >= 0 ? meals.splice(i, 1) : []
+    if (meal !== undefined) out.set(p.id, Math.max(meal, from))
+  }
+  return out
+}
+
+/** Xếp các chỗ vào một khung giờ, mỗi chỗ vào buổi đẹp nhất còn kịp. Chỗ không kịp hoặc đóng cửa thì bỏ. */
+export function schedule(items: Place[], leg: Leg): Schedule {
+  const meals = assignMeals(
+    items.filter((p) => p.cat === 'food'),
+    leg,
+  )
+  const waiting = items.map((p) => ({ p, at: targetTime(p, meals.get(p.id) ?? null, leg) }))
+  const out: Schedule = { stops: [], places: [], end: leg.from, km: 0, rideMin: 0 }
+  let cur = leg.origin
+
+  while (waiting.length > 0) {
+    // Tới giờ nào thì đi chỗ hẹn giờ đó; hẹn sát nhau thì đi chỗ gần trước cho đỡ chạy lòng vòng.
+    const soonest = Math.min(...waiting.map((w) => Math.max(w.at, out.end)))
+    waiting.sort((a, b) => {
+      const lateA = Math.max(a.at, out.end) > soonest + HOUR / 2 ? 1 : 0
+      const lateB = Math.max(b.at, out.end) > soonest + HOUR / 2 ? 1 : 0
+      return lateA - lateB || (lateA ? a.at - b.at : roadKm(cur, a.p) - roadKm(cur, b.p))
+    })
+    const next = waiting.shift()
+    if (!next) break
+    const { p, at } = next
+    const km = roadKm(cur, p)
+    const min = rideMinutes(km)
+    const arrive = Math.max(out.end + min * 60_000, at)
+    const room = (leg.to - arrive) / HOUR
+    const wanted = Math.min(p.dur, leg.stayCap)
+    if (room < Math.min(wanted, 1) || !isOpenAt(p, arrive, wanted)) continue
+    const stay = Math.min(clipStay(p, arrive, wanted), room)
+    out.stops.push({ placeId: p.id, arrive, stay, ...(leg.day ? { day: leg.day } : {}) })
+    out.places.push(p)
+    out.km += km
+    out.rideMin += min
+    out.end = arrive + stay * HOUR
+    cur = p
+  }
+  return out
+}
+
+/** Xếp hạng các chỗ trong một vùng, chấm ở buổi đẹp nhất của chính nó vì lịch trình sẽ đặt nó vào buổi đó. */
+export function rankPlaces(list: Place[], at: number, ask: Ask, P: Prep): { p: Place; s: Scored }[] {
+  const out: { p: Place; s: Scored }[] = []
+  const day = startOfDay(at)
+  for (const p of list) {
+    const slot = p.best[0]
+    const when = slot ? Math.max(atHour(day, Math.max(SLOT_HOUR[slot], 6)), at) : at
+    const s = scorePlace(p, when, Math.min(p.dur, 2), ask, P) ?? scorePlace(p, atHour(day, 10), 1, ask, P)
+    // Điểm âm là chỗ đã đi rồi hoặc không ưng.
+    if (s && (s.score > 0 || P.must.has(p.id))) out.push({ p, s })
+  }
+  const first = (x: { p: Place }) => (P.must.has(x.p.id) ? 1 : 0)
+  return out.sort((a, b) => first(b) - first(a) || b.s.score - a.s.score)
+}

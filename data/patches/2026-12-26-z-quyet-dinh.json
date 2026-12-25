@@ -22,6 +22,13 @@
    "lat": 10.7235,
    "lng": 107.8447,
    "_coord": "lấy điểm Dinh Thầy Thím vì địa chỉ ghi ở gần đó, điểm cũ rơi ra ngoài biển"
+  },
+  "cong-vien-du-lich-sinh-thai-hoc-mon": {
+   "cost": [
+    0,
+    50
+   ],
+   "_conflicts": "VnExpress 2023 và mia.vn 2025 ghi vào cửa miễn phí, bảng giá trên Vexere 10/2025 ghi khoảng 30-50 nghìn. Lấy cả khoảng."
   }
  }
 }

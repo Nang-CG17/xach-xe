@@ -11,6 +11,10 @@ test('nằm giữa hai số nhà cùng bên', () => {
 test('hai bên cách nhau quá xa thì không nhận', () => {
   expect(placeOnStreet(226, [h(100, 10.75), h(400, 10.77)])).toBeNull()
 })
+test('một số nhà vẽ hai nơi thì lấy cặp gần nhau', () => {
+  const m = placeOnStreet(112, [h(86, 10.79), h(86, 10.76), h(136, 10.762)])
+  expect(m?.lat).toBeCloseTo(10.761, 3)
+})
 test('chỉ có một phía thì số phải gần', () => {
   expect(placeOnStreet(226, [h(240, 10.76)])?.label).toBe('gần số 240')
   expect(placeOnStreet(226, [h(300, 10.76)])).toBeNull()

@@ -25,14 +25,21 @@ export function placeOnStreet(num: number, houses: House[]): HouseMatch | null {
 }
 
 function between(num: number, houses: House[]): HouseMatch | null {
-  let lo: House | null = null
-  let hi: House | null = null
-  for (const h of houses) {
-    if (h.num <= num && (!lo || h.num > lo.num)) lo = h
-    if (h.num >= num && (!hi || h.num < hi.num)) hi = h
+  const below = houses.filter((h) => h.num <= num)
+  const above = houses.filter((h) => h.num >= num)
+  const loNum = Math.max(...below.map((h) => h.num))
+  const hiNum = Math.min(...above.map((h) => h.num))
+  // Một số nhà có thể được vẽ nhiều lần, có điểm vẽ nhầm chỗ: lấy cặp gần nhau nhất.
+  let best: { lo: House; hi: House; km: number } | null = null
+  for (const lo of below.filter((h) => h.num === loNum)) {
+    for (const hi of above.filter((h) => h.num === hiNum)) {
+      const km = haversine(lo, hi)
+      if (!best || km < best.km) best = { lo, hi, km }
+    }
   }
-  if (lo && hi) {
-    if (haversine(lo, hi) > MAX_SPAN_KM) return null
+  if (best) {
+    const { lo, hi, km } = best
+    if (km > MAX_SPAN_KM) return null
     const t = hi.num === lo.num ? 0 : (num - lo.num) / (hi.num - lo.num)
     return {
       lat: lo.lat + (hi.lat - lo.lat) * t,
@@ -40,7 +47,7 @@ function between(num: number, houses: House[]): HouseMatch | null {
       label: lo.num === hi.num ? `số ${lo.num}` : `giữa số ${lo.num} và ${hi.num}`,
     }
   }
-  const one = lo ?? hi
+  const one = [...below, ...above].sort((x, y) => Math.abs(x.num - num) - Math.abs(y.num - num))[0]
   if (!one || Math.abs(one.num - num) > ONE_SIDE_GAP) return null
   return { lat: one.lat, lng: one.lng, label: `gần số ${one.num}` }
 }

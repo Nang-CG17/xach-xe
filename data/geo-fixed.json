@@ -1,0 +1,18 @@
+{
+"an-vat-cho-ba-chieu": {"lat": 10.801682, "lng": 106.698818, "by": "name", "label": "Chợ Bà Chiểu (OpenStreetMap way/292075521)"},
+"cho-ba-hoa": {"lat": 10.791689, "lng": 106.647484, "by": "name", "label": "Chợ Bà Hoa (OpenStreetMap way/522958354)"},
+"dao-thanh-an": {"lat": 10.470667, "lng": 106.975295, "by": "name", "label": "Ủy ban nhân dân xã Thạnh An (OpenStreetMap way/895209263)"},
+"dia-dao-cu-chi-ben-duoc": {"lat": 11.143242, "lng": 106.462061, "by": "name", "label": "Địa đạo Bến Dược (OpenStreetMap way/973258391)"},
+"infinity-racing-vincom-thao-dien": {"lat": 10.802, "lng": 106.740614, "by": "name", "label": "Vincom Mega Mall Thảo Điền (OpenStreetMap node/11868700659)"},
+"khu-du-lich-sinh-thai-vam-sat": {"lat": 10.489441, "lng": 106.795823, "by": "name", "label": "Rừng Ngập Mặn Vàm Sát (OpenStreetMap node/4187221190)"},
+"pho-am-thuc-co-giang": {"lat": 10.762397, "lng": 106.694095, "by": "street", "label": "Cô Giang (OpenStreetMap way/408205329)"},
+"pho-am-thuc-nguoi-hoa-cho-lon": {"lat": 10.753597, "lng": 106.658571, "by": "street", "label": "Châu Văn Liêm (OpenStreetMap way/466671837)"},
+"pho-am-thuc-phan-xich-long": {"lat": 10.798927, "lng": 106.687576, "by": "street", "label": "Phan Xích Long (OpenStreetMap way/232504355)"},
+"pho-an-vat-nguyen-thuong-hien": {"lat": 10.774444, "lng": 106.683822, "by": "street", "label": "Nguyễn Thượng Hiền (OpenStreetMap way/35112836)"},
+"pho-dem-cho-lon-binh-tay": {"lat": 10.749331, "lng": 106.651068, "by": "name", "label": "Chợ Bình Tây (OpenStreetMap relation/2552505)"},
+"pho-han-sky-garden": {"lat": 10.732378, "lng": 106.706696, "by": "street", "label": "Phạm Văn Nghị (OpenStreetMap way/1027579631)"},
+"pho-nhat-le-thanh-ton": {"lat": 10.779218, "lng": 106.704659, "by": "street", "label": "Thái Văn Lung (OpenStreetMap way/211405688)"},
+"pho-oc-vinh-khanh": {"lat": 10.761841, "lng": 106.702061, "by": "street", "label": "Vĩnh Khánh (OpenStreetMap way/1408698175)"},
+"pho-sui-cao-ha-ton-quyen": {"lat": 10.758228, "lng": 106.652695, "by": "street", "label": "Đường Hà Tôn Quyền (OpenStreetMap way/409047868)"},
+"san-tap-golf-rach-chiec": {"lat": 10.81256, "lng": 106.758558, "by": "name", "label": "Sân Tập Golf Rạch Chiếc (OpenStreetMap node/9587536853)"}
+}

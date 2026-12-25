@@ -156,9 +156,29 @@ Cách ghi: `[x]` xong và đã kiểm tra, `[~]` đang làm, `[ ]` chưa làm.
 - [x] 0.2 Biome (lint và format), bộ test đầu tiên, ghim múi giờ cho test
 - [x] 0.3 Thử MQTT trong trình duyệt thật
 - [x] 0.4 Khung app: token màu sáng tối, 5 trang tải lười, thanh điều hướng, error boundary, dải báo mất mạng, biểu tượng
-- [~] 0.5 CI, repo công khai, GitHub Pages
-- [ ] 0.6 Cổng kiểm tra: link thật, phông tiếng Việt, mở lại khi mất mạng
+- [x] 0.5 CI, repo công khai, GitHub Pages: https://nang-cg17.github.io/xach-xe/
+- [x] 0.6 Cổng kiểm tra: link thật, phông tiếng Việt, mở lại khi mất mạng
 - [ ] 0.7 Tác vụ canh gác mỗi giờ: **bị chặn quyền**, xem "Vướng mắc"
+
+**Cổng giai đoạn 0: qua (26/12/2026).** Đã thử:
+- `npm run lint`, `typecheck`, `build`, `check:privacy` sạch; 12 test xanh, chạy cả với `TZ=UTC`. CI xanh, Pages lên.
+- `node scripts/browser/smoke.mjs` trên link thật, Chrome headless khổ 375×812: 5 trang mở được, không cuộn ngang, phông nạp thật (12 mặt chữ), console sạch, cắt mạng rồi tải lại vẫn lên.
+- `node scripts/browser/smoke.mjs --local`: như trên với bản build, tắt hẳn máy chủ rồi mở lại vẫn đủ 5 trang.
+- Nhìn ảnh ở 375 và 320, cả sáng và tối.
+- Chưa thử được: điện thoại thật, cài ra màn hình chính.
+
+### Giai đoạn 1: Kho dữ liệu (BƯỚC KẾ TIẾP: 1.1)
+- [ ] 1.1 Mở rộng schema: `access` cho vùng đến, `closedDays`, `geo`, `checkedAt`, `closed` cho địa điểm, định dạng sự kiện. Sửa `data/SCHEMA.md` và `src/types.ts` cùng lúc
+- [ ] 1.2 `scripts/data/merge.mjs`: gộp 5 file thô, gộp mã trùng và cặp gần trùng, gộp vùng trùng, đánh dấu "tiện đường". Phần gộp là hàm thuần, có test
+- [ ] 1.3 Thử một lô 25 chỗ với subagent, tự đối chiếu nguồn, chỉnh lại đề bài rồi mới chạy hàng loạt
+- [ ] 1.4 Xác minh nhóm bắt buộc: khoảng 35 cơ sở kinh doanh nội thành, 112 chỗ qua đêm, các chỗ bị đánh dấu ở file đi trong ngày
+- [ ] 1.5 Xác minh ghi chú đường xe máy của cả 40 vùng, kèm `access`
+- [ ] 1.6 Các chỗ còn lại: toạ độ, giờ mở cửa, ngày nghỉ
+- [ ] 1.7 Bổ sung chỗ ăn, cà phê, vùng thiếu, quận ngoài trung tâm, cắm trại
+- [ ] 1.8 Sự kiện đầu năm và mùa Tết 2027
+- [ ] 1.9 Toạ độ ba lớp: Nominatim, nguồn agent, kiểm tra tự động đúng quận hoặc tỉnh cũ
+- [ ] 1.10 `scripts/data/check.mjs` chạy trong CI, xuất `public/data/*.json` và `data/BAO-CAO.md`, script mở thử link nguồn
+- [ ] 1.11 Rút ngẫu nhiên 30 chỗ tự đối chiếu nguồn, rồi cổng kiểm tra giai đoạn 1
 
 ### Quyết định đã thêm hoặc đổi so với plan
 - **Biome thay cho ESLint + Prettier.** `typescript-eslint` chỉ hỗ trợ TypeScript dưới 6.1, dự án dùng 7.1. Biome là một gói, bắt được lỗi dùng hook sai.
@@ -175,7 +195,9 @@ Mỗi vòng: người A nghe, B gửi tin giữ lại, C vào sau đọc tin. Ch
 ### Bẫy đã gặp
 - Tailwind 4: `--color-*: initial` phải đứng TRƯỚC khối khai báo token màu. Đứng sau là mất hết màu mà build vẫn sạch, nhìn ảnh chụp mới thấy.
 - Ở 320px năm nhãn thanh dưới chỉ vừa khi chia bề rộng theo nội dung (`flex-auto`), chia đều là đè chữ.
+- Khung trình duyệt trong app Claude KHÔNG chạy được service worker (báo "unknown error when fetching the script") dù bản build đúng. Muốn thử PWA, mất mạng hay hai người chơi thì dùng `scripts/browser/cdp.mjs` (Chrome headless, hồ sơ tạm, không thêm thư viện). Tuỳ chọn `isolated: true` mở một người dùng riêng.
 - Script chạy trong khung trình duyệt giới hạn 45 giây.
+- Lệnh cắt mạng của DevTools có thể không áp lên service worker, nên mục mất mạng phải thử bằng cách tắt hẳn máy chủ (`--local`).
 
 ### Vướng mắc
 - **Tác vụ canh gác mỗi giờ:** đã gọi công cụ tạo tác vụ một lần, chế độ tự động từ chối. Không lách. Hệ quả: hết hạn mức hoặc session dừng thì việc không tự chạy tiếp, chủ dự án cần mở lại session. Muốn có thì chủ dự án tự cho phép công cụ tạo tác vụ hẹn giờ. `scripts/work/heartbeat.mjs` vẫn được ghi đều để tác vụ này dùng nếu sau này được tạo.

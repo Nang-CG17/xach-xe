@@ -196,7 +196,7 @@ Cách ghi: `[x]` xong và đã kiểm tra, `[~]` đang làm, `[ ]` chưa làm.
 - Chưa thử được: điện thoại thật. Chưa ai tới tận nơi hay gọi điện cho chỗ nào.
 
 ### Giai đoạn 3: Bốc kèo và trang lịch trình (việc kế tiếp, bắt đầu từ 3.1)
-- [ ] 3.1 `src/store/`: zustand cộng `idb-keyval`, có số phiên bản và hàm chuyển đổi, bọc `try/catch`. Lưu nơi ở, giao diện sáng tối, kèo đang mở, kèo đã chốt, lượt đổi. Test phần chuyển đổi và lúc máy không cho lưu
+- [x] 3.1 `src/store/`: zustand cộng `idb-keyval`, có số phiên bản và hàm chuyển đổi, bọc `try/catch`. Lưu nơi ở, giao diện sáng tối, kèo đang mở, kèo đã chốt, lượt đổi. Test phần chuyển đổi và lúc máy không cho lưu
 - [ ] 3.2 Màn hình chọn khu lần đầu và mục tương ứng trong Cài đặt (chọn trong `AREAS` hoặc dùng vị trí hiện tại, chỉ lưu trên máy)
 - [ ] 3.3 Màn hình chọn nhanh: rảnh bao lâu, đi lúc nào, đi với ai, tâm trạng, ngân sách, câu gõ tự do. Có mặc định hợp lý. Tham số dev `?now=` và `?wx=`
 - [ ] 3.4 Ba thẻ kèo: lật thẻ, thời tiết điền sau, giá bằng `fmtKeoCost`, lý do, bộ đếm 3 lượt đổi, đủ trạng thái rỗng, đang tải, lỗi, mất mạng
@@ -239,4 +239,5 @@ Mỗi vòng: người A nghe, B gửi tin giữ lại, C vào sau đọc tin. Ch
 - Lệnh cắt mạng của DevTools có thể không áp lên service worker, nên mục mất mạng phải thử bằng cách tắt hẳn máy chủ (`--local`).
 
 ### Vướng mắc
+- **Mở session con khi xong giai đoạn 2:** app từ chối vì chỉ nhận lệnh mở session do chính chủ dự án gõ. Không lách, làm tiếp trong session đang chạy và ghi tiến độ đều ở mục này để session nào cũng nối tiếp được.
 - **Tác vụ canh gác mỗi giờ:** đã gọi công cụ tạo tác vụ một lần, chế độ tự động từ chối. Không lách. Hệ quả: hết hạn mức hoặc session dừng thì việc không tự chạy tiếp, chủ dự án cần mở lại session. Muốn có thì chủ dự án tự cho phép công cụ tạo tác vụ hẹn giờ. `scripts/work/heartbeat.mjs` vẫn được ghi đều để tác vụ này dùng nếu sau này được tạo.

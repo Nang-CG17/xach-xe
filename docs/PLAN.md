@@ -158,7 +158,7 @@ Cách ghi: `[x]` xong và đã kiểm tra, `[~]` đang làm, `[ ]` chưa làm.
 - [x] 0.4 Khung app: token màu sáng tối, 5 trang tải lười, thanh điều hướng, error boundary, dải báo mất mạng, biểu tượng
 - [x] 0.5 CI, repo công khai, GitHub Pages: https://nang-cg17.github.io/xach-xe/
 - [x] 0.6 Cổng kiểm tra: link thật, phông tiếng Việt, mở lại khi mất mạng
-- [ ] 0.7 Tác vụ canh gác mỗi giờ: **bị chặn quyền**, xem "Vướng mắc"
+- [-] 0.7 Tác vụ canh gác mỗi giờ: bị chặn quyền lúc đó, giờ bỏ vì app đã làm xong
 
 **Cổng giai đoạn 0: qua (26/12/2026).** Đã thử:
 - `npm run lint`, `typecheck`, `build`, `check:privacy` sạch; 12 test xanh, chạy cả với `TZ=UTC`. CI xanh, Pages lên.
@@ -277,14 +277,14 @@ Cách ghi: `[x]` xong và đã kiểm tra, `[~]` đang làm, `[ ]` chưa làm.
 - [x] 8.2 `scripts/weekly/apply.ts`: nhận file vá, chạy mọi kiểm tra, dựng lại dữ liệu, hỏng thì trả lại như cũ; `publish.ts`: đẩy, chờ CI, CI đỏ hai lần thì tự đảo ngược, xanh thì thử link thật
 - [x] 8.3 `scripts/weekly/HUONG-DAN.md`: hướng dẫn tự chứa cho lượt chạy hằng tuần
 - [x] 8.4 Chạy tay một vòng thật theo đúng hướng dẫn, ghi kết quả (commit `98c14b2`)
-- [~] 8.5 **Chưa có lịch.** Gọi công cụ tạo lịch thứ 5 lúc 20:00 đúng một lần; bị từ chối thì ghi lại và báo
+- [x] 8.5 Lịch thứ 5 lúc 20:00: tác vụ `xach-xe-cap-nhat-tuan`, tạo ngày 26/12/2026 sau khi chủ dự án đồng ý. Chưa tự chạy lần nào, lượt đầu là 31/12/2026
 
-**Cổng giai đoạn 8 (26/12/2026): vòng chạy tay qua, lịch tự động chưa có.**
+**Cổng giai đoạn 8 (26/12/2026): vòng chạy tay qua, đã có lịch, chưa thấy lịch tự chạy.**
 - Lượt đầu: soát 29 chỗ (2 chỗ có sửa: giá phố Nhật, giờ Hội quán Vàm Cỏ), 9 sự kiện coi lại (3 có sửa), 5 sự kiện mới, 6 dòng tin, không chỗ nào đóng cửa. Lên link thật lúc CI xanh, bài thử link thật đạt 50 mục.
 - Tự mở lại 5 nguồn soát chỗ và nguồn của mọi sự kiện mới hay có đổi. Bỏ 1 thay đổi ngày không đọc được nguồn (Lễ hội Tết Việt), bỏ 1 khung giờ không có trong bài (Hò Dô), sửa ngày cuối của 2 buổi đếm ngược.
 - Các cổng đã chặn thật: thiếu giờ, khu vực không có ranh giới, thư mục có việc dở. Đường lùi thử trong một kho giả với CI luôn đỏ: chạy lại một lần rồi tự đảo ngược, dữ liệu về y như cũ.
 - **Chưa rõ, tuần sau coi tiếp:** quán cơm Ba Tâm (một trang ghi đã đóng), giờ cơm gà Phước Thành (trang của quán ghi chỉ bán tới trưa, ba trang khác ghi tới tối), ngày Lễ hội Tết Việt.
-- **Lịch thứ 5 lúc 20:00:** gọi công cụ một lần, bị bộ kiểm tra của chế độ tự động từ chối. Không gọi lại, không làm cách khác. Chủ dự án tự tạo nếu muốn; chưa tạo thì chạy tay theo `scripts/weekly/HUONG-DAN.md`.
+- **Lịch thứ 5 lúc 20:00:** lần gọi đầu bị bộ kiểm tra của chế độ tự động từ chối; chủ dự án đồng ý rồi gọi lại thì được. App tự lệch vài phút (khoảng 20:03). Chỉ chạy khi app Claude mở và máy thức, trễ quá 7 ngày thì bỏ lượt. Thư mục có việc dở thì lượt đó dừng, nên đừng để thay đổi chưa commit qua tối thứ 5. Chạy tay vẫn theo `scripts/weekly/HUONG-DAN.md`.
 
 ### Giai đoạn 9: Nghiệm thu
 - [x] 9.0 Sửa lỗi lòi ra lúc nghiệm thu: ngày nắng 41 độ, kèo đi xa và qua đêm vẫn xếp trekking lúc 10:25, thác lúc 14:00 (luật né nắng gắt, mưa to trước đó chỉ áp cho kèo trong thành phố). Giờ chỗ phơi nắng dời qua 15:30 hoặc bỏ, leo núi xét theo giờ giữa chuyến, chỗ người dùng tự chọn thì giữ. Test mô phỏng 500 lượt có thêm luật này; tắt luật thì test đỏ.
@@ -292,11 +292,11 @@ Cách ghi: `[x]` xong và đã kiểm tra, `[~]` đang làm, `[ ]` chưa làm.
 - [x] 9.2 Mất mạng, hai người chơi, bàn phím, nền tối trên link thật
 - [x] 9.3 Báo cáo cuối
 
-**Cổng giai đoạn 9 (26/12/2026, link thật, commit `47fcd7b`): phần app đạt, phần hẹn giờ không đạt.**
+**Cổng giai đoạn 9 (26/12/2026, link thật, commit `47fcd7b`): phần app đạt, lịch hằng tuần tạo sau đó cùng ngày.**
 - Bài thử hồi quy 50 mục đạt: bốc kèo, khám phá, chơi chung hai máy, hộ chiếu, mất mạng, khổ 768 và 1280, console sạch.
 - Né mưa nắng: 4 lượt bốc với dự báo thật và ba kiểu trời giả (mưa 95%, khô, nắng 41 độ). Mưa thì 0 trên 11 chặng ở ngoài trời, trời khô thì 8 trên 13. Nắng 41 độ thì không chặng ngoài trời nào tới trong khoảng 10:00 đến 15:30.
 - Chơi chung hai máy đủ 14 mục, bàn phím đủ 9 mục. Đường lui khi chặn phòng và chuyền máy thử ở commit `98c14b2`, trước bản sửa né nắng.
-- **Không đạt:** tác vụ hằng tuần và tác vụ canh gác đều chưa tạo được (chế độ tự động từ chối). Canh gác chưa từng tồn tại nên không có gì để xoá.
+- **Không đạt lúc nghiệm thu:** tác vụ hằng tuần và tác vụ canh gác bị chế độ tự động từ chối. Lịch hằng tuần đã tạo được sau đó (8.5). Canh gác chưa từng tồn tại và không cần nữa.
 - **Chưa thử được:** điện thoại thật, Safari thật, sóng di động chập chờn, trình đọc màn hình thật.
 
 ### Quyết định đã thêm hoặc đổi so với plan
@@ -378,4 +378,4 @@ Mỗi vòng: người A nghe, B gửi tin giữ lại, C vào sau đọc tin. Ch
 
 ### Vướng mắc
 - **Mở session con khi xong giai đoạn 2:** app từ chối vì chỉ nhận lệnh mở session do chính chủ dự án gõ. Không lách, làm tiếp trong session đang chạy và ghi tiến độ đều ở mục này để session nào cũng nối tiếp được.
-- **Tác vụ canh gác mỗi giờ:** đã gọi công cụ tạo tác vụ một lần, chế độ tự động từ chối. Không lách. Hệ quả: hết hạn mức hoặc session dừng thì việc không tự chạy tiếp, chủ dự án cần mở lại session. Muốn có thì chủ dự án tự cho phép công cụ tạo tác vụ hẹn giờ. `scripts/work/heartbeat.mjs` vẫn được ghi đều để tác vụ này dùng nếu sau này được tạo.
+- **Tác vụ canh gác mỗi giờ:** chế độ tự động từ chối, không lách. App đã xong nên bỏ, không tạo nữa.

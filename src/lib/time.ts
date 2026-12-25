@@ -137,6 +137,18 @@ export interface DayOption {
 }
 
 /** Các ngày để chọn: hôm nay, mai, và hai ngày cuối tuần sắp tới. */
+export function dayOption(ms: number, now: number): DayOption {
+  const s = startOfDay(ms)
+  const d = new Date(s)
+  const name = fmtDay(s, now)
+  return {
+    key: String(s),
+    label: /^(Thứ|Chủ)/.test(name) ? WEEKDAY[d.getDay()] : name,
+    sub: `${d.getDate()}/${d.getMonth() + 1}`,
+    dayMs: s,
+  }
+}
+
 export function dayOptions(now: number): DayOption[] {
   const out: DayOption[] = []
   const seen = new Set<number>()
@@ -144,14 +156,7 @@ export function dayOptions(now: number): DayOption[] {
     const s = startOfDay(ms)
     if (seen.has(s)) return
     seen.add(s)
-    const d = new Date(s)
-    out.push({
-      key: String(s),
-      label:
-        fmtDay(s, now).startsWith('Thứ') || fmtDay(s, now).startsWith('Chủ') ? WEEKDAY[d.getDay()] : fmtDay(s, now),
-      sub: `${d.getDate()}/${d.getMonth() + 1}`,
-      dayMs: s,
-    })
+    out.push(dayOption(s, now))
   }
   push(now)
   push(now + DAY)

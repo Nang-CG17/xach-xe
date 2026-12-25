@@ -1,8 +1,8 @@
 import 'leaflet/dist/leaflet.css'
 import { divIcon, type LatLngBounds, type Map as LeafletMap, latLngBounds } from 'leaflet'
 import { X } from 'lucide-react'
-import { useEffect, useRef, useState } from 'react'
-import { AttributionControl, MapContainer, Marker, TileLayer, useMapEvents, ZoomControl } from 'react-leaflet'
+import { type RefObject, useEffect, useRef, useState } from 'react'
+import { AttributionControl, MapContainer, Marker, TileLayer, useMap, useMapEvents, ZoomControl } from 'react-leaflet'
 import { TILES } from '../../lib/tiles'
 import type { LatLng } from '../../types'
 import { cluster } from './cluster'
@@ -33,6 +33,7 @@ export default function PlacesMap({ items, center, sig, filtered, now, showKm }:
   const pick = useExplore((s) => s.pick)
   const camera = useExplore((s) => s.camera)
   const shown = items.filter((x) => picked.includes(x.place.id))
+  const card = useRef<HTMLDivElement>(null)
   const start = camera ?? { center, zoom: 12 }
   return (
     <div>
@@ -47,10 +48,14 @@ export default function PlacesMap({ items, center, sig, filtered, now, showKm }:
         <TileLayer {...TILES} />
         <ZoomControl zoomInTitle="Phóng to" zoomOutTitle="Thu nhỏ" />
         <AttributionControl prefix={false} position="topright" />
+        <KeepInSight picked={picked} items={items} card={card} />
         <Dots items={items} sig={sig} picked={picked} onPick={pick} />
       </MapContainer>
       {shown.length > 0 ? (
-        <div className="fixed inset-x-0 bottom-nav z-[1000] mx-auto max-h-[50dvh] max-w-app space-y-2 overflow-y-auto overscroll-contain rounded-t-sheet border-t-2 border-line-strong bg-bg p-2">
+        <div
+          ref={card}
+          className="fixed inset-x-0 bottom-nav z-[1000] mx-auto max-h-[40dvh] max-w-app space-y-2 overflow-y-auto overscroll-contain rounded-t-sheet border-t-2 border-line-strong bg-bg p-2"
+        >
           <div className="flex items-center justify-between pl-2">
             <p role="status" className="font-semibold">
               {shown.length > 1 ? `${shown.length} chỗ sát nhau` : 'Chỗ bạn vừa chọn'}
@@ -71,6 +76,33 @@ export default function PlacesMap({ items, center, sig, filtered, now, showKm }:
       ) : null}
     </div>
   )
+}
+
+interface RevealProps {
+  picked: string[]
+  items: Item[]
+  card: RefObject<HTMLDivElement | null>
+}
+
+/** Thẻ vừa hiện mà che mất chấm đã chọn thì dời bản đồ cho chấm lên giữa khoảng còn thấy. Đóng thẻ thì trả bàn phím về bản đồ. */
+function KeepInSight({ picked, items, card }: RevealProps) {
+  const map = useMap()
+  const had = useRef(false)
+  useEffect(() => {
+    if (picked.length === 0) {
+      if (had.current && document.activeElement === document.body) map.getContainer().focus({ preventScroll: true })
+      had.current = false
+      return
+    }
+    had.current = true
+    const at = items.find((x) => x.place.id === picked[0])?.place
+    if (!at || !card.current) return
+    const top = map.getContainer().getBoundingClientRect().top
+    const cover = card.current.getBoundingClientRect().top
+    const y = top + map.latLngToContainerPoint([at.lat, at.lng]).y
+    if (y > cover - 32) map.panBy([0, y - (Math.max(top, 0) + cover) / 2])
+  }, [picked, items, card, map])
+  return null
 }
 
 const icon = (count: number, on: boolean) =>

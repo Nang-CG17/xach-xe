@@ -1,6 +1,6 @@
 import { Heart, List, Map as MapIcon, Plus, Search, SlidersHorizontal, X } from 'lucide-react'
 import { lazy, Suspense, useDeferredValue, useState } from 'react'
-import { Link } from 'react-router-dom'
+import { Link, useNavigate } from 'react-router-dom'
 import { useNow } from '../../lib/clock'
 import { HCM_CENTER } from '../../lib/geo'
 import { useOnline } from '../../lib/useOnline'
@@ -42,7 +42,8 @@ export default function ExplorePage() {
   if (status === 'error') return <CatalogError />
 
   const items = explore(spots.values(), settled, { home, wishlist, hidden }, now)
-  const chips = activeFilters(filter, dests)
+  // Nút Muốn đi ở trên đã tự nói rồi, khỏi hiện thêm một viên nữa.
+  const chips = activeFilters(filter, dests).filter((c) => c.key !== 'mine' || filter.mine !== 'wish')
   const onlyWish = filter.mine === 'wish'
 
   return (
@@ -54,7 +55,11 @@ export default function ExplorePage() {
           className="whitespace-nowrap"
           onClick={() => setView(view === 'map' ? 'list' : 'map')}
         >
-          {view === 'map' ? <List size={20} aria-hidden="true" /> : <MapIcon size={20} aria-hidden="true" />}
+          {view === 'map' ? (
+            <List size={20} aria-hidden="true" className="max-[359px]:hidden" />
+          ) : (
+            <MapIcon size={20} aria-hidden="true" className="max-[359px]:hidden" />
+          )}
           {view === 'map' ? 'Danh sách' : 'Bản đồ'}
         </Button>
       </div>
@@ -123,7 +128,14 @@ export default function ExplorePage() {
         <>
           <div className="flex items-center justify-between gap-4">
             <p role="status" className="text-ink-soft tabular-nums">
-              {items.length} chỗ{view === 'map' ? '' : settled.text.trim() ? ', khớp nhất trước' : ', gần nhất trước'}
+              {items.length} chỗ
+              {view === 'map'
+                ? ''
+                : settled.text.trim()
+                  ? ', khớp nhất trước'
+                  : home
+                    ? ', gần nhất trước'
+                    : ', gần trung tâm trước'}
             </p>
             <Link
               to="/them-cho"
@@ -146,13 +158,13 @@ export default function ExplorePage() {
                   showKm={home !== null}
                 />
               </Suspense>
-              <p className="text-ink-soft">Vị trí là ước chừng. Muốn tới đúng chỗ thì bấm chỉ đường.</p>
+              <p className="text-ink-soft">Vị trí là ước chừng. Muốn tới đúng chỗ thì mở nó ra rồi bấm Chỉ đường.</p>
             </>
           ) : (
             <>
               <ul className="space-y-3">
                 {items.slice(0, limit).map((item) => (
-                  <li key={item.place.id} className="lazy-row">
+                  <li key={item.place.id} data-row={item.place.id} className="lazy-row">
                     <PlaceCard item={item} now={now} showKm={home !== null} />
                   </li>
                 ))}
@@ -194,13 +206,26 @@ const EMPTY: Partial<Record<Filter['mine'], string>> = {
 /** Không có gì để hiện: nói vì sao và cho lối ra. */
 function Nothing({ filter }: { filter: Filter }) {
   const reset = useExplore((s) => s.reset)
+  const navigate = useNavigate()
+  const onlyText = countFilters(filter) === 0
   const alone = filter.text.trim() === '' && countFilters(filter) === 1 ? EMPTY[filter.mine] : undefined
   return (
-    <div role="status" className="space-y-3 rounded-card border border-line bg-surface p-4">
-      <p>{alone ?? 'Không có chỗ nào khớp hết. Thử bớt một điều kiện xem.'}</p>
+    <div role="status" className="flex flex-col items-start gap-3 rounded-card border border-line bg-surface p-4">
+      <p>
+        {alone ??
+          (onlyText
+            ? 'Mình chưa biết chỗ nào như vậy. Thử gõ ngắn lại xem.'
+            : 'Không có chỗ nào khớp hết. Thử bớt một điều kiện xem.')}
+      </p>
       <Button variant="secondary" onClick={reset}>
-        {alone ? 'Dạo hết các chỗ' : 'Bỏ lọc'}
+        {alone ? 'Dạo hết các chỗ' : onlyText ? 'Xoá chữ đang tìm' : 'Bỏ lọc'}
       </Button>
+      {filter.mine === 'custom' || filter.text.trim() ? (
+        <Button variant="secondary" onClick={() => navigate('/them-cho')}>
+          <Plus size={20} aria-hidden="true" />
+          Tự thêm chỗ này
+        </Button>
+      ) : null}
     </div>
   )
 }

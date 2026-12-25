@@ -2,13 +2,14 @@ import { TriangleAlert } from 'lucide-react'
 import { useState } from 'react'
 import { useNavigate, useParams } from 'react-router-dom'
 import { briefFor, buildAround } from '../../engine'
+import { parseDay } from '../../engine/context'
+import type { Catalog } from '../../lib/catalog'
 import { getNow, useNow } from '../../lib/clock'
-import { isOpenAt } from '../../lib/hours'
 import { fmtDay, fmtTime } from '../../lib/time'
-import { useCatalog } from '../../store/catalog'
+import { type Spot, useCatalog } from '../../store/catalog'
 import { useUser } from '../../store/user'
 import { useWeather } from '../../store/weather'
-import type { Ask, Keo, Place, Span } from '../../types'
+import type { Ask, Home, Keo } from '../../types'
 import { BackButton } from '../../ui/BackButton'
 import { Button } from '../../ui/Button'
 import { CatalogError } from '../../ui/CatalogError'
@@ -18,30 +19,22 @@ import { HomePicker } from '../home/HomePicker'
 import { planPath } from '../itinerary/plan'
 import { KeoCard } from '../keo/KeoCard'
 import { QuickForm } from '../keo/QuickForm'
+import { whenOptions } from '../keo/quick'
 import { reasonsFor, roundCtx } from '../keo/round'
-import { asPlace } from './filter'
-
-const SPANS: Record<'city' | 'near' | 'far', Span[]> = {
-  city: ['short', 'half', 'day'],
-  near: ['day', 'overnight'],
-  far: ['overnight'],
-}
+import { eventDays, firstFit, fits, openDays, spansFor } from './around'
+import { asPlace, isEvent } from './filter'
+import { openLabel } from './labels'
 
 /** Dựng một kèo có chắc chỗ này trong đó. */
 export default function AroundPage() {
   const { id = '' } = useParams()
   const navigate = useNavigate()
-  const now = useNow()
   const ready = useUser((s) => s.ready)
   const data = useUser((s) => s.data)
   const update = useUser((s) => s.update)
   const catalog = useCatalog((s) => s.catalog)
   const spots = useCatalog((s) => s.spots)
-  const dests = useCatalog((s) => s.dests)
   const status = useCatalog((s) => s.status)
-  const weather = useWeather(data.home, catalog)
-  const [result, setResult] = useState<{ ask: Ask; keo: Keo | null } | null>(null)
-  const [editing, setEditing] = useState(true)
 
   if (!ready || status === 'loading') return <PageSkeleton />
   if (status === 'error' || !catalog) return <CatalogError />
@@ -55,7 +48,7 @@ export default function AroundPage() {
       </div>
     )
   }
-  const { home, plans } = data
+  const { home } = data
   const place = asPlace(spot)
   if (!home) {
     return (
@@ -68,45 +61,90 @@ export default function AroundPage() {
     )
   }
 
+  return <Around key={id} spot={spot} home={home} catalog={catalog} />
+}
+
+function Around({ spot, home, catalog }: { spot: Spot; home: Home; catalog: Catalog }) {
+  const navigate = useNavigate()
+  const now = useNow()
+  const data = useUser((s) => s.data)
+  const update = useUser((s) => s.update)
+  const spots = useCatalog((s) => s.spots)
+  const dests = useCatalog((s) => s.dests)
+  const weather = useWeather(home, catalog)
+  const place = asPlace(spot)
+  const back = `/cho/${encodeURIComponent(place.id)}`
+
+  const build = (ask: Ask): Keo | null =>
+    buildAround(`p:${place.id}`, ask, { ...roundCtx(catalog, data, home, weather.data, getNow()), seen: [] })
+  /** Những ngày đi được, và lựa chọn đầu tiên chắc chắn tới lúc chỗ này mở. */
+  const [{ days, spans, best }] = useState(() => {
+    const at = getNow()
+    const days = isEvent(spot) ? eventDays(parseDay(spot.start), parseDay(spot.end), at) : openDays(place, at)
+    const spans = spansFor(place).filter((s) => whenOptions(s, at, days).length > 0)
+    const last = data.round?.ask
+    return { days, spans, best: firstFit({ place, spans, days, now: at }, last?.who ?? 'doi', last?.span, build) }
+  })
+  const [result, setResult] = useState<{ ask: Ask; keo: Keo | null } | null>(null)
+  const [editing, setEditing] = useState(true)
+
   const draw = (ask: Ask) => {
-    const keo = buildAround(`p:${id}`, ask, { ...roundCtx(catalog, data, home, weather.data, getNow()), seen: [] })
-    setResult({ ask, keo })
+    setResult({ ask, keo: build(ask) })
     setEditing(false)
     window.scrollTo(0, 0)
   }
   const keo = result?.keo
+  const other =
+    best && best.start !== result?.ask.start ? (
+      <Button variant="secondary" className="w-full" onClick={() => draw(best)}>
+        Đi {fmtDay(best.start, now).toLowerCase()} lúc {fmtTime(best.start)} thì được
+      </Button>
+    ) : null
 
   if (editing || !result || !keo) {
+    const failed = result && !keo && !editing
     return (
       <div className="space-y-6">
         <header>
-          <BackButton fallback={`/cho/${id}`} />
-          <h1 className="text-h1 font-bold text-balance">Đi {place.name}</h1>
+          <BackButton fallback={back} />
+          <h1 ref={focusOnShow} tabIndex={-1} className="text-h1 font-bold text-balance outline-none">
+            Đi {place.name}
+          </h1>
+          {isEvent(spot) ? <p className="mt-1 text-ink-soft">{openLabel(place, spot, now).text}</p> : null}
         </header>
-        {result && !keo && !editing ? (
-          <p role="alert" className="rounded-card border-2 border-warn bg-surface p-4">
-            Lúc đó chưa ghép được kèo có chỗ này. Thử ngày khác hoặc đi lâu hơn chút nha.
-          </p>
+        {failed || !best ? (
+          <div role="alert" className="space-y-3 rounded-card border-2 border-warn bg-surface p-4">
+            <p>
+              {best
+                ? 'Lúc đó không kịp ghé chỗ này, hoặc nó đang đóng cửa.'
+                : 'Mấy ngày tới mình chưa tìm được giờ nào hợp để tới đây từ khu của bạn.'}
+            </p>
+            {failed ? other : null}
+          </div>
         ) : null}
-        <QuickForm
-          brief
-          spans={SPANS[place.dest === null || place.region === 'hcm' ? 'city' : place.region]}
-          last={result?.ask ?? data.round?.ask ?? null}
-          resume={result !== null}
-          disabled={false}
-          onSubmit={draw}
-        />
+        {spans.length > 0 ? (
+          <QuickForm
+            key={result ? 'sua' : 'moi'}
+            brief
+            spans={spans}
+            days={days}
+            last={result?.ask ?? best ?? data.round?.ask ?? null}
+            resume={result !== null || best !== null}
+            disabled={false}
+            onSubmit={draw}
+          />
+        ) : null}
       </div>
     )
   }
 
   const at = keo.destId ? dests.get(keo.destId) : place
   const brief = at ? briefFor(keo, at, weather.data) : null
-  const warning = warn(keo, place)
+  const arrive = keo.stops.find((s) => s.placeId === place.id)?.arrive ?? keo.start
   return (
     <div className="space-y-4">
       <header>
-        <BackButton fallback={`/cho/${id}`} />
+        <BackButton fallback={back} />
         <h1 ref={focusOnShow} tabIndex={-1} className="text-h1 font-bold text-balance outline-none">
           Kèo có {place.name}
         </h1>
@@ -114,12 +152,15 @@ export default function AroundPage() {
           {fmtDay(keo.start, now)}, xách xe đi lúc {fmtTime(keo.start)}.
         </p>
       </header>
-      {warning ? (
-        <p role="alert" className="flex items-start gap-2 rounded-card border-2 border-warn bg-surface p-4">
-          <TriangleAlert size={20} aria-hidden="true" className="mt-0.5 shrink-0 text-warn" />
-          {warning}
-        </p>
-      ) : null}
+      {fits(keo, place) ? null : (
+        <div role="alert" className="space-y-3 rounded-card border-2 border-warn bg-surface p-4">
+          <p className="flex items-start gap-2">
+            <TriangleAlert size={20} aria-hidden="true" className="mt-0.5 shrink-0 text-warn" />
+            Tới lúc {fmtTime(arrive)} có thể chỗ này không mở.
+          </p>
+          {other}
+        </div>
+      )}
       <ul>
         <KeoCard
           keo={keo}
@@ -138,7 +179,7 @@ export default function AroundPage() {
       <div className="sticky bottom-nav -mx-4 bg-bg px-4 py-3">
         <Button
           onClick={() => {
-            update({ plans: [{ keo, savedAt: getNow(), status: 'planned' }, ...plans] })
+            update({ plans: [{ keo, savedAt: getNow(), status: 'planned' }, ...data.plans] })
             navigate(planPath(keo), { replace: true })
           }}
         >
@@ -147,13 +188,4 @@ export default function AroundPage() {
       </div>
     </div>
   )
-}
-
-/** Người dùng đã chọn đích danh nên vẫn dựng kèo, nhưng giờ không hợp thì phải nói. */
-function warn(keo: Keo, place: Place): string | null {
-  const stop = keo.stops.find((s) => s.placeId === place.id)
-  if (!stop) return `Giờ này không ghép được ${place.name} vào kèo. Đổi giờ đi thử xem.`
-  if (!isOpenAt(place, stop.arrive, stop.stay))
-    return `Tới lúc ${fmtTime(stop.arrive)} có thể chỗ này không mở. Đổi giờ đi cho chắc.`
-  return null
 }

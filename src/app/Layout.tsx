@@ -5,12 +5,14 @@ import { BottomNav } from './BottomNav'
 import { ErrorBoundary } from './ErrorBoundary'
 import { OfflineBar } from './OfflineBar'
 import { SaveWarning } from './SaveWarning'
+import { useFocusRescue } from './useFocusRescue'
 import { useScrollMemory } from './useScrollMemory'
 
 /** Khung chung: dải báo mất mạng, nội dung trang, thanh điều hướng dưới. */
 export function Layout() {
   const { pathname } = useLocation()
   useScrollMemory()
+  useFocusRescue()
   return (
     <div className="min-h-dvh pt-safe">
       <OfflineBar />

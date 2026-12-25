@@ -74,6 +74,7 @@ const LOCAL = /^(Trời|Đẹp nhất|Dễ mưa)/
 
 /** Lý do đáng kể của những chỗ nổi bật trong lịch trình. Sự kiện thì nói rõ tên. */
 export function highlights(top: { p: Place; s: Scored }[]): Reason[] {
+  if (top.length === 0) return []
   const names = top.map(({ p }) => p.name).slice(0, 2)
   const out = top
     .slice(0, 2)
@@ -93,20 +94,22 @@ export function buildTrip(d: Destination, ask: Ask, P: Prep): Keo | null {
   const ranked = rankPlaces(list, arrive, ask, P)
   const foods = ranked.filter((r) => r.p.cat === 'food').slice(0, 1)
   const pool = ranked.filter((r) => r.p.cat !== 'food' && !isCamping(r.p))
-  if (pool.length === 0) return null
+  const forced = P.must.size > 0
+  if (pool.length === 0 && !forced) return null
   const sch = scheduleWithSpares(
     [...pool.slice(0, 3), ...foods].map((r) => r.p),
     pool.slice(3, 9).map((r) => r.p),
     { from: arrive, to: leaveBy, origin: d, stayCap: 2.5 },
     5,
+    P.must,
   )
   // Chỉ chấm và nêu lý do theo những chỗ thật sự có trong lịch.
   const others = pool.filter((r) => sch.places.includes(r.p)).slice(0, 3)
-  if (others.length === 0) return null
+  if (sch.stops.length === 0 || (others.length === 0 && !forced)) return null
 
   const reasons: Reason[] = highlights(others)
   const weather = briefAt(P.ctx.weather, d, arrive, sch.end)
-  const mean = others.reduce((a, r) => a + r.s.score, 0) / others.length
+  const mean = others.reduce((a, r) => a + r.s.score, 0) / (others.length || 1)
   let score = mean + destScore(d, arrive, P, reasons) + tripWeather(weather, reasons)
   if (ride.hours > 1.5) score -= (ride.hours - 1.5) * 5
   if (sch.stops.length < 2) score -= 12

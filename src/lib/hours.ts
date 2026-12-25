@@ -20,7 +20,12 @@ const USUAL: Record<Exclude<Cat, 'food'>, [number, number]> = {
   fun: [9, 21],
 }
 
-type Timed = Pick<Place, 'open' | 'cat' | 'best'> & { tags?: string[]; indoor?: Place['indoor']; dur?: number }
+type Timed = Pick<Place, 'open' | 'cat' | 'best'> & {
+  hours?: string | null
+  tags?: string[]
+  indoor?: Place['indoor']
+  dur?: number
+}
 
 const HIKE_TAG = /^(leo núi|trekking|leo bậc)/i
 /** Không có giờ quy định thì cũng phải xuống núi trước khi tối. */
@@ -53,6 +58,24 @@ export function hoursFor(p: Timed): Hours {
 
 const EPS = 0.01
 
+const TWO_SPANS = /(\d{1,2}):(\d\d)[-–](\d{1,2}):(\d\d),\s*(\d{1,2}):(\d\d)[-–](\d{1,2}):(\d\d)/
+const breaks = new Map<string, [number, number] | null>()
+
+/** Giờ nghỉ giữa ngày, đọc từ câu giờ mở cửa dạng "07:30-11:30, 13:30-16:30". Null là mở suốt hoặc không rõ. */
+export function breakOf({ open, hours }: Timed): [number, number] | null {
+  if (!open || !hours) return null
+  const key = `${open.join()}|${hours}`
+  const known = breaks.get(key)
+  if (known !== undefined) return known
+  const n = TWO_SPANS.exec(hours)?.slice(1).map(Number)
+  const at = (i: number) => (n?.[i] ?? 0) + (n?.[i + 1] ?? 0) / 60
+  // Hai đầu phải khớp với giờ mở và đóng chung, không thì hai khoảng đó đang nói chuyện khác.
+  const fits = n && Math.abs(at(0) - open[0]) < EPS && Math.abs(at(6) - open[1]) < EPS && at(2) < at(4)
+  const out: [number, number] | null = fits ? [at(2), at(4)] : null
+  breaks.set(key, out)
+  return out
+}
+
 /** Ở lại được ít nhất 45 phút, hoặc 60% thời lượng dự kiến, thì mới coi là kịp. Leo núi thì phải gần đủ cả chuyến. */
 export function minStay(p: Timed, stayH: number): number {
   if (isHike(p)) return (p.dur ?? stayH) * 0.8
@@ -76,7 +99,10 @@ export function isOpenAt(p: Timed & { closedDays?: number[] | null }, arriveMs: 
   if (p.closedDays?.includes(new Date(dayMs).getDay())) return false
   if (allDay) return true
   const end = overnight ? close + 24 : close
-  return h >= open - EPS && h + minStay(p, stayH) <= end + EPS
+  const leave = h + minStay(p, stayH)
+  const rest = breakOf(p)
+  if (rest && h < rest[1] - EPS && leave > rest[0] + EPS) return false
+  return h >= open - EPS && leave <= end + EPS
 }
 
 /** Rút ngắn thời gian ở lại cho khỏi quá giờ đóng cửa. Giả định lúc arriveMs đang mở. */
@@ -84,7 +110,9 @@ export function clipStay(p: Timed, arriveMs: number, stayH: number): number {
   const [open, close] = hoursFor(p).open
   if (open === 0 && close >= 24) return stayH
   const h = hourOf(arriveMs)
-  const left = close < open && h >= open ? close + 24 - h : close - h
+  const rest = breakOf(p)
+  const until = rest && h < rest[0] ? rest[0] : close
+  const left = close < open && h >= open ? close + 24 - h : until - h
   return left > 0 ? Math.min(stayH, Math.round(left * 4) / 4 || 0.25) : stayH
 }
 
@@ -109,5 +137,8 @@ export function openState(p: Timed & { closedDays?: number[] | null }, now: numb
   if (open === 0 && close >= 24) return { state: 'all-day' }
   const end = overnight ? close + 24 : close
   if (h < open || h >= end) return { state: 'closed', at: open }
-  return { state: end - h < 0.75 ? 'closing' : 'open', at: close }
+  const rest = breakOf(p)
+  if (rest && h >= rest[0] && h < rest[1]) return { state: 'closed', at: rest[1] }
+  const until = rest && h < rest[0] ? rest[0] : end
+  return { state: until - h < 0.75 ? 'closing' : 'open', at: rest && h < rest[0] ? rest[0] : close }
 }

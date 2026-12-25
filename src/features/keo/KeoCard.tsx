@@ -26,10 +26,12 @@ interface Props {
 export function KeoCard({ keo, spots, weather, weatherLoading, reasons, headline, open, onOpen, flip }: Props) {
   const box = useRef<HTMLLIElement>(null)
 
+  // Thẻ đứng một mình thì không có gì dồn lên, kéo theo chỉ làm khuất tiêu đề trang.
+  const canClose = onOpen !== undefined
   // Mở thẻ này thì thẻ kia đóng lại, nội dung dồn lên: kéo thẻ đang mở về đúng tầm mắt.
   useEffect(() => {
-    if (open) box.current?.scrollIntoView({ block: 'nearest' })
-  }, [open])
+    if (open && canClose) box.current?.scrollIntoView({ block: 'nearest' })
+  }, [open, canClose])
 
   const head = (
     <>

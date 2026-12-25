@@ -1,5 +1,6 @@
 import { useStore } from 'zustand'
 import { createStore } from 'zustand/vanilla'
+import { likeSample, readSession, writeSession } from '../../lib/session'
 import type { LatLng } from '../../types'
 import { type Filter, NO_FILTER } from './filter'
 
@@ -25,10 +26,13 @@ interface ExploreState {
   reset: () => void
 }
 
+const KEY = 'loc'
+const VIEW = 'loc-xem'
+
 /** Nhớ đang tìm gì trong phiên này, để xem một chỗ rồi quay lại không phải lọc lại từ đầu. */
 const exploreStore = createStore<ExploreState>()((set) => ({
-  filter: NO_FILTER,
-  view: 'list',
+  filter: likeSample(NO_FILTER, readSession(KEY)) ?? NO_FILTER,
+  view: readSession(VIEW) === 'map' ? 'map' : 'list',
   camera: null,
   setCamera: (camera) => set({ camera }),
   picked: [],
@@ -39,6 +43,11 @@ const exploreStore = createStore<ExploreState>()((set) => ({
   setView: (view) => set({ view }),
   reset: () => set({ filter: NO_FILTER, ...FRESH }),
 }))
+
+exploreStore.subscribe((s, before) => {
+  if (s.filter !== before.filter) writeSession(KEY, s.filter)
+  if (s.view !== before.view) writeSession(VIEW, s.view)
+})
 
 export function useExplore<T>(selector: (s: ExploreState) => T): T {
   return useStore(exploreStore, selector)

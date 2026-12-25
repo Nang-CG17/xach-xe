@@ -1,3 +1,6 @@
+import { writeFileSync } from 'node:fs'
+import { resolve } from 'node:path'
+
 // Các luồng của người dùng, bấm bằng chạm thật. smoke.mjs gọi lần lượt; thêm tính năng mới thì thêm luồng ở đây.
 
 const main = { within: 'main' }
@@ -127,6 +130,20 @@ export async function exploreFlow({ page, check }) {
     `bốc kèo quanh ${pick}`,
     (await page.eval('document.querySelector("main article ol").innerText')).includes(pick),
   )
+  // Chợ nổi chỉ họp lúc sáng sớm và ở xa: app phải tự chọn giờ tới kịp, và không cuộn mất tiêu đề.
+  const here = await page.eval('location.hash')
+  await page.eval('location.hash = "#/quanh/cho-noi-cai-rang"')
+  await page.waitFor('document.querySelector("main h1")?.innerText.includes("Cái Răng")')
+  await page.tap('Bốc kèo', { within: 'form' })
+  await page.waitFor('document.querySelector("main article")')
+  check(
+    'chỗ xa, họp sớm vẫn có trong kèo',
+    await page.eval(
+      'document.querySelector("main article ol").innerText.includes("Cái Răng") && scrollY === 0 && !document.querySelector("main [role=alert]")',
+    ),
+  )
+  await page.eval(`location.hash = ${JSON.stringify(here)}`)
+  await page.waitFor(`document.querySelector("main h1")?.innerText.includes(${JSON.stringify(pick)})`)
   await page.tap('Quay lại', main)
   await page.tap('Đừng rủ mình tới đây nữa', main)
   await page.tap('Hoàn tác', main)
@@ -171,4 +188,93 @@ export async function exploreFlow({ page, check }) {
     (await page.eval('document.querySelector("main article ol").innerText')).includes('Quán thử của mình'),
   )
   await page.shot('.work/shots/smoke-cho-rieng.png')
+}
+
+/** Sửa thẳng dữ liệu đã lưu trong máy rồi mở lại app, để giả làm chuyện đã xảy ra từ mấy hôm trước. fn viết bằng chữ, nhận d. */
+export async function editSaved(page, fn) {
+  await page.eval(`new Promise((done, fail) => {
+    const open = indexedDB.open('keyval-store')
+    open.onerror = () => fail(open.error)
+    open.onsuccess = () => {
+      const store = open.result.transaction('keyval', 'readwrite').objectStore('keyval')
+      const get = store.get('xachxe-user')
+      get.onsuccess = () => {
+        const d = get.result
+        ;(${fn})(d)
+        store.put(d, 'xachxe-user').onsuccess = () => { open.result.close(); done(true) }
+      }
+    }
+  })`)
+  await page.reload(1200)
+}
+
+/** Hộ chiếu: app hỏi "đi chưa", đóng dấu cả kèo có ảnh, mở huy hiệu, sửa dấu, sao lưu rồi xoá sạch rồi nhập lại. */
+export async function passportFlow({ page, check }) {
+  await page.tap('Bốc kèo', { within: 'nav' })
+  await editSaved(
+    page,
+    '(d) => { const p = d.plans[0].keo; const t = 2 * 864e5; p.start -= t; p.end -= t; for (const s of p.stops) s.arrive -= t }',
+  )
+  await page.waitFor('document.querySelector("#di-chua")')
+  check('kèo qua giờ về thì hỏi đi chưa', true, await page.eval('document.querySelector("#di-chua").innerText'))
+  await page.tap('Đi rồi', main)
+  await page.waitFor('document.querySelectorAll("main form section").length > 0')
+  await page.tap('Đóng ', { within: 'form' })
+  check('chưa chấm sao thì nhắc', (await page.text()).includes('Chấm giùm mình mấy sao'))
+  const n = await page.eval('document.querySelectorAll("main form section").length')
+  for (let i = 0; i < n; i++) {
+    await page.eval(
+      `document.querySelectorAll("main form section")[${i}].querySelectorAll("input[type=radio]")[4].click()`,
+    )
+  }
+  await page.upload('main form input[type=file]', resolve('.work/shots/smoke-cho.png'))
+  await page.waitFor('document.querySelector("main form img")?.naturalWidth > 0')
+  await page.shot('.work/shots/smoke-dong-dau.png')
+  await page.tap('Đóng ', { within: 'form' })
+  await page.waitFor('document.querySelector("main h1").innerText.startsWith("Đã đóng")')
+  check(`đóng ${n} dấu, mở huy hiệu đầu tiên`, (await page.text()).includes('Huy hiệu Khai trương'))
+  await page.sleep(900)
+  await page.shot('.work/shots/smoke-an-mung.png')
+  await page.tap('Xem hộ chiếu', main)
+  await page.waitFor('document.querySelectorAll("main a[href*=dau]").length > 0')
+  const total = await page.eval('document.querySelector("main [aria-label^=Cấp]").innerText')
+  check('hộ chiếu lên điểm', /[1-9]\d* điểm/.test(total), total.replace(/\n+/g, ', '))
+  await page.shot('.work/shots/smoke-ho-chieu.png')
+  check('không hỏi lại kèo đã đóng dấu', !(await page.eval('document.querySelector("#di-chua") !== null')))
+
+  await page.eval('document.querySelector("main a[href*=dau]").click()')
+  await page.waitFor('document.querySelector("main textarea")')
+  await page.eval('document.querySelector("main textarea").focus()')
+  await page.call('Input.insertText', { text: 'Lần sau đi sớm hơn' })
+  await page.tap('Lưu thay đổi', main)
+  await page.waitFor('document.body.innerText.includes("Lần sau đi sớm hơn")')
+  check('sửa được ghi chú', true)
+
+  await page.tap('Cài đặt', { within: 'nav' })
+  await page.eval(`(() => {
+    const make = URL.createObjectURL
+    URL.createObjectURL = (b) => { if (b.type === 'application/json') window.__file = b; return make(b) }
+    HTMLAnchorElement.prototype.click = function () {}
+  })()`)
+  await page.tap('Xuất file', main)
+  await page.waitFor('window.__file')
+  const file = resolve('.work/shots/sao-luu.json')
+  writeFileSync(file, await page.eval('window.__file.text()'))
+  await page.tap('Xoá sạch dữ liệu', main)
+  await page.tap('Xoá sạch', { ...main, exact: true })
+  await page.waitFor('document.body.innerText.includes("Đã xoá sạch.")')
+  await page.tap('Hộ chiếu', { within: 'nav' })
+  check('xoá sạch thì không còn dấu nào', (await page.text()).includes('Chưa có dấu nào'))
+  await page.tap('Cài đặt', { within: 'nav' })
+  await page.upload('main input[type=file]', file)
+  await page.tap('Nhập và thay', main)
+  await page.waitFor('document.body.innerText.includes("Đã nhập xong")')
+  await page.tap('Hộ chiếu', { within: 'nav' })
+  await page.waitFor('document.querySelector("main li img")?.naturalWidth > 0')
+  const again = await page.eval('document.querySelector("main [aria-label^=Cấp]").innerText')
+  check(
+    'nhập lại thấy đủ dấu, điểm và ảnh',
+    again.split('điểm')[0] !== '' && (await page.text()).includes('Lần sau đi sớm hơn'),
+    again.replace(/\n+/g, ', '),
+  )
 }

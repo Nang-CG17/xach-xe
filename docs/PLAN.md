@@ -220,7 +220,20 @@ Cách ghi: `[x]` xong và đã kiểm tra, `[~]` đang làm, `[ ]` chưa làm.
 - [x] 4.6 Tự thêm chỗ riêng, sửa, xoá; chỉ lưu trên máy; bốc kèo ra được
 - [ ] 4.7 Thêm luồng vào `scripts/browser/flows.mjs`, soát màn hình, cổng giai đoạn 4
 
+### Giai đoạn 5: Hộ chiếu (chỉ nối vào giao diện khi giai đoạn 4 đã qua cổng)
+- [ ] 5.1 Logic thuần có test: điểm và cấp độ, 16 huy hiệu, 20 thử thách tuần, các dấu vừa đóng mở ra được gì
+- [ ] 5.2 Kho lên phiên bản 3: dấu đã đóng (kèm bản chụp tên, loại, toạ độ để sự kiện hết hạn hay chỗ bị xoá vẫn đọc được), thử thách đã xong. Ảnh nằm riêng, thu nhỏ trước khi lưu. Bộ gợi ý nhận lịch sử thật
+- [ ] 5.3 Trang đóng dấu: từ kèo đã chốt (nhiều chỗ một lần) và từ trang chi tiết; sao, ghi chú, ảnh; màn hình ăn mừng
+- [ ] 5.4 Nhắc "đi chưa?" sau giờ kết thúc kèo; trả lời không đi thì thôi nhắc
+- [ ] 5.5 Trang Hộ chiếu: cấp độ, thử thách tuần, huy hiệu, nhật ký, bản đồ nơi đã đi; sửa và xoá một dấu
+- [ ] 5.6 Sao lưu: xuất, nhập, xoá sạch; xin trình duyệt giữ dữ liệu lâu dài
+- [ ] 5.7 Thêm luồng vào `flows.mjs`, thử `?now=` cho luật 2 sao và 45 ngày, soát màn hình, cổng giai đoạn 5
+
 ### Quyết định đã thêm hoặc đổi so với plan
+- **"Bốc kèo quanh chỗ này" luôn có đúng chỗ đó, không thì nói là không được.** Form tự mở sẵn lựa chọn đầu tiên tới kịp lúc mở cửa; sự kiện chỉ bày những ngày có diễn ra, chỗ nghỉ cuối tuần chỉ bày ngày mở. Test quét cả kho từ một khu trung tâm: chỗ nào cũng có ít nhất một giờ đi được.
+- **Giờ nghỉ trưa** đọc từ câu giờ mở cửa ("07:30-11:30, 13:30-16:30", `breakOf` trong `src/lib/hours.ts`), khoảng 18 chỗ. Trước đó app có thể rủ tới bảo tàng lúc 12 giờ.
+- **Bộ lọc và chữ đang gõ dở** giữ trong `sessionStorage` (`src/lib/session.ts`), đóng tab là mất. Dữ liệu cá nhân vẫn ở `idb-keyval`.
+- **Bỏ qua khi soát Khám phá:** mẹo trong dữ liệu ghi "8h30", "200 nghìn"; link ghi công OpenStreetMap thấp hơn 48px vì là chữ nhỏ chuẩn của bản đồ.
 - **Script dữ liệu viết bằng `.ts`,** Node 24 chạy thẳng, dùng chung kiểu với app. Thứ tự: `data/raw` → luật gộp → `data/patches` → `data/geo.json` → `public/data`. Muốn sửa dữ liệu thì thêm file vá, không sửa file thô.
 - **Photon thay Nominatim:** cùng dữ liệu OpenStreetMap, tìm theo khung quanh toạ độ ước lượng nên khớp hơn nhiều.
 - **Ranh giới quận huyện cũ** lấy từ geoBoundaries (VNM ADM2 2020, CC BY 3.0 IGO). Phải ghi công trong trang cài đặt.

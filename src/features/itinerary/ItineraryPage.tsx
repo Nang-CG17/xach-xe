@@ -1,10 +1,9 @@
-import { useState } from 'react'
 import { useNavigate, useParams } from 'react-router-dom'
 import { useCatalog } from '../../store/catalog'
 import { useUser } from '../../store/user'
 import { Button } from '../../ui/Button'
 import { CatalogError } from '../../ui/CatalogError'
-import { revealOnShow } from '../../ui/focus'
+import { Confirm } from '../../ui/Confirm'
 import { PageSkeleton } from '../../ui/PageSkeleton'
 import { KeoDetail } from './KeoDetail'
 import { isSame } from './plan'
@@ -19,7 +18,6 @@ export default function ItineraryPage() {
   const plans = useUser((s) => s.data.plans)
   const update = useUser((s) => s.update)
   const status = useCatalog((s) => s.status)
-  const [asking, setAsking] = useState(false)
 
   if (!ready || status === 'loading') return <PageSkeleton />
   if (status === 'error') return <CatalogError />
@@ -46,25 +44,12 @@ export default function ItineraryPage() {
       actions={
         <div className="space-y-3">
           <ShareKeo keo={keo} />
-          {asking ? (
-            <div className="space-y-3 rounded-card border border-line bg-surface p-4">
-              <p ref={revealOnShow} tabIndex={-1} className="outline-none">
-                Bỏ kèo này khỏi máy nha? Bỏ rồi thì không lấy lại lịch trình được.
-              </p>
-              <div className="grid grid-cols-2 gap-2">
-                <Button variant="secondary" onClick={() => setAsking(false)}>
-                  Giữ lại
-                </Button>
-                <Button variant="danger" onClick={drop}>
-                  Bỏ kèo
-                </Button>
-              </div>
-            </div>
-          ) : (
-            <Button variant="secondary" className="w-full" onClick={() => setAsking(true)}>
-              Bỏ kèo này
-            </Button>
-          )}
+          <Confirm
+            label="Bỏ kèo này"
+            question="Bỏ kèo này khỏi máy nha? Bỏ rồi thì không lấy lại lịch trình được."
+            yes="Bỏ kèo"
+            onYes={drop}
+          />
         </div>
       }
     />

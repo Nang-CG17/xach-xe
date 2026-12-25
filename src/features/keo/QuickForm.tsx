@@ -2,13 +2,14 @@ import { ChevronDown, Dices } from 'lucide-react'
 import { useState } from 'react'
 import { VIBE_LABEL } from '../../engine'
 import { getNow, useNow } from '../../lib/clock'
+import type { DayOption } from '../../lib/time'
 import type { Ask, Span, Vibe, Who } from '../../types'
 import { Button } from '../../ui/Button'
 import { ChoiceGroup } from '../../ui/ChoiceGroup'
 import { MultiChoice } from '../../ui/MultiChoice'
 import { initialQuick, needsPart, pickedWhen, type Quick, resumeQuick, toAsk, whenOptions } from './quick'
 
-const SPANS: { value: Span; label: string }[] = [
+export const SPANS: { value: Span; label: string }[] = [
   { value: 'short', label: 'Vài tiếng' },
   { value: 'half', label: 'Nửa ngày' },
   { value: 'day', label: 'Cả ngày' },
@@ -39,6 +40,8 @@ const MOODS = (Object.keys(VIBE_LABEL) as Vibe[]).map((value) => {
 interface Props {
   /** Chỉ cho chọn những thời lượng này. Mặc định là đủ cả bốn. */
   spans?: Span[]
+  /** Chỉ cho đi những ngày này, dùng cho sự kiện. */
+  days?: DayOption[]
   /** Bỏ phần "Kén thêm chút", dùng khi đã biết sẽ đi đâu. */
   brief?: boolean
   last: Ask | null
@@ -50,10 +53,10 @@ interface Props {
 }
 
 /** Chọn vài thứ rồi bốc. Mọi mục đều có sẵn mặc định nên bấm ngay cũng được. */
-export function QuickForm({ spans, brief = false, last, resume, disabled, onSubmit }: Props) {
+export function QuickForm({ spans, days, brief = false, last, resume, disabled, onSubmit }: Props) {
   const now = useNow()
   const [q, setQ] = useState(() => {
-    if (resume && last) return resumeQuick(getNow(), last)
+    if (resume && last) return resumeQuick(getNow(), last, days)
     const span = spans && !(last && spans.includes(last.span)) ? spans[0] : last?.span
     return initialQuick(getNow(), span ? { span, who: last?.who ?? 'doi' } : null)
   })
@@ -67,18 +70,18 @@ export function QuickForm({ spans, brief = false, last, resume, disabled, onSubm
       className="space-y-6"
       onSubmit={(e) => {
         e.preventDefault()
-        if (!disabled) onSubmit(toAsk(q, getNow()))
+        if (!disabled) onSubmit(toAsk(q, getNow(), days))
       }}
     >
       <ChoiceGroup legend="Rảnh bao lâu?" choices={spanChoices} value={q.span} onChange={(span) => set({ span })} />
       <ChoiceGroup
         legend="Đi lúc nào?"
-        choices={whenOptions(q.span, now)}
-        value={pickedWhen(q, now)}
+        choices={whenOptions(q.span, now, days)}
+        value={pickedWhen(q, now, days)}
         onChange={(when) => set({ when })}
         columns={3}
       />
-      {needsPart(q, now) ? (
+      {needsPart(q, now, days) ? (
         <ChoiceGroup legend="Buổi nào?" choices={PARTS} value={q.part} onChange={(part) => set({ part })} columns={3} />
       ) : null}
       <ChoiceGroup legend="Đi với ai?" choices={WHOS} value={q.who} onChange={(who) => set({ who })} />

@@ -96,7 +96,7 @@ export default function KeoPage() {
         Cuối tuần đi đâu?
       </h1>
       <NextPlans keos={upcoming(plans, now)} now={now} />
-      {status === 'error' ? <CatalogError /> : null}
+      {status === 'error' ? <CatalogError as="h2" /> : null}
       <QuickForm last={round?.ask ?? null} resume={active !== null} disabled={!catalog} onSubmit={draw} />
     </div>
   )

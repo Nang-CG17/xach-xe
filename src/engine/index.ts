@@ -1,4 +1,5 @@
 import { HCM_CENTER, rideMinutes, roadKm } from '../lib/geo'
+import { isOpenAt } from '../lib/hours'
 import { atHour, DAY, HOUR, hourOf } from '../lib/time'
 import { briefAt, type WeatherData } from '../lib/weather'
 import type { Ask, Destination, Home, Keo, LatLng, Place, WeatherBrief } from '../types'
@@ -48,10 +49,11 @@ export function suggest(ask: Ask, ctx: Ctx, n = 3, salt = 0): Keo[] {
   return out
 }
 
-/** Dựng kèo quanh một điểm cho trước. key: "p:<id địa điểm>" hoặc "d:<id vùng đến>". */
+/** Dựng kèo quanh một điểm cho trước, chắc chắn có điểm đó, không thì null. key: "p:<id địa điểm>" hoặc "d:<id vùng đến>". */
 export function buildAround(key: string, ask: Ask, ctx: Ctx): Keo | null {
-  const P = prepare(ctx, ask, 0)
   const id = key.slice(2)
+  // Đã chọn đích danh thì chỗ đang ẩn vẫn tính.
+  const P = prepare({ ...ctx, hidden: ctx.hidden.filter((x) => x !== id) }, ask, 0)
   if (key.startsWith('d:')) {
     const d = ctx.dests.find((x) => x.id === id)
     return d ? buildDest(d, ask, P) : null
@@ -60,13 +62,30 @@ export function buildAround(key: string, ask: Ask, ctx: Ctx): Keo | null {
   if (!p) return null
   if (p.dest) {
     const d = ctx.dests.find((x) => x.id === p.dest)
-    P.must.add(p.id)
-    return d ? buildDest(d, ask, P) : null
+    if (!d) return null
+    P.must.add(id)
+    const list = P.byDest.get(d.id) ?? []
+    if (!list.includes(p)) P.byDest.set(d.id, [...list, p])
+    const keo = ask.span === 'day' && d.region === 'near' ? buildTrip(d, ask, P) : buildDest(d, ask, P)
+    return keo?.stops.some((s) => s.placeId === id) ? keo : null
   }
   const span = ask.span === 'overnight' ? 'day' : ask.span
-  const km = roadKm(ctx.home, p)
-  const s = scorePlace(p, ask.start + rideMinutes(km) * 60_000, p.dur, ask, P)
-  return (s && buildCity(p, s, ask, P, span)) ?? singleStop(p, ask, P)
+  const start = waitForOpening(p, ask.start, rideMinutes(roadKm(ctx.home, p)) * 60_000)
+  const s = scorePlace(p, start + rideMinutes(roadKm(ctx.home, p)) * 60_000, p.dur, ask, P)
+  return (s && buildCity(p, s, { ...ask, start }, P, span)) ?? singleStop(p, { ...ask, start }, P)
+}
+
+/** Tới nơi mà còn vài tiếng nữa mới mở cửa thì dời giờ đi cho vừa. */
+const MAX_DELAY_H = 4
+
+function waitForOpening(p: Place, start: number, rideMs: number): number {
+  const arrive = start + rideMs
+  if (!p.open || p.open[0] >= 24 || isOpenAt(p, arrive, p.dur)) return start
+  const opens = atHour(arrive, p.open[0])
+  if (opens <= arrive || opens - arrive > MAX_DELAY_H * HOUR) return start
+  // Giờ đi tròn 5 phút cho dễ nhớ, trừ khi vậy là trễ suất diễn.
+  const later = Math.ceil((opens - rideMs) / 300_000) * 300_000
+  return isOpenAt(p, later + rideMs, p.dur) ? later : isOpenAt(p, opens, p.dur) ? opens - rideMs : start
 }
 
 function buildDest(d: Destination, ask: Ask, P: Prep): Keo | null {
@@ -77,10 +96,13 @@ function buildDest(d: Destination, ask: Ask, P: Prep): Keo | null {
 }
 
 /** Đường lui khi không ghép được gì, ví dụ chỗ này đang đóng cửa vào giờ đã chọn. */
-function singleStop(p: Place, ask: Ask, P: Prep): Keo {
+function singleStop(p: Place, ask: Ask, P: Prep): Keo | null {
   const km = roadKm(P.ctx.home, p)
   const min = rideMinutes(km)
   const arrive = ask.start + min * 60_000
+  const event = P.events.get(p.id)
+  // Sai giờ thì còn cảnh báo được, chứ sai ngày thì tới nơi không có gì.
+  if (event && (arrive < event.from || arrive >= event.to)) return null
   const end = arrive + p.dur * HOUR + min * 60_000
   return {
     id: `c:${p.id}`,

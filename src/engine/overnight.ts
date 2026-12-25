@@ -42,10 +42,11 @@ export function buildOvernight(d: Destination, ask: Ask, P: Prep): Keo | null {
   // Về tới nhà trước 20 giờ; đường càng xa càng phải rời sớm, nhưng vẫn chừa buổi sáng.
   const day2End = Math.max(atHour(day2, 10.5), atHour(day2, 20) - ride.hours * HOUR)
 
-  const ranked = rankPlaces(list, arrive, ask, P)
+  const ranked = rankPlaces(list, arrive, ask, P, true)
   const foods = ranked.filter((r) => r.p.cat === 'food').slice(0, 2)
   const others = ranked.filter((r) => r.p.cat !== 'food').slice(0, 5)
-  if (others.length < 2) return null
+  const need = ranked.filter((r) => P.must.has(r.p.id)).map((r) => r.p)
+  if (others.length < 2 && need.length === 0) return null
 
   const [d1, d2] = splitDays(
     others.map((r) => r.p),
@@ -55,23 +56,34 @@ export function buildOvernight(d: Destination, ask: Ask, P: Prep): Keo | null {
   if (foods[0]) d1.push(foods[0].p)
   if (foods[1]) d2.push(foods[1].p)
 
+  const leg = { stayCap: 3 }
   const spares = ranked.filter((r) => r.p.cat !== 'food' && !others.includes(r)).map((r) => r.p)
-  const s1 = scheduleWithSpares(d1, spares, { from: arrive, to: day1End, origin: d, stayCap: 3, day: 1 }, 4)
-  const left = (p: Place) => !s1.places.includes(p)
-  const s2 = scheduleWithSpares(
-    d2.filter(left),
-    [...d1.filter((p) => p.cat !== 'food'), ...spares].filter(left),
-    { from: day2Start, to: day2End, origin: s1.places.at(-1) ?? d, stayCap: 3, day: 2 },
-    4,
-  )
+  const plan = (first: Place[], second: Place[]) => {
+    const s1 = scheduleWithSpares(first, spares, { ...leg, from: arrive, to: day1End, origin: d, day: 1 }, 4, P.must)
+    const left = (p: Place) => !s1.places.includes(p)
+    const s2 = scheduleWithSpares(
+      second.filter(left),
+      [...first.filter((p) => p.cat !== 'food'), ...spares].filter(left),
+      { ...leg, from: day2Start, to: day2End, origin: s1.places.at(-1) ?? d, day: 2 },
+      4,
+      P.must,
+    )
+    return { s1, s2, ok: need.every((p) => s1.places.includes(p) || s2.places.includes(p)) }
+  }
+  let best = plan(d1, d2)
+  // Chỗ người dùng đã chọn rơi vào ngày không hợp giờ thì thử ngày kia.
+  const without = (list: Place[]) => list.filter((p) => !need.includes(p))
+  if (!best.ok) best = plan(without(d1), [...need, ...without(d2)])
+  if (!best.ok) best = plan([...need, ...without(d1)], without(d2))
+  const { s1, s2 } = best
   const stops = [...s1.stops, ...s2.stops]
-  if (stops.length < 2) return null
+  if (stops.length < (need.length > 0 ? 1 : 2)) return null
 
   const reasons: Reason[] = highlights(others.filter((r) => s1.places.includes(r.p) || s2.places.includes(r.p)))
   const leave = s2.stops.length > 0 ? s2.end : day2End
   const weather = briefAt(P.ctx.weather, d, arrive, leave)
   const top = others.slice(0, 4)
-  const mean = top.reduce((a, r) => a + r.s.score, 0) / top.length
+  const mean = top.reduce((a, r) => a + r.s.score, 0) / (top.length || 1)
   let score = mean + destScore(d, arrive, P, reasons) + tripWeather(weather, reasons)
   if (d.region === 'near') score -= 6
   const cost = sumCost([...s1.places, ...s2.places])

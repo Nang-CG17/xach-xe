@@ -1,8 +1,9 @@
 import { LocateFixed, X } from 'lucide-react'
-import { type FormEvent, useState } from 'react'
+import { type FormEvent, useEffect, useState } from 'react'
 import { useNavigate, useParams } from 'react-router-dom'
 import { getNow } from '../../lib/clock'
 import { AREAS } from '../../lib/geo'
+import { likeSample, readSession, writeSession } from '../../lib/session'
 import { useCatalog } from '../../store/catalog'
 import { removeCustom, saveCustom } from '../../store/personal'
 import { useUser } from '../../store/user'
@@ -11,6 +12,7 @@ import { BackButton } from '../../ui/BackButton'
 import { Button } from '../../ui/Button'
 import { CatalogError } from '../../ui/CatalogError'
 import { ChoiceGroup } from '../../ui/ChoiceGroup'
+import { Confirm } from '../../ui/Confirm'
 import { CATS } from '../../ui/cat'
 import { revealOnShow } from '../../ui/focus'
 import { PageSkeleton } from '../../ui/PageSkeleton'
@@ -23,6 +25,8 @@ const INDOOR_CHOICES: { value: Draft['indoor']; label: string }[] = [
   { value: 'out', label: 'Ngoài trời' },
   { value: 'mixed', label: 'Có cả hai' },
 ]
+
+const BAD_HOURS = { 'aria-invalid': true, 'aria-describedby': 'gio-loi' }
 
 /** Thêm một chỗ riêng, hoặc sửa chỗ đã thêm. */
 export default function CustomPage() {
@@ -51,11 +55,18 @@ function CustomForm({ old }: { old: Place | null }) {
   const data = useUser((s) => s.data)
   const update = useUser((s) => s.update)
   const dests = useCatalog((s) => s.dests)
-  const [d, setD] = useState<Draft>(() => (old ? toDraft(old) : EMPTY_DRAFT))
+  const clean = old ? toDraft(old) : EMPTY_DRAFT
+  const draftKey = `cho-${old?.id ?? 'moi'}`
+  const [saved] = useState(() => likeSample(clean, readSession(draftKey)))
+  const [d, setD] = useState<Draft>(saved ?? clean)
+  const [restored, setRestored] = useState(saved !== null)
   const [problems, setProblems] = useState<Problems>({})
   const [locating, setLocating] = useState<'idle' | 'busy' | 'failed'>('idle')
-  const [asking, setAsking] = useState(false)
   const set = (patch: Partial<Draft>) => setD((x) => ({ ...x, ...patch }))
+  // Gõ dở mà lỡ tay sang trang khác hay tải lại thì quay về vẫn còn.
+  useEffect(() => {
+    if (d !== saved && d.name + d.where + d.address + d.note !== '') writeSession(draftKey, d)
+  }, [d, saved, draftKey])
 
   const locate = () => {
     if (!('geolocation' in navigator)) return setLocating('failed')
@@ -77,11 +88,12 @@ function CustomForm({ old }: { old: Place | null }) {
     const form = e.currentTarget
     if (Object.keys(found).length > 0) {
       // Đợi React gắn dấu lỗi xong rồi đưa người dùng tới ô đầu tiên cần sửa.
-      requestAnimationFrame(() => form.querySelector<HTMLElement>('[aria-invalid=true]')?.focus())
+      requestAnimationFrame(() => revealOnShow(form.querySelector<HTMLElement>('[aria-invalid=true]')))
       return
     }
     const place = toPlace(d, old?.id ?? `rieng-${getNow().toString(36)}`, dests)
     if (!place) return setProblems({ where: 'Khu này không còn trong danh sách, chọn khu khác nha.' })
+    writeSession(draftKey, null)
     update(saveCustom(data, place))
     if (old) navigate(-1)
     else navigate(`/cho/${place.id}`, { replace: true })
@@ -94,6 +106,21 @@ function CustomForm({ old }: { old: Place | null }) {
         <h1 className="text-h1 font-bold text-balance">{old ? 'Sửa chỗ của bạn' : 'Thêm chỗ của bạn'}</h1>
         <p className="mt-1 text-ink-soft">Chỉ lưu trên máy này. Thêm xong là bốc kèo ra được.</p>
       </header>
+      {restored ? (
+        <div className="space-y-3 rounded-card border border-line bg-surface p-4">
+          <p>Mình còn giữ phần bạn nhập dở lúc nãy.</p>
+          <Button
+            variant="secondary"
+            onClick={() => {
+              writeSession(draftKey, null)
+              setD(clean)
+              setRestored(false)
+            }}
+          >
+            {old ? 'Bỏ phần sửa dở' : 'Nhập lại từ đầu'}
+          </Button>
+        </div>
+      ) : null}
       <TextField
         label="Tên chỗ"
         value={d.name}
@@ -173,16 +200,23 @@ function CustomForm({ old }: { old: Place | null }) {
       />
       <div className="space-y-1">
         <div className="grid grid-cols-2 gap-2">
-          <TextField label="Mở cửa lúc" type="time" value={d.open} onChange={(e) => set({ open: e.target.value })} />
+          <TextField
+            label="Mở cửa lúc"
+            type="time"
+            value={d.open}
+            {...(problems.hours && (!d.open || d.close) ? BAD_HOURS : {})}
+            onChange={(e) => set({ open: e.target.value })}
+          />
           <TextField
             label="Đóng cửa lúc"
             type="time"
             value={d.close}
+            {...(problems.hours && (!d.close || d.open) ? BAD_HOURS : {})}
             onChange={(e) => set({ close: e.target.value })}
           />
         </div>
         {problems.hours ? (
-          <p role="alert" className="text-danger">
+          <p id="gio-loi" className="text-danger">
             {problems.hours}
           </p>
         ) : (
@@ -205,31 +239,16 @@ function CustomForm({ old }: { old: Place | null }) {
         onChange={(e) => set({ note: e.target.value })}
       />
       {old ? (
-        asking ? (
-          <div className="space-y-3 rounded-card border border-line bg-surface p-4">
-            <p ref={revealOnShow} tabIndex={-1} className="outline-none">
-              Xoá {old.name} khỏi máy nha? Xoá rồi thì phải nhập lại từ đầu.
-            </p>
-            <div className="grid grid-cols-2 gap-2">
-              <Button variant="secondary" onClick={() => setAsking(false)}>
-                Giữ lại
-              </Button>
-              <Button
-                variant="danger"
-                onClick={() => {
-                  update(removeCustom(data, old.id))
-                  navigate('/kham-pha', { replace: true })
-                }}
-              >
-                Xoá chỗ này
-              </Button>
-            </div>
-          </div>
-        ) : (
-          <Button variant="secondary" className="w-full" onClick={() => setAsking(true)}>
-            Xoá chỗ này
-          </Button>
-        )
+        <Confirm
+          label="Xoá chỗ này"
+          question={`Xoá ${old.name} khỏi máy nha? Xoá rồi thì phải nhập lại từ đầu.`}
+          yes="Xoá luôn"
+          onYes={() => {
+            writeSession(draftKey, null)
+            update(removeCustom(data, old.id))
+            navigate('/kham-pha', { replace: true })
+          }}
+        />
       ) : null}
       <div className="sticky bottom-nav z-10 -mx-4 bg-bg px-4 py-3">
         <Button type="submit">{old ? 'Lưu thay đổi' : 'Thêm chỗ này'}</Button>

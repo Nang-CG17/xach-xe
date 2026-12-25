@@ -1,6 +1,6 @@
 import { rideMinutes, roadKm } from '../lib/geo'
-import { clipStay, isCamping, isHike, isOpenAt, minStay } from '../lib/hours'
-import { atHour, HOUR, startOfDay } from '../lib/time'
+import { clipStay, hoursFor, isCamping, isHike, isOpenAt, minStay } from '../lib/hours'
+import { atHour, DAY, HOUR, startOfDay } from '../lib/time'
 import type { Ask, LatLng, Place, Slot, Stop } from '../types'
 import type { Prep } from './context'
 import { type Scored, scorePlace } from './score'
@@ -42,22 +42,27 @@ export interface Schedule {
 
 /** Chỗ có mái che đi sáng hay chiều đều được thì ghé luôn giữa trưa, khỏi đợi tới đầu giờ chiều. */
 function midday(p: Place, at: number, from: number): number {
-  return p.indoor !== false && p.best.includes('sang') && p.best.includes('chieu') ? from : at
+  const anytime = p.indoor !== false && p.best.includes('sang') && p.best.includes('chieu')
+  return anytime && isOpenAt(p, from, p.dur) ? from : at
 }
 
 /** Giờ muốn có mặt ở một chỗ, trong khung [from, to]. */
 function targetTime(p: Place, meal: number | null, { from, to }: Leg): number {
   const day = startOfDay(from)
-  if (p.cat === 'food') return meal ?? from
-  if (isHike(p)) return from
+  // Tới trước giờ mở thì hẹn lại đúng giờ mở.
+  const opens = Math.max(from, atHour(day, hoursFor(p).open[0]))
+  if (p.cat === 'food') return meal ?? opens
+  if (isHike(p)) return opens
   // Dựng lều lúc chiều, không phải lúc bình minh.
   const slots: Slot[] = isCamping(p) ? ['chieu'] : p.best.length > 0 ? p.best : ['sang', 'chieu']
   for (const slot of SLOT_SEQ) {
     if (!slots.includes(slot)) continue
     const at = atHour(day, SLOT_HOUR[slot])
-    if (at + HOUR <= to && at + 2.5 * HOUR >= from) return midday(p, Math.max(at, from), from)
+    if (at + HOUR > to || at + 2.5 * HOUR < from) continue
+    const when = midday(p, Math.max(at, from), from)
+    if (isOpenAt(p, when, p.dur)) return when
   }
-  return from
+  return opens
 }
 
 /** Chia bữa cho các quán: bữa nào còn kịp và chưa có quán thì nhận. */
@@ -118,13 +123,19 @@ export function schedule(items: Place[], leg: Leg): Schedule {
 }
 
 /** Xếp hạng các chỗ trong một vùng, chấm ở buổi đẹp nhất của chính nó vì lịch trình sẽ đặt nó vào buổi đó. */
-export function rankPlaces(list: Place[], at: number, ask: Ask, P: Prep): { p: Place; s: Scored }[] {
+export function rankPlaces(list: Place[], at: number, ask: Ask, P: Prep, twoDays = false): { p: Place; s: Scored }[] {
   const out: { p: Place; s: Scored }[] = []
   const day = startOfDay(at)
   for (const p of list) {
     const slot = p.best[0]
     const when = slot ? Math.max(atHour(day, Math.max(SLOT_HOUR[slot], 6)), at) : at
-    const s = scorePlace(p, when, Math.min(p.dur, 2), ask, P) ?? scorePlace(p, atHour(day, 10), 1, ask, P)
+    const dawn = atHour(day + DAY, Math.max(slot ? SLOT_HOUR[slot] : 8, 6))
+    const s =
+      scorePlace(p, when, Math.min(p.dur, 2), ask, P) ??
+      scorePlace(p, atHour(day, 10), 1, ask, P) ??
+      // Chợ nổi, chợ sớm: hôm đầu tới nơi thì tan rồi, nhưng sáng hôm sau đi được.
+      (twoDays ? scorePlace(p, dawn, 1, ask, P) : null) ??
+      (P.must.has(p.id) ? { score: 0, reasons: [], weather: null } : null)
     // Điểm âm là chỗ đã đi rồi hoặc không ưng.
     if (s && (s.score > 0 || P.must.has(p.id))) out.push({ p, s })
   }
@@ -132,11 +143,19 @@ export function rankPlaces(list: Place[], at: number, ask: Ask, P: Prep): { p: P
   return out.sort((a, b) => first(b) - first(a) || b.s.score - a.s.score)
 }
 
+const NONE: ReadonlySet<string> = new Set()
+
 /**
  * Xếp danh sách chính, rồi thử thêm từng chỗ dự bị: chỉ nhận khi nó lấp được giờ trống
  * mà không làm rớt hay dời chỗ nào đã xếp quá nửa tiếng.
  */
-export function scheduleWithSpares(items: Place[], spares: Place[], leg: Leg, max: number): Schedule {
+export function scheduleWithSpares(
+  items: Place[],
+  spares: Place[],
+  leg: Leg,
+  max: number,
+  must: ReadonlySet<string> = NONE,
+): Schedule {
   let best = schedule(items, leg)
   for (const p of spares) {
     if (best.stops.length >= max) break
@@ -146,11 +165,22 @@ export function scheduleWithSpares(items: Place[], spares: Place[], leg: Leg, ma
     const shifted = next.stops.some((x) => Math.abs(x.arrive - (was.get(x.placeId) ?? x.arrive)) > HOUR / 2)
     if (!shifted) best = next
   }
+  // Chỗ người dùng đã chọn mà bị chỗ khác chen mất thì xếp nó trước, rồi mới lấp những chỗ kia vào.
+  const need = items.filter((p) => must.has(p.id))
+  if (need.length < items.length && need.some((p) => !best.places.includes(p))) {
+    return scheduleWithSpares(need, [...items.filter((p) => !must.has(p.id)), ...spares], leg, max, must)
+  }
   const last = best.places.at(-1)
   // Đi qua đêm thì đã có chỗ nghỉ, đợi tới tối không sao.
-  if (!leg.day && last?.cat === 'food' && best.stops.length > 1 && waitBeforeLast(best) > MAX_WAIT_H * HOUR) {
+  if (
+    !leg.day &&
+    last?.cat === 'food' &&
+    !must.has(last.id) &&
+    best.stops.length > 1 &&
+    waitBeforeLast(best) > MAX_WAIT_H * HOUR
+  ) {
     const drop = (p: Place) => p.id !== last.id
-    return scheduleWithSpares(items.filter(drop), spares.filter(drop), leg, max)
+    return scheduleWithSpares(items.filter(drop), spares.filter(drop), leg, max, must)
   }
   return best
 }

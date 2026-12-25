@@ -137,6 +137,15 @@ export async function launch() {
         await call('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] })
         await sleep(250)
       },
+      /** Đưa một tệp trên máy vào ô chọn tệp. */
+      async upload(selector, file) {
+        await page.waitFor(`document.querySelector(${JSON.stringify(selector)})`, 5000)
+        const { result } = await call('Runtime.evaluate', {
+          expression: `document.querySelector(${JSON.stringify(selector)})`,
+        })
+        await call('DOM.setFileInputFiles', { files: [file], objectId: result.objectId })
+        await sleep(500)
+      },
       /** Chạm vào phần tử đầu tiên khớp bộ chọn và đang nằm gọn trong màn hình. */
       async tapAt(selector) {
         const pos = await page.eval(`(() => {

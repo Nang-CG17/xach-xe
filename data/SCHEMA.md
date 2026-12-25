@@ -1,5 +1,8 @@
 # Bộ dữ liệu địa điểm cho app "Xách Xe" (gợi ý đi chơi cuối tuần, người dùng ở TP.HCM, đi xe máy)
 
+Phần đầu là định dạng gốc mà năm file trong `data/raw/` đang theo. Các trường thêm từ 26/12/2026, định dạng sự kiện
+và đường đi của dữ liệu từ file thô tới app nằm ở mục **Phiên bản 2** cuối file. `src/types.ts` khớp với phiên bản 2.
+
 Bạn đang tuyển chọn địa điểm THẬT cho một app gợi ý đi chơi. Người dùng sẽ thật sự chạy xe tới những nơi này,
 nên độ chính xác quan trọng hơn số lượng. Hôm nay là 25/12/2026.
 
@@ -82,3 +85,64 @@ nên độ chính xác quan trọng hơn số lượng. Hôm nay là 25/12/2026.
 ## Khi xong
 Ghi file JSON, tự đọc lại để chắc là parse được (chạy `python3 -c "import json;json.load(open('<đường dẫn>'))"`),
 rồi báo cáo ngắn: số destinations, số places theo cat, và những chỗ bạn KHÔNG chắc (để người tổng hợp kiểm tra lại).
+
+## Phiên bản 2 (từ 26/12/2026)
+
+Dữ liệu app đọc nằm ở `public/data/{places,destinations,events}.json`, mỗi file có dạng
+`{ "version": 2, "updatedAt": "YYYY-MM-DD", "items": [...] }`. Không sửa tay ba file này: chúng do `npm run data` sinh ra từ
+
+1. `data/raw/*.json`: dữ liệu thô ban đầu, giữ nguyên.
+2. `scripts/data/rules.ts`: luật gộp chỗ trùng, gộp vùng trùng.
+3. `data/patches/*.json`: kết quả xác minh, chồng lên theo thứ tự tên file. Cập nhật hằng tuần cũng là một file ở đây.
+4. `data/geo.json`: toạ độ đã đối chiếu.
+
+### Trường thêm cho destination
+
+| Trường | Kiểu | Ý nghĩa |
+| --- | --- | --- |
+| `access` | `"moto"` \| `"boat"` \| `"transit"` | `moto`: chạy xe máy từ TP.HCM tới nơi được, `rideH` là giờ chạy xe máy. `boat`: phải qua biển bằng tàu, phà biển hoặc máy bay. `transit`: có đường bộ nhưng quá xa để chạy xe máy cuối tuần, nên đi xe khách hoặc tàu hoả. Bốc kèo chỉ lấy `moto`. |
+| `motoSrc` | mảng URL | Nguồn của `motoNote`. Mảng rỗng nghĩa là chưa xác nhận, và `motoNote` phải nói rõ "chưa xác nhận". |
+| `checkedAt` | `"YYYY-MM-DD"` \| `null` | Ngày kiểm tra ghi chú đường đi gần nhất. |
+
+### Trường thêm cho place
+
+| Trường | Kiểu | Ý nghĩa |
+| --- | --- | --- |
+| `closedDays` | mảng số 0-6 \| `null` | Ngày nghỉ cố định trong tuần, 0 là Chủ nhật, 1 là thứ 2... `[]` là mở cả tuần, `null` là chưa rõ. |
+| `geo` | `"exact"` \| `"approx"` | `exact`: toạ độ đã đối chiếu với một nguồn ngoài, lệch dưới 300 m. `approx`: chỉ biết nằm đúng quận, huyện. |
+| `srcDate` | `"YYYY"` \| `"YYYY-MM"` \| `null` | Thời điểm của thông tin ở `src`. |
+| `checkedAt` | `"YYYY-MM-DD"` \| `null` | Ngày kiểm tra gần nhất. |
+| `closed` | `"YYYY-MM-DD"` \| `null` | Ngày phát hiện chỗ này đã đóng cửa hẳn. Chỗ đã phát hành thì không xoá khỏi dữ liệu, chỉ đánh dấu, để hộ chiếu và link cũ vẫn mở được. |
+| `onRoute` | `true` hoặc không có | Chỗ nằm trên đường tới vùng đến chứ không ở trong vùng (ví dụ bánh canh Trảng Bàng trên đường đi Tây Ninh). |
+
+### event (sự kiện có ngày)
+
+```json
+{
+  "id": "duong-hoa-nguyen-hue-2027",  // slug kèm năm, duy nhất, không trùng id địa điểm
+  "name": "Đường hoa Nguyễn Huệ Tết Đinh Mùi",
+  "start": "2027-02-03",              // ngày đầu, giờ Việt Nam
+  "end": "2027-02-09",                // ngày cuối, tính cả ngày này
+  "placeId": "pho-di-bo-nguyen-hue",  // id địa điểm nếu diễn ra ở một chỗ có trong kho, không thì null
+  "sure": true,                       // false: ngày chưa công bố chính thức, app ghi "ngày dự kiến"
+  // còn lại giống place: cat, tags, area, region, dest, address, lat, lng, desc, hours, open, dur, cost, indoor,
+  // vibes, who, tips, src, checkedAt
+}
+```
+
+### File vá trong `data/patches/`
+
+```json
+{
+  "date": "2026-12-26",
+  "note": "Xác minh cơ sở kinh doanh nội thành",
+  "places": { "<id>": { "hours": "08:00-17:00", "srcDate": "2026-05", "_evidence": ["https://..."] } },
+  "destinations": { "<id>": { "motoNote": "..." } },
+  "addPlaces": [ ... ],
+  "addEvents": [ ... ],
+  "drop": { "<id>": "lý do" }
+}
+```
+
+- `places` và `destinations` chỉ ghi trường thay đổi. Trường bắt đầu bằng `_` là ghi chú của người kiểm tra, không vào app.
+- `drop` chỉ dùng cho chỗ chưa từng phát hành. Chỗ đã phát hành mà đóng cửa thì ghi `closed`.

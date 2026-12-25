@@ -43,8 +43,22 @@ export interface Place {
   months: number[] | null
   tips: string | null
   src?: string | null
+  /** Ngày nghỉ cố định trong tuần, 0 là Chủ nhật. [] là mở cả tuần, null là chưa rõ. */
+  closedDays: number[] | null
+  /** exact: đã đối chiếu với nguồn ngoài, lệch dưới 300 m. approx: chỉ chắc đúng quận, huyện. */
+  geo: 'exact' | 'approx'
+  /** Thời điểm của thông tin ở src, dạng YYYY hoặc YYYY-MM. */
+  srcDate: string | null
+  checkedAt: string | null
+  /** Ngày phát hiện đã đóng cửa hẳn. Vẫn giữ trong dữ liệu để link cũ và hộ chiếu mở được. */
+  closed: string | null
+  /** Nằm trên đường tới vùng đến, không ở trong vùng. */
+  onRoute?: boolean
+  /** Chỗ người dùng tự thêm trên máy mình. */
   custom?: boolean
 }
+
+export type Access = 'moto' | 'boat' | 'transit'
 
 export interface Destination {
   id: string
@@ -58,6 +72,28 @@ export interface Destination {
   months: number[] | null
   motoNote: string | null
   stayNote: string | null
+  /** moto: chạy xe máy tới được. boat: phải qua biển. transit: có đường bộ nhưng nên đi xe khách, tàu hoả. */
+  access: Access
+  /** Nguồn của motoNote, rỗng là chưa xác nhận. */
+  motoSrc: string[]
+  checkedAt: string | null
+}
+
+/** Sự kiện có ngày. Ngày dạng YYYY-MM-DD theo giờ Việt Nam, tính cả ngày cuối. */
+export interface PlaceEvent
+  extends Omit<Place, 'best' | 'months' | 'closedDays' | 'geo' | 'srcDate' | 'closed' | 'onRoute' | 'custom'> {
+  start: string
+  end: string
+  placeId: string | null
+  /** false: ngày chưa công bố chính thức. */
+  sure: boolean
+}
+
+/** Một file trong public/data/. */
+export interface DataFile<T> {
+  version: 2
+  updatedAt: string
+  items: T[]
 }
 
 /** Rảnh bao lâu. */

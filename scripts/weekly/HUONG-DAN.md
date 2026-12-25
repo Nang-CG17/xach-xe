@@ -63,6 +63,8 @@ mỗi người ghi một file riêng trong `.work/weekly/`. Báo cáo của chú
 - `places` chỉ ghi chỗ **đã thật sự soát**: có tên trong đó là ngày soát thành hôm nay, 15 tuần sau mới tới lượt lại.
 - `hours` đổi thì `open` và `closedDays` phải đổi theo. Đóng cửa tạm (sửa chữa, nghỉ Tết) thì ghi vào `tips`, không dùng `closed`.
 - Không sửa `lat`, `lng`, `geo`, `region`, `dest`, `area` của chỗ đã có. Chỗ mới để `geo` là `approx`.
+- Nghi đã đóng cửa mà mới có một trang nói: để chỗ đó **ngoài** file vá, tuần sau nó lại lên đầu danh sách soát.
+- Sự kiện qua nửa đêm (đếm ngược tới 0h15) thì `end` là ngày bắt đầu đêm đó, không thì app rủ người ta đi vào tối hôm sau.
 - Sự kiện bị huỷ: cho `start` và `end` về hôm qua. Sự kiện dời ngày: sửa ngày. Ngày chưa công bố chính thức: `sure: false`.
 - `news` là thứ người dùng muốn biết trước khi xách xe: sự kiện cuối tuần này, chỗ mới, chỗ đóng, giá hay giờ đổi nhiều.
   Viết thân mật, ngắn, như nhắn cho bạn. Giọng chữ: mục "Giọng chữ" trong `docs/DESIGN.md`.

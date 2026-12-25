@@ -10,11 +10,13 @@ import { type House, parseHouses } from './streets.ts'
 const CACHE = join(ROOT, 'data/houses-cache.json')
 /** Cả TP.HCM trừ Cần Giờ, Củ Chi: nơi có số nhà trên bản đồ. */
 const CITY = '10.65,106.52,10.92,106.88'
-const PER_QUERY = 8
+const PER_QUERY = 5
 /** Máy chủ công cộng chặn khi hỏi dồn. */
-const PAUSE_MS = 8000
+const PAUSE_MS = 5000
 /** Đường cùng tên ở quận khác không tính. */
 const NEAR_KM = 6
+/** "Đường số 1" phường nào cũng có nên chỉ nhận khi sát điểm ước lượng. */
+const NEAR_NUMBERED_KM = 1.5
 
 type Cache = Record<string, House[]>
 const cache: Cache = existsSync(CACHE) ? JSON.parse(readFileSync(CACHE, 'utf8')) : {}
@@ -65,5 +67,6 @@ export async function fetchStreets(addresses: string[]): Promise<void> {
 
 export function housesOn(address: string, near: LatLng): House[] {
   const street = parseAddress(address)?.street
-  return (street && cache[street]?.filter((h) => haversine(h, near) < NEAR_KM)) || []
+  const limit = street && /^(so )?\w?\d+\w?$/.test(street) ? NEAR_NUMBERED_KM : NEAR_KM
+  return (street && cache[street]?.filter((h) => haversine(h, near) < limit)) || []
 }

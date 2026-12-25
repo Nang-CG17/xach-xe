@@ -1,0 +1,589 @@
+{
+ "date": "2026-12-26",
+ "note": "Xác minh địa điểm (lô n4)",
+ "places": {
+  "duc-me-nui-cui": {
+   "address": "Xã Thống Nhất (huyện Thống Nhất cũ), Đồng Nai",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "tips": "Ăn mặc kín đáo, giữ trật tự. Cuối tuần có lễ 5h, 7h, 9h, 16h30. Mùa Noel rất đông, tính dư thời gian gửi xe.",
+   "src": "https://www.vietnamplus.vn/dong-nai-hang-da-giang-sinh-dai-hon-9m-hut-khach-tham-quan-dip-le-post1156095.vnp",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.vietnamplus.vn/dong-nai-hang-da-giang-sinh-dai-hon-9m-hut-khach-tham-quan-dip-le-post1156095.vnp",
+     "date": "2026-12",
+     "says": "Hang đá Giáng sinh dài hơn 9 m tại Trung tâm hành hương Đức Mẹ Núi Cúi, xã Thống Nhất, đang hút khách."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/den-thanh-duc-me-nui-cui-dong-nai-21785",
+     "date": "2026-10",
+     "says": "Đền thánh khánh thành 14/10/2026; cuối tuần có lễ 5h, 7h, 9h và 16h30."
+    }
+   ],
+   "_unconfirmed": [
+    "cost"
+   ]
+  },
+  "vuon-cao-su-bau-ham": {
+   "address": "Lô 9, xã Bàu Hàm 2, huyện Thống Nhất cũ, Đồng Nai",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "src": "https://vnexpress.net/cam-nang-du-lich-dong-nai-4811218.html",
+   "srcDate": "2024-11",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://vnexpress.net/cam-nang-du-lich-dong-nai-4811218.html",
+     "date": "2024-11",
+     "says": "Vườn cao su 8 ha (Lô 9) ở xã Bàu Hàm 2, trồng từ 1906, Nông trường An Lộc quản lý làm vườn bảo tồn, còn 224 cây hơn trăm tuổi."
+    }
+   ],
+   "_conflicts": "Mẹo cũ gọi là vườn đang khai thác mủ, VnExpress gọi là vườn bảo tồn. Không thấy tin 2025-2026 riêng về lô này.",
+   "_unconfirmed": [
+    "hours",
+    "open",
+    "cost"
+   ]
+  },
+  "leo-nui-chua-chan": {
+   "address": "Núi Chứa Chan, xã Xuân Lộc (huyện Xuân Lộc cũ), Đồng Nai",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "src": "https://xuanloc.dongnai.gov.vn/vi/news/van-hoa-xa-hoi/hon-40-ngan-du-khach-vieng-chua-hang-tai-nui-chua-chan-813.html",
+   "srcDate": "2026-02",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://xuanloc.dongnai.gov.vn/vi/news/van-hoa-xa-hoi/hon-40-ngan-du-khach-vieng-chua-hang-tai-nui-chua-chan-813.html",
+     "date": "2026-02",
+     "says": "Dịp Tết 2026 khu danh thắng núi Chứa Chan đông khách tham quan, hành hương."
+    },
+    {
+     "url": "https://vnexpress.net/cam-nang-du-lich-dong-nai-4811218.html",
+     "date": "2024-11",
+     "says": "Lên đỉnh bằng đường mòn trạm SK11 hoặc 400 bậc thang; khách hay đi đầu giờ chiều để ngắm hoàng hôn."
+    },
+    {
+     "url": "https://tikpik.vn/blog/route-leo-nui-chua-chan/",
+     "date": null,
+     "says": "Hai cung phổ biến là đường Cột Điện và đường Chùa; dốc, có đoạn trơn."
+    }
+   ],
+   "_unconfirmed": [
+    "hours",
+    "open",
+    "cost"
+   ]
+  },
+  "cap-treo-chua-gia-lao": {
+   "address": "Ấp Trung Sơn, xã Xuân Lộc (huyện Xuân Lộc cũ), Đồng Nai",
+   "hours": "CN-T5 06:00-17:00; T6, T7, rằm, mùng 1, lễ Tết chạy 24/24",
+   "open": [
+    6,
+    17
+   ],
+   "closedDays": [],
+   "cost": [
+    200,
+    200
+   ],
+   "tips": "Vé khứ hồi người lớn 200k, một chiều lên 150k, xuống 100k. Cáp treo đôi khi nghỉ bảo trì trước Tết, nên xem thông báo trước khi đi.",
+   "src": "http://captreonuichuachan.com/tin-tuc/bang-gia-ve-cap-treo-nui-chua-chan-nam-2026-264.html",
+   "srcDate": "2026-03",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "http://captreonuichuachan.com/tin-tuc/bang-gia-ve-cap-treo-nui-chua-chan-nam-2026-264.html",
+     "date": "2026-03",
+     "says": "Trang khu du lịch: khứ hồi người lớn 200k. Từ 22/3/2026: CN đến thứ 5 chạy 6h-17h; thứ 6, thứ 7, 14, 15, 30, mùng 1 âm, lễ Tết, tháng Giêng chạy 24/24."
+    },
+    {
+     "url": "https://xuanloc.dongnai.gov.vn/vi/news/van-hoa-xa-hoi/hon-40-ngan-du-khach-vieng-chua-hang-tai-nui-chua-chan-813.html",
+     "date": "2026-02",
+     "says": "Cáp treo phục vụ khách viếng chùa dịp Tết 2026."
+    }
+   ],
+   "_conflicts": "Một số bài cũ ghi vé 160k."
+  },
+  "ho-nui-le": {
+   "address": "Hồ Núi Le, khu Gia Ray, xã Xuân Lộc (huyện Xuân Lộc cũ), Đồng Nai",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    0,
+    0
+   ],
+   "tips": "Vào hồ thường không mất vé, ít dịch vụ. Hợp nghỉ chân, ăn trưa giữa buổi vườn trái cây và buổi lên núi.",
+   "src": "https://paracelresort.com/top-7-dia-diem-du-lich-xuan-loc-dang-di-nhat-tu-nui-chua-chan-den-nhung-diem-check-in-it-nguoi-biet/",
+   "srcDate": "2026-06",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://paracelresort.com/top-7-dia-diem-du-lich-xuan-loc-dang-di-nhat-tu-nui-chua-chan-den-nhung-diem-check-in-it-nguoi-biet/",
+     "date": "2026-06",
+     "says": "Hồ Núi Le là điểm nghỉ yên tĩnh, ít dịch vụ; thường không có vé vào cửa, có thể tốn tiền gửi xe, ăn uống."
+    },
+    {
+     "url": "https://blog.vexere.com/dia-diem-du-lich-xuan-loc/",
+     "date": "2026-01",
+     "says": "Hồ gần Gia Ray, hợp đi dạo, câu cá, ngắm cảnh."
+    }
+   ],
+   "_conflicts": "Khu vực quanh hồ nằm trong dự án khu đô thị hồ Núi Le hơn 250 ha (tin 2024), có thể thay đổi khi triển khai.",
+   "_unconfirmed": [
+    "hours",
+    "open"
+   ]
+  },
+  "vuon-trai-cay-long-khanh": {
+   "address": "Các nhà vườn ở Bình Lộc, Xuân Lập, Bảo Vinh (Long Khánh cũ), Đồng Nai",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "tips": "Chỉ đáng đi mùa trái chín, khoảng tháng 6-7; cuối năm vườn chưa có trái. Nhớ gọi hỏi chủ vườn về vé và đặt trước.",
+   "src": "https://danviet.vn/chua-vao-chinh-vu-vuon-chom-chom-mang-cut-o-thanh-pho-dong-nai-da-tap-nap-khach-tu-tphcm-tim-den-d1434224.html",
+   "srcDate": "2026-06",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://danviet.vn/chua-vao-chinh-vu-vuon-chom-chom-mang-cut-o-thanh-pho-dong-nai-da-tap-nap-khach-tu-tphcm-tim-den-d1434224.html",
+     "date": "2026-06",
+     "says": "Vườn chôm chôm, măng cụt đón khách TP.HCM; trái thu hoạch rộ từ cuối tháng 6."
+    },
+    {
+     "url": "https://vnexpress.net/cam-nang-du-lich-dong-nai-4811218.html",
+     "date": "2024-11",
+     "says": "Mùa hè nhà vườn Xuân Lập, Bình Lộc mở cho khách hái chôm chôm miễn phí rồi mua tại vườn."
+    }
+   ],
+   "_conflicts": "Phí vào vườn tùy nơi: VnExpress nói hái miễn phí rồi mua, mẹo cũ nói 30-120k.",
+   "_unconfirmed": [
+    "cost"
+   ]
+  },
+  "mo-cu-thach-hang-gon": {
+   "address": "Di tích Mộ Cự thạch Hàng Gòn, phường Hàng Gòn (Long Khánh cũ), Đồng Nai",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "src": "https://danviet.vn/mo-co-khong-lo-ky-la-o-dong-nai-mo-cu-thach-hang-gon-hay-con-goi-la-ma-ong-da-bi-an-nghin-nam-d1422501.html",
+   "srcDate": "2026-04",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://danviet.vn/mo-co-khong-lo-ky-la-o-dong-nai-mo-cu-thach-hang-gon-hay-con-goi-la-ma-ong-da-bi-an-nghin-nam-d1422501.html",
+     "date": "2026-04",
+     "says": "Di tích quốc gia đặc biệt ở phường Hàng Gòn, có thuyết minh viên và phòng trưng bày hiện vật."
+    }
+   ],
+   "_unconfirmed": [
+    "hours",
+    "open",
+    "cost"
+   ]
+  },
+  "da-ba-chong": {
+   "address": "Quốc lộ 20, xã Định Quán (huyện Định Quán cũ), Đồng Nai",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    0,
+    0
+   ],
+   "src": "https://danviet.vn/cach-tphcm-121km-mot-noi-o-dong-nai-co-hon-da-la-ten-da-ba-chong-nien-dai-trieu-nam-noi-len-giua-vung-dat-tru-phu-d1375900.html",
+   "srcDate": "2025-11",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://danviet.vn/cach-tphcm-121km-mot-noi-o-dong-nai-co-hon-da-la-ten-da-ba-chong-nien-dai-trieu-nam-noi-len-giua-vung-dat-tru-phu-d1375900.html",
+     "date": "2025-11",
+     "says": "Danh thắng quốc gia cạnh QL20 ở xã Định Quán, là điểm dừng chân của nhiều du khách."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/da-ba-chong-12854",
+     "date": "2023-10",
+     "says": "Ngay bên QL20, vé miễn phí."
+    }
+   ],
+   "_unconfirmed": [
+    "hours",
+    "open"
+   ]
+  },
+  "lang-be-la-nga": {
+   "address": "Sông La Ngà, khu vực cầu La Ngà, QL20, Đồng Nai (huyện Định Quán cũ)",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "src": "https://mia.vn/cam-nang-du-lich/kham-pha-dinh-quan-dong-nai-20548",
+   "srcDate": "2026-05",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/kham-pha-dinh-quan-dong-nai-20548",
+     "date": "2026-05",
+     "says": "Sông La Ngà có hàng chục bè nuôi cá thành làng nổi; thuê thuyền nhỏ đi dọc sông được, ven sông có quán cá."
+    }
+   ],
+   "_conflicts": "Có tin cũ về di dời bè cá và cá chết hàng loạt, không rõ số bè hiện còn. Chỉ có một nguồn cẩm nang cho 2026.",
+   "_unconfirmed": [
+    "hours",
+    "open",
+    "cost"
+   ]
+  },
+  "khu-du-lich-suoi-mo": {
+   "address": "Số 9, ấp Trà Cổ, xã Trà Cổ (huyện Tân Phú cũ), Đồng Nai",
+   "hours": "07:30-17:00 hằng ngày",
+   "open": [
+    7.5,
+    17
+   ],
+   "closedDays": [],
+   "cost": [
+    130,
+    150
+   ],
+   "area": "Tân Phú",
+   "tips": "Vé người lớn khoảng 130k, lễ Tết 150k; phao, SUP, trò chơi tính riêng. Cuối tuần đông, nên đi sớm.",
+   "src": "https://mia.vn/cam-nang-du-lich/mot-ngay-tai-suoi-mo-dong-nai-co-gi-dac-sac-12157",
+   "srcDate": "2026-09",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://dulichcheckin.com/khu-du-lich-suoi-mo-dong-nai/",
+     "date": "2026-01",
+     "says": "Mở 7h30-17h cả tuần kể cả lễ Tết; vé người lớn 130k ngày thường, 150k lễ Tết theo bảng giá từ 25/1/2025."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/mot-ngay-tai-suoi-mo-dong-nai-co-gi-dac-sac-12157",
+     "date": "2026-09",
+     "says": "Địa chỉ số 9 ấp Trà Cổ; mở 7h-18h; vé người lớn khoảng 120k, lễ Tết 140k."
+    },
+    {
+     "url": "https://www.sggp.org.vn/an-tuong-suoi-mo-post819453.html",
+     "date": "2025-10",
+     "says": "Khu du lịch đông khách, nhất là cuối tuần và Tết."
+    }
+   ],
+   "_conflicts": "Giờ: 7h-18h (mia) và 7h30-17h (dulichcheckin). Vé: 120/140k và 130/150k. Ấp/xã ghi khác nhau sau sáp nhập (có nơi ghi phường Tân Phú)."
+  },
+  "khu-du-lich-bo-cap-vang": {
+   "address": "203 ấp 3, xã Đại Phước (Phước Khánh, Nhơn Trạch cũ), Đồng Nai",
+   "hours": "07:00-17:00 hằng ngày",
+   "open": [
+    7,
+    17
+   ],
+   "closedDays": [],
+   "cost": [
+    80,
+    90
+   ],
+   "tips": "Vé người lớn 80k, lễ 90k; ăn uống và một số trò tính riêng. Mang đồ thay. Chơi trò dưới nước, đu dây nhớ mặc áo phao, nghe nhân viên.",
+   "src": "https://dongnaimoi.net/khu-vui-choi-bo-cap-vang-nhon-trach-dong-nai/",
+   "srcDate": "2026-05",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://dongnaimoi.net/khu-vui-choi-bo-cap-vang-nhon-trach-dong-nai/",
+     "date": "2026-05",
+     "says": "Mở 7h-17h cả tuần kể cả lễ Tết; vé người lớn 80k, ngày lễ 90k; số 203 ấp 3, xã Đại Phước."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/khu-du-lich-bo-cap-vang-18835",
+     "date": "2025-07",
+     "says": "Ấp 3, Phước Khánh, Nhơn Trạch; vé 80k/90k; mở 7h-17h hằng ngày."
+    }
+   ],
+   "_conflicts": "Một trang (soctrangtourism, đăng 4/2026) nói có khách chết đuối ngày 22/2 khi chơi đu dây qua sông; không rõ năm, chưa kiểm chứng."
+  },
+  "cu-lao-thoi-son": {
+   "address": "Lên thuyền tại Cảng du thuyền Mỹ Tho, đường Hoàng Sa, Mỹ Tho",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    150,
+    450
+   ],
+   "src": "https://vnexpress.net/cam-nang-du-lich-con-thoi-son-5103568.html",
+   "srcDate": "2026-10",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://vnexpress.net/cam-nang-du-lich-con-thoi-son-5103568.html",
+     "date": "2026-10",
+     "says": "Tour phổ biến khởi hành từ Cảng du thuyền Mỹ Tho ra cồn Thới Sơn, giá 150-450k/khách."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/cang-du-thuyen-my-tho-19857",
+     "date": "2025-12",
+     "says": "Cảng du thuyền Mỹ Tho ở đường Hoàng Sa, phường 4."
+    }
+   ],
+   "_unconfirmed": [
+    "hours",
+    "open"
+   ]
+  },
+  "chua-vinh-trang": {
+   "address": "Đường Nguyễn Trung Trực, phường Mỹ Phong (Mỹ Tho cũ), Đồng Tháp",
+   "hours": "Khoảng 06:30-19:00",
+   "open": [
+    6.5,
+    19
+   ],
+   "closedDays": null,
+   "cost": [
+    0,
+    0
+   ],
+   "tips": "Vào cổng miễn phí. Ăn mặc kín đáo, đi nhẹ nói khẽ ở chánh điện. Ghé trước hoặc sau tour cù lao.",
+   "src": "https://nucuoimekong.com/chua-vinh-trang",
+   "srcDate": "2026-09",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://nucuoimekong.com/chua-vinh-trang",
+     "date": "2026-09",
+     "says": "Đường Nguyễn Trung Trực, phường Mỹ Phong; mở 6h-23h, miễn phí; giờ có thể điều tiết khi có khóa lễ."
+    },
+    {
+     "url": "https://www.greensm.com/vn-vi/news/chua-vinh-trang-tien-giang",
+     "date": "2025-02",
+     "says": "Ấp Mỹ An, Mỹ Phong; mở cửa 6h30-19h."
+    }
+   ],
+   "_conflicts": "Giờ mở: 6h-23h (nucuoimekong) và 6h30-19h (Green SM), ghi khung hẹp."
+  },
+  "hu-tieu-my-tho": {
+   "address": "Nhiều quán ở Mỹ Tho, ví dụ 481 Ấp Bắc (Tuyết Ngân), 43 Ấp Bắc",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    35,
+    60
+   ],
+   "tips": "Một tô khoảng 35-60k. Đường Ấp Bắc tiện ghé khi vào Mỹ Tho: Tuyết Ngân ở số 481 (khoảng 5h30-22h), có chỗ đậu xe.",
+   "src": "https://www.vietnamtourism.com/vi/hu-tieu-my-tho-mon-gi-cach-goi-va-an-o-dau-tai-viet-nam",
+   "srcDate": "2026-11",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.vietnamtourism.com/vi/hu-tieu-my-tho-mon-gi-cach-goi-va-an-o-dau-tai-viet-nam",
+     "date": "2026-11",
+     "says": "Một tô tại quán địa phương ở Mỹ Tho khoảng 35-60k."
+    },
+    {
+     "url": "https://nucuoimekong.com/hu-tieu-my-tho",
+     "date": "2025-11",
+     "says": "Quán 43 Ấp Bắc mở 4h-24h; quán 481 Ấp Bắc nổi tiếng với hủ tiếu khô, thập cẩm."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/quan-hu-tieu-tuyet-ngan-binh-dan-ma-chat-luong-vuot-troi-o-my-tho-5349",
+     "date": "2024-09",
+     "says": "Tuyết Ngân, 481 Ấp Bắc, mở 5h30-22h, giá 25-65k, có chỗ đậu xe."
+    }
+   ],
+   "_conflicts": "Không xác nhận được các quán Tư Lùn, cô Dung trong mô tả cũ; Hạnh chỉ thấy trong bài mia đăng từ 2022.",
+   "_unconfirmed": [
+    "hours",
+    "open"
+   ]
+  },
+  "trai-ran-dong-tam": {
+   "address": "Xã Bình Đức cũ, huyện Châu Thành (Tiền Giang cũ), cách Mỹ Tho khoảng 8 km",
+   "hours": "Khoảng 07:00-17:00 (có nơi ghi tới 18:00)",
+   "open": [
+    7,
+    17
+   ],
+   "closedDays": [],
+   "cost": [
+    70,
+    70
+   ],
+   "tips": "Vé người lớn khoảng 70k, trẻ em 40k. Làm theo hướng dẫn của nhân viên, không thò tay qua rào.",
+   "src": "https://tuoitre.vn/ngoi-sao-cua-trai-ran-dong-tam-dip-tet-nam-nay-la-ngua-lun-20260219164111674.htm",
+   "srcDate": "2026-02",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://tuoitre.vn/ngoi-sao-cua-trai-ran-dong-tam-dip-tet-nam-nay-la-ngua-lun-20260219164111674.htm",
+     "date": "2026-02",
+     "says": "Tết 2026 trại rất đông, thêm khu trải nghiệm ngựa lùn, capybara, xem lấy nọc rắn."
+    },
+    {
+     "url": "https://vietnamnet.vn/trai-nghiem-thot-tim-dip-tet-at-ty-o-trai-ran-lon-nhat-mien-tay-2366335.html",
+     "date": "2025-01",
+     "says": "Mở 7h-18h hằng ngày; vé người lớn 70k, trẻ em 40k; ở xã Bình Đức."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/mot-ngay-tai-trai-ran-dong-tam-tien-giang-lon-nhat-viet-nam-5242",
+     "date": "2024-07",
+     "says": "Giờ mở 7h-17h; vé người lớn 30k."
+    }
+   ],
+   "_conflicts": "Vé 70k (VietNamNet 2025) và 30k (mia 2024); giờ đóng 17h hoặc 18h."
+  },
+  "khu-bao-ton-dong-thap-muoi-tan-phuoc": {
+   "address": "Xã Tân Phước 2 (Thạnh Tân, Tân Phước cũ), Đồng Tháp",
+   "hours": "07:00-18:00",
+   "open": [
+    7,
+    18
+   ],
+   "closedDays": null,
+   "cost": [
+    0,
+    0
+   ],
+   "tips": "Vào cổng miễn phí, xuồng và ăn uống có thể tính riêng. Đang có dự án mở rộng khu bảo tồn, nhớ gọi hỏi trước khi đi.",
+   "src": "https://bnews.vn/dong-thap-muoi-thu-nho-nhip-song-binh-yen-giua-long-di-san-xanh/435316.html",
+   "srcDate": "2026-09",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://dulich.dongthap.gov.vn/vi/khubaotonsinhthaidongthapmuoi",
+     "date": null,
+     "says": "Trang du lịch tỉnh: miễn phí, mở 7h-18h, tham quan khoảng 120 phút, ở xã Tân Phước 2."
+    },
+    {
+     "url": "https://bnews.vn/dong-thap-muoi-thu-nho-nhip-song-binh-yen-giua-long-di-san-xanh/435316.html",
+     "date": "2026-09",
+     "says": "Bài TTXVN tháng 9/2026: khu rộng khoảng 106 ha ở xã Tân Phước 2, đang được bảo tồn; không nói về việc đón khách."
+    }
+   ],
+   "_conflicts": "Trang tỉnh không ghi ngày. Có dự án mở rộng, giải phóng mặt bằng 2026; không thấy tin đóng cửa."
+  },
+  "thien-vien-truc-lam-chanh-giac": {
+   "address": "Ấp 1, xã Thạnh Tân (huyện Tân Phước cũ, Tiền Giang cũ)",
+   "hours": "07:00-17:30",
+   "open": [
+    7,
+    17.5
+   ],
+   "closedDays": [],
+   "cost": null,
+   "src": "https://mia.vn/cam-nang-du-lich/van-canh-thien-vien-truc-lam-chanh-giac-ngoi-chua-lon-nhat-tien-giang-5232",
+   "srcDate": "2024-07",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/van-canh-thien-vien-truc-lam-chanh-giac-ngoi-chua-lon-nhat-tien-giang-5232",
+     "date": "2024-07",
+     "says": "Ấp 1, xã Thạnh Tân; mở cửa cả tuần 7h-17h30."
+    },
+    {
+     "url": "https://plo.vn/nhieu-nguoi-den-ngoi-chua-lon-nhat-tien-giang-cau-binh-an-xin-loc-dau-nam-post775959.html",
+     "date": "2024-02",
+     "says": "Mùng 1 Tết 2024 đông người đến viếng thiền viện."
+    }
+   ],
+   "_conflicts": "Không thấy nguồn 2025-2026 riêng; xã có thể đã đổi tên sau sáp nhập.",
+   "_unconfirmed": [
+    "cost"
+   ]
+  },
+  "con-phung": {
+   "address": "Ấp 10, xã Tân Thạch (huyện Châu Thành, Bến Tre cũ), Vĩnh Long",
+   "hours": "Mở từ 07:30 hằng ngày",
+   "open": null,
+   "closedDays": [],
+   "cost": [
+    50,
+    50
+   ],
+   "tips": "Vé cổng khoảng 50k, gồm tàu từ bến phà Rạch Miễu cũ. Ăn trưa, câu cá sấu, tát mương tính riêng. Đi tour thì chốt giá trước khi xuống tàu.",
+   "src": "https://conphungtourist.com/",
+   "srcDate": "2026-08",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://conphungtourist.com/",
+     "date": "2026-08",
+     "says": "Trang khu du lịch: mở 7h30 hằng ngày, vé người lớn 50k gồm tàu đưa rước từ bến phà Rạch Miễu cũ."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/khu-du-lich-con-phung-12810",
+     "date": "2025-11",
+     "says": "Ấp 10, xã Tân Thạch; trò câu cá sấu, tát mương và ăn trưa tính ngoài."
+    }
+   ],
+   "_conflicts": "Giá vé các trang khác ghi 20-40k; lấy giá trang khu du lịch.",
+   "_unconfirmed": [
+    "open"
+   ]
+  },
+  "lang-banh-trang-my-long": {
+   "address": "Ấp Nghĩa Huấn và quanh đó, xã Mỹ Thạnh (huyện Giồng Trôm cũ), Vĩnh Long",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "tips": "Đi theo đường tỉnh 885 qua cầu Chẹt Sậy. Đây là làng nghề trong nhà dân, muốn xem tráng bánh thì đi buổi sáng và hỏi xin trước.",
+   "src": "https://thesaigontimes.vn/saigontimes/banh-trang-my-long-banh-phong-son-doc/",
+   "srcDate": "2023-01",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://thesaigontimes.vn/saigontimes/banh-trang-my-long-banh-phong-son-doc/",
+     "date": "2023-01",
+     "says": "Làng nghề ở xã Mỹ Thạnh, theo ĐT885 qua cầu Chẹt Sậy; làm bánh quanh năm, giáp Tết làm nhiều hơn."
+    }
+   ],
+   "_conflicts": "Chỉ đọc được nguồn 2023, chưa có bài 2025-2026 mở được.",
+   "_unconfirmed": [
+    "cost"
+   ]
+  },
+  "vuon-trai-cay-cai-mon": {
+   "address": "Khu Cái Mơn, xã Vĩnh Thành (huyện Chợ Lách cũ), Vĩnh Long",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    60,
+    70
+   ],
+   "tips": "Mùa trái khoảng tháng 5-8, cuối năm vườn ít trái. Vé thường 60-70k, gồm ăn tại vườn. Chợ Lách xa cầu Rạch Miễu, nhớ gọi vườn trước.",
+   "src": "https://paracelresort.com/dia-diem-du-lich-vuon-trai-cay-cho-lach-di-dau-choi-gi-an-gi-va-nen-chon-vuon-nao/",
+   "srcDate": "2026-06",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://paracelresort.com/dia-diem-du-lich-vuon-trai-cay-cho-lach-di-dau-choi-gi-an-gi-va-nen-chon-vuon-nao/",
+     "date": "2026-06",
+     "says": "Cái Mơn vẫn là vùng vườn được đi nhiều; mỗi vườn một kiểu, cần hỏi trước giờ mở, phí và mùa trái."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/vuon-trai-cay-cai-mon-toa-do-giai-nhiet-ngay-nang-nong-11062",
+     "date": "2023-10",
+     "says": "Vé vườn khoảng 60-70k/người, gồm tham quan và ăn trái tại vườn."
+    }
+   ],
+   "_unconfirmed": [
+    "hours",
+    "open"
+   ]
+  }
+ },
+ "drop": {
+  "khu-du-lich-vuon-xoai": "closed: Một số trang du lịch cũ vẫn ghi mở 7h-17h."
+ }
+}

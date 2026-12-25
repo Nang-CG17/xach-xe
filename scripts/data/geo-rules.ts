@@ -7,15 +7,17 @@ export const GEO_NAMES: Record<string, string> = {
   'blank-lounge-landmark-81': 'Landmark 81',
   'cho-ba-hoa': 'Chợ Bà Hoa',
   'cho-ben-thanh-am-thuc': 'Chợ Bến Thành',
+  'cong-vien-sang-tao-thu-thiem': 'Công viên Sáng Tạo',
   'dao-khi-can-gio': 'Đảo Khỉ',
   'dao-thanh-an': 'Bến đò Thạnh An',
   'duong-sach-nguyen-van-binh': 'Đường Sách',
   'go-kart-city-park-global-city': 'The Global City',
   'ho-ban-nguyet-cau-anh-sao': 'Cầu Ánh Sao',
+  'infinity-racing-vincom-thao-dien': 'Vincom Mega Mall Thảo Điền',
   'jump-arena-him-lam': 'Vietopia',
+  'khu-du-lich-sinh-thai-dan-xay': 'Cầu Dần Xây',
   'level-23-wine-bar': 'Sheraton Saigon',
   'megabowl-bowling': 'CBD Premium Home',
-  'pho-dem-cho-lon-binh-tay': 'Chợ Bình Tây',
   'pho-han-sky-garden': 'Sky Garden',
   'rex-rooftop-garden-bar': 'Rex Hotel',
   'saigon-saigon-rooftop-bar': 'Caravelle Saigon',
@@ -33,6 +35,7 @@ export const GEO_SKIP = new Set([
   'duong-rung-sac-can-gio',
   'hai-san-phu-quy', // ra hải đăng
   'kenh-nhieu-loc-thi-nghe',
+  'pho-dem-cho-lon-binh-tay', // ra chợ Lớn ở quận 5
   'rung-ma-da',
   'suoi-tien-suoi-da-nui-dinh', // ra hồ Suối Đá
   'vuon-quoc-gia-nam-cat-tien',

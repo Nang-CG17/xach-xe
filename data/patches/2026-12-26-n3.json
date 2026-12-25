@@ -1,0 +1,521 @@
+{
+ "date": "2026-12-26",
+ "note": "Xác minh địa điểm (lô n3)",
+ "places": {
+  "cho-thu-dau-mot-pho-di-bo-bach-dang": {
+   "address": "Đường Bạch Đằng (khu chợ Thủ Dầu Một), Phú Cường, Thủ Dầu Một",
+   "hours": "Chợ đêm, phố đi bộ 17:00-23:30",
+   "open": [
+    17,
+    23.5
+   ],
+   "closedDays": [],
+   "cost": null,
+   "src": "https://mia.vn/cam-nang-du-lich/pho-di-bo-bach-dang-binh-duong-16802",
+   "srcDate": "2024-09",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://vnexpress.net/48-gio-o-binh-duong-4671995.html",
+     "date": "2024-05",
+     "says": "Chợ đêm và phố đi bộ Bạch Đằng hoạt động 17h-23h30 hàng ngày, bán đồ ăn, đặc sản, có khu trò chơi trẻ em."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/pho-di-bo-bach-dang-binh-duong-16802",
+     "date": "2024-09",
+     "says": "Phố đi bộ ở đường Bạch Đằng, phường Phú Cường, giờ 17h-23h30."
+    }
+   ],
+   "_conflicts": "Không thấy bài 2025-2026 xác nhận chợ đêm còn chạy; cũng không thấy tin đóng hay cải tạo.",
+   "_unconfirmed": [
+    "cost"
+   ]
+  },
+  "lo-lu-dai-hung": {
+   "address": "Đường Lò Lu, Tương Bình Hiệp (nay phường Chánh Hiệp), Thủ Dầu Một",
+   "hours": "07:00-17:00",
+   "open": [
+    7,
+    17
+   ],
+   "closedDays": null,
+   "cost": [
+    0,
+    0
+   ],
+   "src": "https://tuoitre.vn/lang-nghe-truyen-thong-ke-chuyen-van-hoa-tao-gia-tri-cho-san-pham-ocop-100261115182715211.htm",
+   "srcDate": "2026-11",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://tuoitre.vn/dulichtphcm/lo-lu-aai-hung-su-kieu-hanh-cua-mot-di-san-song-107106039.htm",
+     "date": "2025-11",
+     "says": "Lò ở đường Lò Lu, đón khách tham quan 7h-17h, hoàn toàn miễn phí; di tích cấp tỉnh, hơn 160 năm."
+    },
+    {
+     "url": "https://tuoitre.vn/lang-nghe-truyen-thong-ke-chuyen-van-hoa-tao-gia-tri-cho-san-pham-ocop-100261115182715211.htm",
+     "date": "2026-11",
+     "says": "Lò lu Đại Hưng, phường Chánh Hiệp, vẫn lưu giữ nghề gốm truyền thống."
+    }
+   ],
+   "_conflicts": "Bài cũ ghi hơn 150 năm, bài mới ghi hơn 160 năm."
+  },
+  "lang-son-mai-tuong-binh-hiep": {
+   "address": "Tương Bình Hiệp (phường Chánh Hiệp), Thủ Dầu Một",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "src": "https://www.sggp.org.vn/nguoi-doc-hanh-giu-lua-son-ta-post836952.html",
+   "srcDate": "2026-02",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.sggp.org.vn/nguoi-doc-hanh-giu-lua-son-ta-post836952.html",
+     "date": "2026-02",
+     "says": "Giáp Tết 2026, họa sĩ ở phường Chánh Hiệp vẫn làm tranh sơn mài truyền thống Tương Bình Hiệp."
+    }
+   ],
+   "_conflicts": "Làng thu hẹp nhiều, không có giờ tham quan chung; xưởng nào còn đón khách thì chưa rõ.",
+   "_unconfirmed": [
+    "cost",
+    "hours"
+   ]
+  },
+  "khu-du-lich-dai-nam": {
+   "address": "1765A Đại lộ Bình Dương (QL13), Hiệp An, Thủ Dầu Một (nay phường Phú An)",
+   "hours": "T2-T6 08:00-17:00; T7, CN đến 18:00",
+   "open": [
+    8,
+    17
+   ],
+   "closedDays": [],
+   "cost": [
+    0,
+    300
+   ],
+   "tips": "Vé cổng miễn phí đến hết 2026 và dịp Tết Dương 2027; vườn thú khoảng 100k, biển 150k, trò chơi bán riêng. Khu rất rộng, nhớ mang nón.",
+   "src": "https://www.sggp.org.vn/dai-nam-mo-hoi-don-nam-moi-voi-chuoi-trai-nghiem-da-sac-mau-post887753.html",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.sggp.org.vn/dai-nam-mo-hoi-don-nam-moi-voi-chuoi-trai-nghiem-da-sac-mau-post887753.html",
+     "date": "2026-12",
+     "says": "Khu du lịch chuẩn bị đón Tết Dương lịch 2027, tiếp tục miễn phí vé cổng dịp này."
+    },
+    {
+     "url": "http://khudulichdainam.vn/diem-tham-quan/5-khu-vui-choi-giai-tri/19-gioi-thieu-khu-vui-choi-giai-tri-dai-nam.html",
+     "date": null,
+     "says": "Trang chính thức: trong tuần 8g-17g, thứ 7 và CN 8g-18g, lễ Tết thông báo riêng."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/gia-ve-khu-du-lich-dai-nam-binh-duong-16999",
+     "date": "2026-08",
+     "says": "Miễn phí vé cổng đến hết 2026; vườn thú 100k, biển 150k, trò chơi 120-400k; địa chỉ 1765A Đại lộ Bình Dương."
+    }
+   ],
+   "_conflicts": "Chính sách vé cổng sau kỳ Tết Dương lịch 2027 chưa rõ."
+  },
+  "lang-tre-phu-an": {
+   "address": "124 ĐT744, Phú An, Bến Cát",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    0,
+    0
+   ],
+   "tips": "Hiện không bán vé, khách vào tham quan tự do. Giờ mở cửa chưa rõ nên đi ban ngày, nhớ gọi hỏi trước.",
+   "src": "https://mia.vn/cam-nang-du-lich/check-in-lang-tre-phu-an-diem-song-ao-ngay-canh-sai-gon-6482",
+   "srcDate": "2026-07",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://vov.vn/xa-hoi/tran-tro-o-ngan-hang-tre-lon-nhat-viet-nam-tai-tphcm-post1309854.vov",
+     "date": "2026-06",
+     "says": "Làng tre mở cửa cho khách vãng lai tham quan tự do, hiện hoàn toàn không bán vé."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/check-in-lang-tre-phu-an-diem-song-ao-ngay-canh-sai-gon-6482",
+     "date": "2026-07",
+     "says": "Địa chỉ số 124 ĐT744, Phú An; ghi giá vé tham khảo 20k."
+    }
+   ],
+   "_conflicts": "MIA ghi vé 20k; chọn VOV (phỏng vấn giám đốc trung tâm, 6/2026) nói không bán vé.",
+   "_unconfirmed": [
+    "hours"
+   ]
+  },
+  "vuon-trai-cay-lai-thieu": {
+   "address": "Khu Cầu Ngang, Thuận An",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "tips": "Trái chín rộ vào mùa hè, dịp khác vườn ít trái, nhớ gọi hỏi trước. Vào vườn thường trả tiền trái cây, đồ ăn; hỏi rõ giá theo ký trước khi ngồi.",
+   "src": "https://www.sggp.org.vn/lai-thieu-mua-trai-chin-post861883.html",
+   "srcDate": "2026-07",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.sggp.org.vn/lai-thieu-mua-trai-chin-post861883.html",
+     "date": "2026-07",
+     "says": "Mùa trái chín 2026, khách vẫn về Cầu Ngang ngồi quán trong vườn măng cụt, ăn gỏi gà măng cụt; vườn đang thu hẹp."
+    }
+   ],
+   "_unconfirmed": [
+    "cost",
+    "hours"
+   ]
+  },
+  "banh-beo-bi-cho-bung": {
+   "address": "1 ĐT745 (khu chợ Búng), An Thạnh, Thuận An",
+   "hours": "06:00-18:00",
+   "open": [
+    6,
+    18
+   ],
+   "closedDays": null,
+   "cost": [
+    40,
+    50
+   ],
+   "src": "https://mia.vn/cam-nang-du-lich/banh-beo-bi-my-lien-21002",
+   "srcDate": "2026-07",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/banh-beo-bi-my-lien-21002",
+     "date": "2026-07",
+     "says": "Bánh bèo bì Mỹ Liên, 1 ĐT745 Thuận An, mở 06:00-18:00, một đĩa 40-50k."
+    }
+   ],
+   "_conflicts": "Foody (không mở được, chỉ thấy qua tìm kiếm) ghi 15:00-17:30. Quán Dì Tám chưa kiểm tra."
+  },
+  "chua-nui-chau-thoi": {
+   "address": "Núi Châu Thới, Bình An, Dĩ An (nay phường Đông Hòa)",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    0,
+    0
+   ],
+   "src": "https://thanhnien.vn/tphcm-phuong-dong-hoa-co-ngoi-chua-co-413-nam-tuoi-nam-chot-vot-tren-dinh-nui-185250806170625627.htm",
+   "srcDate": "2025-08",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://thanhnien.vn/tphcm-phuong-dong-hoa-co-ngoi-chua-co-413-nam-tuoi-nam-chot-vot-tren-dinh-nui-185250806170625627.htm",
+     "date": "2025-08",
+     "says": "Chùa trên đỉnh núi cao 82 m, lên bằng đường bê tông hoặc 220 bậc đá vẫn còn dùng."
+    }
+   ],
+   "_unconfirmed": [
+    "cost",
+    "hours"
+   ]
+  },
+  "khu-du-lich-buu-long": {
+   "address": "Đường Huỳnh Văn Nghệ, khu phố 4, Bửu Long, Biên Hòa",
+   "hours": "07:00-17:00, nghỉ thứ 3 (trừ lễ, Tết)",
+   "open": [
+    7,
+    17
+   ],
+   "closedDays": [
+    2
+   ],
+   "cost": [
+    150,
+    200
+   ],
+   "tips": "Nghỉ thứ 3 (trừ lễ, Tết). Vé cổng người lớn khoảng 150k, combo trò chơi thêm 50k; trẻ dưới 1m miễn phí.",
+   "src": "https://tway-air.vn/khu-du-lich-buu-long/",
+   "srcDate": "2026-10",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://tway-air.vn/khu-du-lich-buu-long/",
+     "date": "2026-10",
+     "says": "Mở 7h-17h, nghỉ thứ Ba trừ lễ Tết; vé cổng người lớn 150k, combo trò chơi 50k, trẻ 1-1,4m 60k."
+    },
+    {
+     "url": "https://baodongnai.com.vn/tin-moi/202602/khu-du-lich-buu-long-khai-hoi-mung-xuan-binh-ngo-2026-7180a8e/",
+     "date": "2026-02",
+     "says": "Tết 2026 mở 7h-17h, vé người lớn 150 nghìn, trẻ dưới 1,4m miễn phí vé cổng."
+    },
+    {
+     "url": "https://blog.vexere.com/khu-du-lich-buu-long/",
+     "date": "2025-10",
+     "says": "Mở 7h-17h các ngày, trừ thứ Ba (trùng lễ Tết vẫn mở)."
+    }
+   ],
+   "_conflicts": "Hè 2026 có ưu đãi vé cổng 100k; Klook (qua tìm kiếm) ghi đóng 16:30."
+  },
+  "van-mieu-tran-bien": {
+   "address": "Đường Chu Văn An, Bửu Long, Biên Hòa (nay phường Trấn Biên)",
+   "hours": "07:00-17:00",
+   "open": [
+    7,
+    17
+   ],
+   "closedDays": null,
+   "cost": [
+    0,
+    0
+   ],
+   "src": "https://tranbien.dongnai.gov.vn/vi/news/giao-duc-dao-tao/tuoi-tre-tran-bien-dang-huong-bao-cong-va-tri-an-thay-co-tai-van-mieu-tran-bien-1115.html",
+   "srcDate": "2026-11",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/van-mieu-tran-bien-12092",
+     "date": "2026-06",
+     "says": "Địa chỉ đường Chu Văn An, Trấn Biên; giờ mở cửa 07:00-17:00."
+    },
+    {
+     "url": "https://tranbien.dongnai.gov.vn/vi/news/giao-duc-dao-tao/tuoi-tre-tran-bien-dang-huong-bao-cong-va-tri-an-thay-co-tai-van-mieu-tran-bien-1115.html",
+     "date": "2026-11",
+     "says": "Ngày 19/11/2026 đoàn phường tham quan và dâng hương tại Văn miếu."
+    }
+   ],
+   "_unconfirmed": [
+    "cost"
+   ]
+  },
+  "cu-lao-pho": {
+   "address": "Cù lao Phố (Hiệp Hòa), Biên Hòa (nay phường Trấn Biên)",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    0,
+    0
+   ],
+   "src": "https://baovanhoa.vn/van-hoa/trang-trong-le-gio-le-thanh-hau-nguyen-huu-canh-nam-2026-241816.html",
+   "srcDate": "2026-06",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.vietnamplus.vn/dac-sac-le-nghinh-than-tren-duong-pho-dong-nai-post1095668.vnp",
+     "date": "2026-02",
+     "says": "Lễ hội chùa Ông 2026 diễn ra ở phường Trấn Biên; chùa dựng 1684 tại cù lao Phố."
+    },
+    {
+     "url": "https://baovanhoa.vn/van-hoa/trang-trong-le-gio-le-thanh-hau-nguyen-huu-canh-nam-2026-241816.html",
+     "date": "2026-06",
+     "says": "Lễ giỗ Nguyễn Hữu Cảnh 29-30/6/2026 tổ chức tại đền thờ ở phường Trấn Biên."
+    }
+   ],
+   "_conflicts": "Chùa Đại Giác chưa tìm được tin mới.",
+   "_unconfirmed": [
+    "cost",
+    "hours"
+   ]
+  },
+  "lang-buoi-tan-trieu": {
+   "address": "Cù lao Tân Triều, Tân Bình, Vĩnh Cửu (nay phường Tân Triều)",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    100,
+    250
+   ],
+   "tips": "Vườn Năm Huệ ngưng phục vụ đồ ăn từ 8/2024, chỉ đón tham quan. Muốn ăn gỏi bưởi, gà hấp bưởi thì tìm quán khác và nhớ gọi đặt trước.",
+   "src": "https://dongnaimoi.net/khu-du-lich-vuon-buoi-nam-hue-tan-trieu/",
+   "srcDate": "2026-05",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://dongnaimoi.net/khu-du-lich-vuon-buoi-nam-hue-tan-trieu/",
+     "date": "2026-05",
+     "says": "Vườn Năm Huệ đón khách miễn phí vé cổng; bếp tạm dừng phục vụ đồ ăn từ 1/8/2024."
+    },
+    {
+     "url": "https://nongnghiephuuco.vn/huong-buoi-goi-moi-du-lich-tan-trieu-mo-loi-4261.html",
+     "date": "2025-01",
+     "says": "Tân Triều vẫn làm bưởi và các món từ bưởi như gỏi bưởi, nem bưởi, rượu bưởi."
+    }
+   ],
+   "_conflicts": "Một số trang vẫn ghi Năm Huệ có ăn uống. Chưa xác nhận được quán nào trong làng còn chòi lá ven kênh.",
+   "_unconfirmed": [
+    "cost",
+    "hours"
+   ]
+  },
+  "ho-tri-an-vinh-an": {
+   "address": "Ven hồ Trị An, thị trấn Vĩnh An, Vĩnh Cửu (nay phường Trị An)",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    0,
+    0
+   ],
+   "src": "https://vnexpress.net/hang-chuc-ho-bom-lo-dien-khi-ho-tri-an-can-nuoc-5117599.html",
+   "srcDate": "2026-09",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://vnexpress.net/hang-chuc-ho-bom-lo-dien-khi-ho-tri-an-can-nuoc-5117599.html",
+     "date": "2026-09",
+     "says": "Mùa cạn, hồ ở phường Trị An lộ bãi cỏ như thảo nguyên và hố bom; đầu tháng 9 nước dâng dần."
+    },
+    {
+     "url": "https://nhandan.vn/ocop/video-xu-phat-hon-15-ty-dong-tam-dinh-chi-hoat-dong-khu-du-lich-dao-o-dong-truong-post864952.html",
+     "date": "2025-03",
+     "says": "Khu du lịch Đảo Ó - Đồng Trường bị phạt và tạm đình chỉ hoạt động."
+    }
+   ],
+   "_unconfirmed": [
+    "cost",
+    "hours"
+   ]
+  },
+  "cam-trai-ho-tri-an": {
+   "address": "Ven hồ Trị An, khu Mã Đà, Vĩnh Cửu",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    590,
+    950
+   ],
+   "tips": "Gói trọn lều và ăn khoảng 590-950k/người, nhận lều 14h, trả 12h hôm sau; nhớ gọi đặt trước. Chèo SUP phải mặc áo phao.",
+   "src": "https://cuulongcamping.vn/camping-gio-tri-an-thien-duong-nghi-duong/",
+   "srcDate": "2026",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://cuulongcamping.vn/camping-gio-tri-an-thien-duong-nghi-duong/",
+     "date": "2026",
+     "says": "Camping Gió Trị An (ấp 1, Mã Đà): combo khoảng 590-950k/khách gồm lều, có chèo SUP; nhận lều 14h, trả 12h hôm sau."
+    }
+   ],
+   "_conflicts": "Giá lấy từ một trang cho một điểm (Gió Camping), không phải trang chính chủ. Giá cũ 0-1800k: phần 0 (tự cắm) không có nguồn.",
+   "_unconfirmed": [
+    "hours"
+   ]
+  },
+  "rung-ma-da": {
+   "address": "Xã Mã Đà, Vĩnh Cửu (nay phường Trị An)",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "src": "https://baophapluat.vn/nhung-nguoi-gin-giu-ky-uc-chien-khu-d.html",
+   "srcDate": "2026-10",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://thanhtra.com.vn/van-hoa-the-thao-BE2162E3A/van-hoa-ban-dia-cho-ro-mua-xuan-cua-nui-rung-ma-da-fd5a0acd1.html",
+     "date": "2026-02",
+     "says": "Mã Đà nằm vùng lõi Khu Bảo tồn Thiên nhiên Văn hóa Đồng Nai, gần 100.000 ha rừng, cộng đồng Chơ-ro sinh sống."
+    },
+    {
+     "url": "https://baophapluat.vn/nhung-nguoi-gin-giu-ky-uc-chien-khu-d.html",
+     "date": "2026-10",
+     "says": "Kiểm lâm tuần tra rừng và đón khách tham quan di tích trong khu bảo tồn."
+    }
+   ],
+   "_conflicts": "Không thấy thông báo tạm dừng đón khách; quy định đi sâu trong rừng chưa kiểm tra được.",
+   "_unconfirmed": [
+    "hours"
+   ]
+  },
+  "di-tich-chien-khu-d": {
+   "address": "Trong rừng Mã Đà, Vĩnh Cửu",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "src": "https://www.vietnam.vn/noi-tiep-lua-truyen-thong-cho-the-he-tre",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.vietnam.vn/noi-tiep-lua-truyen-thong-cho-the-he-tre",
+     "date": "2026-12",
+     "says": "Đoàn viên tham quan căn cứ Khu ủy miền Đông và Trung ương Cục: giao thông hào, địa đạo, bếp Hoàng Cầm (đăng lại Báo Đồng Nai)."
+    },
+    {
+     "url": "https://baophapluat.vn/nhung-nguoi-gin-giu-ky-uc-chien-khu-d.html",
+     "date": "2026-10",
+     "says": "Trạm kiểm lâm và Trung tâm Chiến khu Đ đón, hướng dẫn các đoàn tham quan."
+    }
+   ],
+   "_conflicts": "Một trang du lịch không ghi ngày nói phí 15k/người; chưa đủ tin để ghi giá.",
+   "_unconfirmed": [
+    "hours"
+   ]
+  },
+  "thac-giang-dien": {
+   "address": "104/4 ấp Hòa Bình, Giang Điền, Trảng Bom",
+   "hours": "07:00-17:00",
+   "open": [
+    7,
+    17
+   ],
+   "closedDays": [],
+   "cost": [
+    80,
+    120
+   ],
+   "tips": "Vé người lớn khoảng 80k ngày thường, 100k cuối tuần, 120k lễ Tết. Nên tới trước 9h cho đỡ nắng; tắm thác phải mặc áo phao.",
+   "src": "https://tourtrips.org/blogs/local/thac-giang-dien-dong-nai",
+   "srcDate": "2026-06",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://tourtrips.org/blogs/local/thac-giang-dien-dong-nai",
+     "date": "2026-06",
+     "says": "Mở 7h-17h hằng ngày; vé cổng người lớn 80k ngày thường, 100k cuối tuần, 120k lễ; địa chỉ mới ghi 248 đường Bình Minh."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/thac-giang-dien-va-nhung-trai-nghiem-thu-vi-co-mot-khong-hai-12149",
+     "date": "2024-07",
+     "says": "Địa chỉ 104/4 ấp Hòa Bình, xã Giang Điền; giờ 07:00-17:00."
+    }
+   ],
+   "_conflicts": "Địa chỉ: 104/4 ấp Hòa Bình hoặc 248 đường Bình Minh. VnExpress 2024 ghi vé ngày thường 40k. Chưa mở được trang chính thức."
+  },
+  "xom-dao-ho-nai-giang-sinh": {
+   "address": "Đường Nguyễn Ái Quốc và QL1A khu Hố Nai, Biên Hòa (phường Hố Nai)",
+   "hours": "Buổi tối mùa Giáng sinh, nên tới từ 18:00",
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    0,
+    0
+   ],
+   "tips": "Đèn đẹp mùa Noel, nên tới từ 18h, gửi xe một chỗ rồi đi bộ; đường Nguyễn Ái Quốc nhiều nhà thờ sát nhau. Về khuya QL1A nhiều xe tải, chạy chậm.",
+   "src": "https://www.vietnam.vn/dem-giang-sinh-o-dong-nai-di-vai-buoc-chan-lai-gap-mot-nha-tho",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.vietnam.vn/dem-giang-sinh-o-dong-nai-di-vai-buoc-chan-lai-gap-mot-nha-tho",
+     "date": "2026-12",
+     "says": "Giáng sinh 2026, nhiều nhà thờ dọc đường Nguyễn Ái Quốc lên đèn, đoạn ngắn có 4 nhà thờ sát nhau."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/xom-dao-ho-nai-dong-nai-22431",
+     "date": "2026-12",
+     "says": "17 nhà thờ trên khoảng 4 km dọc QL1A, tham quan miễn phí, nên đi từ 18h, gửi xe rồi đi bộ."
+    }
+   ],
+   "_conflicts": "Không nguồn nào nói đèn để tới ngày nào.",
+   "_unconfirmed": [
+    "open"
+   ]
+  }
+ },
+ "drop": {
+  "goi-ca-lang-be-tan-mai": "làng bè đang bị giải toả (12/2026), không xác nhận được quán nào còn bán",
+  "cha-lui-huynh-van-nghe": "không xác minh nổi còn mở (nguồn mới nhất: 2024-11).",
+  "am-thuc-vinh-an": "không xác minh nổi còn mở (nguồn mới nhất: 2023-11). Không tìm được quán cụ thể nào."
+ }
+}

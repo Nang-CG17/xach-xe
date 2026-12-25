@@ -1,0 +1,515 @@
+{
+ "date": "2026-12-26",
+ "note": "Xác minh địa điểm (lô n5)",
+ "places": {
+  "san-chim-vam-ho": {
+   "address": "Ấp Tân Quý, xã Mỹ Chánh Hòa, Ba Tri (Bến Tre cũ, nay thuộc Vĩnh Long)",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "desc": "Sân chim tự nhiên giữa rừng ngập mặn bên sông Ba Lai, có trên 80 loài chim nước và chim rừng.",
+   "tips": "Xa trung tâm Bến Tre, khá xa cho chuyến đi trong ngày: xuất phát thật sớm và nhớ gọi điểm du lịch hỏi vé, giờ đón khách trước.",
+   "src": "https://nongnghiepmoitruong.vn/san-chim-vam-ho--vung-dat-cua-su-song-giua-mien-song-nuoc-d782414.html",
+   "srcDate": "2025-11",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://nongnghiepmoitruong.vn/san-chim-vam-ho--vung-dat-cua-su-song-giua-mien-song-nuoc-d782414.html",
+     "date": "2025-11",
+     "says": "Sân chim vẫn đón khách tham quan, có đội bảo vệ; khoảng 60 ha rừng ngập mặn, trên 80 loài chim; ở xã Mỹ Chánh Hòa."
+    },
+    {
+     "url": "https://vinhlongtourist.vn/vi/detailnews/?id=news_57059&t=dac-sac-san-chim-vam-ho-dinh-huong-cong-nhan-di-san-thien-nhien-nang-tam-diem-den",
+     "date": "2025-09",
+     "says": "Điểm du lịch Nông trại Hải Vân - Sân chim Vàm Hồ đang hoạt động, ở ấp Tân Quý, xã Mỹ Chánh Hòa (huyện Ba Tri cũ)."
+    }
+   ],
+   "_conflicts": "Bài mia.vn cũ (2023) ghi mở 24/24, vé 150k gồm hướng dẫn viên; không có nguồn mới xác nhận nên để trống giờ và giá. Số loài chim: 'trên 80' (2025) so với 'hơn 100' trong mô tả cũ."
+  },
+  "lang-mo-nguyen-dinh-chieu": {
+   "address": "Xã An Đức, Ba Tri (Bến Tre cũ)",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "tips": "Ba Tri khá xa, hợp ghép với sân chim Vàm Hồ thành một ngày riêng. Tỉnh có kế hoạch tu bổ đền thờ, cổng, khu mộ trong 2026-2028 nên có thể gặp chỗ đang rào sửa.",
+   "src": "https://tuoitre.vn/khu-di-tich-quoc-gia-ve-nha-tho-nguyen-dinh-chieu-duoc-quy-hoach-hon-35-hecta-100261017162337927.htm",
+   "srcDate": "2026-10",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://tuoitre.vn/khu-di-tich-quoc-gia-ve-nha-tho-nguyen-dinh-chieu-duoc-quy-hoach-hon-35-hecta-100261017162337927.htm",
+     "date": "2026-10",
+     "says": "Công bố quy hoạch bảo quản, tu bổ di tích Mộ và Khu lưu niệm Nguyễn Đình Chiểu ở Ba Tri; không nói đóng cửa."
+    },
+    {
+     "url": "https://baovephapluat.vn/van-hoa-xa-hoi/goc-van-hoa/tinh-vinh-long-cong-bo-quy-hoach-bao-ton-di-tich-quoc-gia-dac-biet-nguyen-dinh-chieu-208480.html",
+     "date": "2026-10",
+     "says": "Giai đoạn 2026-2028 sẽ giải tỏa mặt bằng, tu sửa đền thờ, cổng xây 1972 và khu mộ."
+    },
+    {
+     "url": "https://vnexpress.net/cam-nang-du-lich-ben-tre-4447138.html",
+     "date": "2026-01",
+     "says": "Khu lăng mộ ở xã An Đức, Ba Tri; lễ hội truyền thống ngày 1/7 hằng năm."
+    }
+   ],
+   "_unconfirmed": [
+    "cost"
+   ]
+  },
+  "bien-tan-thanh": {
+   "address": "Tân Thành, Gò Công Đông",
+   "hours": "Cả ngày",
+   "open": [
+    0,
+    24
+   ],
+   "closedDays": [],
+   "cost": [
+    0,
+    35
+   ],
+   "_addressUnconfirmed": true,
+   "src": "https://dulichcheckin.com/khu-du-lich-bien-tan-thanh/",
+   "srcDate": "2026-08",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://dulichcheckin.com/khu-du-lich-bien-tan-thanh/",
+     "date": "2026-08",
+     "says": "Bãi biển và đê là không gian công cộng, không bán vé, không giới hạn giờ; khi triều rút thuê dụng cụ cào nghêu, mua nghêu 30-35k/kg."
+    },
+    {
+     "url": "https://vnexpress.net/cam-nang-du-lich-tien-giang-4799532.html",
+     "date": "2024-10",
+     "says": "Đăng ký cào nghêu tại bãi được cấp dụng cụ, không giới hạn thời gian; mua nghêu 30k/kg."
+    }
+   ],
+   "_conflicts": "Trang Vietnam Airlines (cẩm nang 2025) ghi cầu tàu đang tạm đóng chờ nâng cấp, và giá nghêu 30-50k."
+  },
+  "hai-san-bien-tan-thanh": {
+   "address": "Khu bãi biển Tân Thành, Gò Công Đông",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "src": "https://dulichcheckin.com/khu-du-lich-bien-tan-thanh/",
+   "srcDate": "2026-08",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://dulichcheckin.com/khu-du-lich-bien-tan-thanh/",
+     "date": "2026-08",
+     "says": "Có khu chợ hải sản ngay cổng và nhiều quán chòi lá ven đê như Anh Đào, Hương Biển; nghêu tại bãi 30-35k/kg."
+    }
+   ],
+   "_conflicts": "dulichcheckin ước 300-500k/người cho cả chuyến (ăn trưa hải sản kèm mua sắm), không phải giá một bữa, nên chưa xác nhận được mức 100-250k cũ.",
+   "_unconfirmed": [
+    "cost"
+   ]
+  },
+  "lang-hoang-gia-go-cong": {
+   "address": "Giồng Sơn Quy, ấp Hoàng Gia, Long Hưng, Gò Công (nay là phường Sơn Qui)",
+   "hours": "07:00-18:00 (nên tránh giờ trưa)",
+   "open": [
+    7,
+    17
+   ],
+   "closedDays": [],
+   "cost": [
+    0,
+    0
+   ],
+   "tips": "Ghé trước khi vào chợ Gò Công. Tránh giờ trưa 11:30-13:30; cuối tuần cổng đóng thì nhờ người trông lăng mở.",
+   "src": "https://mia.vn/cam-nang-du-lich/kham-pha-di-tich-lang-mo-hoang-gia-mang-dam-dau-an-kien-truc-thoi-nguyen-5417",
+   "srcDate": "2026-01",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/kham-pha-di-tich-lang-mo-hoang-gia-mang-dam-dau-an-kien-truc-thoi-nguyen-5417",
+     "date": "2026-01",
+     "says": "Mở mọi ngày 7h-18h, miễn phí; ở Giồng Sơn Quy, ấp Hoàng Gia, Long Hưng."
+    },
+    {
+     "url": "https://www.traveloka.com/vi-vn/explore/destination/gns-du-lich-go-cong-1-ngay/304088",
+     "date": "2025-06",
+     "says": "Lăng nghỉ trưa 11:30-13:30, đóng 17h; cuối tuần gọi người trông để mở cổng."
+    },
+    {
+     "url": "http://www.amazingvietnam.vn/2025/11/oc-ao-di-tich-lang-hoang-gia-o-go-cong.html",
+     "date": "2025-11",
+     "says": "Đăng lại bài VnExpress 11/2025: di tích còn đón khách, nay thuộc phường Sơn Qui, cách trung tâm Gò Công cũ khoảng 2 km."
+    }
+   ],
+   "_conflicts": "mia.vn ghi 7-18h cả tuần; Traveloka ghi nghỉ 11:30-13:30, đóng 17h, cuối tuần phải gọi người trông."
+  },
+  "nha-doc-phu-hai": {
+   "address": "49 Hai Bà Trưng, Phường 1, Gò Công",
+   "hours": "08:00-16:00",
+   "open": [
+    8,
+    16
+   ],
+   "closedDays": [],
+   "cost": [
+    0,
+    0
+   ],
+   "src": "https://thanhnien.vn/ve-dep-nha-co-tram-nam-voi-kien-truc-dong-tay-o-go-cong-185260324132724724.htm",
+   "srcDate": "2026-03",
+   "_coord": {
+    "lat": 10.36194,
+    "lng": 106.67506,
+    "url": "https://vi.wikipedia.org/wiki/Dinh_%C4%90%E1%BB%91c_ph%E1%BB%A7_H%E1%BA%A3i"
+   },
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/nha-doc-phu-hai-noi-giao-thoa-day-an-tuong-cua-kien-truc-dong-tay-5416",
+     "date": "2025-07",
+     "says": "49 Hai Bà Trưng; mở mọi ngày 8h-16h, vé miễn phí."
+    },
+    {
+     "url": "https://thanhnien.vn/ve-dep-nha-co-tram-nam-voi-kien-truc-dong-tay-o-go-cong-185260324132724724.htm",
+     "date": "2026-03",
+     "says": "Nhà còn gần nguyên vẹn, trưng bày nhiều hiện vật, giới thiệu cho khách tham quan."
+    },
+    {
+     "url": "https://vi.wikipedia.org/wiki/Dinh_%C4%90%E1%BB%91c_ph%E1%BB%A7_H%E1%BA%A3i",
+     "date": null,
+     "says": "Số 49 Hai Bà Trưng, phường Gò Công; có ghi toạ độ."
+    }
+   ]
+  },
+  "dinh-tan-dong-go-tao": {
+   "address": "Ấp Gò Táo, Tân Đông, Gò Công Đông (trên QL50)",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "src": "https://dantocmiennui.baotintuc.vn/doc-dao-ngoi-dinh-co-mot-khong-hai-o-dong-thap-post1380394.html",
+   "srcDate": "2025-08",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://dantocmiennui.baotintuc.vn/doc-dao-ngoi-dinh-co-mot-khong-hai-o-dong-thap-post1380394.html",
+     "date": "2025-08",
+     "says": "Đình đang đón khách tham quan, có Ban Phụng sự quét dọn, hướng dẫn; trùng tu khoảng 2020."
+    },
+    {
+     "url": "https://nhandan.vn/ngoi-dinh-hon-100-nam-tuoi-o-go-cong-dong-post862694.html",
+     "date": "2025-03",
+     "says": "Di tích cấp tỉnh, được tôn tạo khoảng 2020, vừa gắn bia di tích."
+    },
+    {
+     "url": "https://vnexpress.net/cam-nang-du-lich-tien-giang-4799532.html",
+     "date": "2024-10",
+     "says": "Đình nằm trên QL50 đi Gò Công, ấp Gò Táo, xã Tân Đông."
+    }
+   ],
+   "_unconfirmed": [
+    "cost"
+   ]
+  },
+  "nha-tram-cot": {
+   "address": "Xã Long Hựu Đông, Cần Đước (Long An cũ, nay là xã Long Hựu, Tây Ninh)",
+   "hours": "08:30-17:00",
+   "open": [
+    8.5,
+    17
+   ],
+   "closedDays": [],
+   "cost": [
+    0,
+    0
+   ],
+   "tips": "Rẽ từ QL50 ở Cần Đước, tiện ghép lượt đi hoặc về Gò Công. Đây là nhà cổ tư nhân lâu đời, đi ban ngày, giữ ý và đừng chạm vào hiện vật.",
+   "src": "https://mia.vn/cam-nang-du-lich/di-tich-nha-tram-cot-long-an-14126",
+   "srcDate": "2026-05",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://sunparadiseland.com/SunParadiseLandTayNinh/tin-tuc/tham-quan-nha-co-tram-cot-voi-net-kien-truc-tram-nam-38037",
+     "date": "2026-04",
+     "says": "Ở ấp Cầu Ngang, xã Long Hựu Đông; mở 8:30-17:00, miễn phí, xem khoảng 60 phút."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/di-tich-nha-tram-cot-long-an-14126",
+     "date": "2026-05",
+     "says": "Địa chỉ ấp Trung, xã Long Hựu (Cần Đước cũ); mở 7h-17h hằng ngày."
+    }
+   ],
+   "_conflicts": "Giờ: 8:30-17 (Sun Paradise) và 7-17 (mia.vn), lấy khung hẹp. Ấp: Cầu Ngang hay Trung. Hai nguồn đều là trang du lịch, chưa có nguồn chính thức. Cảnh báo 'khu quân sự, không mở cửa' trên mia.vn là nói về pháo đài Rạch Cát, không phải nhà này."
+  },
+  "lang-noi-tan-lap": {
+   "address": "Quốc lộ 62, xã Tân Lập, Mộc Hóa",
+   "hours": "07:00-17:00 (xuồng chèo 07:30-16:00)",
+   "open": [
+    7,
+    17
+   ],
+   "closedDays": null,
+   "cost": [
+    85,
+    270
+   ],
+   "tips": "Vé cổng khoảng 85k, mỗi lượt xuồng hoặc vỏ lãi thêm khoảng 90k, combo khoảng 270k. Xuồng nghỉ sớm hơn cổng nên đi trước 15h. Mang áo dài tay, thuốc chống côn trùng, tiền mặt.",
+   "src": "https://www.legendtravelgroup.com/guide/tan-lap-floating-village-or-can-gio-tours-tickets-and-getting-there",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.legendtravelgroup.com/guide/tan-lap-floating-village-or-can-gio-tours-tickets-and-getting-there",
+     "date": "2026-12",
+     "says": "Theo bảng giá 2026: cổng 7-17h, vé khoảng 85k, mỗi loại thuyền khoảng 90k (xuồng chèo 7:30-16:00), combo khoảng 270k."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/lang-noi-tan-lap-doa-hoa-dai-giua-song-nuoc-dong-thap-muoi-12193",
+     "date": "2026-01",
+     "says": "Vé 70k, xuồng ba lá 80k, vỏ lãi/thuyền cáp 90k (giá 2026)."
+    }
+   ],
+   "_conflicts": "Vé cổng: 70k (mia.vn) so với khoảng 85k (Legend Travel, 12/2026).",
+   "_unconfirmed": [
+    "address"
+   ]
+  },
+  "cho-bien-gioi-binh-hiep": {
+   "address": "Cửa khẩu quốc tế Bình Hiệp, Kiến Tường",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "tips": "Mang giấy tờ tùy thân và làm theo hướng dẫn của biên phòng. Đoạn QL62 gần cửa khẩu hay có xe tải đỗ chờ, chạy chậm.",
+   "src": "https://bnews.vn/go-nut-that-cua-khau-khoi-thong-dong-chay-hang-hoa-o-tay-ninh/445166.html",
+   "srcDate": "2026-11",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://bnews.vn/go-nut-that-cua-khau-khoi-thong-dong-chay-hang-hoa-o-tay-ninh/445166.html",
+     "date": "2026-11",
+     "says": "Cửa khẩu quốc tế Bình Hiệp đang hoạt động, hàng hóa tăng, xe tải phải đỗ dọc QL62 chờ thủ tục."
+    },
+    {
+     "url": "https://vnexpress.net/cam-nang-du-lich-long-an-4796307.html",
+     "date": "2024-10",
+     "says": "Chợ vùng biên cách cửa khẩu vài trăm mét, đông, bán hàng Việt, Thái, Campuchia; có cột mốc biên giới."
+    }
+   ],
+   "_conflicts": "Chỉ có bài 10/2024 nói về khu chợ; nguồn 2026 chỉ xác nhận cửa khẩu hoạt động.",
+   "_unconfirmed": [
+    "cost"
+   ]
+  },
+  "lang-co-dong-hoa-hiep": {
+   "address": "Xã Đông Hòa Hiệp, Cái Bè (nay là xã Cái Bè, Đồng Tháp)",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "src": "https://www.vietnamplus.vn/den-dong-thap-trai-nghiem-dau-an-kien-truc-cua-nha-co-ba-duc-post1153651.amp",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.vietnamplus.vn/den-dong-thap-trai-nghiem-dau-an-kien-truc-cua-nha-co-ba-duc-post1153651.amp",
+     "date": "2026-12",
+     "says": "Nhà cổ Ba Đức (155 ấp An Lợi, xã Cái Bè) đang đón khách tham quan, ăn uống, lưu trú; đông nhất dịp Tết."
+    },
+    {
+     "url": "https://tienphong.vn/dong-thap-danh-thuc-sac-mau-di-san-lang-co-dong-hoa-hiep-post1891950.tpo",
+     "date": "2026-11",
+     "says": "Lễ hội làng cổ 19-22/11/2026; khách vào được nhà cổ ông Kiệt, Ba Đức, Mười Võ."
+    }
+   ],
+   "_conflicts": "mia.vn (2023) ghi nhà ông Kiệt mở 6-19h, giá 50-300k; quá cũ và chỉ cho một nhà nên không dùng."
+  },
+  "ben-cho-noi-cai-be": {
+   "address": "Ven sông Cái Bè, thị trấn Cái Bè",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    50,
+    100
+   ],
+   "src": "https://vov.vn/thuong-tru-nhap/bao-gio-cho-noi-cai-be-dong-thap-duoc-hoi-sinh-post1359595.vov",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://vov.vn/thuong-tru-nhap/bao-gio-cho-noi-cai-be-dong-thap-duoc-hoi-sinh-post1359595.vov",
+     "date": "2026-12",
+     "says": "Chợ nổi gần như vắng bóng nhiều năm; đề án khôi phục còn đang lấy ý kiến."
+    },
+    {
+     "url": "https://vnexpress.net/cam-nang-du-lich-tien-giang-4799532.html",
+     "date": "2024-10",
+     "says": "Có thể thuê xuồng ba lá ở bến phà cồn Tân Phong giá 250-300k cho 3-5 người."
+    }
+   ],
+   "_conflicts": "Bài VnExpress 2024 vẫn ghi chợ họp 2h-8h sáng, trái với VOV 12/2026. MoMo (bài cũ) ghi xuồng 150-200k.",
+   "_unconfirmed": [
+    "hours",
+    "open"
+   ]
+  },
+  "cu-lao-tan-phong": {
+   "address": "Cù lao Tân Phong giữa sông Tiền, Cai Lậy",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "src": "https://vov.vn/thuong-tru-nhap/bao-gio-cho-noi-cai-be-dong-thap-duoc-hoi-sinh-post1359595.vov",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://tuoitre.vn/them-mot-cu-lao-giua-song-tien-co-cau-noi-vao-dat-lien-20250418111716372.htm",
+     "date": "2025-04",
+     "says": "Cầu Tân Phong thông xe 18/4/2025, nối cù lao với đất liền."
+    },
+    {
+     "url": "https://nhandan.vn/ocop/du-lich-cong-dong-o-lang-nghe-my-nghe-tan-phong-post930981.html",
+     "date": null,
+     "says": "Cù lao đang đón khách: làng nghề đan lục bình, vườn trái cây, homestay."
+    },
+    {
+     "url": "https://vov.vn/thuong-tru-nhap/bao-gio-cho-noi-cai-be-dong-thap-duoc-hoi-sinh-post1359595.vov",
+     "date": "2026-12",
+     "says": "Chợ nổi ở cù lao Tân Phong đang hình thành để phục vụ khách."
+    }
+   ],
+   "_unconfirmed": [
+    "cost"
+   ]
+  },
+  "lang-hoa-sa-dec": {
+   "address": "Làng hoa Tân Quy Đông, Sa Đéc",
+   "hours": "Cả năm theo nhà vườn, đẹp nhất sáng và xế chiều",
+   "open": null,
+   "closedDays": [],
+   "cost": [
+    0,
+    100
+   ],
+   "src": "https://vnexpress.net/cam-nang-du-lich-lang-hoa-sa-dec-5003954.html",
+   "srcDate": "2026-01",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://vnexpress.net/cam-nang-du-lich-lang-hoa-sa-dec-5003954.html",
+     "date": "2026-01",
+     "says": "Làng hoa mở quanh năm theo nhà vườn, đẹp sáng và xế chiều; xe điện 20-100k, tháp 18 m vé 20k."
+    }
+   ],
+   "_unconfirmed": [
+    "open"
+   ]
+  },
+  "nha-co-huynh-thuy-le": {
+   "address": "255A Nguyễn Huệ, Sa Đéc",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "src": "https://vnexpress.net/cam-nang-du-lich-lang-hoa-sa-dec-5003954.html",
+   "srcDate": "2026-01",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://vnexpress.net/cam-nang-du-lich-lang-hoa-sa-dec-5003954.html",
+     "date": "2026-01",
+     "says": "Giới thiệu nhà cổ trên đường Nguyễn Huệ là điểm tham quan, gợi ý ghé buổi chiều."
+    },
+    {
+     "url": "https://vi.wikipedia.org/wiki/Nh%C3%A0_c%E1%BB%95_Hu%E1%BB%B3nh_Th%E1%BB%A7y_L%C3%AA",
+     "date": null,
+     "says": "Nhà ở số 255A đường Nguyễn Huệ."
+    }
+   ]
+  },
+  "kien-an-cung": {
+   "address": "Trung tâm Sa Đéc",
+   "hours": "06:00-18:00",
+   "open": [
+    6,
+    18
+   ],
+   "closedDays": [],
+   "cost": [
+    0,
+    0
+   ],
+   "_addressUnconfirmed": true,
+   "src": "https://vnexpress.net/cam-nang-du-lich-lang-hoa-sa-dec-5003954.html",
+   "srcDate": "2026-01",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://vnexpress.net/cam-nang-du-lich-lang-hoa-sa-dec-5003954.html",
+     "date": "2026-01",
+     "says": "Mở 6h-18h tất cả các ngày, vào cửa tự do."
+    },
+    {
+     "url": "https://vi.wikipedia.org/wiki/Ki%E1%BA%BFn_An_Cung",
+     "date": null,
+     "says": "Di tích quốc gia công nhận 27/4/1990."
+    }
+   ],
+   "_unconfirmed": [
+    "address"
+   ]
+  },
+  "hu-tieu-sa-dec": {
+   "address": "Các quán ở trung tâm Sa Đéc (Trần Phú, Hoàng Diệu, Lê Thị Hồng Gấm, Trần Hưng Đạo)",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    30,
+    50
+   ],
+   "src": "https://vnexpress.net/cam-nang-du-lich-lang-hoa-sa-dec-5003954.html",
+   "srcDate": "2026-01",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://vnexpress.net/cam-nang-du-lich-lang-hoa-sa-dec-5003954.html",
+     "date": "2026-01",
+     "says": "Giá 30-50k/tô; quán quen: cô Liên (Trần Phú), Gù Điện Lực (Hoàng Diệu), Ông Bảy (Lê Thị Hồng Gấm), Phú Thành (Trần Hưng Đạo)."
+    }
+   ]
+  },
+  "khu-am-thuc-lang-bot-sa-dec": {
+   "address": "Khu làng bột Sa Đéc",
+   "hours": "09:00-19:00",
+   "open": [
+    9,
+    19
+   ],
+   "closedDays": null,
+   "cost": [
+    100,
+    200
+   ],
+   "_addressUnconfirmed": true,
+   "src": "https://vnexpress.net/cam-nang-du-lich-lang-hoa-sa-dec-5003954.html",
+   "srcDate": "2026-01",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://vnexpress.net/cam-nang-du-lich-lang-hoa-sa-dec-5003954.html",
+     "date": "2026-01",
+     "says": "Điểm dừng chân nhiều món bánh dân gian và chè; mở 9h-19h, mỗi người ăn 100-200k."
+    }
+   ],
+   "_conflicts": "Chỉ có một nguồn, không ghi địa chỉ cụ thể.",
+   "_unconfirmed": [
+    "address"
+   ]
+  }
+ },
+ "drop": {}
+}

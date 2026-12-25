@@ -3,5 +3,25 @@
  "note": "Quyết định sau khi đọc kết quả xác minh",
  "drop": {
   "cam-ranh": "Bình Ba, Bình Hưng nằm trong khu vực bảo vệ căn cứ quân sự, tỉnh Khánh Hoà yêu cầu dừng mọi hoạt động du lịch (Tuổi Trẻ, Dân Trí 04/06/2026)"
+ },
+ "places": {
+  "khu-du-lich-suoi-mo": {
+   "area": "Tân Phú (Đồng Nai)"
+  },
+  "fresh-home-lab-nen-thom": {
+   "lat": 10.8254,
+   "lng": 106.6854,
+   "_coord": "điểm giữa phường Hạnh Thông (trường THCS Gò Vấp trên OpenStreetMap), vì địa chỉ đã đổi"
+  },
+  "bun-rieu-yen": {
+   "lat": 10.7895,
+   "lng": 106.6665,
+   "_coord": "ước lượng: đi tiếp về phía tây từ số 1162 Trường Sa (10.7887, 106.6694 trên OpenStreetMap)"
+  },
+  "nganh-tam-tan": {
+   "lat": 10.7235,
+   "lng": 107.8447,
+   "_coord": "lấy điểm Dinh Thầy Thím vì địa chỉ ghi ở gần đó, điểm cũ rơi ra ngoài biển"
+  }
  }
 }

@@ -20,6 +20,8 @@ export const AREA_ALIASES: Record<string, string[]> = {
   'Cai Lậy': ['Huyen Cai Lay', 'Thi Xa Cai Lay', 'Cai Lay'],
   'Bảo Lộc': ['Bao Loc', 'Bao Lam'],
   'Tà Đùng': ['Dak Glong'],
+  // Trùng tên với quận Tân Phú của TP.HCM.
+  'Tân Phú (Đồng Nai)': ['Tan Phu', 'Dinh Quan'],
   'Mũi Né': ['Phan Thiet', 'Bac Binh'],
   'Phan Rang': ['Phan Rang-Thap Cham'],
   'Cần Thơ': ['Ninh Kieu', 'Binh Thuy', 'Cai Rang', 'O Mon', 'Phong Dien'],

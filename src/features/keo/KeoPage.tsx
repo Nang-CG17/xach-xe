@@ -11,6 +11,7 @@ import { focusOnShow } from '../../ui/focus'
 import { PageSkeleton } from '../../ui/PageSkeleton'
 import { HomePicker } from '../home/HomePicker'
 import { isSame, planPath, upcoming } from '../itinerary/plan'
+import { ConfirmTrip } from '../passport/ConfirmTrip'
 import { NextPlans } from './NextPlans'
 import { QuickForm } from './QuickForm'
 import { RoundView } from './RoundView'
@@ -69,24 +70,28 @@ export default function KeoPage() {
   if (active && !choosing) {
     if (status === 'loading') return <PageSkeleton />
     return (
-      <RoundView
-        key={active.keos.map((k) => k.id).join()}
-        round={active}
-        weather={weather}
-        flip={flip}
-        onReroll={() => {
-          if (ctx) show(reroll(active, ctx))
-        }}
-        onChange={() => {
-          setChoosing(true)
-          setMoved(true)
-          window.scrollTo(0, 0)
-        }}
-        onPick={(keo) => {
-          update({ plans: [{ keo, savedAt: getNow(), status: 'planned' }, ...plans] })
-          navigate(planPath(keo))
-        }}
-      />
+      <div className="space-y-6">
+        {/* Vừa bốc xong thì để yên cho người ta coi kèo, lần sau mở lại mới hỏi. */}
+        {flip ? null : <ConfirmTrip />}
+        <RoundView
+          key={active.keos.map((k) => k.id).join()}
+          round={active}
+          weather={weather}
+          flip={flip}
+          onReroll={() => {
+            if (ctx) show(reroll(active, ctx))
+          }}
+          onChange={() => {
+            setChoosing(true)
+            setMoved(true)
+            window.scrollTo(0, 0)
+          }}
+          onPick={(keo) => {
+            update({ plans: [{ keo, savedAt: getNow(), status: 'planned' }, ...plans] })
+            navigate(planPath(keo))
+          }}
+        />
+      </div>
     )
   }
 
@@ -95,6 +100,7 @@ export default function KeoPage() {
       <h1 ref={moved ? focusOnShow : undefined} tabIndex={-1} className="text-h1 font-bold text-balance outline-none">
         Cuối tuần đi đâu?
       </h1>
+      <ConfirmTrip />
       <NextPlans keos={upcoming(plans, now)} now={now} />
       {status === 'error' ? <CatalogError as="h2" /> : null}
       <QuickForm last={round?.ask ?? null} resume={active !== null} disabled={!catalog} onSubmit={draw} />

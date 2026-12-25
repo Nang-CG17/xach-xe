@@ -168,10 +168,16 @@ export interface Keo {
 export interface Visit {
   id: string
   placeId: string
+  /** Lúc tới nơi, epoch ms. */
   at: number
+  /** 1 đến 5. */
   rating: number
   note: string
   hasPhoto: boolean
+  /** Bản chụp lúc đóng dấu, để chỗ bị gỡ khỏi kho rồi hộ chiếu vẫn đọc được. */
+  place: Pick<Place, 'name' | 'cat' | 'area' | 'region' | 'dest' | 'lat' | 'lng'>
+  /** Quãng một chiều từ khu mình ở lúc đó (km), null khi chưa chọn khu. */
+  km: number | null
 }
 
 export interface SavedKeo {

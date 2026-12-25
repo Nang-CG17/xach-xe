@@ -7,6 +7,7 @@ import { Button } from '../../ui/Button'
 import { type Choice, ChoiceGroup } from '../../ui/ChoiceGroup'
 import { focusOnShow } from '../../ui/focus'
 import { HomePicker } from '../home/HomePicker'
+import { BackupSection } from '../passport/BackupSection'
 import { Credits } from './Credits'
 
 const THEMES: Choice<Theme>[] = [
@@ -69,6 +70,8 @@ export default function SettingsPage() {
           update({ theme: next })
         }}
       />
+
+      <BackupSection />
 
       <Credits />
     </div>

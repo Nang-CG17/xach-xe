@@ -218,18 +218,27 @@ Cách ghi: `[x]` xong và đã kiểm tra, `[~]` đang làm, `[ ]` chưa làm.
 - [x] 4.4 Trang chi tiết một chỗ: giờ mở, giá, mẹo, nguồn và ngày kiểm tra, chỉ đường, muốn đi, ẩn (có hoàn tác), "bốc kèo quanh chỗ này"
 - [x] 4.5 Bản đồ toàn kho, tải lười, gom điểm khi thu nhỏ (không thêm thư viện), chạm vào ra thẻ địa điểm
 - [x] 4.6 Tự thêm chỗ riêng, sửa, xoá; chỉ lưu trên máy; bốc kèo ra được
-- [ ] 4.7 Thêm luồng vào `scripts/browser/flows.mjs`, soát màn hình, cổng giai đoạn 4
+- [x] 4.7 Thêm luồng vào `scripts/browser/flows.mjs`, soát màn hình, cổng giai đoạn 4
+
+**Cổng giai đoạn 4: qua (26/12/2026, commit `2c3d464`).**
+- Logic: 213 test xanh (gồm quét cả kho: chỗ nào cũng có giờ đi được), typecheck, Biome, build, kiểm tra dữ liệu và quét riêng tư đều đạt.
+- Giao diện: một lượt soát độc lập 31 mục ra 11 nhóm lỗi, đã sửa trừ những mục ghi ở "Bỏ qua khi soát Khám phá". Dựng lại từng lỗi chính trên Chrome ở 375 và 320: đạt.
+- Link thật: `node scripts/browser/smoke.mjs` đạt toàn bộ, gồm khám phá, mất mạng và console sạch.
+- Chưa thử được: điện thoại thật, định vị thật ở "Mình đang đứng ở đây", bàn phím ảo có che nút hay không.
 
 ### Giai đoạn 5: Hộ chiếu (chỉ nối vào giao diện khi giai đoạn 4 đã qua cổng)
-- [ ] 5.1 Logic thuần có test: điểm và cấp độ, 16 huy hiệu, 20 thử thách tuần, các dấu vừa đóng mở ra được gì
-- [ ] 5.2 Kho lên phiên bản 3: dấu đã đóng (kèm bản chụp tên, loại, toạ độ để sự kiện hết hạn hay chỗ bị xoá vẫn đọc được), thử thách đã xong. Ảnh nằm riêng, thu nhỏ trước khi lưu. Bộ gợi ý nhận lịch sử thật
-- [ ] 5.3 Trang đóng dấu: từ kèo đã chốt (nhiều chỗ một lần) và từ trang chi tiết; sao, ghi chú, ảnh; màn hình ăn mừng
-- [ ] 5.4 Nhắc "đi chưa?" sau giờ kết thúc kèo; trả lời không đi thì thôi nhắc
-- [ ] 5.5 Trang Hộ chiếu: cấp độ, thử thách tuần, huy hiệu, nhật ký, bản đồ nơi đã đi; sửa và xoá một dấu
-- [ ] 5.6 Sao lưu: xuất, nhập, xoá sạch; xin trình duyệt giữ dữ liệu lâu dài
+- [x] 5.1 Logic thuần có test: điểm và cấp độ, 16 huy hiệu, 20 thử thách tuần, các dấu vừa đóng mở ra được gì
+- [x] 5.2 Kho lên phiên bản 3: dấu đã đóng (kèm bản chụp tên, loại, toạ độ để sự kiện hết hạn hay chỗ bị xoá vẫn đọc được), thử thách đã xong. Ảnh nằm riêng, thu nhỏ trước khi lưu. Bộ gợi ý nhận lịch sử thật
+- [x] 5.3 Trang đóng dấu: từ kèo đã chốt (nhiều chỗ một lần) và từ trang chi tiết; sao, ghi chú, ảnh; màn hình ăn mừng
+- [x] 5.4 Nhắc "đi chưa?" sau giờ kết thúc kèo; trả lời không đi thì thôi nhắc
+- [x] 5.5 Trang Hộ chiếu: cấp độ, thử thách tuần, huy hiệu, nhật ký, bản đồ nơi đã đi; sửa và xoá một dấu
+- [x] 5.6 Sao lưu: xuất, nhập, xoá sạch; xin trình duyệt giữ dữ liệu lâu dài
 - [ ] 5.7 Thêm luồng vào `flows.mjs`, thử `?now=` cho luật 2 sao và 45 ngày, soát màn hình, cổng giai đoạn 5
 
 ### Quyết định đã thêm hoặc đổi so với plan
+- **Kho phiên bản 3:** `visits` (mỗi dấu kèm bản chụp tên, loại, toạ độ) và `challenges` (các tuần đã xong thử thách, ghi lúc đóng dấu để sau này đổi bộ thử thách không mất điểm cũ). Ảnh nằm ở kho riêng `xachxe-photos`, tối đa 1280px; vẽ lại qua canvas nên toạ độ chụp trong ảnh cũng bị bỏ.
+- **Nhập file sao lưu là thay hết,** có hỏi lại; không gộp hai máy. File của bản app mới hơn thì từ chối và nói rõ.
+- **Chỗ 5 sao sau 45 ngày** được rủ lại nhưng vẫn xếp sau chỗ mới. Chỗ 2 sao hoặc mới đi chỉ hiện khi gần hết chỗ khác.
 - **"Bốc kèo quanh chỗ này" luôn có đúng chỗ đó, không thì nói là không được.** Form tự mở sẵn lựa chọn đầu tiên tới kịp lúc mở cửa; sự kiện chỉ bày những ngày có diễn ra, chỗ nghỉ cuối tuần chỉ bày ngày mở. Test quét cả kho từ một khu trung tâm: chỗ nào cũng có ít nhất một giờ đi được.
 - **Giờ nghỉ trưa** đọc từ câu giờ mở cửa ("07:30-11:30, 13:30-16:30", `breakOf` trong `src/lib/hours.ts`), khoảng 18 chỗ. Trước đó app có thể rủ tới bảo tàng lúc 12 giờ.
 - **Bộ lọc và chữ đang gõ dở** giữ trong `sessionStorage` (`src/lib/session.ts`), đóng tab là mất. Dữ liệu cá nhân vẫn ở `idb-keyval`.

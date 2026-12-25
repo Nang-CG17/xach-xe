@@ -37,9 +37,17 @@ describe('đọc dữ liệu đã lưu', () => {
     const out = readData({ version: 1, home, theme: 'xanh', round: { ask: null }, plans })
     expect(out).toEqual({ ...emptyData(), home, plans: [plans[0]] })
   })
-  test('nâng từ bản 1 lên giữ nguyên thứ cũ, thêm ba danh sách trống', () => {
+  test('nâng từ bản 1 lên giữ nguyên thứ cũ, các danh sách mới để trống', () => {
     const old = { version: 1, home, theme: 'dark', round: null, plans: [{ keo, savedAt: 1, status: 'planned' }] }
-    expect(readData(old)).toEqual({ ...old, version: DATA_VERSION, wishlist: [], hidden: [], custom: [] })
+    expect(readData(old)).toEqual({
+      ...old,
+      version: DATA_VERSION,
+      wishlist: [],
+      hidden: [],
+      custom: [],
+      visits: [],
+      challenges: [],
+    })
   })
   test('chỗ tự thêm bị hỏng thì bỏ riêng chỗ đó', () => {
     const good = makePlace('rieng-1', { custom: true })

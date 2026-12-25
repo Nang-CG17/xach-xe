@@ -13,12 +13,12 @@ type RoundCtx = Omit<Ctx, 'seen'>
 /** Mọi thứ bộ gợi ý cần biết về người dùng và kho địa điểm. */
 export function roundCtx(
   { places, dests, events }: Catalog,
-  { wishlist, hidden }: UserData,
+  { visits, wishlist, hidden }: UserData,
   home: Home,
   weather: WeatherData | null,
   now: number,
 ): RoundCtx {
-  return { places, dests, events, home, weather, visits: [], wishlist, hidden, now }
+  return { places, dests, events, home, weather, visits, wishlist, hidden, now }
 }
 
 export function drawRound(ask: Ask, ctx: RoundCtx): Round {

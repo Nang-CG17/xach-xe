@@ -1,4 +1,4 @@
-import type { LatLng } from '../../types'
+import type { LatLng } from '../types'
 
 export interface Cluster extends LatLng {
   key: string

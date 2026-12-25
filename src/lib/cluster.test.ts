@@ -1,6 +1,6 @@
 import { readFileSync } from 'node:fs'
 import { expect, test } from 'vitest'
-import type { DataFile, Place } from '../../types'
+import type { DataFile, Place } from '../types'
 import { cluster } from './cluster'
 
 const places = (JSON.parse(readFileSync('public/data/places.json', 'utf8')) as DataFile<Place>).items

@@ -217,6 +217,20 @@
   }
 }
 
+/* Dấu mộc đập xuống. Giữ góc nghiêng của chính nó nhờ thuộc tính rotate riêng của Tailwind. */
+@utility stamp-in {
+  animation: stamp-in 400ms var(--ease-out-soft) both;
+  @media (prefers-reduced-motion: reduce) {
+    animation: skeleton-in 150ms linear both;
+  }
+}
+@keyframes stamp-in {
+  from {
+    opacity: 0;
+    transform: scale(1.6);
+  }
+}
+
 /* Danh sách dài: thẻ ngoài màn hình thì trình duyệt khỏi vẽ, chừa sẵn chiều cao ước chừng. */
 @utility lazy-row {
   content-visibility: auto;

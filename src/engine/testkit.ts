@@ -1,6 +1,6 @@
 import { HOUR } from '../lib/time'
 import type { WeatherData } from '../lib/weather'
-import type { Ask, Destination, LatLng, Place } from '../types'
+import type { Ask, Destination, LatLng, Place, Visit } from '../types'
 import type { Ctx } from './context'
 
 /** 26/12/2026 là thứ 7. */
@@ -103,3 +103,15 @@ export function makeWeather(
     })),
   }
 }
+
+export const makeVisit = (placeId: string, over: Partial<Visit> = {}): Visit => ({
+  id: `v-${placeId}-${over.at ?? 0}`,
+  placeId,
+  at: at(15),
+  rating: 4,
+  note: '',
+  hasPhoto: false,
+  place: { name: placeId, cat: 'cafe', area: 'Quận 1', region: 'hcm', dest: null, lat: 10.77, lng: 106.7 },
+  km: 2,
+  ...over,
+})

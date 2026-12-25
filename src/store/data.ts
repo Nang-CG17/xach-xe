@@ -1,7 +1,7 @@
-import type { Ask, Home, Keo, Place, SavedKeo } from '../types'
+import type { Ask, Home, Keo, Place, SavedKeo, Visit } from '../types'
 
 /** Tăng số này khi đổi cấu trúc, và thêm một bước vào MIGRATIONS. */
-export const DATA_VERSION = 2
+export const DATA_VERSION = 3
 
 export type Theme = 'auto' | 'light' | 'dark'
 
@@ -26,6 +26,10 @@ export interface UserData {
   hidden: string[]
   /** Chỗ người dùng tự thêm. */
   custom: Place[]
+  /** Các dấu trong hộ chiếu. */
+  visits: Visit[]
+  /** Những tuần đã xong thử thách, dạng 2026-W52. Lưu lại để sau này đổi bộ thử thách không làm mất điểm cũ. */
+  challenges: string[]
 }
 
 export const emptyData = (): UserData => ({
@@ -37,6 +41,8 @@ export const emptyData = (): UserData => ({
   wishlist: [],
   hidden: [],
   custom: [],
+  visits: [],
+  challenges: [],
 })
 
 type Raw = Record<string, unknown>
@@ -45,7 +51,11 @@ type Raw = Record<string, unknown>
 const MIGRATIONS: Record<number, (raw: Raw) => Raw> = {
   // 2: thêm muốn đi, đã ẩn, chỗ tự thêm.
   1: (raw) => ({ ...raw, wishlist: [], hidden: [], custom: [] }),
+  // 3: thêm hộ chiếu.
+  2: (raw) => ({ ...raw, visits: [], challenges: [] }),
 }
+
+const CATS = ['cafe', 'food', 'nature', 'activity', 'culture', 'fun']
 
 const isRaw = (x: unknown): x is Raw => typeof x === 'object' && x !== null && !Array.isArray(x)
 const isNum = (x: unknown): x is number => typeof x === 'number' && Number.isFinite(x)
@@ -87,12 +97,28 @@ const isCustom = (x: unknown): x is Place =>
   x.custom === true &&
   typeof x.id === 'string' &&
   typeof x.name === 'string' &&
-  typeof x.cat === 'string' &&
+  CATS.includes(String(x.cat)) &&
   typeof x.area === 'string' &&
   isNum(x.lat) &&
   isNum(x.lng) &&
   isNum(x.dur) &&
   [x.tags, x.best, x.vibes, x.who].every(Array.isArray)
+
+const isVisit = (x: unknown): x is Visit =>
+  isRaw(x) &&
+  typeof x.id === 'string' &&
+  typeof x.placeId === 'string' &&
+  isNum(x.at) &&
+  isNum(x.rating) &&
+  typeof x.note === 'string' &&
+  typeof x.hasPhoto === 'boolean' &&
+  (x.km === null || isNum(x.km)) &&
+  isRaw(x.place) &&
+  typeof x.place.name === 'string' &&
+  CATS.includes(String(x.place.cat)) &&
+  typeof x.place.area === 'string' &&
+  isNum(x.place.lat) &&
+  isNum(x.place.lng)
 
 const list = <T>(x: unknown, ok: (v: unknown) => v is T): T[] => (Array.isArray(x) ? x.filter(ok) : [])
 const isText = (x: unknown): x is string => typeof x === 'string'
@@ -119,5 +145,7 @@ export function readData(raw: unknown): UserData | null {
     wishlist: list(data.wishlist, isText),
     hidden: list(data.hidden, isText),
     custom: list(data.custom, isCustom),
+    visits: list(data.visits, isVisit),
+    challenges: list(data.challenges, isText),
   }
 }

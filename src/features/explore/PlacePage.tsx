@@ -10,6 +10,7 @@ import {
   MapPin,
   Navigation,
   Pencil,
+  Stamp,
   TriangleAlert,
   Umbrella,
   Wallet,
@@ -19,7 +20,7 @@ import { useNavigate, useParams } from 'react-router-dom'
 import { useNow } from '../../lib/clock'
 import { HCM_CENTER, rideMinutes, roadKm } from '../../lib/geo'
 import { directionsUrl } from '../../lib/gmaps'
-import { fmtCost, fmtDuration, fmtKm, fmtMinutes } from '../../lib/time'
+import { fmtCost, fmtDayShort, fmtDuration, fmtKm, fmtMinutes } from '../../lib/time'
 import { useCatalog } from '../../store/catalog'
 import type { UserData } from '../../store/data'
 import { hide, toggleWish, unhide } from '../../store/personal'
@@ -31,6 +32,8 @@ import { CatalogError } from '../../ui/CatalogError'
 import { CATS } from '../../ui/cat'
 import { focusOnShow } from '../../ui/focus'
 import { PageSkeleton } from '../../ui/PageSkeleton'
+import { StarRow } from '../../ui/Stars'
+import { byTime } from '../passport/visit'
 import { asPlace, isEvent } from './filter'
 import { openLabel, TONE } from './labels'
 import { monthsText, sourceText } from './source'
@@ -66,6 +69,9 @@ export default function PlacePage() {
   const open = openLabel(p, event, now)
   const km = roadKm(data.home ?? HCM_CENTER, p)
   const wished = data.wishlist.includes(id)
+  const been = byTime(data.visits)
+    .reverse()
+    .find((v) => v.placeId === id)
   const isHidden = data.hidden.includes(id)
   const route = directionsUrl([p])
   const over = p.closed !== null || (event !== null && open.tone === 'danger')
@@ -148,6 +154,13 @@ export default function PlacePage() {
         </section>
       ) : null}
 
+      {been ? (
+        <p className="flex flex-wrap items-center gap-x-3 font-semibold tabular-nums">
+          Bạn tới đây {fmtDayShort(been.at)}
+          <StarRow value={been.rating} />
+        </p>
+      ) : null}
+
       <div className="grid grid-cols-2 gap-2">
         <button
           type="button"
@@ -166,6 +179,14 @@ export default function PlacePage() {
             Chỉ đường<span className="sr-only"> bằng Google Maps</span>
           </ButtonLink>
         ) : null}
+        <Button
+          variant="secondary"
+          className="col-span-2"
+          onClick={() => navigate(`/dong-dau/cho/${encodeURIComponent(id)}`)}
+        >
+          <Stamp size={20} aria-hidden="true" />
+          Mình tới đây rồi, đóng dấu
+        </Button>
         {p.custom ? (
           <Button
             variant="secondary"

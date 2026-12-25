@@ -2,17 +2,11 @@ import { describe, expect, test } from 'vitest'
 import { DAY, HOUR } from '../lib/time'
 import type { Place, PlaceEvent, Visit } from '../types'
 import { buildAround, buildDeck, suggest } from './index'
-import { at, HOME, makeAsk, makeCtx, makeDest, makePlace, makeWeather } from './testkit'
+import { at, HOME, makeAsk, makeCtx, makeDest, makePlace, makeVisit, makeWeather } from './testkit'
 
 const ids = (keos: { stops: { placeId: string }[] }[]) => keos.flatMap((k) => k.stops.map((s) => s.placeId))
-const visit = (placeId: string, rating: number, daysAgo: number): Visit => ({
-  id: `v-${placeId}`,
-  placeId,
-  at: at(9) - daysAgo * DAY,
-  rating,
-  note: '',
-  hasPhoto: false,
-})
+const visit = (placeId: string, rating: number, daysAgo: number) =>
+  makeVisit(placeId, { at: at(9) - daysAgo * DAY, rating })
 
 /** Năm chỗ khác loại, khác khu, xa nhau quá tầm ghép để mỗi chỗ thành một kèo. */
 const spread = (over: Partial<Place> = {}): Place[] =>

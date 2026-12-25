@@ -1,10 +1,13 @@
+import { Stamp } from 'lucide-react'
 import { useNavigate, useParams } from 'react-router-dom'
+import { useNow } from '../../lib/clock'
 import { useCatalog } from '../../store/catalog'
 import { useUser } from '../../store/user'
 import { Button } from '../../ui/Button'
 import { CatalogError } from '../../ui/CatalogError'
 import { Confirm } from '../../ui/Confirm'
 import { PageSkeleton } from '../../ui/PageSkeleton'
+import { stampPath } from '../passport/ConfirmTrip'
 import { KeoDetail } from './KeoDetail'
 import { isSame } from './plan'
 import { ShareKeo } from './ShareKeo'
@@ -18,6 +21,7 @@ export default function ItineraryPage() {
   const plans = useUser((s) => s.data.plans)
   const update = useUser((s) => s.update)
   const status = useCatalog((s) => s.status)
+  const now = useNow()
 
   if (!ready || status === 'loading') return <PageSkeleton />
   if (status === 'error') return <CatalogError />
@@ -43,6 +47,12 @@ export default function ItineraryPage() {
       home={home}
       actions={
         <div className="space-y-3">
+          {keo.start <= now ? (
+            <Button variant="secondary" className="w-full" onClick={() => navigate(stampPath(keo))}>
+              <Stamp size={20} aria-hidden="true" />
+              Đóng dấu các chỗ đã ghé
+            </Button>
+          ) : null}
           <ShareKeo keo={keo} />
           <Confirm
             label="Bỏ kèo này"

@@ -28,6 +28,9 @@ export const PAGES: { path: string; page: LazyExoticComponent<ComponentType> }[]
   { path: '/them-cho', page: lazy(() => import('../features/explore/CustomPage')) },
   { path: '/sua-cho/:id', page: lazy(() => import('../features/explore/CustomPage')) },
   { path: '/quanh/:id', page: lazy(() => import('../features/explore/AroundPage')) },
+  { path: '/dong-dau/cho/:id', page: lazy(() => import('../features/passport/StampPage')) },
+  { path: '/dong-dau/keo/:id/:start', page: lazy(() => import('../features/passport/StampPage')) },
+  { path: '/dau/:id', page: lazy(() => import('../features/passport/VisitPage')) },
   { path: '/lich-trinh/:id/:start', page: lazy(() => import('../features/itinerary/ItineraryPage')) },
   { path: '/k/:code', page: lazy(() => import('../features/itinerary/SharedKeoPage')) },
 ]

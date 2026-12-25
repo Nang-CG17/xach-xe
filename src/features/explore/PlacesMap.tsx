@@ -1,11 +1,10 @@
 import 'leaflet/dist/leaflet.css'
-import { divIcon, type LatLngBounds, type Map as LeafletMap, latLngBounds } from 'leaflet'
 import { X } from 'lucide-react'
-import { type RefObject, useEffect, useRef, useState } from 'react'
-import { AttributionControl, MapContainer, Marker, TileLayer, useMap, useMapEvents, ZoomControl } from 'react-leaflet'
+import { type RefObject, useEffect, useRef } from 'react'
+import { AttributionControl, MapContainer, TileLayer, useMap, ZoomControl } from 'react-leaflet'
 import { TILES } from '../../lib/tiles'
 import type { LatLng } from '../../types'
-import { cluster } from './cluster'
+import { boundsOf, ClusterDots, FIT } from '../../ui/ClusterDots'
 import type { Item } from './filter'
 import { PlaceCard } from './PlaceCard'
 import { useExplore } from './state'
@@ -22,16 +21,13 @@ interface Props {
   showKm: boolean
 }
 
-const MAX_FIT = 16
-const boundsOf = (items: Item[]) => latLngBounds(items.map(({ place: p }): [number, number] => [p.lat, p.lng]))
-const fit = (map: LeafletMap, bounds: LatLngBounds, animate = true) =>
-  map.fitBounds(bounds, { padding: [48, 48], maxZoom: MAX_FIT, animate })
-
 /** Bản đồ toàn kho. Chạm cụm thì phóng vào, chạm một chấm thì hiện thẻ của chỗ đó. */
 export default function PlacesMap({ items, center, sig, filtered, now, showKm }: Props) {
   const picked = useExplore((s) => s.picked)
   const pick = useExplore((s) => s.pick)
   const camera = useExplore((s) => s.camera)
+  const setCamera = useExplore((s) => s.setCamera)
+  const dots = items.map((x) => x.place)
   const shown = items.filter((x) => picked.includes(x.place.id))
   const card = useRef<HTMLDivElement>(null)
   const start = camera ?? { center, zoom: 12 }
@@ -39,7 +35,7 @@ export default function PlacesMap({ items, center, sig, filtered, now, showKm }:
     <div>
       <MapContainer
         {...(!camera && filtered && items.length > 0
-          ? { bounds: boundsOf(items), boundsOptions: { padding: [48, 48], maxZoom: MAX_FIT } }
+          ? { bounds: boundsOf(dots), boundsOptions: FIT }
           : { center: [start.center.lat, start.center.lng], zoom: start.zoom })}
         attributionControl={false}
         zoomControl={false}
@@ -49,7 +45,7 @@ export default function PlacesMap({ items, center, sig, filtered, now, showKm }:
         <ZoomControl zoomInTitle="Phóng to" zoomOutTitle="Thu nhỏ" />
         <AttributionControl prefix={false} position="topright" />
         <KeepInSight picked={picked} items={items} card={card} />
-        <Dots items={items} sig={sig} picked={picked} onPick={pick} />
+        <ClusterDots dots={dots} sig={sig} picked={picked} onPick={pick} onMove={setCamera} />
       </MapContainer>
       {shown.length > 0 ? (
         <div
@@ -103,71 +99,4 @@ function KeepInSight({ picked, items, card }: RevealProps) {
     if (y > cover - 32) map.panBy([0, y - (Math.max(top, 0) + cover) / 2])
   }, [picked, items, card, map])
   return null
-}
-
-const icon = (count: number, on: boolean) =>
-  divIcon({
-    className: '',
-    iconSize: [48, 48],
-    html: `<span class="map-pin ${count > 1 ? '' : 'map-spot'} ${on ? 'map-on' : ''}"><span>${count > 1 ? count : ''}</span></span>`,
-  })
-
-interface DotsProps {
-  items: Item[]
-  sig: string
-  picked: string[]
-  onPick: (ids: string[]) => void
-}
-
-/** Chỉ vẽ những cụm đang nằm trong khung nhìn, nên kéo bản đồ hơn 400 chỗ vẫn nhẹ. */
-function Dots({ items, sig, picked, onPick }: DotsProps) {
-  const setCamera = useExplore((s) => s.setCamera)
-  const read = (map: LeafletMap) => ({ zoom: map.getZoom(), bounds: map.getBounds().pad(0.25) })
-  const map: LeafletMap = useMapEvents({
-    moveend: () => {
-      setView(read(map))
-      const { lat, lng } = map.getCenter()
-      setCamera({ center: { lat, lng }, zoom: map.getZoom() })
-    },
-    click: () => onPick([]),
-  })
-  const [view, setView] = useState(() => read(map))
-  const last = useRef(sig)
-  useEffect(() => {
-    if (last.current === sig) return
-    last.current = sig
-    if (items.length > 0) fit(map, boundsOf(items))
-  }, [sig, items, map])
-
-  const byId = new Map(items.map((x) => [x.place.id, x]))
-  const clusters = cluster(
-    items.map((x) => x.place),
-    view.zoom,
-  ).filter((c) => view.bounds.contains([c.lat, c.lng]))
-
-  return clusters.map((c) => {
-    const inside = c.ids.flatMap((id) => byId.get(id) ?? [])
-    const name = c.ids.length > 1 ? `${c.ids.length} chỗ, chạm để phóng vào` : (inside[0]?.place.name ?? '')
-    return (
-      <Marker
-        key={`${c.key}-${c.ids.length}`}
-        position={[c.lat, c.lng]}
-        icon={icon(
-          c.ids.length,
-          c.ids.some((id) => picked.includes(id)),
-        )}
-        title={name}
-        alt={name}
-        eventHandlers={{
-          click: () => {
-            const bounds = boundsOf(inside)
-            // Phóng hết cỡ mà vẫn dính nhau thì liệt kê ra luôn.
-            const next = Math.min(map.getBoundsZoom(bounds), MAX_FIT)
-            if (c.ids.length > 1 && next > map.getZoom()) fit(map, bounds)
-            else onPick(c.ids)
-          },
-        }}
-      />
-    )
-  })
 }

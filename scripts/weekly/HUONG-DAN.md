@@ -44,7 +44,10 @@ mỗi người ghi một file riêng trong `.work/weekly/`. Báo cáo của chú
     "<id đã soát, không có gì đổi>": {},
     "<id không tìm ra>": { "_open": "không thấy trang nào năm nay nhắc tới" },
     "<id có đổi>": {
-      "hours": "08:00-17:00", "open": [8, 17], "src": "https://...", "srcDate": "2027-01",
+      "hours": "08:00-17:00",
+      "open": [8, 17],
+      "src": "https://...",
+      "srcDate": "2027-01",
       "_evidence": [{ "url": "https://...", "date": "2027-01", "says": "trang ghi gì, tóm bằng lời của bạn" }]
     },
     "<id đóng hẳn>": { "closed": "<hôm nay>", "_evidence": ["hai trang khác nhau"] }

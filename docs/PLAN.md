@@ -308,7 +308,8 @@ Mỗi vòng: người A nghe, B gửi tin giữ lại, C vào sau đọc tin. Ch
 - Khung trình duyệt trong app Claude KHÔNG chạy được service worker (báo "unknown error when fetching the script") dù bản build đúng. Muốn thử PWA, mất mạng hay hai người chơi thì dùng `scripts/browser/cdp.mjs` (Chrome headless, hồ sơ tạm, không thêm thư viện). Tuỳ chọn `isolated: true` mở một người dùng riêng.
 - Script chạy trong khung trình duyệt giới hạn 45 giây.
 - Photon chặn kết nối sau vài trăm câu hỏi, Overpass báo 429 khi hỏi dồn: gộp nhiều tên vào một câu hỏi, để nghỉ, đừng chạy song song.
-- Máy CI chậm hơn máy này khoảng 3 lần, test quá 5 giây là hỏng. Test mô phỏng nên tính mỗi thứ một lần.
+- Máy CI chậm hơn máy này khoảng 3 lần, test quá 5 giây là hỏng. Test mô phỏng nên tính mỗi thứ một lần, bài nào nặng thật thì đặt hạn giờ riêng.
+- Chờ CI thì phải so đúng mã commit: vừa đẩy xong mà hỏi "lượt mới nhất" là nhận kết quả của lượt trước.
 - Tìm kiếm web có hạn mức chung cho mọi subagent (1000 lượt mỗi session). Lần cập nhật hằng tuần nên ưu tiên mở lại link nguồn đã có.
 - Lệnh cắt mạng của DevTools có thể không áp lên service worker, nên mục mất mạng phải thử bằng cách tắt hẳn máy chủ (`--local`).
 

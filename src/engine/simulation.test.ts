@@ -100,6 +100,7 @@ describe(`mô phỏng ${N} yêu cầu trên dữ liệu thật`, () => {
     expect(bad.slice(0, 25)).toEqual([])
   })
 
+  // Máy CI chậm hơn máy thường khoảng ba lần nên cho thêm giờ, số ca vẫn giữ nguyên.
   test('đổi kèo ba lần: mỗi lần một bộ khác', () => {
     const bad: string[] = []
     for (const { c, keos } of results.slice(0, 120)) {
@@ -119,7 +120,7 @@ describe(`mô phỏng ${N} yêu cầu trên dữ liệu thật`, () => {
       }
     }
     expect(bad).toEqual([])
-  })
+  }, 30_000)
 
   test('không vài chỗ chiếm hết: 500 lượt phải ra nhiều chỗ khác nhau', () => {
     const counts = new Map<string, number>()

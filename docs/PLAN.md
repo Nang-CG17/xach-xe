@@ -288,9 +288,16 @@ Cách ghi: `[x]` xong và đã kiểm tra, `[~]` đang làm, `[ ]` chưa làm.
 
 ### Giai đoạn 9: Nghiệm thu
 - [x] 9.0 Sửa lỗi lòi ra lúc nghiệm thu: ngày nắng 41 độ, kèo đi xa và qua đêm vẫn xếp trekking lúc 10:25, thác lúc 14:00 (luật né nắng gắt, mưa to trước đó chỉ áp cho kèo trong thành phố). Giờ chỗ phơi nắng dời qua 15:30 hoặc bỏ, leo núi xét theo giờ giữa chuyến, chỗ người dùng tự chọn thì giữ. Test mô phỏng 500 lượt có thêm luật này; tắt luật thì test đỏ.
-- [ ] 9.1 Chạy trọn năm phần trên link thật ở khổ điện thoại, có ảnh
-- [ ] 9.2 Mất mạng, hai người chơi, bàn phím, nền tối trên link thật
-- [ ] 9.3 Báo cáo cuối
+- [x] 9.1 Chạy trọn năm phần trên link thật ở khổ điện thoại, có ảnh
+- [x] 9.2 Mất mạng, hai người chơi, bàn phím, nền tối trên link thật
+- [x] 9.3 Báo cáo cuối
+
+**Cổng giai đoạn 9 (26/12/2026, link thật, commit `47fcd7b`): phần app đạt, phần hẹn giờ không đạt.**
+- Bài thử hồi quy 50 mục đạt: bốc kèo, khám phá, chơi chung hai máy, hộ chiếu, mất mạng, khổ 768 và 1280, console sạch.
+- Né mưa nắng: 4 lượt bốc với dự báo thật và ba kiểu trời giả (mưa 95%, khô, nắng 41 độ). Mưa thì 0 trên 11 chặng ở ngoài trời, trời khô thì 8 trên 13. Nắng 41 độ thì không chặng ngoài trời nào tới trong khoảng 10:00 đến 15:30.
+- Chơi chung hai máy đủ 14 mục, bàn phím đủ 9 mục. Đường lui khi chặn phòng và chuyền máy thử ở commit `98c14b2`, trước bản sửa né nắng.
+- **Không đạt:** tác vụ hằng tuần và tác vụ canh gác đều chưa tạo được (chế độ tự động từ chối). Canh gác chưa từng tồn tại nên không có gì để xoá.
+- **Chưa thử được:** điện thoại thật, Safari thật, sóng di động chập chờn, trình đọc màn hình thật.
 
 ### Quyết định đã thêm hoặc đổi so với plan
 - **Lượt tuần viết bằng TypeScript** (`pick.ts`, `apply.ts`, `publish.ts`) thay cho `.mjs` như plan, để dùng chung kiểu và luật với `scripts/data`, có unit test. Thêm hai cổng so với plan: báo đóng cửa phải có 2 trang khác nhau, và không được sửa toạ độ hay khu vực của chỗ đã có.

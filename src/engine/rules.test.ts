@@ -130,3 +130,20 @@ test('nắng 37 độ hay mưa to thì giữa trưa không ghép công viên và
   expect(middayStops(27, 85)).toBe(0)
   expect(middayStops(29)).toBeGreaterThan(0)
 })
+
+test('trời tối thì không rủ ra chỗ vắng chỉ hợp ban ngày', () => {
+  const wild = { cat: 'nature' as const, indoor: false, open: [0, 24] as [number, number] }
+  const places = [
+    makePlace('duong-rung', { ...wild, best: ['sang', 'chieu'] }),
+    makePlace('bo-ke', { ...wild, best: ['chieu', 'hoang-hon'] }),
+    ...['a', 'b', 'c'].map((id) => makePlace(id, { best: ['toi'] })),
+  ]
+  const ids = (hour: number) =>
+    [0, 1, 2, 3].flatMap((seed) =>
+      suggest(makeAsk({ span: 'short', start: at(hour) }), makeCtx({ places }), 3, seed).flatMap((k) =>
+        k.stops.map((s) => s.placeId),
+      ),
+    )
+  expect(ids(19)).not.toContain('duong-rung')
+  expect(ids(9)).toContain('duong-rung')
+})

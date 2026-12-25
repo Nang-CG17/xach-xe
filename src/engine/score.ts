@@ -2,7 +2,7 @@ import { hoursFor, isOpenAt } from '../lib/hours'
 import { queryScore } from '../lib/query'
 import { DAY, fmtKm, HOUR, hourOf, SLOT_LABEL, slotDistance, slotOf } from '../lib/time'
 import { briefAt } from '../lib/weather'
-import type { Ask, Cat, Place, Vibe, WeatherBrief } from '../types'
+import type { Ask, Cat, Place, Slot, Vibe, WeatherBrief } from '../types'
 import type { Prep } from './context'
 
 export interface Reason {
@@ -95,11 +95,21 @@ function moodPart(p: Place, moods: Vibe[]): Part {
   return [Math.min(34, hit.length * 16), { w: 8, text }]
 }
 
-/** Khuya mà ra công viên, bờ kè vắng thì không vui cũng không an toàn. */
-function lateNightPart(p: Place, arrive: number): Part {
+const AFTER_DARK: Slot[] = ['hoang-hon', 'toi', 'khuya']
+
+/** Chỗ vắng chỉ hợp ban ngày mà tới lúc trời tối: đường rừng, vườn cây. Không an toàn nên không tự gợi ý. */
+export function isLonelyDark(p: Place, arrive: number): boolean {
+  if (p.indoor !== false || p.cat !== 'nature' || p.best.length === 0) return false
   const h = hourOf(arrive)
-  const late = h >= 23 || h < 4.5
-  return [late && p.indoor === false && p.cat !== 'food' && !p.best.includes('khuya') ? -45 : 0]
+  return (h >= 18.25 || h < 4.5) && !p.best.some((b) => AFTER_DARK.includes(b))
+}
+
+/** Khuya mà ra công viên, bờ kè vắng thì không vui cũng không an toàn. */
+function darkPart(p: Place, arrive: number): Part {
+  if (p.indoor !== false || p.cat === 'food') return [0]
+  const h = hourOf(arrive)
+  const late = (h >= 23 || h < 4.5) && !p.best.includes('khuya')
+  return [late || isLonelyDark(p, arrive) ? -45 : 0]
 }
 
 function budgetPart(p: Place, budget: number | null): Part {
@@ -140,7 +150,7 @@ export function scorePlace(
   const qs = queryScore(p, P.q)
   const parts: Part[] = [
     slotPart(p, arrive),
-    lateNightPart(p, arrive),
+    darkPart(p, arrive),
     weatherPart(p, arrive, weather),
     moodPart(p, ask.moods),
     [p.who.includes(ask.who) ? 8 : -12],

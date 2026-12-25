@@ -4,7 +4,7 @@ import { HOUR, hourOf } from '../lib/time'
 import { briefAt } from '../lib/weather'
 import type { Ask, Cat, Keo, LatLng, Place, Stop } from '../types'
 import type { Prep } from './context'
-import { countUnpriced, isHarsh, overBudget, type Scored, scorePlace, sumCost, topReasons } from './score'
+import { countUnpriced, isHarsh, isLonelyDark, overBudget, type Scored, scorePlace, sumCost, topReasons } from './score'
 
 export type CitySpan = 'short' | 'half' | 'day'
 
@@ -66,7 +66,7 @@ function pickCompanion(
     const km = roadKm(from, c)
     const arrive = leave + rideMinutes(km) * 60_000
     const scored = scorePlace(c, arrive, Math.min(c.dur, stayCap), ask, P)
-    if (!scored || isHarsh(c, arrive, scored.weather)) continue
+    if (!scored || isHarsh(c, arrive, scored.weather) || isLonelyDark(c, arrive)) continue
     const total = scored.score - km * 6
     if (total < COMPANION_MIN_SCORE) continue
     if (!best || total > best.total) best = { place: c, km, score: scored.score, total }
@@ -182,7 +182,8 @@ export function cityCandidates(ask: Ask, P: Prep, span: CitySpan, limit: number)
     const km = roadKm(home, p)
     const arrive = ask.start + rideMinutes(km) * 60_000
     const s = scorePlace(p, arrive, Math.min(p.dur, stay + 0.5), ask, P, { km, weight: distWeight })
-    if (s) scored.push({ p, s })
+    // Loại hẳn chứ không chỉ trừ điểm: lúc cần 3 kèo khác nhau thì điểm thấp vẫn có thể được chọn.
+    if (s && !isLonelyDark(p, arrive)) scored.push({ p, s })
   }
   scored.sort((a, b) => b.s.score - a.s.score)
 

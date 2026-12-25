@@ -21,3 +21,9 @@ export const TABS: TabRoute[] = [
   },
   { path: '/cai-dat', label: 'Cài đặt', icon: Settings, page: lazy(() => import('../features/settings/SettingsPage')) },
 ]
+
+/** Trang con, không nằm trên thanh điều hướng. */
+export const ITINERARY = {
+  path: '/lich-trinh/:id/:start',
+  page: lazy(() => import('../features/itinerary/ItineraryPage')),
+}

@@ -2,6 +2,7 @@ import type { Slot, Span } from '../types'
 
 export const HOUR = 3600_000
 export const DAY = 24 * HOUR
+const FIVE_MIN = 5 * 60_000
 
 /** Giờ địa phương dạng số thập phân (ví dụ 17.5 = 17:30). */
 export function hourOf(ms: number): number {
@@ -56,6 +57,9 @@ export function fmtTime(ms: number): string {
   return `${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}`
 }
 
+/** Giờ ước tính, làm tròn 5 phút: 10:43 trông chính xác hơn mức mình biết. */
+export const fmtAbout = (ms: number): string => fmtTime(Math.round(ms / FIVE_MIN) * FIVE_MIN)
+
 export function fmtDay(ms: number, now: number): string {
   const diff = Math.round((startOfDay(ms) - startOfDay(now)) / DAY)
   if (diff === 0) return 'Hôm nay'
@@ -95,12 +99,12 @@ export function fmtK(k: number): string {
   return `${Math.round(k)}k`
 }
 
-/** Miễn phí chỉ khi biết chắc là [0, 0]; chưa rõ giá là chuyện khác. */
 /** Giá cả kèo. Còn chỗ chưa rõ giá thì nói rõ là chưa tính. */
 export function fmtKeoCost({ cost, unpriced }: { cost: [number, number] | null; unpriced: number }): string {
   return cost && unpriced > 0 ? `${fmtCost(cost)}, chưa tính ${unpriced} chỗ` : fmtCost(cost)
 }
 
+/** Miễn phí chỉ khi biết chắc là [0, 0]; chưa rõ giá là chuyện khác. */
 export function fmtCost(cost: [number, number] | null): string {
   if (!cost) return 'Chưa rõ giá'
   const [lo, hi] = cost

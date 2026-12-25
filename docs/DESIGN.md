@@ -127,7 +127,7 @@ Ngưỡng của dự án cao hơn mức tối thiểu thông thường vì phả
 - Mặc định theo cài đặt của máy (`prefers-color-scheme`). ĐỀ XUẤT: thêm lựa chọn Sáng / Tối / Theo máy trong Cài đặt, vì chạy xe ban đêm màn hình sáng rất chói.
 - Bản tối không dùng đen tuyền và trắng tuyền (nhoè trên màn OLED, chói ban đêm).
 - Mỗi màn hình soát ở cả hai chế độ.
-- Nền bản đồ CARTO và màu thanh trạng thái (`theme-color`) cần bản tối tương ứng: chưa chốt, xem mục 11.
+- Nền bản đồ OpenStreetMap không có bản tối nên đảo màu bằng CSS (`src/index.css`). Màu thanh trạng thái (`theme-color`) đổi theo lựa chọn trong Cài đặt.
 
 ### Khai báo trong Tailwind 4 (mẫu, đã biên dịch thử với Tailwind 4.3.5 đang cài)
 
@@ -288,7 +288,7 @@ Dữ liệu ghi tiền bằng nghìn đồng (`cost: [30, 50]` là 30 đến 50 
 - **Chỉ đường.** Mở Google Maps bằng **tên và địa chỉ**, không bằng toạ độ, vì toạ độ trong dữ liệu chỉ là ước lượng. Nút ghi rõ sẽ rời app ("Chỉ đường bằng Google Maps"). Chấm trên bản đồ trong app chỉ để hình dung vị trí; chỗ nào toạ độ là ước lượng thì nói vậy.
 - **Thời tiết.** Xác suất mưa từ 40% trở lên thì nhắc mang áo mưa, bằng chữ và icon. Nắng gắt (chỉ số UV cao) thì nhắc che chắn. Luôn ghi rõ là dự báo cho khung giờ đi chơi.
 - **Ghi chú xe máy.** Đường cấm xe máy, phà, đèo, đường xấu hiện ở chỗ dễ thấy trên lịch trình, không giấu trong phần mở rộng.
-- **Bản đồ.** Ghi công OpenStreetMap và CARTO luôn hiện (bắt buộc theo giấy phép). Điểm trên bản đồ có vùng chạm 48px. Luôn có danh sách dạng chữ tương đương vì bản đồ khó dùng một tay và không có khi mất mạng.
+- **Bản đồ.** Ghi công OpenStreetMap luôn hiện (bắt buộc theo giấy phép). Điểm trên bản đồ có vùng chạm 48px. Luôn có danh sách dạng chữ tương đương vì bản đồ khó dùng một tay và không có khi mất mạng.
 - **Hộ chiếu và huy hiệu.** Ăn mừng lúc đạt được, sau đó nằm yên. Không đếm ngược, không doạ mất chuỗi, không so với người khác.
 - **Chơi chung.** Chỉ thấy ai đã quẹt xong, không thấy họ chọn gì cho tới khi có kết quả.
 

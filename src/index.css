@@ -211,3 +211,56 @@
     transform: perspective(2000px) rotateY(0deg);
   }
 }
+
+/* Chấm đánh số và đường nối trên bản đồ. */
+.map-pin {
+  display: flex;
+  width: 48px;
+  height: 48px;
+  align-items: center;
+  justify-content: center;
+}
+.map-pin > span {
+  display: flex;
+  width: 32px;
+  height: 32px;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid var(--c-bg);
+  border-radius: 9999px;
+  background: var(--c-ink);
+  color: var(--c-bg);
+  font: 600 1rem / 1 var(--font-sans);
+}
+.map-line {
+  stroke: var(--c-brand);
+  stroke-width: 4;
+}
+/* OpenStreetMap không có bản tối: đảo màu ô bản đồ, giữ nguyên chấm và đường. */
+:root[data-theme="dark"] .leaflet-tile-pane {
+  filter: invert(1) hue-rotate(180deg) brightness(0.9) contrast(0.85);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .leaflet-tile-pane {
+    filter: invert(1) hue-rotate(180deg) brightness(0.9) contrast(0.85);
+  }
+}
+/* Lặp tên lớp để thắng leaflet.css, vốn được nạp sau cùng trang bản đồ. */
+.leaflet-container.leaflet-container {
+  font-family: var(--font-sans);
+}
+.leaflet-container.leaflet-container .leaflet-control-attribution {
+  background: var(--c-surface);
+  color: var(--c-ink);
+  font-size: var(--text-caption);
+}
+.leaflet-container.leaflet-container .leaflet-control-attribution a {
+  color: var(--c-brand-deep);
+}
+.leaflet-container.leaflet-container .leaflet-bar a {
+  width: 48px;
+  height: 48px;
+  background: var(--c-surface);
+  color: var(--c-ink);
+  line-height: 48px;
+}

@@ -59,7 +59,7 @@ Ngắn, đúng chất, tên repo còn trống. Địa chỉ sẽ là `https://na
 | Dữ liệu đóng gói trong mã | File riêng `public/data/*.json`, app tải lúc mở và lưu sẵn để dùng khi mất mạng | Cập nhật hằng tuần chỉ đụng file dữ liệu, không đụng mã |
 | Đối chiếu toạ độ (chưa nói cách) | Ba lớp: Nominatim, nguồn do agent tìm, kiểm tra tự động đúng quận | Nominatim một mình chỉ khớp khoảng 1/3 |
 
-Giữ nguyên: Vite, React, TypeScript, Tailwind, Leaflet với nền CARTO, phông Be Vietnam Pro (tự chứa trong app để mất mạng vẫn hiện), PWA, Open-Meteo, chỉ đường Google Maps theo tên và địa chỉ với chế độ xe hai bánh.
+Giữ nguyên: Vite, React, TypeScript, Tailwind, Leaflet với nền OpenStreetMap (CARTO giờ đòi API key, xem mục 7), phông Be Vietnam Pro (tự chứa trong app để mất mạng vẫn hiện), PWA, Open-Meteo, chỉ đường Google Maps theo tên và địa chỉ với chế độ xe hai bánh.
 
 ## 3. Quy tắc riêng tư cho kho công khai
 
@@ -200,7 +200,7 @@ Cách ghi: `[x]` xong và đã kiểm tra, `[~]` đang làm, `[ ]` chưa làm.
 - [x] 3.2 Màn hình chọn khu lần đầu và mục tương ứng trong Cài đặt (chọn trong `AREAS` hoặc dùng vị trí hiện tại, chỉ lưu trên máy)
 - [x] 3.3 Màn hình chọn nhanh: rảnh bao lâu, đi lúc nào, đi với ai, tâm trạng, ngân sách, câu gõ tự do. Có mặc định hợp lý. Tham số dev `?now=` (`?wx=` làm cùng 3.4 vì tới đó mới dùng thời tiết)
 - [x] 3.4 Ba thẻ kèo: lật thẻ, thời tiết điền sau, giá bằng `fmtKeoCost`, lý do, bộ đếm 3 lượt đổi, đủ trạng thái rỗng, đang tải, lỗi, mất mạng
-- [ ] 3.5 Trang lịch trình: các chặng, chỉ đường Google Maps theo tên và địa chỉ, đồ nên mang, ghi chú xe máy, chỗ ngủ lại, nhắc ăn dọc đường khi kèo không có quán. Bản đồ Leaflet tải lười
+- [x] 3.5 Trang lịch trình: các chặng, chỉ đường Google Maps theo tên và địa chỉ, đồ nên mang, ghi chú xe máy, chỗ ngủ lại, nhắc ăn dọc đường khi kèo không có quán. Bản đồ Leaflet tải lười
 - [ ] 3.6 Chia sẻ: link nén có tiền tố phiên bản, mã QR. Mở được ở máy khác, link hỏng thì báo rõ
 - [ ] 3.7 Soát từng màn hình bằng `/soat-man-hinh`, thử 8 tình huống ở mục giai đoạn 3, thêm luồng này vào `scripts/browser/smoke.mjs`, rồi cổng giai đoạn 3
 
@@ -214,6 +214,9 @@ Cách ghi: `[x]` xong và đã kiểm tra, `[~]` đang làm, `[ ]` chưa làm.
 - **Luật gợi ý thêm sau khi đọc tay:** leo núi đi đầu ngày, đủ thời gian và xong trước 16 giờ; cắm trại chỉ có trong chuyến ngủ lại; sau 23 giờ không rủ ra công viên; ngân sách tính cho cả kèo; đi xa mà trống buổi sáng thì lấp thêm chỗ; "vận động" chỉ tính chỗ có gắn nhãn đó, không tính workshop.
 - **Thêm luật xếp lịch:** tới bữa thì ăn trước, dù chỗ chơi khác gần hơn; đi về trong ngày không ngồi đợi quá 2 tiếng chỉ để ăn tối; chỗ có mái che được ghé giữa trưa.
 - **Kèo cụt:** đi nửa ngày mà chơi dưới 3 tiếng, cả ngày dưới 5 tiếng thì bị trừ điểm; chỗ ghép được cách tới 5 km. Đo 840 kèo nửa ngày: kèo một chỗ từ 31 còn 8, chơi dưới 2,5 tiếng từ 59 còn 18.
+- **Nền bản đồ đổi từ CARTO sang OpenStreetMap:** ngày 26/12/2026 ô bản đồ CARTO chỉ còn hiện chữ "API KEY REQUIRED", mà lấy key là phải tạo tài khoản. Dùng `tile.openstreetmap.org`, khai ở `src/lib/tiles.ts`: chỉ tải ô đang xem, không tải trước, luôn ghi công. Không có bản tối nên đảo màu bằng CSS.
+- **Chỉ đường:** Google Maps trên trình duyệt điện thoại nhận tối đa 3 điểm giữa, nên mỗi link tối đa 4 chỗ và chuyến hai ngày tách theo ngày. Câu tìm bỏ phần chú thích và lời tả đường trong địa chỉ.
+- **Kèo đã chốt** nằm ở `/lich-trinh/<mã kèo>/<giờ đi>`. Chốt là xong lượt bốc; bỏ kèo đã chốt thì ba thẻ cũ hiện lại.
 - **Thẻ kèo thu gọn trước:** ba thẻ vừa một màn hình để so, chạm mới mở lịch trình và hiện nút chốt. Hỏi lại y như cũ thì mở lại lượt cũ, không được thêm lượt đổi.
 - **Giá kèo:** có chỗ chưa rõ giá thì ghi "chưa tính N chỗ", không bao giờ ghi "Miễn phí". Trường `unpriced` của `Keo`.
 - **Chỗ mới chỉ có một nguồn** (vài quán ở Trảng Bom, Long Khánh, Nhơn Trạch, Trị An, Cổ Thạch) vẫn giữ vì nguồn từ 2025-2026, ghi rõ ở `_unconfirmed`. Quán có nguồn mới nhất trước 05/2025 thì bỏ.
@@ -231,6 +234,7 @@ Mỗi vòng: người A nghe, B gửi tin giữ lại, C vào sau đọc tin. Ch
 - Lượt thử đầu tiên trước đó cả hai đều hỏng (một báo lỗi kết nối, một quá 8 giây). Vậy phải nối song song hai máy chủ và tự nối lại, đúng như mục 1.4.
 
 ### Bẫy đã gặp
+- **`window.scrollTo` của Chrome mới trả về Promise.** Viết `useEffect(() => window.scrollTo(0, 0))` là sập cả trang, mà TypeScript không báo. Effect luôn viết có ngoặc nhọn. Chỉ lộ ra khi mở app thật.
 - Tailwind 4: `--color-*: initial` phải đứng TRƯỚC khối khai báo token màu. Đứng sau là mất hết màu mà build vẫn sạch, nhìn ảnh chụp mới thấy.
 - Ở 320px năm nhãn thanh dưới chỉ vừa khi chia bề rộng theo nội dung (`flex-auto`), chia đều là đè chữ.
 - Khung trình duyệt trong app Claude KHÔNG chạy được service worker (báo "unknown error when fetching the script") dù bản build đúng. Muốn thử PWA, mất mạng hay hai người chơi thì dùng `scripts/browser/cdp.mjs` (Chrome headless, hồ sơ tạm, không thêm thư viện). Tuỳ chọn `isolated: true` mở một người dùng riêng.

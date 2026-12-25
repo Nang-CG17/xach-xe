@@ -1,6 +1,14 @@
 const SOURCES = [
-  { name: 'OpenStreetMap', href: 'https://www.openstreetmap.org/copyright', what: 'dữ liệu bản đồ, giấy phép ODbL' },
-  { name: 'CARTO', href: 'https://carto.com/attributions', what: 'nền bản đồ' },
+  {
+    name: 'OpenStreetMap',
+    href: 'https://www.openstreetmap.org/copyright',
+    what: 'nền bản đồ và toạ độ, giấy phép ODbL',
+  },
+  {
+    name: 'Báo lỗi bản đồ',
+    href: 'https://www.openstreetmap.org/fixthemap',
+    what: 'thấy đường sai thì báo cho OpenStreetMap',
+  },
   { name: 'Open-Meteo', href: 'https://open-meteo.com/', what: 'dự báo thời tiết, CC BY 4.0' },
   { name: 'geoBoundaries', href: 'https://www.geoboundaries.org/', what: 'ranh giới quận huyện, CC BY 3.0 IGO' },
 ]

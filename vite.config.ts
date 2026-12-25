@@ -38,11 +38,12 @@ export default defineConfig({
         // Dự báo thời tiết không lưu ở đây: src/lib/forecast.ts tự lưu kèm giờ lấy để biết bản cũ hay mới.
         runtimeCaching: [
           {
-            urlPattern: /^https:\/\/[abcd]\.basemaps\.cartocdn\.com\/.*/i,
+            urlPattern: /^https:\/\/tile\.openstreetmap\.org\/.*/i,
+            // Chỉ giữ ô đã xem, không tải trước (chính sách của OpenStreetMap).
             handler: 'CacheFirst',
             options: {
               cacheName: 'map-tiles',
-              expiration: { maxEntries: 600, maxAgeSeconds: 60 * 60 * 24 * 30 },
+              expiration: { maxEntries: 300, maxAgeSeconds: 60 * 60 * 24 * 7 },
               cacheableResponse: { statuses: [0, 200] },
             },
           },

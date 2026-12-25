@@ -190,3 +190,24 @@
     opacity: 0;
   }
 }
+
+/* Lật thẻ kèo. Mặt sau quay sẵn 180 độ, hai mặt đều ẩn khi quay lưng lại. */
+@utility flip-card {
+  transform-style: preserve-3d;
+  animation: flip-in 400ms var(--ease-out-soft) both;
+  @media (prefers-reduced-motion: reduce) {
+    animation: skeleton-in 150ms linear both;
+  }
+}
+@utility flip-back {
+  transform: rotateY(180deg);
+  backface-visibility: hidden;
+}
+@keyframes flip-in {
+  from {
+    transform: perspective(2000px) rotateY(180deg);
+  }
+  to {
+    transform: perspective(2000px) rotateY(0deg);
+  }
+}

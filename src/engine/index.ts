@@ -1,7 +1,7 @@
 import { HCM_CENTER, rideMinutes, roadKm } from '../lib/geo'
 import { atHour, DAY, HOUR, hourOf } from '../lib/time'
-import { briefAt } from '../lib/weather'
-import type { Ask, Destination, Home, Keo, LatLng, Place } from '../types'
+import { briefAt, type WeatherData } from '../lib/weather'
+import type { Ask, Destination, Home, Keo, LatLng, Place, WeatherBrief } from '../types'
 import { buildCity, cityCandidates } from './city'
 import { type Ctx, type Prep, prepare } from './context'
 import { pickDiverse } from './diverse'
@@ -110,4 +110,11 @@ export function buildDeck(ask: Ask, ctx: Ctx, n = 10): string[] {
 /** Các điểm cần dự báo: nhà, trung tâm và từng vùng đến. */
 export function weatherPoints(home: Home, dests: Destination[]): LatLng[] {
   return [home, HCM_CENTER, ...dests.map(({ lat, lng }) => ({ lat, lng }))]
+}
+
+/** Thời tiết của một kèo đã bốc theo dự báo mới nhất, tính đúng khung giờ như lúc bốc. Null khi chưa có dự báo. */
+export function briefFor(keo: Keo, at: LatLng, data: WeatherData | null): WeatherBrief | null {
+  const last = keo.stops.at(-1)
+  if (keo.kind === 'city' || !last) return briefAt(data, at, keo.start, keo.end)
+  return briefAt(data, at, keo.stops[0]?.arrive ?? keo.start, last.arrive + last.stay * HOUR)
 }

@@ -8,16 +8,31 @@ import { countUnpriced, overBudget, type Scored, scorePlace, sumCost, topReasons
 
 export type CitySpan = 'short' | 'half' | 'day'
 
-/** hours: tổng thời gian cả đi lẫn về. stay: ở lại mỗi chỗ tối đa. radius: tính theo đường chim bay. */
-const LIMITS: Record<CitySpan, { hours: number; stops: number; stay: number; radius: number; distWeight: number }> = {
-  short: { hours: 4, stops: 2, stay: 1.75, radius: 10, distWeight: 1.3 },
-  half: { hours: 6.5, stops: 3, stay: 2.25, radius: 22, distWeight: 0.6 },
-  day: { hours: 10, stops: 4, stay: 2.5, radius: 22, distWeight: 0.6 },
+interface Limit {
+  /** Tổng thời gian cả đi lẫn về. */
+  hours: number
+  stops: number
+  /** Ở lại mỗi chỗ tối đa. */
+  stay: number
+  /** Cách nhà tối đa, theo đường chim bay. */
+  radius: number
+  distWeight: number
+  /** Chỗ ghép cách chỗ trước tối đa. */
+  near: number
+  /** Chơi ít hơn chừng này tiếng thì chưa đáng gọi là đi nửa ngày, cả ngày. */
+  play: number
 }
 
-const COMPANION_RADIUS_KM = 2.8
+const LIMITS: Record<CitySpan, Limit> = {
+  short: { hours: 4, stops: 2, stay: 1.75, radius: 10, distWeight: 1.3, near: 2.8, play: 0 },
+  half: { hours: 6.5, stops: 3, stay: 2.25, radius: 22, distWeight: 0.6, near: 5, play: 3 },
+  day: { hours: 10, stops: 4, stay: 2.5, radius: 22, distWeight: 0.6, near: 5, play: 5 },
+}
+
 const COMPANION_MIN_SCORE = 32
 const MEAL_STAY_H = 1.25
+/** Điểm trừ cho mỗi tiếng chơi còn thiếu. */
+const THIN_PENALTY = 14
 const MIN_POOL = 15
 
 interface Companion {
@@ -39,6 +54,7 @@ function pickCompanion(
   ask: Ask,
   P: Prep,
   stayCap: number,
+  radius: number,
 ): Companion | null {
   const usedIds = new Set(used.map((u) => u.id))
   const usedCats = new Set(used.map((u) => u.cat))
@@ -46,7 +62,7 @@ function pickCompanion(
   for (const c of P.city) {
     if (usedIds.has(c.id)) continue
     if (want ? !want.includes(c.cat) : usedCats.has(c.cat)) continue
-    if (haversine(from, c) > COMPANION_RADIUS_KM) continue
+    if (haversine(from, c) > radius) continue
     const km = roadKm(from, c)
     const scored = scorePlace(c, leave + rideMinutes(km) * 60_000, Math.min(c.dur, stayCap), ask, P)
     if (!scored) continue
@@ -100,7 +116,7 @@ export function buildCity(anchor: Place, anchorScore: Scored, ask: Ask, P: Prep,
   const mealFirst = anchor.cat !== 'food' && ((h0 >= 11 && h0 < 12.75) || (h0 >= 18 && h0 < 19.5))
   if (mealFirst) {
     const leave = ask.start + rideMinutes(roadKm(home, anchor)) * 60_000
-    const food = pickCompanion(anchor, leave, [anchor], ['food'], ask, P, MEAL_STAY_H)
+    const food = pickCompanion(anchor, leave, [anchor], ['food'], ask, P, MEAL_STAY_H, limit.near)
     if (food && add(food.place, roadKm(home, food.place), Math.min(food.place.dur, MEAL_STAY_H))) extra.push(food.score)
   }
 
@@ -113,8 +129,8 @@ export function buildCity(anchor: Place, anchorScore: Scored, ask: Ask, P: Prep,
     if (isMealTime(hourOf(t)) && !hasFood) want = ['food']
     else if (!hasFood && !hasDrink) want = ['cafe', 'food']
     const c =
-      pickCompanion(cur, t, chosen, want, rest(), P, limit.stay) ??
-      (want ? pickCompanion(cur, t, chosen, null, rest(), P, limit.stay) : null)
+      pickCompanion(cur, t, chosen, want, rest(), P, limit.stay, limit.near) ??
+      (want ? pickCompanion(cur, t, chosen, null, rest(), P, limit.stay, limit.near) : null)
     if (!c || !add(c.place, c.km, Math.min(c.place.dur, limit.stay))) break
     extra.push(c.score)
   }
@@ -126,6 +142,8 @@ export function buildCity(anchor: Place, anchorScore: Scored, ask: Ask, P: Prep,
   const extraMean = extra.reduce((a, b) => a + b, 0) / (extra.length || 1)
   let score = anchorScore.score + (extra.length > 0 ? (extraMean - 50) * 0.3 : -6)
   score += overBudget(cost, budget)
+  const played = stops.reduce((h, s) => h + s.stay, 0)
+  score -= Math.max(0, limit.play - played) * THIN_PENALTY
 
   return {
     id: `c:${anchor.id}`,

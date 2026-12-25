@@ -1,6 +1,6 @@
-import { HOUR, startOfDay } from '../../lib/time'
-import type { WeatherData } from '../../lib/weather'
-import type { LatLng } from '../../types'
+import type { LatLng } from '../types'
+import { HOUR, startOfDay } from './time'
+import type { WeatherData } from './weather'
 
 const KIND: Record<string, { rainP: number; temp: number; uv: number }> = {
   khô: { rainP: 5, temp: 29, uv: 5 },
@@ -8,11 +8,11 @@ const KIND: Record<string, { rainP: number; temp: number; uv: number }> = {
   'nắng gắt': { rainP: 0, temp: 37, uv: 11 },
 }
 
-/** Dự báo giả cho 3 ngày, mọi điểm như nhau. Tên lạ thì coi như chưa có dự báo. */
+/** Dự báo giả cho 8 ngày, mọi điểm như nhau. Tên lạ thì coi như chưa có dự báo. */
 export function fakeWeather(kind: string, points: LatLng[], from: number): WeatherData | null {
   const w = KIND[kind]
   if (!w) return null
-  const time = Array.from({ length: 72 }, (_, i) => startOfDay(from) + i * HOUR)
+  const time = Array.from({ length: 8 * 24 }, (_, i) => startOfDay(from) + i * HOUR)
   const fill = (v: number) => time.map(() => v)
   return {
     fetchedAt: from,

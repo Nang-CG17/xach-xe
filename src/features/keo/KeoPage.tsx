@@ -1,13 +1,16 @@
 import { useState } from 'react'
-import { getNow } from '../../lib/clock'
+import { getNow, useNow } from '../../lib/clock'
 import { useCatalog } from '../../store/catalog'
+import type { Round } from '../../store/data'
 import { useUser } from '../../store/user'
+import { useWeather } from '../../store/weather'
 import type { Ask } from '../../types'
 import { Button } from '../../ui/Button'
 import { PageSkeleton } from '../../ui/PageSkeleton'
 import { HomePicker } from '../home/HomePicker'
 import { QuickForm } from './QuickForm'
-import { drawRound } from './round'
+import { RoundView } from './RoundView'
+import { drawRound, isStale, reroll, sameAsk } from './round'
 
 export default function KeoPage() {
   const ready = useUser((s) => s.ready)
@@ -17,7 +20,10 @@ export default function KeoPage() {
   const catalog = useCatalog((s) => s.catalog)
   const status = useCatalog((s) => s.status)
   const load = useCatalog((s) => s.load)
+  const weather = useWeather(home, catalog)
+  const now = useNow()
   const [choosing, setChoosing] = useState(false)
+  const [flip, setFlip] = useState(false)
 
   if (!ready) return <PageSkeleton />
   if (!home) {
@@ -30,28 +36,36 @@ export default function KeoPage() {
     )
   }
 
-  const draw = (ask: Ask) => {
-    if (!catalog) return
-    update({
-      round: drawRound(ask, { ...catalog, home, weather: null, visits: [], wishlist: [], hidden: [], now: getNow() }),
-    })
+  const ctx = catalog
+    ? { ...catalog, home, weather: weather.data, visits: [], wishlist: [], hidden: [], now: getNow() }
+    : null
+  const active = round && !isStale(round, now) ? round : null
+
+  const show = (next: Round) => {
+    update({ round: next })
+    setFlip(true)
     setChoosing(false)
     window.scrollTo(0, 0)
   }
+  const draw = (ask: Ask) => {
+    if (active && sameAsk(active.ask, ask)) setChoosing(false)
+    else if (ctx) show(drawRound(ask, ctx))
+  }
 
-  if (round && !choosing) {
+  if (active && !choosing) {
+    if (status === 'loading') return <PageSkeleton />
     return (
-      <div className="space-y-4">
-        <h1 className="text-h1 font-bold">Kèo của bạn</h1>
-        <ul className="list-disc pl-5">
-          {round.keos.map((k) => (
-            <li key={k.id}>{k.title}</li>
-          ))}
-        </ul>
-        <Button variant="secondary" className="w-full" onClick={() => setChoosing(true)}>
-          Đổi lựa chọn
-        </Button>
-      </div>
+      <RoundView
+        key={active.keos.map((k) => k.id).join()}
+        round={active}
+        weather={weather}
+        flip={flip}
+        onReroll={() => {
+          if (ctx) show(reroll(active, ctx))
+        }}
+        onChange={() => setChoosing(true)}
+        onPick={() => {}}
+      />
     )
   }
 

@@ -199,7 +199,7 @@ Cách ghi: `[x]` xong và đã kiểm tra, `[~]` đang làm, `[ ]` chưa làm.
 - [x] 3.1 `src/store/`: zustand cộng `idb-keyval`, có số phiên bản và hàm chuyển đổi, bọc `try/catch`. Lưu nơi ở, giao diện sáng tối, kèo đang mở, kèo đã chốt, lượt đổi. Test phần chuyển đổi và lúc máy không cho lưu
 - [x] 3.2 Màn hình chọn khu lần đầu và mục tương ứng trong Cài đặt (chọn trong `AREAS` hoặc dùng vị trí hiện tại, chỉ lưu trên máy)
 - [x] 3.3 Màn hình chọn nhanh: rảnh bao lâu, đi lúc nào, đi với ai, tâm trạng, ngân sách, câu gõ tự do. Có mặc định hợp lý. Tham số dev `?now=` (`?wx=` làm cùng 3.4 vì tới đó mới dùng thời tiết)
-- [ ] 3.4 Ba thẻ kèo: lật thẻ, thời tiết điền sau, giá bằng `fmtKeoCost`, lý do, bộ đếm 3 lượt đổi, đủ trạng thái rỗng, đang tải, lỗi, mất mạng
+- [x] 3.4 Ba thẻ kèo: lật thẻ, thời tiết điền sau, giá bằng `fmtKeoCost`, lý do, bộ đếm 3 lượt đổi, đủ trạng thái rỗng, đang tải, lỗi, mất mạng
 - [ ] 3.5 Trang lịch trình: các chặng, chỉ đường Google Maps theo tên và địa chỉ, đồ nên mang, ghi chú xe máy, chỗ ngủ lại, nhắc ăn dọc đường khi kèo không có quán. Bản đồ Leaflet tải lười
 - [ ] 3.6 Chia sẻ: link nén có tiền tố phiên bản, mã QR. Mở được ở máy khác, link hỏng thì báo rõ
 - [ ] 3.7 Soát từng màn hình bằng `/soat-man-hinh`, thử 8 tình huống ở mục giai đoạn 3, thêm luồng này vào `scripts/browser/smoke.mjs`, rồi cổng giai đoạn 3
@@ -213,6 +213,8 @@ Cách ghi: `[x]` xong và đã kiểm tra, `[~]` đang làm, `[ ]` chưa làm.
 - **Bỏ vùng Cam Ranh:** Bình Ba, Bình Hưng nằm trong khu bảo vệ căn cứ quân sự, tỉnh yêu cầu dừng du lịch từ 06/2026.
 - **Luật gợi ý thêm sau khi đọc tay:** leo núi đi đầu ngày, đủ thời gian và xong trước 16 giờ; cắm trại chỉ có trong chuyến ngủ lại; sau 23 giờ không rủ ra công viên; ngân sách tính cho cả kèo; đi xa mà trống buổi sáng thì lấp thêm chỗ; "vận động" chỉ tính chỗ có gắn nhãn đó, không tính workshop.
 - **Thêm luật xếp lịch:** tới bữa thì ăn trước, dù chỗ chơi khác gần hơn; đi về trong ngày không ngồi đợi quá 2 tiếng chỉ để ăn tối; chỗ có mái che được ghé giữa trưa.
+- **Kèo cụt:** đi nửa ngày mà chơi dưới 3 tiếng, cả ngày dưới 5 tiếng thì bị trừ điểm; chỗ ghép được cách tới 5 km. Đo 840 kèo nửa ngày: kèo một chỗ từ 31 còn 8, chơi dưới 2,5 tiếng từ 59 còn 18.
+- **Thẻ kèo thu gọn trước:** ba thẻ vừa một màn hình để so, chạm mới mở lịch trình và hiện nút chốt. Hỏi lại y như cũ thì mở lại lượt cũ, không được thêm lượt đổi.
 - **Giá kèo:** có chỗ chưa rõ giá thì ghi "chưa tính N chỗ", không bao giờ ghi "Miễn phí". Trường `unpriced` của `Keo`.
 - **Chỗ mới chỉ có một nguồn** (vài quán ở Trảng Bom, Long Khánh, Nhơn Trạch, Trị An, Cổ Thạch) vẫn giữ vì nguồn từ 2025-2026, ghi rõ ở `_unconfirmed`. Quán có nguồn mới nhất trước 05/2025 thì bỏ.
 - **Vùng chưa có chỗ ăn hoặc chưa rõ quán** thì trang lịch trình (giai đoạn 3) phải nhắc người dùng ăn dọc đường.

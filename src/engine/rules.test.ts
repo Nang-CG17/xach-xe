@@ -99,3 +99,13 @@ test('có quán chưa rõ giá thì không được ghi là miễn phí', () => 
   expect(sumCost([free, paid, unknown])).toEqual([30, 50])
   expect(countUnpriced([free, paid, unknown])).toBe(1)
 })
+
+test('đi nửa ngày thì ưu tiên chỗ chơi được lâu hơn, không đưa kèo một tiếng đã về', () => {
+  const lone = makePlace('lone', { cat: 'culture', dur: 1, lat: 10.72, lng: 106.72, vibes: ['chill', 'van-hoa'] })
+  const main = makePlace('main', { cat: 'culture', dur: 2, lat: 10.79, lng: 106.69 })
+  const cafe = makePlace('cafe', { cat: 'cafe', dur: 1.5, lat: 10.795, lng: 106.695 })
+  const ctx = makeCtx({ places: [lone, main, cafe] })
+  const [first] = suggest(makeAsk({ span: 'half', moods: ['chill'] }), ctx)
+  expect(first?.stops.length).toBeGreaterThan(1)
+  expect(first?.stops.map((s) => s.placeId)).not.toContain('lone')
+})

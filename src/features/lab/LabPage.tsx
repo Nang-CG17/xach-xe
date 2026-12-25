@@ -1,12 +1,12 @@
 import { useEffect, useMemo, useState } from 'react'
 import { type Ctx, suggest, VIBE_LABEL } from '../../engine'
 import { type Catalog, loadCatalog } from '../../lib/catalog'
+import { fakeWeather, parseLocal, toLocal } from '../../lib/fakeWeather'
 import { loadWeather } from '../../lib/forecast'
 import { AREAS } from '../../lib/geo'
 import { fmtDayShort, fmtDuration, fmtKeoCost, fmtKm, fmtMinutes, fmtTime } from '../../lib/time'
 import { describe, type WeatherData } from '../../lib/weather'
 import type { Ask, Keo, Span, Vibe, Who } from '../../types'
-import { fakeWeather, parseLocal, toLocal } from './fake'
 
 const SPANS: Span[] = ['short', 'half', 'day', 'overnight']
 const WHOS: Who[] = ['solo', 'doi', 'ban', 'gia-dinh']

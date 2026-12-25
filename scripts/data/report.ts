@@ -2,8 +2,8 @@
 import { writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import type { Place } from '../../src/types.ts'
-import type { Catalog } from './patch.ts'
 import { loadPatches, ROOT } from './load.ts'
+import type { Catalog } from './patch.ts'
 
 const pct = (n: number, all: number) => `${n}/${all} (${Math.round((100 * n) / Math.max(1, all))}%)`
 const list = (rows: string[]) => (rows.length > 0 ? rows.map((r) => `- ${r}`).join('\n') : '- Không có.')

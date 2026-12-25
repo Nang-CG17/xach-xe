@@ -6,7 +6,7 @@ File này do `npm run data` tự viết, đừng sửa tay. Bản dữ liệu ng
 
 - 439 địa điểm: 200 trong TP.HCM, 122 đi về trong ngày, 117 đi qua đêm.
 - 39 vùng, trong đó 33 vùng chạy xe máy tới được.
-- 18 sự kiện, 5 cái ngày còn là dự kiến.
+- 23 sự kiện, 4 cái ngày còn là dự kiến.
 
 ## Kiểm bằng cách nào
 
@@ -23,9 +23,9 @@ Chưa ai tới tận nơi hay gọi điện cho chỗ nào. Giờ và giá là t
 | --- | --- |
 | Toạ độ đã đối chiếu, trong TP.HCM | 170/200 (85%) |
 | Toạ độ đã đối chiếu, tất cả | 290/439 (66%) |
-| Giờ mở cửa | 278/439 (63%) |
+| Giờ mở cửa | 279/439 (64%) |
 | Giá | 300/439 (68%) |
-| Ngày nghỉ trong tuần | 189/439 (43%) |
+| Ngày nghỉ trong tuần | 190/439 (43%) |
 | Nguồn từ năm 2025 | 430/439 (98%) |
 
 Thiếu giờ hoặc giá thì app ghi rõ là chưa chắc, không tự đoán.

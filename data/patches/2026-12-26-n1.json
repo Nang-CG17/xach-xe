@@ -1,0 +1,608 @@
+{
+ "date": "2026-12-26",
+ "note": "Xác minh địa điểm (lô n1)",
+ "places": {
+  "tuong-chua-kito-vua-vung-tau": {
+   "address": "Đỉnh Núi Nhỏ (núi Tao Phùng), Vũng Tàu",
+   "hours": "07:00-17:00 hằng ngày",
+   "open": [
+    7,
+    17
+   ],
+   "closedDays": [],
+   "cost": [
+    0,
+    0
+   ],
+   "src": "https://sunparadiseland.com/SunParadiseLandVungTau/tin-tuc/tuong-chua-kito-vung-tau-co-gi-dac-biet-28860",
+   "srcDate": "2026-06",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://sunparadiseland.com/SunParadiseLandVungTau/tin-tuc/tuong-chua-kito-vung-tau-co-gi-dac-biet-28860",
+     "date": "2026-06",
+     "says": "Tượng trên đỉnh Núi Nhỏ, mở 7:00-17:00 hằng ngày, không thu phí; 811 bậc đá lên chân tượng, 133 bậc xoắn bên trong; yêu cầu áo có tay."
+    },
+    {
+     "url": "https://www.greensm.com/vn-vi/news/tuong-dai-chua-kito-vung-tau",
+     "date": "2025-03",
+     "says": "Miễn phí, chỉ gửi xe dưới chân núi; 7:00-17:00; cổng chính đóng từ 17 giờ."
+    }
+   ],
+   "_conflicts": "Trang Green SM có chỗ ghi đóng 16:30 và địa chỉ 'số 01 đường Bà Rịa'. Lối lên 'cuối đường Hạ Long' trong dữ liệu cũ chưa đọc được ở trang nào đã mở."
+  },
+  "hai-dang-vung-tau": {
+   "address": "Đỉnh Núi Nhỏ, đường Hải Đăng, Vũng Tàu",
+   "hours": "07:00-22:00 (có nguồn ghi 07:30-17:00)",
+   "open": [
+    7,
+    22
+   ],
+   "closedDays": [],
+   "cost": [
+    0,
+    0
+   ],
+   "tips": "Xe máy lên được; đầu đường Hải Đăng đang mở rộng nhưng vẫn đi được. Đường dốc, nhiều cua, về số thấp khi xuống. Đẹp nhất lúc cuối chiều, thành phố lên đèn.",
+   "src": "https://hello.hochiminhcity.gov.vn/vi/discover/hai-dang-vung-tau",
+   "srcDate": "2026-11",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://hello.hochiminhcity.gov.vn/vi/discover/hai-dang-vung-tau",
+     "date": "2026-11",
+     "says": "Cổng du lịch TP.HCM: mở 07:00-22:00 hằng ngày, miễn phí; theo đường Hạ Long rẽ vào đường Hải Đăng, đi xe máy, ô tô hoặc đi bộ."
+    },
+    {
+     "url": "https://znews.vn/mo-rong-duong-len-ngon-hai-dang-song-ao-164-nam-tuoi-o-vung-tau-post1668055.html",
+     "date": "2026-07",
+     "says": "Đang mở rộng 220 m đầu đường Hải Đăng, vẫn đi được trong lúc thi công; từ tháng 2 cấm ô tô 5h-20h, có xe điện 30.000đ khứ hồi."
+    },
+    {
+     "url": "https://www.greensm.com/vn-vi/news/ngon-hai-dang-vung-tau",
+     "date": "2025-07",
+     "says": "Ghi giờ tham quan 7:30-17:00 hằng ngày."
+    }
+   ],
+   "_conflicts": "Giờ mở: cổng du lịch TP.HCM ghi 07:00-22:00, Green SM (2025) ghi 07:30-17:00; có thể tháp đóng sớm hơn khuôn viên."
+  },
+  "bach-dinh-vung-tau": {
+   "address": "4-6 Trần Phú, Phường 1, Vũng Tàu",
+   "hours": "07:00-17:00 hằng ngày",
+   "open": [
+    7,
+    17
+   ],
+   "closedDays": [],
+   "cost": [
+    15,
+    15
+   ],
+   "src": "https://sundaygo.vn/bach-dinh-vung-tau/",
+   "srcDate": "2026-07",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.sggp.org.vn/bach-dinh-sac-xuan-moi-cuoc-doi-thoai-giua-di-san-va-cong-nghe-post839211.html",
+     "date": "2026-02",
+     "says": "Tết 2026 khu di tích Bạch Dinh (phường Vũng Tàu) tổ chức trưng bày và trình diễn ánh sáng đón khách."
+    },
+    {
+     "url": "https://sundaygo.vn/bach-dinh-vung-tau/",
+     "date": "2026-07",
+     "says": "Mở tất cả các ngày kể cả lễ Tết, 7:00-17:00."
+    },
+    {
+     "url": "https://www.greensm.com/vn-vi/news/bach-dinh",
+     "date": "2025-03",
+     "says": "7:00-17:00 tất cả các ngày; vé người lớn 15.000đ, trẻ dưới 14 tuổi miễn phí."
+    }
+   ],
+   "_conflicts": "Địa chỉ số 4-6 lấy theo trang Traveloka 2025 (https://www.traveloka.com/vi-vn/explore/destination/canh-dep-vung-tau/581583). Một số nơi ghi nghỉ trưa 11:30-13:30, chưa mở được trang chính thức để đối chiếu."
+  },
+  "doi-con-heo-vung-tau": {
+   "address": "Hẻm 220 Phan Chu Trinh, Phường 2, Vũng Tàu",
+   "hours": "Cả ngày",
+   "open": [
+    0,
+    24
+   ],
+   "closedDays": [],
+   "cost": [
+    0,
+    0
+   ],
+   "tips": "Vào hẻm 220 Phan Chu Trinh, đi chừng 500 m. Đường dốc, nhiều đá: tay lái không cứng thì gửi xe rồi đi bộ. Không được cắm trại. Ít bóng mát, tránh giữa trưa.",
+   "src": "https://vinwonders.com/vi/wonderpedia/news/doi-con-heo-vung-tau/",
+   "srcDate": "2025-08",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://vinwonders.com/vi/wonderpedia/news/doi-con-heo-vung-tau/",
+     "date": "2025-08",
+     "says": "Miễn phí, ghé lúc nào cũng được; rẽ vào hẻm 220 Phan Chu Trinh đi khoảng 500 m; đường dốc nhiều đá."
+    },
+    {
+     "url": "https://vnexpress.net/doi-con-heo-diem-ngam-toan-canh-pho-bien-vung-tau-3910692.html",
+     "date": "2022-07",
+     "says": "Chính quyền địa phương đã cấm cắm trại trên đồi."
+    }
+   ]
+  },
+  "mui-nghinh-phong": {
+   "address": "Số 1 Hạ Long, Vũng Tàu (dưới chân Núi Nhỏ)",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    0,
+    0
+   ],
+   "src": "https://mia.vn/cam-nang-du-lich/mui-nghinh-phong-vung-tau-dia-diem-song-ao-cuc-chill-o-thanh-pho-bien-1163",
+   "srcDate": "2026-04",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/mui-nghinh-phong-vung-tau-dia-diem-song-ao-cuc-chill-o-thanh-pho-bien-1163",
+     "date": "2026-04",
+     "says": "Số 1 Hạ Long; vào cổng miễn phí, gửi xe mất phí."
+    }
+   ],
+   "_conflicts": "Khu này có quy hoạch dự án du lịch (duyệt 2024) nhưng không thấy tin rào chắn hay đóng cửa.",
+   "_unconfirmed": [
+    "hours",
+    "open"
+   ]
+  },
+  "ho-may-park-vung-tau": {
+   "address": "1A Trần Phú, Phường 1, Vũng Tàu",
+   "hours": "08:00-22:00; trò chơi tới 18:00",
+   "open": [
+    8,
+    22
+   ],
+   "closedDays": [],
+   "cost": [
+    500,
+    500
+   ],
+   "tips": "Vé trọn gói 500k (cao trên 1,3 m), 250k (1-1,3 m), gồm cáp treo khứ hồi. Muốn chơi trò chơi thì lên từ sáng vì khu trò chơi nghỉ lúc 18h.",
+   "src": "https://sunparadiseland.com/SunParadiseLandVungTau/tin-tuc/gia-ve-ho-may-park-moi-nhat-va-kinh-nghiem-vui-choi-tron-ven-28997",
+   "srcDate": "2026-07",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://sunparadiseland.com/SunParadiseLandVungTau/tin-tuc/gia-ve-ho-may-park-moi-nhat-va-kinh-nghiem-vui-choi-tron-ven-28997",
+     "date": "2026-07",
+     "says": "Vé trọn gói 500.000đ người trên 1,3 m, 250.000đ trẻ 1-1,3 m, gồm cáp treo khứ hồi; mở 8:00-22:00 hằng ngày, khu trò chơi 8:00-18:00."
+    },
+    {
+     "url": "https://www.greensm.com/vn-vi/news/ho-may-park-vung-tau",
+     "date": "2025-07",
+     "says": "Địa chỉ 1A Trần Phú, Phường 1; cáp treo là phương tiện duy nhất lên khu."
+    }
+   ],
+   "_conflicts": "Nguồn giá là trang của một khu vui chơi khác (Sun World), trang chính thức homaypark.com không đọc được."
+  },
+  "banh-khot-goc-vu-sua": {
+   "address": "14 Nguyễn Trường Tộ, Vũng Tàu",
+   "hours": "07:00-15:30",
+   "open": [
+    7,
+    15.5
+   ],
+   "closedDays": [],
+   "cost": [
+    60,
+    60
+   ],
+   "tips": "Cuối tuần, lễ rất đông; giờ đông chờ món chừng 10-15 phút. Quán nghỉ khoảng 15h30 nên đừng để tới chiều muộn.",
+   "src": "https://vungtau.travel/am-thuc/banh-khot",
+   "srcDate": "2026-06",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://vungtau.travel/am-thuc/banh-khot",
+     "date": "2026-06",
+     "says": "Bánh Khọt Gốc Vú Sữa, 14 Nguyễn Trường Tộ; 07:00-15:30; khoảng 60.000đ/phần; điểm Google 3,2/5."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/banh-khot-goc-vu-sua-noi-tieng-xa-gan-va-dac-biet-la-khong-co-chi-nhanh-1171",
+     "date": "2023-09",
+     "says": "Mở tất cả các ngày 7:00-15:30; 30.000-70.000đ/dĩa; không có chi nhánh."
+    },
+    {
+     "url": "https://accvungtau.vn/review-quan-banh-khot-goc-vu-sua-o-vung-tau/",
+     "date": "2026-04",
+     "says": "Quán vẫn ở 14 Nguyễn Trường Tộ, một địa chỉ duy nhất."
+    }
+   ],
+   "_conflicts": "Trang bazantravel (bài cũ) ghi cuối tuần bán tới 22:00, các nguồn mới hơn ghi 15:30."
+  },
+  "lau-ca-duoi-nguyen-truong-to": {
+   "address": "Đường Nguyễn Trường Tộ, Vũng Tàu",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    100,
+    200
+   ],
+   "desc": "Đường Nguyễn Trường Tộ có nhiều quán lẩu cá đuối; một số quán quen tên như Út Mười, Hoàng Minh còn có địa chỉ ở đường khác. Nước lẩu chua cay, ăn với bún.",
+   "src": "https://pasgo.vn/kham-pha/ho-chi-minh/quan-lau-ca-duoi-ngon-vung-tau-1562",
+   "srcDate": "2026-05",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://vinwonders.com/vi/wonderpedia/news/lau-ca-duoi-vung-tau/",
+     "date": "2025-08",
+     "says": "Liệt kê nhiều quán lẩu cá đuối trên Nguyễn Trường Tộ (số 37, 47, 72, 94) cùng Út Mười, Hoàng Minh, 7 Lượm; nồi 150.000-350.000đ cho 2-4 người."
+    },
+    {
+     "url": "https://pasgo.vn/kham-pha/ho-chi-minh/quan-lau-ca-duoi-ngon-vung-tau-1562",
+     "date": "2026-05",
+     "says": "Út Mười là quán lẩu cá đuối được nhiều người nhắc, trung bình 100.000-200.000đ/người."
+    }
+   ],
+   "_conflicts": "Địa chỉ từng quán không thống nhất: Út Mười được ghi ở Trương Công Định / Hoàng Hoa Thám, không phải Nguyễn Trường Tộ. Chi tiết 'hơn 30 năm tuổi' chưa kiểm được.",
+   "_unconfirmed": [
+    "hours"
+   ]
+  },
+  "dinh-co-long-hai": {
+   "address": "Dinh Cô, bãi biển Long Hải, Long Điền",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    0,
+    0
+   ],
+   "src": "https://www.sggp.org.vn/le-hoi-dinh-co-2026-don-hon-378000-luot-khach-doanh-thu-132-ty-dong-post851701.html",
+   "srcDate": "2026-05",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.sggp.org.vn/le-hoi-dinh-co-2026-don-hon-378000-luot-khach-doanh-thu-132-ty-dong-post851701.html",
+     "date": "2026-05",
+     "says": "Lễ hội Dinh Cô 2026 diễn ra 27-30/3, đón hơn 378.000 lượt khách."
+    },
+    {
+     "url": "https://vinwonders.com/vi/wonderpedia/news/dinh-co-long-hai/",
+     "date": null,
+     "says": "Dinh Cô ở xã Long Hải, không thu vé, tham quan và thắp hương miễn phí."
+    }
+   ],
+   "_unconfirmed": [
+    "hours"
+   ]
+  },
+  "deo-nuoc-ngot": {
+   "address": "Đường ven biển ĐT44A, đoạn Long Hải - Phước Hải",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "tips": "Đường ven biển đang nâng cấp, gần đèo còn đoạn thi công: chạy chậm, coi chừng xe công trình. Dừng chụp ảnh thì tấp chỗ lề rộng, tránh khúc cua khuất.",
+   "src": "https://cafef.vn/can-canh-duong-ven-bien-hon-6500-ty-dong-noi-tphcm-voi-lam-dong-188261020133055045.chn",
+   "srcDate": "2026-10",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://cafef.vn/can-canh-duong-ven-bien-hon-6500-ty-dong-noi-tphcm-voi-lam-dong-188261020133055045.chn",
+     "date": "2026-10",
+     "says": "Đường ven biển đang nâng cấp; cầu cạn phía biển song song đường đèo cũ đã thông xe cuối tháng 6; cách đèo khoảng 2 km còn đang thi công."
+    }
+   ],
+   "_conflicts": "Chiều dài đèo 5 km và chuyện hoa anh đào quanh Tết chưa được kiểm lại.",
+   "_unconfirmed": [
+    "hours",
+    "open",
+    "cost"
+   ]
+  },
+  "nui-minh-dam": {
+   "address": "Núi Minh Đạm, xã Phước Hải (đường vào rẽ từ đường ven biển Long Hải - Phước Hải)",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    0,
+    0
+   ],
+   "tips": "Đường lên nhiều cua và dốc, về số thấp khi xuống; mùa mưa dễ có đá, cành rơi. Mang thuốc chống muỗi. Tới cổng nhớ hỏi giờ đón khách cuối.",
+   "src": "https://vietmaptravel.vn/nui-minh-dam.html",
+   "srcDate": "2026-11",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://vungtau.travel/dia-diem-du-lich/nui-minh-dam",
+     "date": "2026-06",
+     "says": "Núi cao 355 m giữa Long Hải và Phước Hải, tham quan miễn phí."
+    },
+    {
+     "url": "https://vietmaptravel.vn/nui-minh-dam.html",
+     "date": "2026-11",
+     "says": "Khu di tích do xã Phước Hải quản lý; miễn phí mang tính tham khảo, nên hỏi giờ đón khách cuối tại cổng."
+    }
+   ],
+   "_unconfirmed": [
+    "hours"
+   ]
+  },
+  "thien-vien-truc-lam-chan-nguyen": {
+   "address": "Chân núi Kỳ Vân (dãy Minh Đạm), Phước Hải, Đất Đỏ",
+   "hours": "Cả ngày",
+   "open": [
+    0,
+    24
+   ],
+   "closedDays": null,
+   "cost": null,
+   "area": "Phước Hải",
+   "src": "https://mia.vn/cam-nang-du-lich/chua-khi-vung-tau-thien-vien-truc-lam-chan-nguyen-duoi-chan-nui-ky-van-1143",
+   "srcDate": "2024-07",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/chua-khi-vung-tau-thien-vien-truc-lam-chan-nguyen-duoi-chan-nui-ky-van-1143",
+     "date": "2024-07",
+     "says": "Chùa Khỉ dưới chân núi Kỳ Vân, Phước Hải, Đất Đỏ; mở cả ngày; khoảng 200 con khỉ."
+    },
+    {
+     "url": "https://daidoanket.vn/chua-khi-ben-bo-bien-10033153.html",
+     "date": "2016-01",
+     "says": "Chùa khỉ tên chữ Thiền viện Trúc Lâm Chân Nguyên, thị trấn Phước Hải, sát đường ven biển."
+    }
+   ],
+   "_conflicts": "Không thấy tin 2025-2026 về riêng chùa. Dữ liệu cũ ghi Long Hải, Long Điền; các nguồn ghi Phước Hải, Đất Đỏ. Năm khai sơn 1987 theo vinwonders.",
+   "_unconfirmed": [
+    "cost",
+    "closedDays"
+   ]
+  },
+  "lang-chai-phuoc-hai": {
+   "address": "Làng chài Phước Hải, khu đường Trần Hưng Đạo - Lê Lai, Phước Hải",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    50,
+    200
+   ],
+   "src": "https://vtcnews.vn/nhip-song-binh-yen-tai-lang-chai-hon-100-nam-tuoi-duoi-chan-nui-o-tp-hcm-ar1019696.html",
+   "srcDate": "2026-05",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://vtcnews.vn/nhip-song-binh-yen-tai-lang-chai-hon-100-nam-tuoi-duoi-chan-nui-o-tp-hcm-ar1019696.html",
+     "date": "2026-05",
+     "says": "Làng chài hơn 100 năm, nằm giữa đường Lê Lai và Trần Hưng Đạo, sáng nào cũng tấp nập thuyền về và mua bán hải sản."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/lang-chai-phuoc-hai-vung-tau-18838",
+     "date": "2025-07",
+     "says": "Chợ cá họp từ sáng sớm; hải sản vài chục đến vài trăm nghìn, nhờ chế biến tại chỗ 20.000-50.000đ/món."
+    }
+   ],
+   "_unconfirmed": [
+    "hours",
+    "cost"
+   ]
+  },
+  "ke-da-bien-loc-an": {
+   "address": "Bãi biển Lộc An, xã Lộc An, Đất Đỏ",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "tips": "Đường vào kè là đường cát, chạy chậm kẻo trượt bánh. Đá trơn khi ướt, đừng ra mép lúc sóng lớn. Mang theo nước.",
+   "src": "https://vnexpress.net/diem-chup-anh-moi-cung-ke-da-bien-loc-an-4601166.html",
+   "srcDate": "2023-05",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://vnexpress.net/diem-chup-anh-moi-cung-ke-da-bien-loc-an-4601166.html",
+     "date": "2023-05",
+     "says": "Kè đá dài khoảng 500 m cạnh bãi tắm công cộng Lộc An, đi xe máy được; đường vào là đường cát dễ trượt bánh."
+    }
+   ],
+   "_conflicts": "Bằng chứng mới nhất là 2023; không thấy tin mới, tốt hay xấu.",
+   "_unconfirmed": [
+    "hours",
+    "open",
+    "cost"
+   ]
+  },
+  "bai-bien-ho-tram": {
+   "address": "Bãi biển Hồ Tràm, xã Hồ Tràm (Xuyên Mộc)",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "src": "https://vnexpress.net/cam-nang-du-lich-ho-tram-5082140.html",
+   "srcDate": "2026-06",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://vnexpress.net/cam-nang-du-lich-ho-tram-5082140.html",
+     "date": "2026-06",
+     "says": "Hồ Tràm có bãi biển dài khoảng 10 km, còn khá nguyên bản, nhiều resort ven biển."
+    }
+   ],
+   "_unconfirmed": [
+    "hours",
+    "open",
+    "cost"
+   ]
+  },
+  "bai-bien-ho-coc": {
+   "address": "Bãi biển Hồ Cốc, xã Xuyên Mộc",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "src": "https://nguoiquansat.vn/phat-hien-mot-bai-bien-hoang-so-hiem-co-dai-1-500m-duoc-bao-my-vinh-danh-la-thien-duong-du-lich-gia-re-305431.html",
+   "srcDate": "2026-07",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://nguoiquansat.vn/phat-hien-mot-bai-bien-hoang-so-hiem-co-dai-1-500m-duoc-bao-my-vinh-danh-la-thien-duong-du-lich-gia-re-305431.html",
+     "date": "2026-07",
+     "says": "Biển Hồ Cốc thuộc xã Xuyên Mộc, bờ dài gần 1.500 m, có ghềnh đá, sát rừng nguyên sinh."
+    }
+   ],
+   "_unconfirmed": [
+    "hours",
+    "open",
+    "cost"
+   ]
+  },
+  "trekking-rung-binh-chau-phuoc-buu": {
+   "address": "Khu bảo tồn thiên nhiên Bình Châu - Phước Bửu, Xuyên Mộc",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "src": "https://vnexpress.net/cam-nang-du-lich-ho-tram-5082140.html",
+   "srcDate": "2026-06",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://vnexpress.net/cam-nang-du-lich-ho-tram-5082140.html",
+     "date": "2026-06",
+     "says": "Đỉnh Tầm Bồ cao 114 m; tuyến khoảng 10 km bắt buộc có hướng dẫn viên khu bảo tồn; tuyến khoảng 3 km có biển chỉ dẫn; chừng một giờ đi bộ."
+    }
+   ],
+   "_conflicts": "Không thấy thông báo chính thức 2026 của ban quản lý; độ dài tuyến mỗi công ty tour ghi một khác.",
+   "_unconfirmed": [
+    "hours",
+    "open",
+    "cost"
+   ]
+  },
+  "suoi-khoang-nong-binh-chau": {
+   "address": "Quốc lộ 55, xã Bình Châu (Xuyên Mộc)",
+   "hours": "09:00-18:00 hằng ngày",
+   "open": [
+    9,
+    18
+   ],
+   "closedDays": [],
+   "cost": [
+    155,
+    615
+   ],
+   "tips": "Vé 2026: tham quan 155-220k, tắm khoáng 480-680k (cuối tuần, lễ đắt hơn). Bảng giá hết hạn 31/12/2026, xem lại trang minera.vn trước khi đi.",
+   "src": "https://minera.vn/gia-ve/ve-tam-khoang-110.html",
+   "srcDate": "2026",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://minera.vn/gia-ve/ve-tam-khoang-110.html",
+     "date": "2026",
+     "says": "Trang chính thức: 09:00-18:00 mỗi ngày; tắm khoáng người lớn 480.000-545.000đ trong tuần, 615.000-680.000đ cuối tuần; áp dụng 01/01-31/12/2026; Quốc lộ 55, xã Bình Châu."
+    },
+    {
+     "url": "https://minera.vn/gia-ve/ve-tham-quan-115.html",
+     "date": "2026",
+     "says": "Vé tham quan người lớn 155.000-180.000đ trong tuần, 200.000-220.000đ cuối tuần; 09:00-18:00."
+    }
+   ],
+   "_conflicts": "Traveloka ghi mở tới 22:00; trang chính thức ghi 18:00."
+  },
+  "hai-san-lang-chai-ho-tram": {
+   "address": "Khu Hồ Tràm, Xuyên Mộc (Kim Hương: QL55, ấp Thạnh Sơn 2A)",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "src": "https://ghienvungtau.com/nha-hang-kim-huong-ho-tram/",
+   "srcDate": "2026-11",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://vnexpress.net/cam-nang-du-lich-ho-tram-5082140.html",
+     "date": "2026-06",
+     "says": "Nhắc ba nhà hàng hải sản quen tên: Kim Hương, Duy Sương, Mỹ Lệ; giá hải sản Hồ Tràm nhỉnh hơn một số nơi."
+    },
+    {
+     "url": "https://ghienvungtau.com/nha-hang-kim-huong-ho-tram/",
+     "date": "2026-11",
+     "says": "Kim Hương ở QL55, ấp Thạnh Sơn 2A; mở cả ngày; món từ 65.000đ."
+    }
+   ],
+   "_conflicts": "Duy Sương chỉ thấy tên trong bài VnExpress, chưa có trang riêng. Giờ của Kim Hương mỗi nơi ghi một khác.",
+   "_unconfirmed": [
+    "cost",
+    "hours"
+   ]
+  },
+  "quan-canh-dong-gio-ho-tram": {
+   "address": "Đường 80, ấp Xóm Rẫy, xã Hồ Tràm (Xuyên Mộc)",
+   "hours": "09:00-21:00",
+   "open": [
+    9,
+    21
+   ],
+   "closedDays": null,
+   "cost": null,
+   "src": "https://ghienvungtau.com/canh-dong-gio-ho-tram/",
+   "srcDate": "2026-11",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://vnexpress.net/cam-nang-du-lich-ho-tram-5082140.html",
+     "date": "2026-06",
+     "says": "Quán Cánh Đồng Gió, ấp Xóm Rẫy, xã Hồ Tràm; lẩu, gà nướng, ếch rang sả; 100.000-500.000đ mỗi món."
+    },
+    {
+     "url": "https://ghienvungtau.com/canh-dong-gio-ho-tram/",
+     "date": "2026-11",
+     "says": "Mở 09:00-21:00; địa chỉ ghi Đường 80, Hồ Tràm."
+    }
+   ],
+   "_conflicts": "Giá nguồn ghi theo món (100-500k), không theo đầu người.",
+   "_unconfirmed": [
+    "cost",
+    "closedDays"
+   ]
+  },
+  "trekking-nui-dinh": {
+   "address": "Núi Dinh, Bà Rịa - Phú Mỹ (lối lên từ QL51)",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    0,
+    0
+   ],
+   "src": "https://nuidinh.help/",
+   "srcDate": "2026-08",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://nuidinh.help/",
+     "date": "2026-08",
+     "says": "Không thu vé vào cổng; 5 cung đường 5-13 km, đi 2-7 giờ."
+    },
+    {
+     "url": "https://thuexelimousines.com.vn/nui-dinh-vung-tau/",
+     "date": "2026-05",
+     "says": "Cung lên đỉnh La Bàn khoảng 5 km cho người mới; nên đi từ 5-6 giờ sáng."
+    },
+    {
+     "url": "https://vnexpress.net/nui-dinh-diem-trekking-cuoi-tuan-tai-vung-tau-4817440.html",
+     "date": "2024-11",
+     "says": "Đường hẹp dần nên gửi xe rồi leo bộ; đường lên La Bàn khó, cần người rành đường; đoạn cuối tới chùa Hang Mai rất dốc."
+    }
+   ],
+   "_conflicts": "Không thấy thông báo cấm leo vì cháy rừng, nhưng cũng chưa có nguồn chính quyền.",
+   "_unconfirmed": [
+    "hours",
+    "open"
+   ]
+  }
+ },
+ "drop": {}
+}

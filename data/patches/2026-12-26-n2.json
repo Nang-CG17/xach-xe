@@ -1,0 +1,583 @@
+{
+ "date": "2026-12-26",
+ "note": "Xác minh địa điểm (lô n2)",
+ "places": {
+  "suoi-tien-suoi-da-nui-dinh": {
+   "address": "Xã Tân Hải (chân núi Dinh), Phú Mỹ",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    0,
+    0
+   ],
+   "src": "https://vietnamnews.vn/travel/1782755/dinh-mountain-emerges-as-a-captivating-eco-tourism-destination-in-southeast-viet-nam.html",
+   "srcDate": "2026-06",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://vietnamnews.vn/travel/1782755/dinh-mountain-emerges-as-a-captivating-eco-tourism-destination-in-southeast-viet-nam.html",
+     "date": "2026-06",
+     "says": "Suối Tiên và Suối Đá bắt nguồn gần đỉnh núi Dinh, có hồ nước trong, khách hay ghé nghỉ mát; không nhắc đóng cửa."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/suoi-da-vung-tau-12633",
+     "date": "2024-07",
+     "says": "Suối Đá ở xã Tân Hải, miễn phí vào cổng, gửi xe khoảng 5-10 nghìn."
+    }
+   ],
+   "_conflicts": "Mẹo cũ nói nên đi mùa mưa; Vietnam News (6/2026) nói cuối năm đến đầu hè là đẹp nhất cho núi Dinh vì đường an toàn, suối trong."
+  },
+  "nui-thi-vai": {
+   "address": "Núi Thị Vải, Phú Mỹ",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "src": "https://tuoitre.vn/co-nhung-ngay-chi-muon-tron-pho-len-nui-don-nang-ngam-may-100261203123252465.htm",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://tuoitre.vn/co-nhung-ngay-chi-muon-tron-pho-len-nui-don-nang-ngam-may-100261203123252465.htm",
+     "date": "2026-12",
+     "says": "Người trẻ vẫn leo núi Thị Vải đi về trong ngày để rèn sức và ngắm cảnh."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/chinh-phuc-nui-thi-vai-vung-tau-dia-diem-trekking-khong-the-bo-qua-cua-dan-me-phuot-1189",
+     "date": "2025-02",
+     "says": "1.340 bậc đá, ba chùa Linh Sơn, gửi xe ở nhà dân dưới chân núi, đoạn đường gần núi nhiều đá dăm."
+    }
+   ],
+   "_unconfirmed": [
+    "hours",
+    "cost"
+   ]
+  },
+  "nha-lon-long-son": {
+   "address": "Xã Long Sơn (đảo Long Sơn), Vũng Tàu",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "src": "https://www.sggp.org.vn/ve-long-son-du-le-hoi-trung-cuu-nam-2026-post876866.html",
+   "srcDate": "2026-10",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.sggp.org.vn/ve-long-son-du-le-hoi-trung-cuu-nam-2026-post876866.html",
+     "date": "2026-10",
+     "says": "Lễ Trùng Cửu 2026 tổ chức tại Nhà Lớn, di tích quốc gia ở xã Long Sơn, khách được mời cơm và bố trí chỗ ở miễn phí."
+    },
+    {
+     "url": "https://www.sggp.org.vn/dong-dao-khach-thap-phuong-ve-du-via-ong-o-nha-lon-long-son-post846736.html",
+     "date": "2026-04",
+     "says": "Lễ Vía Ông 20/2 âm lịch đón hàng ngàn khách."
+    }
+   ],
+   "_conflicts": "Giờ đón khách không có nguồn đáng tin (chỉ thấy đánh giá không ngày nói khoảng 7h-17h).",
+   "_unconfirmed": [
+    "cost"
+   ]
+  },
+  "lang-be-long-son": {
+   "address": "Các nhà bè trên sông Chà Và, sông Dinh quanh đảo Long Sơn, Vũng Tàu",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    200,
+    550
+   ],
+   "tips": "Gửi xe trên bờ rồi đi đò ra bè. Hỏi giá theo ký, cách cân và phí đò trước khi gọi; nên gọi trước cho nhà bè, coi con nước vì nước ròng ghe dễ mắc cạn.",
+   "src": "https://danviet.vn/xu-ly-nghiem-long-be-nuoi-thuy-san-tu-phat-o-xa-long-son-tphcm-d1432229.html",
+   "srcDate": "2026-06",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://danviet.vn/xu-ly-nghiem-long-be-nuoi-thuy-san-tu-phat-o-xa-long-son-tphcm-d1432229.html",
+     "date": "2026-06",
+     "says": "Nhiều lồng bè và nhà hàng nổi đang hoạt động quanh cầu Gò Găng, cầu Chà Và; bè tự phát sẽ bị rà soát, xử lý."
+    },
+    {
+     "url": "https://intour.com.vn/cam-nang-du-lich/lang-be-long-son-vung-tau.html",
+     "date": null,
+     "says": "Đi đò 5-10 phút ra bè; Bè Hàu Đức Nhỏ khoảng 200-550 nghìn/người; nên hỏi giá trước, coi thủy triều."
+    }
+   ],
+   "_conflicts": "TP.HCM đang rà soát bè nuôi và nhà hàng nổi ngoài quy hoạch (6/2026), một số bè có thể phải dời. Giá là ước lượng của trang tour."
+  },
+  "doi-cuu-suoi-nghe": {
+   "address": "249 Đường số 14, xã Ngãi Giao (khu Suối Nghệ cũ), Châu Đức",
+   "hours": "Khoảng 07:00-17:00",
+   "open": [
+    7,
+    17
+   ],
+   "closedDays": null,
+   "cost": [
+    50,
+    50
+   ],
+   "desc": "Bãi cỏ rộng với một đàn cừu dạn người, hợp chụp ảnh và cho trẻ con cho cừu ăn.",
+   "tips": "Chỉ còn một đàn cừu nên gọi hỏi giờ cừu ra đồng trước khi đi. Đẹp nhất 7-9h hoặc 15h30-17h, trưa nắng gắt. Mua bắp, thức ăn tại chỗ cho cừu.",
+   "src": "https://palacelonghairesort.vn/doi-cuu-vung-tau/",
+   "srcDate": "2026-09",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://thanhnien.vn/tung-gay-sot-mxh-doi-cuu-suoi-nghe-chi-con-1-dan-cuu-niu-chan-du-khach-185260524210139545.htm",
+     "date": "2026-05",
+     "says": "Chỉ còn một đàn cừu phục vụ khách, vẫn đón nhiều đoàn mỗi ngày; chụp ảnh, mua thức ăn cho cừu."
+    },
+    {
+     "url": "https://palacelonghairesort.vn/doi-cuu-vung-tau/",
+     "date": "2026-09",
+     "says": "249 Đường số 14, xã Ngãi Giao; khoảng 07:00-17:00; giá tham khảo 2026 khoảng 50 nghìn người lớn, trẻ em 20-30 nghìn."
+    }
+   ],
+   "_conflicts": "Mia (2021) ghi 7h-20h, phí 50-150 nghìn. Giá và giờ không phải bảng niêm yết chính thức."
+  },
+  "banh-canh-long-huong": {
+   "address": "11 Cách Mạng Tháng Tám, phường Long Hương, Bà Rịa (cạnh cổng chào)",
+   "hours": "06:00-20:00",
+   "open": [
+    6,
+    20
+   ],
+   "closedDays": [],
+   "cost": [
+    50,
+    70
+   ],
+   "src": "https://ghienvungtau.com/banh-canh-long-huong/",
+   "srcDate": "2026-01",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://vnexpress.net/banh-canh-cong-chao-ba-ria-hut-khach-voi-dac-san-xuong-que-nac-4913727.html",
+     "date": "2025-07",
+     "says": "Quán trên đường Cách Mạng Tháng Tám, phường Long Hương, cạnh cổng chào; bán 6h-20h hằng ngày, tô 48-68 nghìn."
+    },
+    {
+     "url": "https://ghienvungtau.com/banh-canh-long-huong/",
+     "date": "2026-01",
+     "says": "Địa chỉ 11 Cách Mạng Tháng Tám, Long Hương; 5:30-20:30; khoảng 60 nghìn/tô."
+    }
+   ],
+   "_conflicts": "Địa chỉ cũ ghi đường Bà Triệu là không khớp nguồn. Giờ: 6-20h (VnExpress), 5:30-20:30, 7-22h (CSDL du lịch). Có quán khác tên Long Hương Thúy trên QL51."
+  },
+  "cap-treo-dinh-nui-ba-den": {
+   "address": "Khu du lịch núi Bà Đen (Sun World Ba Den Mountain), Tây Ninh",
+   "hours": "T2-T6 khoảng 06:00-20:00; cuối tuần, lễ khoảng 05:30-21:00",
+   "open": [
+    6,
+    20
+   ],
+   "closedDays": [],
+   "cost": [
+    250,
+    650
+   ],
+   "tips": "19-31/12/2026 combo Vân Sơn + Chùa Hang khứ hồi 200k (giá công bố 650k), chưa gồm vé cổng 10k. Đêm 31/12 có pháo hoa, rất đông. Giờ cáp đổi theo ngày, coi lại trước khi đi.",
+   "src": "https://labantour.com/ve-cap-treo-nui-ba-den-uu-dai-cuoi-nam-2026/",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://sunworld.vn/vi/ba-den/di-chuyen/ve-cap-nui-ba-den-trai-nghiem-ngam-may-tu-noc-nha-nam-bo",
+     "date": null,
+     "says": "Cổng 10 nghìn; khứ hồi Vân Sơn 450, Chùa Hang 250 nghìn (bảng áp dụng 16/2-3/5/2026); cáp chạy 6-20h, cuối tuần 5:30-21h."
+    },
+    {
+     "url": "https://labantour.com/ve-cap-treo-nui-ba-den-uu-dai-cuoi-nam-2026/",
+     "date": "2026-12",
+     "says": "19-31/12/2026 combo hai tuyến 200 nghìn, giá công bố 650 nghìn, chưa gồm vé cổng."
+    },
+    {
+     "url": "https://nuibatayninh.com/vi/gio-mo-cua-sun-world-ba-den-mountain-cap-nhat-moi-nhat-4390",
+     "date": null,
+     "says": "Từ 30/3/2026: T2-T6 06:00-20:00, cuối tuần tuyến chính từ 05:00 đến 21:00."
+    }
+   ],
+   "_conflicts": "Giờ mở cuối tuần 05:00 hay 05:30 tùy nguồn; trang Sun World ghi khung 6-20h cho 'thứ 2 và thứ 6'."
+  },
+  "leo-nui-ba-den": {
+   "address": "Chân đường cột điện (chốt Sơ Ri), núi Bà Đen, Tây Ninh",
+   "hours": "Xuất phát 05:00-11:00, nên xuống trước 14:00",
+   "open": [
+    5,
+    14
+   ],
+   "closedDays": [],
+   "cost": null,
+   "name": "Leo bộ núi Bà Đen (đường cột điện)",
+   "desc": "Cung leo núi kinh điển của dân Sài Gòn theo đường cột điện, dốc, riêng chặng leo khoảng 3-4 tiếng. Các đường khác lên đỉnh đang bị cấm.",
+   "tips": "Chỉ được leo tuyến Cột Điện, đăng ký tại chốt bảo vệ. Dưới 12 tuổi không được leo, 13-15 tuổi cần người thân bảo lãnh. Mang 2-3 lít nước, găng tay, đèn pin.",
+   "src": "https://dantri.com.vn/thoi-su/nhieu-nguoi-con-chu-quan-voi-quy-dinh-an-toan-khi-leo-nui-ba-den-o-tay-ninh-20261204232339450.htm",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://dantri.com.vn/thoi-su/nhieu-nguoi-con-chu-quan-voi-quy-dinh-an-toan-khi-leo-nui-ba-den-o-tay-ninh-20261204232339450.htm",
+     "date": "2026-12",
+     "says": "Chỉ được leo tuyến Cột Điện, đăng ký tại chốt, khởi hành 5h-11h, xuống trước 14h; dưới 12 tuổi không được leo; Colomo, Ma Thiên Lãnh bị cấm."
+    },
+    {
+     "url": "https://tuoitre.vn/dulichtphcm/nui-ba-aen-siet-quy-dinh-leo-nui-mua-mua-yeu-cau-dang-ky-bat-buoc-107112862.htm",
+     "date": "2026-05",
+     "says": "Bắt buộc đăng ký ở chốt Sơ Ri, không khởi hành sau 11h, không đốt lửa, không cắm trại qua đêm."
+    }
+   ],
+   "_conflicts": "Giờ xuất phát sớm nhất: 5h (Dân Trí 12/2026) hay 6h (Tuổi Trẻ 5/2026). Đường chùa không còn là tuyến leo được phép.",
+   "_unconfirmed": [
+    "cost"
+   ]
+  },
+  "chua-ba-den-linh-son-tien-thach": {
+   "address": "Lưng chừng núi Bà Đen, Tây Ninh",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    10,
+    250
+   ],
+   "src": "https://khudulichnuibaden.tayninh.gov.vn/tong-hop-gia-ve-uu-dai-lich-van-hanh-cap-treo-va-chuoi-hoat-dong-dip-tet-trung-thu-2026-tai-khu-du-lich-quoc-gia-nui-ba-den",
+   "srcDate": "2026-09",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://khudulichnuibaden.tayninh.gov.vn/tong-hop-gia-ve-uu-dai-lich-van-hanh-cap-treo-va-chuoi-hoat-dong-dip-tet-trung-thu-2026-tai-khu-du-lich-quoc-gia-nui-ba-den",
+     "date": "2026-09",
+     "says": "Cáp treo và xe trượt phục vụ khách hành hương lên quần thể Chùa Bà dịp Trung Thu 2026."
+    },
+    {
+     "url": "https://sunworld.vn/vi/ba-den/di-chuyen/ve-cap-nui-ba-den-trai-nghiem-ngam-may-tu-noc-nha-nam-bo",
+     "date": null,
+     "says": "Vé cổng 10 nghìn; cáp Chùa Hang khứ hồi người lớn 250 nghìn."
+    }
+   ],
+   "_unconfirmed": [
+    "hours"
+   ]
+  },
+  "toa-thanh-tay-ninh": {
+   "address": "Đường Phạm Hộ Pháp, Hòa Thành, Tây Ninh",
+   "hours": "06:00-22:00; giờ lễ 06:00, 12:00, 18:00, 00:00",
+   "open": [
+    6,
+    22
+   ],
+   "closedDays": [],
+   "cost": [
+    0,
+    0
+   ],
+   "src": "https://www.vietnamplus.vn/dai-le-hoi-yen-dieu-tri-cung-giu-gin-net-van-hoa-tin-nguong-cao-dai-post1138420.vnp",
+   "srcDate": "2026-09",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.vietnamairlines.com/us/vi/plan-book/travel/travel-guide/toa-thanh-tay-ninh",
+     "date": null,
+     "says": "Ở đường Phạm Hộ Pháp, mở 6:00-22:00 mỗi ngày, miễn phí."
+    },
+    {
+     "url": "https://www.vietnamplus.vn/dai-le-hoi-yen-dieu-tri-cung-giu-gin-net-van-hoa-tin-nguong-cao-dai-post1138420.vnp",
+     "date": "2026-09",
+     "says": "Đại lễ Hội Yến Diêu Trì Cung 2026 diễn ra tại nội ô Tòa Thánh, rất đông người dự."
+    }
+   ],
+   "_conflicts": "Giờ mở: 6h hay 7h tùy nguồn."
+  },
+  "chua-go-ken": {
+   "address": "Quốc lộ 22B, phường Hòa Thành (Long Thành Trung cũ), Tây Ninh",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "src": "https://baotayninh.vn/ron-rang-dai-le-phat-dan-phat-lich-2570-duong-lich-2026-tai-chua-thien-lam-go-ken-148109.html",
+   "srcDate": "2026-05",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://baotayninh.vn/chua-go-ken-dau-xua-con-do-143430.html",
+     "date": "2026-04",
+     "says": "Chùa cạnh QL22B, có tượng Quan Âm cao 25 m, tháp Xá lợi 9 tầng, đông khách chiêm bái."
+    },
+    {
+     "url": "https://baotayninh.vn/ron-rang-dai-le-phat-dan-phat-lich-2570-duong-lich-2026-tai-chua-thien-lam-go-ken-148109.html",
+     "date": "2026-05",
+     "says": "Đại lễ Phật đản 2026 tổ chức tại chùa, phường Hòa Thành."
+    }
+   ],
+   "_unconfirmed": [
+    "cost"
+   ]
+  },
+  "cho-long-hoa": {
+   "address": "Đường Huỳnh Thanh Mừng, phường Long Hoa (Hòa Thành), Tây Ninh",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "tips": "Gần Tòa Thánh, hợp ăn chay rồi mua bánh tráng, muối tôm. Chợ sắp xây lại khu A-B, hàng quán có thể dời sang chợ tạm ở các đường quanh chợ.",
+   "src": "https://kienthuc.net.vn/tay-ninh-cong-ty-tan-uyen-trung-goi-thau-cho-tam-long-hoa-hon-548-ty-dong-post1632615.html",
+   "srcDate": "2026-09",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://baotintuc.vn/van-hoa/doc-dao-gia-tri-kien-truc-va-suc-song-thuong-mai-cua-cho-long-hoa-20260801080841651.htm",
+     "date": "2026-08",
+     "says": "Chợ vẫn buôn bán sôi động, đồ chay là nét nổi bật; có dự án xây lại khu A-B."
+    },
+    {
+     "url": "https://kienthuc.net.vn/tay-ninh-cong-ty-tan-uyen-trung-goi-thau-cho-tam-long-hoa-hon-548-ty-dong-post1632615.html",
+     "date": "2026-09",
+     "says": "Đã chọn nhà thầu thi công chợ tạm cho tiểu thương trong lúc xây khu A-B."
+    }
+   ],
+   "_conflicts": "Chưa rõ ngày khởi công khu A-B và thời điểm dời tiểu thương.",
+   "_unconfirmed": [
+    "cost"
+   ]
+  },
+  "banh-canh-trang-bang": {
+   "address": "29 Quốc lộ 22, Gia Lộc, Trảng Bàng (quán chính: 90 Nguyễn Văn Rốp)",
+   "hours": "Khoảng 08:00-21:00",
+   "open": [
+    8,
+    21
+   ],
+   "closedDays": null,
+   "cost": [
+    35,
+    120
+   ],
+   "tips": "Quán chính ở 90 Nguyễn Văn Rốp, chi nhánh ngay QL22 tiện đường. Muốn ăn sáng sớm thì nhớ gọi hỏi trước.",
+   "src": "https://sunparadiseland.com/tin-tuc/banh-canh-nam-dung-di-san-am-thuc-trang-bang-tru-danh-o-tay-ninh-12986",
+   "srcDate": "2025-11",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://sunparadiseland.com/tin-tuc/banh-canh-nam-dung-di-san-am-thuc-trang-bang-tru-danh-o-tay-ninh-12986",
+     "date": "2025-11",
+     "says": "Quán chính 90 Nguyễn Văn Rốp, có chi nhánh trên QL22; 8h-22h; tô 35-60 nghìn, bánh tráng thịt luộc 120 nghìn."
+    },
+    {
+     "url": "https://toplist.vn/top-list/dia-chi-an-banh-canh-ngon-nhat-tay-ninh-47514.htm",
+     "date": null,
+     "says": "Năm Dung: 29 Quốc lộ 22, ấp Tân Lộc, Gia Lộc và 91 Nguyễn Văn Rốp; 06:00-21:00."
+    }
+   ],
+   "_conflicts": "Giờ 6-21h (Toplist) hay 8-22h (bài 11/2025); số nhà Nguyễn Văn Rốp 90 hay 91. Quán Bé Năm chưa kiểm được."
+  },
+  "chua-thai-son-nui-cau": {
+   "address": "Ấp Tha La, xã Dầu Tiếng (Định Thành cũ), Dầu Tiếng",
+   "hours": "07:00-18:00",
+   "open": [
+    7,
+    18
+   ],
+   "closedDays": [],
+   "cost": [
+    0,
+    0
+   ],
+   "src": "https://mia.vn/cam-nang-du-lich/cac-chua-binh-duong-20952",
+   "srcDate": "2026-06",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/cac-chua-binh-duong-20952",
+     "date": "2026-06",
+     "says": "Chùa Thái Sơn ở ấp Tha La, xã Dầu Tiếng, mở 7:00-18:00 hằng ngày."
+    },
+    {
+     "url": "https://gody.vn/chau-a/viet-nam/binh-duong/chua-thai-son-nui-cau",
+     "date": "2018-12",
+     "says": "Vé miễn phí."
+    }
+   ]
+  },
+  "leo-nui-cau": {
+   "address": "Núi Cậu, xã Dầu Tiếng (Định Thành cũ), Dầu Tiếng",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "src": "https://mia.vn/cam-nang-du-lich/nui-cau-dau-tieng-21010",
+   "srcDate": "2026-07",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/nui-cau-dau-tieng-21010",
+     "date": "2026-07",
+     "says": "Từ chùa Thái Sơn leo hơn 1.000 bậc, 45-60 phút, vài đoạn rêu trơn; xuống ghé Suối Trúc."
+    }
+   ],
+   "_unconfirmed": [
+    "hours",
+    "cost"
+   ]
+  },
+  "cam-trai-sup-ho-dau-tieng": {
+   "address": "Bãi ven hồ Dầu Tiếng",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    0,
+    300
+   ],
+   "tips": "Thuê SUP khoảng 300k, lều 200-300k, nhớ hỏi giá trước. Tránh mùa mưa nước dâng. Hồ rộng, gió mạnh: luôn mặc áo phao, đừng chèo xa bờ. Mang rác về.",
+   "_addressUnconfirmed": true,
+   "src": "https://sunparadiseland.com/SunParadiseLandTayNinh/tin-tuc/review-cam-trai-ho-dau-tieng-2026-trai-nghiem-that-tu-a-den-z-31919",
+   "srcDate": "2026-10",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://sunparadiseland.com/SunParadiseLandTayNinh/tin-tuc/review-cam-trai-ho-dau-tieng-2026-trai-nghiem-that-tu-a-den-z-31919",
+     "date": "2026-10",
+     "says": "Chèo SUP, kayak, cắm trại vẫn phổ biến; thuê lều 200-300 nghìn."
+    },
+    {
+     "url": "https://nghiencamtrai.com/cam-trai-ho-dau-tieng/",
+     "date": "2026-10",
+     "says": "Các điểm như Bãi Đá Trứng vẫn được cắm trại, chèo SUP; tháng 7-10 không nên đi."
+    },
+    {
+     "url": "https://www.momo.vn/blog/cam-trai-ho-dau-tieng-c101dt918",
+     "date": null,
+     "says": "Thuê SUP kèm áo phao giá từ 300 nghìn ở chỗ cho thuê lều."
+    }
+   ],
+   "_conflicts": "Một bài cũ (khoảng 2024) nói huyện Dầu Tiếng cấm SUP trên hồ; không thấy văn bản xác nhận.",
+   "_unconfirmed": [
+    "hours"
+   ]
+  },
+  "bo-ho-dau-tieng-duong-minh-chau": {
+   "address": "Ven hồ Dầu Tiếng, Dương Minh Châu, Tây Ninh",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "_addressUnconfirmed": true,
+   "src": "https://nghiencamtrai.com/cam-trai-ho-dau-tieng/",
+   "srcDate": "2026-10",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://khudulichnuibaden.tayninh.gov.vn/ho-dau-tieng",
+     "date": "2024-05",
+     "says": "Trang BQL núi Bà Đen giới thiệu hồ Dầu Tiếng, đẹp nhất lúc bình minh và hoàng hôn."
+    },
+    {
+     "url": "https://nghiencamtrai.com/cam-trai-ho-dau-tieng/",
+     "date": "2026-10",
+     "says": "Ven hồ vẫn là điểm dã ngoại, cắm trại."
+    }
+   ],
+   "_unconfirmed": [
+    "hours",
+    "cost"
+   ]
+  },
+  "chua-ba-thien-hau-thu-dau-mot": {
+   "address": "4 Nguyễn Du, phường Thủ Dầu Một",
+   "hours": "04:00-21:00; xuyên đêm dịp rằm tháng Giêng",
+   "open": [
+    4,
+    21
+   ],
+   "closedDays": [],
+   "cost": null,
+   "src": "https://mia.vn/cam-nang-du-lich/cac-chua-binh-duong-20952",
+   "srcDate": "2026-06",
+   "_coord": {
+    "lat": 10.98077,
+    "lng": 106.65478,
+    "url": "https://en.wikipedia.org/wiki/Thien_Hau_Temple_of_Ph%C3%BA_C%C6%B0%E1%BB%9Dng"
+   },
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/cac-chua-binh-duong-20952",
+     "date": "2026-06",
+     "says": "Số 4 Nguyễn Du, mở 4h-21h hằng ngày, xuyên đêm dịp rằm tháng Giêng."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Thien_Hau_Temple_of_Ph%C3%BA_C%C6%B0%E1%BB%9Dng",
+     "date": "2024-09",
+     "says": "Có toạ độ chùa."
+    }
+   ],
+   "_unconfirmed": [
+    "cost"
+   ]
+  },
+  "chua-hoi-khanh": {
+   "address": "35 Yersin, phường Thủ Dầu Một",
+   "hours": "Khoảng 05:00-17:00",
+   "open": [
+    5,
+    17
+   ],
+   "closedDays": [],
+   "cost": [
+    0,
+    0
+   ],
+   "src": "https://mia.vn/cam-nang-du-lich/cac-chua-binh-duong-20952",
+   "srcDate": "2026-06",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://wtcbinhduong.vn/en/plans/chua-hoi-khanh/",
+     "date": "2026-02",
+     "says": "35 Yersin, miễn phí, mở 5:00-17:00 hằng ngày."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/cac-chua-binh-duong-20952",
+     "date": "2026-06",
+     "says": "35 Yersin, mở 4h30-21h hằng ngày."
+    }
+   ],
+   "_conflicts": "Giờ đóng: 17h (WTC Bình Dương) hay 21h (Mia)."
+  },
+  "nha-co-tran-van-ho": {
+   "address": "18 Bạch Đằng, phường Thủ Dầu Một",
+   "hours": "07:00-18:00",
+   "open": [
+    7,
+    18
+   ],
+   "closedDays": [],
+   "cost": [
+    0,
+    0
+   ],
+   "tips": "Vào cửa miễn phí, khách lẻ không cần đặt trước. Nên tới trước 17h để kịp xem.",
+   "src": "https://mybinhduong.vn/vi/nhacotranvanho",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://mybinhduong.vn/vi/nhacotranvanho",
+     "date": "2026-12",
+     "says": "18 Bạch Đằng, mở 7:00-18:00 hằng ngày, không thu vé; cập nhật 7/12/2026."
+    },
+    {
+     "url": "https://www.sggp.org.vn/khao-sat-du-lich-di-san-lang-nghe-dat-thu-post883757.html",
+     "date": "2026-11",
+     "says": "Đoàn khảo sát du lịch ghé tham quan nhà cổ Trần Văn Hổ."
+    }
+   ]
+  }
+ },
+ "drop": {
+  "ma-thien-lanh": "từ 24/4/2026 có rào chặn ở đầu dốc vào, báo tháng 12/2026 vẫn xếp vào khu cấm leo"
+ }
+}

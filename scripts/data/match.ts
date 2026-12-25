@@ -8,8 +8,8 @@ export interface Hit extends LatLng {
 }
 
 export interface GeoMatch extends LatLng {
-  /** name: trùng tên. house: trùng số nhà. near: cùng đường, số nhà lệch ít. */
-  by: 'name' | 'house' | 'near'
+  /** name: trùng tên. house: trùng số nhà. near: cùng đường, số nhà lệch ít. street: chỗ đó là cả con đường. */
+  by: 'name' | 'house' | 'near' | 'street'
   label: string
 }
 
@@ -27,14 +27,26 @@ export function fold(s: string): string {
     .trim()
 }
 
-/** "15B/8 Lê Thánh Tôn, Quận 1" -> { house: "15b", num: 15, street: "le thanh ton" }. Null nếu không có số nhà. */
-export function parseAddress(address: string | null): { house: string; num: number; street: string } | null {
-  if (!address) return null
-  const first = (address.split(',')[0] ?? '')
-    .replace(/\(.*?\)/g, ' ')
-    .normalize('NFC')
-    .trim()
-  const m = first.match(/^(?:(?:số|hẻm|lô|nhà)\s+)*((\d+)[a-z]{0,3})(?:[/-]\d*[a-z]*)*(?:\s*bis)?\s+(.+)$/iu)
+export interface Address {
+  house: string
+  num: number
+  street: string
+}
+
+/**
+ * "15B/8 Lê Thánh Tôn, Quận 1" -> { house: "15b", num: 15, street: "le thanh ton" }. Null nếu không có số nhà.
+ * Bỏ qua phần toà nhà và tầng đứng trước: "Lầu 2, 9 Thái Văn Lung" -> số 9.
+ */
+export function parseAddress(address: string | null): Address | null {
+  for (const part of (address ?? '').split(/[,(]/)) {
+    const found = parsePart(part.replace(/[()]/g, ' ').normalize('NFC').trim())
+    if (found) return found
+  }
+  return null
+}
+
+function parsePart(part: string): Address | null {
+  const m = part.match(/^(?:(?:số|hẻm|lô|nhà)\s+)*((\d+)[a-z]{0,3})(?:[/-]\d*[a-z]*\d*)*(?:\s*bis)?\s+(.+)$/iu)
   if (!m) return null
   const [, house, num, street] = m
   if (!house || !num || !street) return null
@@ -49,6 +61,12 @@ export function cleanStreet(s: string): string {
       .trim()
       .replace(/^(đường|phố|đại lộ|đl)\.?\s+/iu, ''),
   )
+}
+
+/** "Đường Vĩnh Khánh, Quận 4" -> "Vĩnh Khánh": chỗ mà bản thân nó là cả con đường. */
+export function streetOnly(address: string | null): string | null {
+  const m = address?.normalize('NFC').match(/^(?:đường|phố|hẻm \d+)\s+([^,()\d]+?)(?:\s*[,(]|$)/iu)
+  return m?.[1] && !/ - | và /.test(m[1]) ? m[1].trim() : null
 }
 
 const GENERIC = new Set(
@@ -103,6 +121,11 @@ export function bestMatch(place: { name: string; address: string | null }, hits:
       if (Number.isFinite(gap) && gap <= NEAR_HOUSE_GAP && (!near || gap < near.gap)) near = { h, gap }
     }
     if (near) return at(near.h, 'near')
+  }
+  const street = streetOnly(place.address)
+  if (street) {
+    const road = hits.find((h) => !h.house && h.name && cleanStreet(h.name) === cleanStreet(street))
+    if (road) return at(road, 'street')
   }
   return null
 }

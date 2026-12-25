@@ -1,0 +1,612 @@
+{
+ "date": "2026-12-26",
+ "note": "Xác minh địa điểm (lô f3)",
+ "places": {
+  "bao-tang-y-hoc-co-truyen-fito": {
+   "address": "41 Hoàng Dư Khương, Quận 10",
+   "hours": "08:30-17:00 cả tuần",
+   "open": [
+    8.5,
+    17
+   ],
+   "closedDays": [],
+   "cost": [
+    90,
+    180
+   ],
+   "src": "https://hdvlocal.com/en/blogs/du-lich/bao-tang-y-hoc-co-truyen-viet-nam",
+   "srcDate": "2026-11",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://fitomuseum.com.vn",
+     "date": null,
+     "says": "Trang chính thức: mở thứ 2 đến Chủ nhật 8:30-17:00; người lớn 180.000đ, học sinh, sinh viên, người cao tuổi, trẻ em 90.000đ."
+    },
+    {
+     "url": "https://hdvlocal.com/en/blogs/du-lich/bao-tang-y-hoc-co-truyen-viet-nam",
+     "date": "2026-11",
+     "says": "Bảng giá được kiểm tra ngày 30/11/2026, bảo tàng vẫn đón khách."
+    }
+   ],
+   "_conflicts": "Trang chính thức còn mục 'Bảo tàng Dược cổ truyền' chỉ mở thứ 7, vé 120k/90k; đó là cơ sở khác trên cùng trang."
+  },
+  "dinh-doc-lap": {
+   "address": "135 Nam Kỳ Khởi Nghĩa, Quận 1",
+   "hours": "07:00-18:00",
+   "open": [
+    7,
+    18
+   ],
+   "closedDays": [],
+   "cost": [
+    40,
+    80
+   ],
+   "tips": "Vé người lớn 40k (chỉ Dinh) hoặc 80k (Dinh và nhà trưng bày). Khách lẻ nên vào cổng 135 Nam Kỳ Khởi Nghĩa; thỉnh thoảng đóng vì sự kiện nên xem dinhdoclap.gov.vn trước khi đi.",
+   "src": "https://dinhdoclap.gov.vn/en/?p=346",
+   "srcDate": "2026-05",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://dinhdoclap.gov.vn/en/?p=346",
+     "date": "2026-05",
+     "says": "Áp dụng từ 01/05/2026: bán vé và tham quan 7:00-18:00; vé Dinh + trưng bày 80k người lớn, chỉ Dinh 40k; cổng Nguyễn Du bán 8:00-16:00."
+    },
+    {
+     "url": "https://dinhdoclap.gov.vn/",
+     "date": null,
+     "says": "Mở tất cả các ngày kể cả lễ, Tết, 07:00-18:00 (trừ khi có thông báo riêng)."
+    }
+   ]
+  },
+  "buu-dien-trung-tam-sai-gon": {
+   "address": "2 Công xã Paris, Quận 1",
+   "hours": "07:00-19:00",
+   "open": [
+    7,
+    19
+   ],
+   "closedDays": [],
+   "cost": [
+    0,
+    0
+   ],
+   "src": "https://www.vietnamtourism.com/vi/buu-ien-trung-tam-sai-gon-cam-nang-ay-u-ve-di-tich-thuoc-ia",
+   "srcDate": "2026-10",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.vietnamtourism.com/vi/buu-ien-trung-tam-sai-gon-cam-nang-ay-u-ve-di-tich-thuoc-ia",
+     "date": "2026-10",
+     "says": "Vào cửa miễn phí, mở hằng ngày khoảng 7:00-19:00 (giờ kiểm tra tháng 1/2026)."
+    }
+   ],
+   "_conflicts": "Có trang ghi cuối tuần đóng sớm hơn (18:00); chưa có nguồn chính thức."
+  },
+  "nha-tho-duc-ba-sai-gon": {
+   "address": "1 Công xã Paris, Quận 1",
+   "hours": "Ngắm bên ngoài cả ngày; bên trong chỉ cho giáo dân dự lễ",
+   "open": [
+    0,
+    24
+   ],
+   "closedDays": [],
+   "cost": [
+    0,
+    0
+   ],
+   "tips": "Đèn Giáng sinh thắp buổi tối qua dịp năm mới 2027, có thể đến Tết, rất đông. Gửi xe ở Đường sách hoặc Diamond Plaza rồi đi bộ.",
+   "src": "https://thanhnien.vn/dem-giang-sinh-o-nha-tho-duc-ba-sai-gon-song-khiem-nhuong-diu-dang-voi-nhau-185261224224421077.htm",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://thanhnien.vn/dem-giang-sinh-o-nha-tho-duc-ba-sai-gon-song-khiem-nhuong-diu-dang-voi-nhau-185261224224421077.htm",
+     "date": "2026-12",
+     "says": "Đêm 24/12/2026 đông người tham quan, chụp ảnh trước nhà thờ; còn trùng tu, vào trong dự lễ cần thiệp hoặc chương trình."
+    },
+    {
+     "url": "https://thanhnien.vn/toi-812-nha-tho-duc-ba-sai-gon-chinh-thuc-len-den-giang-sinh-2026-185261129162003284.htm",
+     "date": "2026-11",
+     "says": "Lên đèn từ tối 8/12/2026, dự kiến thắp hằng đêm qua năm mới 2027, có thể đến qua Tết."
+    },
+    {
+     "url": "https://vinwonders.com/vi/wonderpedia/news/nha-tho-duc-ba-sai-gon/",
+     "date": null,
+     "says": "Trùng tu nên không đón khách tham quan bên trong; dự kiến xong cuối 2027."
+    }
+   ]
+  },
+  "nha-hat-thanh-pho": {
+   "address": "7 Công trường Lam Sơn, Quận 1",
+   "hours": "Theo suất diễn, À Ố thường 18:00",
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    800,
+    1750
+   ],
+   "tips": "Chỉ vào được khi có vé. À Ố không diễn hằng ngày, xem lịch trên trang Lune Production rồi đặt trước; vé khoảng 800k đến 1.750k tùy hạng ghế.",
+   "src": "https://hello.hochiminhcity.gov.vn/vi/discover/a-o-show-nha-hat-lon",
+   "srcDate": "2026-11",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://hello.hochiminhcity.gov.vn/vi/discover/a-o-show-nha-hat-lon",
+     "date": "2026-11",
+     "says": "Trang của TP.HCM: À Ố không diễn mỗi ngày, có lịch đến cuối 12/2026; vé từ khoảng 800.000đ tùy hạng ghế."
+    },
+    {
+     "url": "https://www.vietnamtourism.com/vi/ao-show-tai-nha-hat-thanh-pho-ho-chi-minh-lich-dien-ve",
+     "date": "2026-11",
+     "says": "Suất thường bắt đầu 18:00, dài khoảng 1 giờ; nhà hát thường không cho tham quan tự do."
+    },
+    {
+     "url": "https://www.traveloka.com/vi-vn/explore/destination/review-a-o-show/422184",
+     "date": "2025-06",
+     "says": "Giá ước tính theo khu:  Aah khoảng 800k, Ooh 1.250k, Wow 1.750k."
+    }
+   ],
+   "_conflicts": "Mức cao nhất 1.750k theo bài 6/2025; trang chính thức không hiện giá."
+  },
+  "nha-tho-tan-dinh": {
+   "address": "289 Hai Bà Trưng, Quận 3",
+   "hours": "T2-T6: 08:00-11:30, 14:00-17:00; cuối tuần hạn chế",
+   "open": [
+    8,
+    17
+   ],
+   "closedDays": null,
+   "cost": [
+    0,
+    0
+   ],
+   "tips": "Vào sân, chụp ảnh nên đi ngày thường trong giờ mở cửa; cuối tuần và giờ lễ thường hạn chế, khi đó chụp từ bên kia đường. Xong ghé chợ Tân Định ngay gần.",
+   "src": "https://mia.vn/cam-nang-du-lich/nha-tho-tan-dinh-12481",
+   "srcDate": "2026-02",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/nha-tho-tan-dinh-12481",
+     "date": "2026-02",
+     "says": "Giờ mở cửa 8:00-11:30 và 14:00-17:00 từ thứ 2 đến thứ 6; có giờ lễ ngày thường và Chủ nhật."
+    }
+   ],
+   "_conflicts": "Nguồn khác ghi mở cả tuần (cuối tuần 9:00-16:00), có nguồn ghi Chủ nhật không đón khách."
+  },
+  "chua-ba-thien-hau": {
+   "address": "710 Nguyễn Trãi, Quận 5",
+   "hours": "06:30-16:30",
+   "open": [
+    6.5,
+    16.5
+   ],
+   "closedDays": [],
+   "cost": [
+    0,
+    0
+   ],
+   "src": "https://mia.vn/cam-nang-du-lich/chua-ba-thien-hau-quan-5-12478",
+   "srcDate": "2026-02",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/chua-ba-thien-hau-quan-5-12478",
+     "date": "2026-02",
+     "says": "710 Nguyễn Trãi, mở 6h30-16h30."
+    },
+    {
+     "url": "https://www.vietnamairlines.com/vn/vi/useful-information/travel-guide/chua-ba-thien-hau",
+     "date": null,
+     "says": "Mở hằng ngày 06:00-17:30, cùng địa chỉ."
+    }
+   ],
+   "_conflicts": "Giờ mỗi nơi ghi khác (6:00-17:30, 7:00-17:00); lấy khung hẹp của nguồn mới."
+  },
+  "hoi-quan-nghia-an": {
+   "address": "678 Nguyễn Trãi, Quận 5",
+   "hours": "06:00-17:00",
+   "open": [
+    6,
+    17
+   ],
+   "closedDays": null,
+   "cost": [
+    0,
+    0
+   ],
+   "src": "https://mia.vn/cam-nang-du-lich/hoi-quan-nghia-an-cho-lon-19132",
+   "srcDate": "2026-02",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/hoi-quan-nghia-an-cho-lon-19132",
+     "date": "2026-02",
+     "says": "678 Nguyễn Trãi, giờ mở cửa 6h-17h."
+    }
+   ],
+   "_conflicts": "Có nguồn ghi số 676 Nguyễn Trãi."
+  },
+  "hoi-quan-on-lang": {
+   "address": "12 Lão Tử, Quận 5",
+   "hours": "06:15-17:00",
+   "open": [
+    6.25,
+    17
+   ],
+   "closedDays": null,
+   "cost": [
+    0,
+    0
+   ],
+   "src": "https://mia.vn/cam-nang-du-lich/chua-quan-am-12427",
+   "srcDate": "2026-02",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/chua-quan-am-12427",
+     "date": "2026-02",
+     "says": "Chùa Quan Âm (Ôn Lăng) ở 12 Lão Tử, vẫn giới thiệu đón khách."
+    },
+    {
+     "url": "https://gs.ctrip.com/html5/you/sight/434/1415642.html",
+     "date": null,
+     "says": "Giờ mở 06:15-17:00."
+    }
+   ]
+  },
+  "chua-ngoc-hoang": {
+   "address": "73 Mai Thị Lựu, Quận 1",
+   "hours": "07:00-17:30 (mùng 1, rằm mở lâu hơn)",
+   "open": [
+    7,
+    17.5
+   ],
+   "closedDays": [],
+   "cost": [
+    0,
+    0
+   ],
+   "src": "https://www.vietnamtourism.com/vi/chua-ngoc-hoang-o-tp-hcm-lich-su-cac-dien-tho-va-huong-dan",
+   "srcDate": "2026-10",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.vietnamtourism.com/vi/chua-ngoc-hoang-o-tp-hcm-lich-su-cac-dien-tho-va-huong-dan",
+     "date": "2026-10",
+     "says": "Miễn phí; khoảng 7:00-17:30 hằng ngày, mùng 1 và rằm mở lâu hơn; có bãi xe máy trong sân."
+    }
+   ],
+   "_conflicts": "Nguồn khác ghi 7:00-18:00 hoặc 8:00-17:00."
+  },
+  "chua-buu-long": {
+   "address": "81 Nguyễn Xiển, Long Bình, Thủ Đức",
+   "hours": "08:00-18:00 (11:00-14:00 không vào bên trong)",
+   "open": [
+    8,
+    18
+   ],
+   "closedDays": [],
+   "cost": [
+    0,
+    0
+   ],
+   "src": "https://mia.vn/cam-nang-du-lich/chua-buu-long-diem-giao-hoa-kien-truc-an-tuong-giua-long-sai-gon-12191",
+   "srcDate": "2026-06",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/chua-buu-long-diem-giao-hoa-kien-truc-an-tuong-giua-long-sai-gon-12191",
+     "date": "2026-06",
+     "says": "81 Nguyễn Xiển; mở 8h-18h hằng ngày, khung 11h-14h hạn chế vào."
+    },
+    {
+     "url": "https://www.vietnamairlines.com/vn/vi/useful-information/travel-guide/chua-buu-long",
+     "date": null,
+     "says": "08:00-18:00; 11:00-14:00 chỉ tham quan khuôn viên bên ngoài."
+    }
+   ]
+  },
+  "chua-giac-lam": {
+   "address": "565 Lạc Long Quân, Tân Bình",
+   "hours": "05:00-12:00, 14:00-20:00",
+   "open": [
+    5,
+    20
+   ],
+   "closedDays": [],
+   "cost": [
+    0,
+    0
+   ],
+   "src": "https://www.vietnamtourism.com/vi/chua-giac-lam-thanh-pho-ho-chi-minh-lich-su-nhung-gi-can-xem",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.vietnamtourism.com/vi/chua-giac-lam-thanh-pho-ho-chi-minh-lich-su-nhung-gi-can-xem",
+     "date": "2026-12",
+     "says": "Miễn phí; mở 05:00-12:00 và 14:00-20:00 hằng ngày, đóng buổi trưa (tính đến 12/2026)."
+    }
+   ],
+   "_conflicts": "Nguồn cũ hơn ghi 7:00-21:00."
+  },
+  "chua-vinh-nghiem": {
+   "address": "339 Nam Kỳ Khởi Nghĩa, Quận 3",
+   "hours": "07:00-21:00",
+   "open": [
+    7,
+    21
+   ],
+   "closedDays": null,
+   "cost": [
+    0,
+    0
+   ],
+   "src": "https://vanhoavaphattrien.vn/tphcm-chua-vinh-nghiem-dong-duc-phat-tu-va-du-khach-trong-ngay-dai-le-phat-dan-2026-a33463.html",
+   "srcDate": "2026-05",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://vanhoavaphattrien.vn/tphcm-chua-vinh-nghiem-dong-duc-phat-tu-va-du-khach-trong-ngay-dai-le-phat-dan-2026-a33463.html",
+     "date": "2026-05",
+     "says": "Ngày 31/5/2026 chùa đón đông Phật tử và du khách dự Phật đản."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/chua-vinh-nghiem-12414",
+     "date": "2026-02",
+     "says": "339 Nam Kỳ Khởi Nghĩa, giờ mở cửa 07:00-21:00."
+    }
+   ],
+   "_conflicts": "Có trang ghi 6:00-19:00."
+  },
+  "lang-ong-ba-chieu": {
+   "address": "1 Vũ Tùng, Bình Thạnh",
+   "hours": "06:00-16:30",
+   "open": [
+    6,
+    16.5
+   ],
+   "closedDays": [],
+   "cost": [
+    0,
+    0
+   ],
+   "src": "https://dantri.com.vn/doi-song/gan-2-the-ky-nguoi-dan-van-tim-ve-lang-ong-tuong-nho-duc-ta-quan-20260910165221757.htm",
+   "srcDate": "2026-09",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://dantri.com.vn/doi-song/gan-2-the-ky-nguoi-dan-van-tim-ve-lang-ong-tuong-nho-duc-ta-quan-20260910165221757.htm",
+     "date": "2026-09",
+     "says": "Ngày 10/9/2026 lăng tổ chức giỗ Tả quân, người dân đến dâng hương."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/lang-ong-ba-chieu-va-tram-nam-dau-an-cua-sai-gon-xua-12416",
+     "date": "2026-02",
+     "says": "Số 1 Vũ Tùng; đón khách 06:00-16:30 tất cả các ngày trong tuần."
+    }
+   ]
+  },
+  "dia-dao-cu-chi-ben-duoc": {
+   "address": "Ấp Phú Hiệp, xã An Nhơn Tây (xã Phú Mỹ Hưng cũ), Củ Chi",
+   "hours": "07:00-17:00",
+   "open": [
+    7,
+    17
+   ],
+   "closedDays": [],
+   "cost": [
+    35,
+    35
+   ],
+   "tips": "Cách trung tâm khoảng 70 km, đi Quốc lộ 22 rồi Tỉnh lộ 15, chừng 2 tiếng; đi sớm cho mát. Vé vào cổng khách Việt 35k, khu tái hiện và hướng dẫn tính thêm. Mang tiền mặt, mặc gọn.",
+   "src": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/dia-dao-cu-chi",
+   "srcDate": "2026",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/dia-dao-cu-chi-12466",
+     "date": null,
+     "says": "Mở 7h-17h hằng ngày kể cả lễ Tết; khách Việt 35k; Bến Dược ở ấp Phú Hiệp, xã An Nhơn Tây."
+    },
+    {
+     "url": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/dia-dao-cu-chi",
+     "date": "2026",
+     "says": "Vé Bến Dược 35.000đ cho người Việt, mở 7h-17h cả cuối tuần."
+    }
+   ],
+   "_conflicts": "Bài mia.vn đề ngày 02/01/2027 (ngày tương lai) nên không lấy làm ngày. Mia ghi học sinh, sinh viên miễn phí, nguồn khác ghi giảm 50%."
+  },
+  "dia-dao-cu-chi-ben-dinh": {
+   "address": "Ấp Bến Đình, xã Nhuận Đức, Củ Chi",
+   "hours": "07:00-17:00",
+   "open": [
+    7,
+    17
+   ],
+   "closedDays": [],
+   "cost": [
+    35,
+    35
+   ],
+   "tips": "Cách trung tâm khoảng 50 km theo Tỉnh lộ 15. Đông khách đoàn, nên tới trước 9h. Vé vào cổng khách Việt khoảng 35k; hướng dẫn, bắn súng tính riêng.",
+   "src": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/dia-dao-cu-chi",
+   "srcDate": "2026",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/dia-dao-cu-chi-12466",
+     "date": null,
+     "says": "Bến Đình ở ấp Bến Đình, xã Nhuận Đức; mở 7h-17h hằng ngày; khách Việt 35k."
+    },
+    {
+     "url": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/dia-dao-cu-chi",
+     "date": "2026",
+     "says": "Khoảng 35.000đ khách Việt ở cả Bến Dược và Bến Đình; mở 7h-17h."
+    }
+   ]
+  },
+  "duong-sach-nguyen-van-binh": {
+   "address": "Đường Nguyễn Văn Bình, Quận 1",
+   "hours": "08:00-21:00 (cuối tuần đến 21:30)",
+   "open": [
+    8,
+    21
+   ],
+   "closedDays": [],
+   "cost": [
+    0,
+    0
+   ],
+   "tips": "Gửi xe ở Diamond Plaza (34 Lê Duẩn) hoặc bãi góc Nguyễn Văn Bình - Công xã Paris. Sáng cuối tuần hay có ra mắt sách.",
+   "src": "https://nongnghiepmoitruong.vn/duong-sach-nguyen-van-binh--lat-trang-ky-uc-sai-thanh-d795613.html",
+   "srcDate": "2026-01",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://nongnghiepmoitruong.vn/duong-sach-nguyen-van-binh--lat-trang-ky-uc-sai-thanh-d795613.html",
+     "date": "2026-01",
+     "says": "Bài giới thiệu đường sách đang hoạt động."
+    },
+    {
+     "url": "https://vinwonders.com/vi/wonderpedia/news/duong-sach-nguyen-van-binh-sai-gon/",
+     "date": null,
+     "says": "Mở 08:00-21:00, T7 và CN đến 21:30; gửi xe ở Diamond Plaza hoặc bãi góc Nguyễn Văn Bình - Công xã Paris."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/duong-sach-nguyen-van-binh-dac-sac-ngay-trung-tam-sai-gon-12474",
+     "date": "2025-12",
+     "says": "Vào miễn phí; ghi giờ 8:00-22:00."
+    }
+   ],
+   "_conflicts": "mia.vn, nomadotravel ghi 8:00-22:00."
+  },
+  "nha-hat-mua-roi-nuoc-rong-vang": {
+   "address": "55B Nguyễn Thị Minh Khai, Quận 1",
+   "hours": "Suất diễn 18:30 hằng ngày",
+   "open": [
+    18.5,
+    19.25
+   ],
+   "closedDays": [],
+   "cost": [
+    350,
+    350
+   ],
+   "tips": "Trong khuôn viên Cung Văn hoá Lao động, gửi xe trong cổng. Vé khoảng 350k; nên đặt trước vì khách đoàn hay lấy hết ghế.",
+   "src": "https://hdvlocal.com/en/blogs/du-lich/nha-hat-mua-roi-nuoc-rong-vang",
+   "srcDate": "2026-11",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://hdvlocal.com/en/blogs/du-lich/nha-hat-mua-roi-nuoc-rong-vang",
+     "date": "2026-11",
+     "says": "Suất chính 18:30 hằng ngày, 45-50 phút; vé 350.000đ, ghi là kiểm tra trên trang nhà hát ngày 30/9/2026."
+    },
+    {
+     "url": "https://divui.com/blog/kinh-nghiem-xem-mua-roi-nuoc-sai-gon-rong-vang-phuong-nam/",
+     "date": "2026-09",
+     "says": "Rạp Rồng Vàng 55B Nguyễn Thị Minh Khai, 18:30 hằng ngày, vé 350.000đ."
+    }
+   ],
+   "_conflicts": "Vài trang ghi thêm suất 17:00 hoặc 19:45 mùa đông khách."
+  },
+  "nha-hat-kich-san-khau-nho-5b": {
+   "address": "5B Võ Văn Tần, Quận 3",
+   "hours": "Theo suất diễn (có suất chiều và tối cuối tuần)",
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    290,
+    290
+   ],
+   "tips": "Diễn theo suất, chủ yếu cuối tuần. Xem lịch và mua vé trên Ticketbox hoặc fanpage nhà hát. Xem xong ra Hồ Con Rùa ăn vặt rất tiện.",
+   "src": "https://www.discoversaigon.vn/su-kien/cay-but-than-san-khau-5b",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.discoversaigon.vn/su-kien/cay-but-than-san-khau-5b",
+     "date": "2026-12",
+     "says": "Kịch thiếu nhi Cây Bút Thần diễn chiều 26/12/2026 tại 5B Võ Văn Tần, vé đồng hạng 290.000đ trên Ticketbox."
+    },
+    {
+     "url": "https://ticketbox.vn/vuong-quoc-nhung-nguoi-xau-xi-5b-vo-van-tan-81204-81204",
+     "date": null,
+     "says": "Trang bán vé của sân khấu 5B, địa chỉ 5B Võ Văn Tần."
+    }
+   ],
+   "_conflicts": "Một trang ghi suất 19:30 thứ 6 và Chủ nhật, giá 200-350k."
+  },
+  "bao-tang-biet-dong-sai-gon": {
+   "address": "145 Trần Quang Khải, Quận 1",
+   "hours": "07:30-19:00 (thứ 6, thứ 7 đến 17:30)",
+   "open": [
+    7.5,
+    17.5
+   ],
+   "closedDays": null,
+   "cost": [
+    50,
+    50
+   ],
+   "tips": "Nên nhờ thuyết minh viên dẫn để hiểu các căn hầm. Thứ 6, 7 đóng sớm 17:30. Có thể nối sang hầm vũ khí hẻm 287 Nguyễn Đình Chiểu và cơm tấm Đại Hàn 113A Đặng Dung.",
+   "src": "https://vnexpress.net/cam-nang-du-lich-cac-diem-den-lich-su-o-tp-hcm-5068174.html",
+   "srcDate": "2026-04",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://vnexpress.net/4-diem-tham-lai-biet-dong-sai-gon-xua-4868759.html",
+     "date": "2025-04",
+     "says": "145 Trần Quang Khải; 7h30-19h, thứ 6 và 7 đến 17h30; vé 50.000đ."
+    },
+    {
+     "url": "https://vnexpress.net/cam-nang-du-lich-cac-diem-den-lich-su-o-tp-hcm-5068174.html",
+     "date": "2026-04",
+     "says": "Vẫn giới thiệu bảo tàng tầng 2 nhà trên đường Trần Quang Khải cho khách tham quan."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/bao-tang-biet-dong-sai-gon-17247",
+     "date": "2025-01",
+     "says": "Cùng địa chỉ; 7:30-19:00, thứ 6, 7 đóng 17:30."
+    }
+   ],
+   "_conflicts": "Bài VnExpress 30/4/2026 ghi 7h-22h ngày trong tuần và miễn vé, lệch hẳn các nguồn khác."
+  },
+  "nha-trien-lam-nghe-thuat-duong-dai-dong-khoi": {
+   "address": "158E-D Đồng Khởi, Quận 1",
+   "hours": "T2-T6: 08:00-11:30, 13:30-17:00",
+   "open": [
+    8,
+    17
+   ],
+   "closedDays": [
+    0,
+    6
+   ],
+   "cost": [
+    0,
+    0
+   ],
+   "tips": "Nhà triển lãm miễn phí nhưng nghỉ thứ 7, Chủ nhật và nghỉ trưa. Ảnh ngoài trời dọc Đồng Khởi và công viên Chi Lăng thì xem lúc nào cũng được.",
+   "src": "https://soha.vn/xem-phao-hoa-xong-roi-lam-gi-7-trien-lam-mien-phi-dang-mo-o-tphcm-dip-2-9-rieng-mot-noi-da-co-403-tac-pham-cua-335-tac-gia-198260901162048688.htm",
+   "srcDate": "2026-09",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://tuoitre.vn/tp-hcm-co-bao-tang-cong-nghe-so-dau-tien-va-con-duong-nhiep-anh-20260125190856519.htm",
+     "date": "2026-01",
+     "says": "158ED Đồng Khởi; thử nghiệm, mở miễn phí thứ 2 đến thứ 6, 8h-11h30 và 13h30-17h."
+    },
+    {
+     "url": "https://soha.vn/xem-phao-hoa-xong-roi-lam-gi-7-trien-lam-mien-phi-dang-mo-o-tphcm-dip-2-9-rieng-mot-noi-da-co-403-tac-pham-cua-335-tac-gia-198260901162048688.htm",
+     "date": "2026-09",
+     "says": "Vẫn chỉ mở T2-T6, sáng 8h-11h30, chiều 13h30-17h, miễn phí."
+    }
+   ]
+  }
+ },
+ "drop": {}
+}

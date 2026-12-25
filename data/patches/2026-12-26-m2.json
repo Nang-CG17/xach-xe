@@ -1,0 +1,592 @@
+{
+ "date": "2026-12-26",
+ "note": "Xác minh địa điểm (lô m2)",
+ "places": {
+  "bosgaurus-coffee-roasters": {
+   "address": "Villa 1D5, Saigon Pearl, 92 Nguyễn Hữu Cảnh, Bình Thạnh",
+   "hours": "07:00-19:00",
+   "open": [
+    7,
+    19
+   ],
+   "closedDays": [],
+   "cost": null,
+   "src": "https://wanderlog.com/place/details/1082397",
+   "srcDate": "2026-07",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://wanderlog.com/place/details/1082397",
+     "date": "2026-07",
+     "says": "Đang hoạt động, mở cả tuần 7:00-19:00, địa chỉ 1D5 Saigon Pearl; có đánh giá trong năm 2026"
+    },
+    {
+     "url": "https://bosgauruscoffee.com/",
+     "date": null,
+     "says": "Trang chính thức liệt kê cửa hàng Saigon Pearl tại Villa 1, đường D5, 92 Nguyễn Hữu Cảnh"
+    }
+   ],
+   "_conflicts": "Giờ đóng cửa: danh bạ Google (qua Wanderlog) ghi 19:00, vài nguồn cũ ghi 21:00. Lấy 19:00 cho an toàn.",
+   "_unconfirmed": [
+    "cost"
+   ]
+  },
+  "com-ga-dong-nguyen": {
+   "address": "801 Nguyễn Trãi, Quận 5",
+   "hours": "09:00-20:30",
+   "open": [
+    9,
+    20.5
+   ],
+   "closedDays": [],
+   "cost": [
+    85,
+    105
+   ],
+   "src": "https://comgadongnguyen.vn",
+   "srcDate": "2026-09",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://comgadongnguyen.vn",
+     "date": "2026-09",
+     "says": "Trang chính thức còn đăng bài tháng 8-9/2026, ghi địa chỉ Chợ Lớn 801 Nguyễn Trãi"
+    },
+    {
+     "url": "https://comgadongnguyen.vn/collections/all",
+     "date": null,
+     "says": "Thực đơn chính thức: cơm gà và các phần cơm khoảng 85.000-105.000đ"
+    },
+    {
+     "url": "https://wanderlog.com/place/details/8387473",
+     "date": "2026-04",
+     "says": "Chi nhánh 53 Hà Huy Tập mở hằng ngày 9:00-20:30"
+    }
+   ],
+   "_conflicts": "Giờ 9:00-20:30 đọc từ trang chi nhánh Phú Mỹ Hưng và kết quả tìm kiếm chung cho hai chi nhánh; tổng đài trên trang chính thức ghi 9:00-19:00."
+  },
+  "banh-mi-bay-ho": {
+   "address": "19 Huỳnh Khương Ninh, Đa Kao, Quận 1",
+   "hours": "05:30-11:00, 12:00-18:30",
+   "open": [
+    5.5,
+    18.5
+   ],
+   "closedDays": [],
+   "cost": [
+    22,
+    45
+   ],
+   "tips": "Xe bánh mì nhỏ, mua mang đi là chính; có nơi ghi số 25 nên nhìn dọc đoạn số 19-25. Tránh khoảng 11h-12h. Tiện ghé chùa Ngọc Hoàng cách vài phút.",
+   "src": "https://wanderlog.com/place/details/1082583",
+   "srcDate": "2026-11",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://saigon-scene.com/banh-mi-bay-ho-from-netflixs-street-food/",
+     "date": "2026-10",
+     "says": "Ở 19 Huỳnh Khương Ninh, bán 5:30-11:00 và 12:00-18:30, bánh mì thịt chả khoảng 22.000đ; một số danh sách cũ ghi số 23 hoặc 25"
+    },
+    {
+     "url": "https://wanderlog.com/place/details/1082583",
+     "date": "2026-11",
+     "says": "Đang hoạt động, đánh giá đến 11/2026; ghi số 25, mở 5:00-19:00"
+    }
+   ],
+   "_conflicts": "Số nhà 19 (Saigon Scene, 10/2026) so với 25 (Google qua Wanderlog). Grab 2019 ghi giờ 13h-17h, đã cũ."
+  },
+  "hu-tieu-thanh-xuan": {
+   "address": "62 Tôn Thất Thiệp, Quận 1",
+   "hours": "06:00-13:00 (nghỉ thứ 2)",
+   "open": [
+    6,
+    13
+   ],
+   "closedDays": [
+    1
+   ],
+   "cost": [
+    50,
+    85
+   ],
+   "tips": "Đi buổi sáng, quán nghỉ sớm đầu giờ chiều. Hỏi giá trước, bánh pa-tê-sô đặt trên bàn tính tiền riêng. Chỗ ngồi ít, gửi xe ở bãi Tôn Thất Thiệp.",
+   "src": "https://wanderlog.com/place/details/2279836",
+   "srcDate": "2026-05",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/hu-tieu-my-tho-thanh-xuan-19665",
+     "date": "2025-11",
+     "says": "62 Tôn Thất Thiệp, mở 6:00-13:00, tô 50.000-85.000đ"
+    },
+    {
+     "url": "https://wanderlog.com/place/details/2279836",
+     "date": "2026-05",
+     "says": "Đang hoạt động, mở 6:00-13:30, nghỉ thứ 2; khách kể bánh bị tính thêm tiền"
+    }
+   ],
+   "_conflicts": "Ngày nghỉ thứ 2 chỉ thấy ở dữ liệu Google (qua Wanderlog). Giờ đóng 13:00, 13:30, 14:00 hoặc 15:00 tuỳ nguồn."
+  },
+  "com-tho-chuyen-ky": {
+   "address": "65-67 Tôn Thất Đạm, Quận 1",
+   "hours": "10:00-14:00, 17:00-21:00",
+   "open": [
+    10,
+    21
+   ],
+   "closedDays": [],
+   "cost": null,
+   "tips": "Đi từ hai người trở lên để gọi được vài món. Quán nghỉ giữa buổi từ 14h đến 17h. Giá món không rẻ, xem giá trước khi gọi.",
+   "src": "https://wanderlog.com/place/details/5811156",
+   "srcDate": "2026-11",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://guide.michelin.com/en/ho-chi-minh/ho-chi-minh_2978179/restaurant/tiem-com-tho-chuyen-ky",
+     "date": null,
+     "says": "67 Tôn Thất Đạm, mở cả tuần 10:00-14:00 và 17:00-21:00"
+    },
+    {
+     "url": "https://wanderlog.com/place/details/5811156",
+     "date": "2026-11",
+     "says": "Đang hoạt động, giờ 10-14 và 17-21, đánh giá đến 11/2026; có khách chê giá cao"
+    }
+   ],
+   "_conflicts": "mia.vn (2024) và trang khác ghi 11:00-14:30. Một đánh giá nói mỗi món 120.000-200.000đ.",
+   "_unconfirmed": [
+    "cost"
+   ]
+  },
+  "hu-tieu-hong-phat": {
+   "address": "389-391 Võ Văn Tần, Quận 3",
+   "hours": "06:30-22:30",
+   "open": [
+    6.5,
+    22.5
+   ],
+   "closedDays": [],
+   "cost": null,
+   "src": "https://wanderlog.com/place/details/4917114",
+   "srcDate": "2026-08",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://hutieuhongphat.com/",
+     "date": "2026-01",
+     "says": "Trang chính thức ghi chi nhánh 389-391 Võ Văn Tần"
+    },
+    {
+     "url": "https://wanderlog.com/place/details/4917114",
+     "date": "2026-08",
+     "says": "Đang hoạt động, mở hằng ngày 6:30-22:30, đánh giá trong năm 2026"
+    },
+    {
+     "url": "https://guide.michelin.com/us/en/ho-chi-minh/ho-chi-minh_2978179/restaurant/hong-phat-district-3",
+     "date": null,
+     "says": "389-391 Võ Văn Tần, mở cả tuần 6:30-22:30"
+    }
+   ],
+   "_unconfirmed": [
+    "cost"
+   ]
+  },
+  "che-ha-ky": {
+   "address": "138 Châu Văn Liêm, Quận 5",
+   "hours": "10:00-22:00",
+   "open": [
+    10,
+    22
+   ],
+   "closedDays": [],
+   "cost": [
+    25,
+    45
+   ],
+   "src": "https://wanderlog.com/place/details/2565828",
+   "srcDate": "2026-11",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://wanderlog.com/place/details/2565828",
+     "date": "2026-11",
+     "says": "Đang hoạt động, 138 Châu Văn Liêm, mở hằng ngày 10:00-22:30, đánh giá đến 11/2026"
+    },
+    {
+     "url": "https://vietnamnet.vn/en/the-mother-daughter-dessert-shop-behind-saigon-s-iconic-black-sweet-soups-2409623.html",
+     "date": "2025-06",
+     "says": "Mở 10:00-22:00, mỗi phần 25.000-45.000đ"
+    }
+   ],
+   "_conflicts": "Giờ đóng 22:00 (VietnamNet) hoặc 22:30 (Google)."
+  },
+  "ben-nghe-street-food": {
+   "address": "134 Nam Kỳ Khởi Nghĩa, Quận 1",
+   "hours": "09:00-24:00",
+   "open": [
+    9,
+    24
+   ],
+   "closedDays": [],
+   "cost": [
+    45,
+    150
+   ],
+   "src": "https://wanderlog.com/place/details/5291",
+   "srcDate": "2026-11",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://wanderlog.com/place/details/5291",
+     "date": "2026-11",
+     "says": "Đang hoạt động, 134 Nam Kỳ Khởi Nghĩa, đánh giá đến 11/2026"
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/ben-thanh-street-food-market-19650",
+     "date": "2025-11",
+     "says": "Mở 9h-24h, món khoảng 45.000-150.000đ"
+    }
+   ],
+   "_conflicts": "Google (qua Wanderlog) ghi mở tới 1:00 sáng."
+  },
+  "nha-nam-books-n-coffee": {
+   "address": "24A đường D5, Bình Thạnh",
+   "hours": "07:00-22:00",
+   "open": [
+    7,
+    22
+   ],
+   "closedDays": [],
+   "cost": [
+    25,
+    45
+   ],
+   "src": "https://wanderlog.com/place/details/458332",
+   "srcDate": "2026-09",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://wanderlog.com/place/details/458332",
+     "date": "2026-09",
+     "says": "Trạng thái đang hoạt động, 24A D5, đánh giá trong năm 2026, giờ 6:30-23:00 cả tuần"
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/nha-nam-books-n-coffee-12608",
+     "date": "2025-01",
+     "says": "24A đường D5, mở 07:00-22:00, đồ uống khoảng 24.000-45.000đ"
+    }
+   ],
+   "_conflicts": "Google ghi 6:30-23:00, mia ghi 7:00-22:00; lấy khung hẹp hơn. Một công cụ tìm kiếm báo đã đóng nhưng mở trang thì không thấy."
+  },
+  "bun-bo-hue-14b": {
+   "address": "14B đường số 46, Quận 4",
+   "hours": "06:30-20:30",
+   "open": [
+    6.5,
+    20.5
+   ],
+   "closedDays": [],
+   "cost": [
+    50,
+    70
+   ],
+   "tips": "Quán trong hẻm khu dân cư, chỉ vài bàn, nhiều khách mua mang về. Rẽ vào đường số 46 nhỏ nên đi chậm.",
+   "src": "https://wanderlog.com/place/details/10775636",
+   "srcDate": "2026-10",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://guide.michelin.com/vn/en/ho-chi-minh/ho-chi-minh_2978179/restaurant/bun-bo-hue-14b",
+     "date": null,
+     "says": "14B đường 46, mở cả tuần 6:30-20:30"
+    },
+    {
+     "url": "https://foodnha.com/5295/bun-bo-hue-14b-quan-binh-dan-michelin-vinh-danh/",
+     "date": "2025-12",
+     "says": "Tô đầy đủ 50.000đ, thêm giò heo 70.000đ, giờ 6:30-20:30"
+    },
+    {
+     "url": "https://wanderlog.com/place/details/10775636",
+     "date": "2026-10",
+     "says": "Đang hoạt động, đánh giá đến 10/2026; quán chỉ có 2 bàn"
+    }
+   ]
+  },
+  "pho-phuong": {
+   "address": "25 Hoàng Sa, Đa Kao, Quận 1",
+   "hours": "05:30-20:30 (thứ 2 tới 14:00)",
+   "open": [
+    5.5,
+    14
+   ],
+   "closedDays": [],
+   "cost": [
+    70,
+    110
+   ],
+   "tips": "Thứ 2 chỉ bán tới 14h. Đuôi bò hay hết sớm nên đi buổi sáng. Ăn xong chạy dọc bờ kênh Hoàng Sa hóng mát.",
+   "src": "https://wanderlog.com/place/details/3842219",
+   "srcDate": "2026-11",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://guide.michelin.com/en/ho-chi-minh/ho-chi-minh_2978179/restaurant/pho-phuong",
+     "date": null,
+     "says": "25 Hoàng Sa; thứ 2 mở 5:30-14:00, thứ 3 đến CN 5:30-20:30"
+    },
+    {
+     "url": "https://wanderlog.com/place/details/3842219",
+     "date": "2026-11",
+     "says": "Đang hoạt động, đánh giá đến 11/2026, giờ khớp Michelin"
+    },
+    {
+     "url": "https://dantri.com.vn/du-lich/nguoi-phu-nu-mang-pho-nam-dinh-vao-tphcm-ban-khach-dong-nghit-den-an-20240703170154256.htm",
+     "date": "2024-07",
+     "says": "Tô 70.000-110.000đ"
+    }
+   ]
+  },
+  "pho-mien-ga-ky-dong": {
+   "address": "14/5 Bis Kỳ Đồng, Quận 3",
+   "hours": "05:30-22:30",
+   "open": [
+    5.5,
+    22.5
+   ],
+   "closedDays": [],
+   "cost": null,
+   "tips": "Hẻm ngắn, quán đông, chỉ nhận tiền mặt, không có máy lạnh. Gọi thêm gỏi gà nếu đi nhóm.",
+   "src": "https://wanderlog.com/place/details/1256299",
+   "srcDate": "2026-11",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://wanderlog.com/place/details/1256299",
+     "date": "2026-11",
+     "says": "Đang hoạt động, mở cả tuần 5:30-22:30, đánh giá đến 11/2026"
+    },
+    {
+     "url": "https://guide.michelin.com/en/ho-chi-minh/ho-chi-minh_2978179/restaurant/pho-mien-ga-ky-%C4%91ong",
+     "date": null,
+     "says": "14/5 Bis Kỳ Đồng, mở hằng ngày 5:30-22:30, chỉ nhận tiền mặt"
+    }
+   ],
+   "_unconfirmed": [
+    "cost"
+   ]
+  },
+  "ca-phe-vot-ba-lu": {
+   "address": "193 Phùng Hưng (trong chợ Phùng Hưng), Quận 5",
+   "hours": "06:00-18:00",
+   "open": [
+    6,
+    18
+   ],
+   "closedDays": [],
+   "cost": [
+    25,
+    30
+   ],
+   "tips": "Gửi xe ở đầu đường Phùng Hưng rồi đi bộ vào chợ. Muốn ngồi rộng rãi có tiệm Ba Lù mới ở góc Nguyễn Trãi - Châu Văn Liêm của người nhà.",
+   "src": "https://thanhnien.vn/ca-phe-vot-ba-lu-hon-70-nam-o-cho-lon-vi-sao-bong-co-them-tiem-moi-185260314134241594.htm",
+   "srcDate": "2026-03",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://thanhnien.vn/ca-phe-vot-ba-lu-hon-70-nam-o-cho-lon-vi-sao-bong-co-them-tiem-moi-185260314134241594.htm",
+     "date": "2026-03",
+     "says": "Quán trong chợ Phùng Hưng vẫn bán; gia đình mở thêm tiệm ở góc Nguyễn Trãi - Châu Văn Liêm, cà phê 25.000-35.000đ"
+    },
+    {
+     "url": "https://vietnamnet.vn/en/hcm-city-s-70-year-old-sock-filter-coffee-stall-keeps-brewing-memories-2472050.html",
+     "date": "2025-12",
+     "says": "Bán 6:00-18:00 hằng ngày, 25.000-30.000đ"
+    }
+   ]
+  },
+  "bun-rieu-yen": {
+   "address": "1346 Trường Sa, Tân Bình",
+   "hours": "06:00-18:00 (Chủ nhật tới 11:00)",
+   "open": [
+    6,
+    11
+   ],
+   "closedDays": [],
+   "cost": null,
+   "area": "Tân Bình",
+   "tips": "Chủ nhật chỉ bán tới 11h. Từ khi lên Michelin quán đông hơn, nên đi lệch giờ trưa. Xem trước lối rẽ vào đường Trường Sa.",
+   "src": "https://news.tuoitre.vn/whats-inside-michelin-guides-only-bib-gourmand-bun-rieu-in-ho-chi-minh-city-103260611143529908.htm",
+   "srcDate": "2026-06",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://guide.michelin.com/us/en/ho-chi-minh/ho-chi-minh_2978179/restaurant/bun-rieu-yen",
+     "date": null,
+     "says": "1346 Trường Sa, phường Tân Sơn Hoà; thứ 2-7 mở 6:00-18:00, CN 6:00-11:00"
+    },
+    {
+     "url": "https://news.tuoitre.vn/whats-inside-michelin-guides-only-bib-gourmand-bun-rieu-in-ho-chi-minh-city-103260611143529908.htm",
+     "date": "2026-06",
+     "says": "Quán góc đường nhìn ra kênh Nhiêu Lộc, khu Ông Tạ (Tân Bình cũ), vào Bib Gourmand 2026"
+    }
+   ],
+   "_conflicts": "Số nhà 1346 (Michelin) hay 1348 (mia, riviu, Restaurant Guru): cùng một góc quán.",
+   "_unconfirmed": [
+    "cost"
+   ]
+  },
+  "bo-to-cu-chi": {
+   "address": "Quốc lộ 22, đoạn Tân Thông Hội - thị trấn Củ Chi, Củ Chi",
+   "hours": "Khoảng 08:00-21:00",
+   "open": [
+    8,
+    21
+   ],
+   "closedDays": [],
+   "cost": null,
+   "src": "https://mia.vn/cam-nang-du-lich/top-quan-bo-to-cu-chi-15071",
+   "srcDate": "2025-09",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/top-quan-bo-to-cu-chi-15071",
+     "date": "2025-09",
+     "says": "Liệt kê Hồng Đào (171 QL22, 8:00-22:30) và Xuân Đào (KP2, QL22, 7:00-21:00)"
+    },
+    {
+     "url": "https://botohongdao.com/lien-he/",
+     "date": null,
+     "says": "Bò Tơ Hồng Đào, 171 QL22, Tân Thông Hội, mở cả tuần 8:00-21:00"
+    }
+   ],
+   "_conflicts": "Đây là cả dãy quán, không phải một cơ sở; chỉ đối chiếu được Hồng Đào và Xuân Đào.",
+   "_unconfirmed": [
+    "cost"
+   ]
+  },
+  "blank-lounge-landmark-81": {
+   "address": "Tầng 75-76, Landmark 81, 208 Nguyễn Hữu Cảnh, Bình Thạnh",
+   "hours": "09:30-23:30",
+   "open": [
+    9.5,
+    23.5
+   ],
+   "closedDays": [],
+   "cost": null,
+   "src": "https://wanderlog.com/place/details/474712",
+   "srcDate": "2026-10",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://blank-lounge.com/visit-us",
+     "date": null,
+     "says": "Trang chính thức: 208 Nguyễn Hữu Cảnh, tầng 75-76, mở cả tuần 9:30-0:00, gọi món lần cuối 23:30"
+    },
+    {
+     "url": "https://wanderlog.com/place/details/474712",
+     "date": "2026-10",
+     "says": "Đang hoạt động, đánh giá đến 10/2026, giờ 9:30-23:30"
+    },
+    {
+     "url": "https://www.therooftopguide.com/rooftop-bars-in-ho-chi-minh/blank-lounge",
+     "date": "2026-06",
+     "says": "Cập nhật 06/2026, mở hằng ngày, không có thông báo đóng cửa"
+    }
+   ],
+   "_unconfirmed": [
+    "cost"
+   ]
+  },
+  "pho-dem-cho-lon-binh-tay": {
+   "address": "Quanh chợ Bình Tây: Tháp Mười, Nguyễn Hữu Thận, Lê Tấn Kế, Trần Bình, Quận 6",
+   "hours": "18:00-24:00",
+   "open": [
+    18,
+    24
+   ],
+   "closedDays": [],
+   "cost": null,
+   "src": "https://vtv.vn/cho-binh-tay-diem-hen-dem-cua-thanh-pho-ho-chi-minh-100260621234349091.htm",
+   "srcDate": "2026-06",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://vtv.vn/cho-binh-tay-diem-hen-dem-cua-thanh-pho-ho-chi-minh-100260621234349091.htm",
+     "date": "2026-06",
+     "says": "Phố đêm đang hoạt động quanh chợ Bình Tây từ 18 giờ"
+    },
+    {
+     "url": "https://tuoitre.vn/tp-hcm-ra-mat-pho-dem-cho-lon-hoat-dong-tu-18g-den-0g-20260424212133604.htm",
+     "date": "2026-04",
+     "says": "38 gian ẩm thực, 18h-0h, giữ xe ở Trần Bình và Lê Tấn Kế"
+    }
+   ],
+   "_unconfirmed": [
+    "cost"
+   ]
+  },
+  "san-khau-kich-idecaf": {
+   "address": "28 Lê Thánh Tôn, Quận 1",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "src": "https://baomoi.com/idecaf-ra-mat-lang-vo-tac-hai-kich-duyen-dang-dam-mau-sac-dan-gian-c54301358.epi",
+   "srcDate": "2026-01",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://baovanhoa.vn/nghe-thuat/idecaf-cong-dien-vo-kich-hon-ai-nay-giu-170986.html",
+     "date": "2025-09",
+     "says": "Vở mới diễn tại Nhà hát kịch Idecaf, 28 Lê Thánh Tôn"
+    },
+    {
+     "url": "https://baomoi.com/idecaf-ra-mat-lang-vo-tac-hai-kich-duyen-dang-dam-mau-sac-dan-gian-c54301358.epi",
+     "date": "2026-01",
+     "says": "Idecaf ra mắt vở mới Làng vô tặc"
+    },
+    {
+     "url": "https://ticketbox.vn/kich-idecaf-tam-cam-dai-chien-89239",
+     "date": null,
+     "says": "Trang bán vé ghi địa điểm số 28 Lê Thánh Tôn"
+    }
+   ],
+   "_conflicts": "Kết quả tìm kiếm cho thấy có suất diễn trong tháng 12/2026 nhưng trang mở ra không hiện ngày."
+  },
+  "swin-pickleball-quan-7": {
+   "address": "555 Trần Xuân Soạn, Tân Hưng, Quận 7",
+   "hours": "06:00-23:00",
+   "open": [
+    6,
+    23
+   ],
+   "closedDays": null,
+   "cost": null,
+   "src": "https://treemvietnam.net.vn/nhung-khoanh-khac-hap-dan-tren-san-dau-cua-cac-van-dong-vien-tai-giai-pickleball-tap-chi-tre-em-viet-nam-lan-i-2026-d10102.html",
+   "srcDate": "2026-09",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://treemvietnam.net.vn/nhung-khoanh-khac-hap-dan-tren-san-dau-cua-cac-van-dong-vien-tai-giai-pickleball-tap-chi-tre-em-viet-nam-lan-i-2026-d10102.html",
+     "date": "2026-09",
+     "says": "Giải đấu ngày 27/9/2026 tại SWIN Premium, 555 Trần Xuân Soạn"
+    },
+    {
+     "url": "https://sportup.vn/vi/venues/149ea210-a455-5538-a1d2-9da0711bb63d",
+     "date": null,
+     "says": "Swin Pickleball Quận 7, 555/1 Trần Xuân Soạn, giờ mở 06:00-23:00"
+    }
+   ],
+   "_conflicts": "Số nhà 555 hay 555/1. Giờ chỉ từ một trang đặt sân.",
+   "_unconfirmed": [
+    "cost"
+   ]
+  }
+ },
+ "drop": {
+  "zen-tea-an-yen": "không xác minh nổi còn mở (nguồn mới nhất: 2026-11). Số hẻm cũ 236/43/13 có vẻ sai. Kết quả tìm kiếm nói fanpage có thông báo tạm ngưng và Foody lâu không có tương tác, nhưng không mở đọc được nên chưa kiểm chứng.",
+  "tiem-ca-phe-linh": "không xác minh nổi còn mở (nguồn mới nhất: 2025-12). Chỉ có một bài tổng hợp. Có video TikTok không rõ năm nói quán đã đóng trong năm đó (chỉ đọc qua tóm tắt tìm kiếm). Giờ: mia ghi 24/24, Foody ghi 7:00-24:00.",
+  "khu-du-lich-sinh-thai-binh-my": "closed: Là tạm ngưng chứ không tuyên bố đóng hẳn; các bài tổng hợp vẫn ghi giờ cũ.",
+  "rin-rin-park": "có đánh giá 2025 báo đã đóng cửa, không có bằng chứng mới là đang mở",
+  "chao-vit-thanh-da": "nằm trong vùng giải toả Thanh Đa, hạn bàn giao 31/10/2026, không có bằng chứng sau đó"
+ }
+}

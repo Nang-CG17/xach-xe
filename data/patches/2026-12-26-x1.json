@@ -1,0 +1,650 @@
+{
+ "date": "2026-12-26",
+ "note": "Xác minh địa điểm (lô x1)",
+ "places": {
+  "vuon-quoc-gia-nam-cat-tien": {
+   "address": "Xã Nam Cát Tiên, Tân Phú",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    60,
+    60
+   ],
+   "tips": "Cách Sài Gòn 150-170 km, nên ngủ lại 1 đêm. Vé 60k gồm phà; cắm trại ở khu trung tâm 100k/người, lều tự mang hoặc thuê. Mùa khô (tháng 11-5) dễ đi nhất.",
+   "src": "https://vnexpress.net/vuon-quoc-gia-cat-tien-mien-ve-tham-quan-bau-sau-trong-mot-tuan-5145978.html",
+   "srcDate": "2026-11",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://vnexpress.net/vuon-quoc-gia-cat-tien-mien-ve-tham-quan-bau-sau-trong-mot-tuan-5145978.html",
+     "date": "2026-11",
+     "says": "Vườn vẫn đón khách ở Trung tâm Du khách; từ 27/10/2026 chuyển về TP Đồng Nai quản lý."
+    },
+    {
+     "url": "https://cattiennationalpark.com.vn/wp-content/uploads/2024/06/bang-gia-khach-noi-dia-2025.pdf",
+     "date": "2024-06",
+     "says": "Bảng giá chính thức: vé vào vườn người lớn 60k gồm phà khứ hồi; cắm trại 100k/người/đêm tại khu quy định ở trung tâm."
+    },
+    {
+     "url": "https://vnexpress.net/cam-nang-du-lich-vuon-quoc-gia-cat-tien-4775984.html",
+     "date": "2026-05",
+     "says": "Diện tích hơn 70.000 ha; có tour xem thú đêm; cách TP.HCM khoảng 170 km; mùa khô tháng 11-5 dễ đi."
+    }
+   ],
+   "_unconfirmed": [
+    "hours"
+   ]
+  },
+  "dinh-langbiang": {
+   "address": "305 đường Langbiang, thị trấn Lạc Dương",
+   "hours": "07:30-17:00",
+   "open": [
+    7.5,
+    17
+   ],
+   "closedDays": [],
+   "cost": [
+    50,
+    50
+   ],
+   "tips": "Vé cổng 50k, xe jeep lên đồi Radar thêm khoảng 120k/người. Đi sớm cho trời trong, mang áo gió, giày bám. Gửi xe máy ở chân núi. Đừng nhầm với khu vui chơi Langbiang Land gần đó.",
+   "src": "https://merperle.vn/vi/properties/merperle-dalat-hotel/articles/chon-diem-tham-quan-da-lat-theo-khu-vuc",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://dalattourist.com.vn/diem-den/khu-du-lich-langbiang",
+     "date": "2025-07",
+     "says": "Trang đơn vị quản lý: 305 Langbiang, vé cổng 50k người lớn, giờ 7h30-17h00."
+    },
+    {
+     "url": "https://merperle.vn/vi/properties/merperle-dalat-hotel/articles/chon-diem-tham-quan-da-lat-theo-khu-vuc",
+     "date": "2026-12",
+     "says": "Langbiang vé 50k, xe lên đỉnh Radar 120k, 07:30-17:00 (kiểm tra 10/2026)."
+    },
+    {
+     "url": "https://hoadalattravel.vn/dia-diem-du-lich/langbiang-da-lat/",
+     "date": "2026-11",
+     "says": "Mở hằng ngày; vé 50k, jeep khứ hồi 120k đủ 5-6 khách mới chạy; đông ở quầy jeep 8h30-10h30."
+    }
+   ],
+   "_conflicts": "Một nguồn ghi giờ 07:00-17:00. Langbiang Land (93A Bidoup, tư nhân, vé 155k) là chỗ khác, dễ lẫn giá."
+  },
+  "ho-tuyen-lam": {
+   "address": "Khu du lịch hồ Tuyền Lâm, cách trung tâm khoảng 6-7 km về phía nam",
+   "hours": "Cả ngày",
+   "open": [
+    0,
+    24
+   ],
+   "closedDays": [],
+   "cost": [
+    0,
+    0
+   ],
+   "tips": "Đường quanh hồ có đoạn dốc, cua khuất và nhiều ổ gà, chạy chậm. Chiều muộn sương xuống nhanh, lạnh.",
+   "_addressUnconfirmed": true,
+   "src": "https://www.vietnamtourism.com/vi/ho-tuyen-lam-o-da-lat-xem-gi-di-den-do-bang-cach-nao-va-co",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.vietnamtourism.com/vi/ho-tuyen-lam-o-da-lat-xem-gi-di-den-do-bang-cach-nao-va-co",
+     "date": "2026-12",
+     "says": "Cách trung tâm 5-7 km về phía nam; tính đến 12/2026 không thu phí vào hồ, vào mọi giờ; thuyền, kayak, SUP tính riêng."
+    },
+    {
+     "url": "https://www.sggp.org.vn/lam-dong-duong-vao-ho-tuyen-lam-nhieu-o-ga-gay-mat-an-toan-post867426.html",
+     "date": "2026-08",
+     "says": "Đường trong khu du lịch hồ Tuyền Lâm xuống cấp, nhiều ổ gà."
+    }
+   ],
+   "_conflicts": "MerPerle (12/2026) ghi giờ 07:00-17:00, có lẽ là giờ khu dịch vụ."
+  },
+  "thac-datanla": {
+   "address": "Quốc lộ 20, đèo Prenn, Đà Lạt",
+   "hours": "07:30-16:30",
+   "open": [
+    7.5,
+    16.5
+   ],
+   "closedDays": [],
+   "cost": [
+    80,
+    80
+   ],
+   "tips": "Vé vào 80k, máng trượt mua riêng khoảng 110-250k. Cuối tuần xếp hàng lâu nên đi buổi sáng; trò mạo hiểm ngừng nhận sớm. Tiện ghé khi lên hoặc xuống đèo Prenn.",
+   "src": "https://merperle.vn/vi/properties/merperle-dalat-hotel/articles/thac-datanla-da-lat",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://dalattourist.com.vn/diem-den/khu-du-lich-langbiang",
+     "date": "2026-07",
+     "says": "Dữ liệu trong trang Dalattourist (mục Khu du lịch Datanla, nằm trong mã nguồn trang): QL20 đèo Prenn, vé người lớn 80k, trẻ em 50k, giờ 7h30-16h30."
+    },
+    {
+     "url": "https://merperle.vn/vi/properties/merperle-dalat-hotel/articles/thac-datanla-da-lat",
+     "date": "2026-12",
+     "says": "QL20 đèo Prenn; vé Thác 1 80k; xe trượt mua riêng 110-250k; ngừng nhận khách sau 16h30, zipline đóng nhận 15h30."
+    },
+    {
+     "url": "https://newlifetravel.vn/thac-datanla-da-lat/",
+     "date": "2026-11",
+     "says": "Mở 07:30-16:30 hằng ngày; cách trung tâm khoảng 5 km."
+    }
+   ]
+  },
+  "doi-che-cau-dat": {
+   "address": "Xã Xuân Trường, cách trung tâm Đà Lạt khoảng 25 km",
+   "hours": "Đồi chè ra vào tự do; khu dịch vụ khoảng 07:00-17:00",
+   "open": [
+    0,
+    24
+   ],
+   "closedDays": [],
+   "cost": [
+    0,
+    0
+   ],
+   "tips": "Săn mây thì rời trung tâm khoảng 4h30; đường tối và lạnh, mặc ấm, đi chậm. Vào đồi chè miễn phí, cầu gỗ săn mây, quán nước thu riêng.",
+   "_addressUnconfirmed": true,
+   "src": "https://hoadalattravel.vn/dia-diem-du-lich/doi-che-cau-dat-da-lat/",
+   "srcDate": "2026-11",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://hoadalattravel.vn/dia-diem-du-lich/doi-che-cau-dat-da-lat/",
+     "date": "2026-11",
+     "says": "Cách trung tâm 23-25 km, miễn phí vào đồi chè; 07:00-17:30 hằng ngày, khu săn mây đón từ 04:30-05:00; dịch vụ riêng 50-120k."
+    },
+    {
+     "url": "https://travel.com.vn/tin-tuc-du-lich/doi-che-cau-dat-da-lat-dia-diem-du-lich-san-may-v17339.aspx",
+     "date": "2026-09",
+     "says": "Khu đồi chè và điện gió ra vào tự do 24/7, có thể đến từ 04:30-05:00."
+    }
+   ],
+   "_conflicts": "Giờ mở khác nhau giữa các nguồn (07:00-17:30, 07:30-17:00, tự do 24/7)."
+  },
+  "ga-da-lat": {
+   "address": "1 Quang Trung, Đà Lạt",
+   "hours": "07:00-17:00",
+   "open": [
+    7,
+    17
+   ],
+   "closedDays": [],
+   "cost": [
+    50,
+    50
+   ],
+   "tips": "Vé vào ga 50k, mua vé tàu đi Trại Mát thì khỏi mua vé vào. Muốn đi tàu nên tới trước chuyến sáng khoảng 9h55 và xem lại giờ ở quầy.",
+   "src": "https://merperle.vn/vi/properties/merperle-dalat-hotel/articles/ga-da-lat",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://merperle.vn/vi/properties/merperle-dalat-hotel/articles/ga-da-lat",
+     "date": "2026-12",
+     "says": "Vé vào ga 50k (có vé tàu thì miễn); mở 06:00-18:00, khung đón khách phổ biến 07:00-17:00; tàu DL3 đi Trại Mát 09:55 hằng ngày; còn trưng bày đầu máy hơi nước."
+    },
+    {
+     "url": "https://thanhnien.vn/ga-xe-lua-da-lat-va-duong-ray-duoc-sua-chua-sau-hon-30-nam-khai-thac-185260618115707845.htm",
+     "date": "2026-06",
+     "says": "Sửa đường ray Đà Lạt - Trại Mát từ 4/2026; ga vẫn đón khách trong lúc sửa."
+    },
+    {
+     "url": "https://vetauhoa.vn/ga-da-lat.html",
+     "date": "2026-08",
+     "says": "Địa chỉ số 1 Quang Trung."
+    }
+   ],
+   "_conflicts": "Có nguồn ghi mở 06:00-18:00. Giá vé tàu mỗi nguồn một khác (từ 70-80k/lượt)."
+  },
+  "quang-truong-lam-vien": {
+   "address": "Đường Trần Quốc Toản, Đà Lạt",
+   "hours": "07:00-22:00 (dạo hồ cả ngày)",
+   "open": [
+    7,
+    22
+   ],
+   "closedDays": null,
+   "cost": [
+    0,
+    0
+   ],
+   "tips": "Tối cuối tuần rất đông; dịp Festival Hoa cuối 2026 quảng trường có nhiều chương trình, dễ kẹt xe. Gửi xe quanh quảng trường rồi đi bộ ven hồ.",
+   "src": "https://baovanhoa.vn/da-lat-vao-mua-le-hoi-hoa-hon-40-su-kien-them-nhieu-trai-nghiem-moi.html",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://baovanhoa.vn/da-lat-vao-mua-le-hoi-hoa-hon-40-su-kien-them-nhieu-trai-nghiem-moi.html",
+     "date": "2026-12",
+     "says": "Quảng trường Lâm Viên là nơi khai mạc và tổ chức nhiều chương trình Festival Hoa Đà Lạt 2026."
+    },
+    {
+     "url": "https://merperle.vn/vi/properties/merperle-dalat-hotel/articles/chon-diem-tham-quan-da-lat-theo-khu-vuc",
+     "date": "2026-12",
+     "says": "Quảng trường Lâm Viên miễn phí, 07:00-22:00; hồ Xuân Hương cả ngày."
+    },
+    {
+     "url": "https://vinwonders.com/vi/wonderpedia/news/quang-truong-da-lat/",
+     "date": null,
+     "says": "Nằm bên hồ Xuân Hương, có công trình hoa dã quỳ và nụ atiso kính màu."
+    }
+   ],
+   "_conflicts": "Dữ liệu cũ ghi mở cả ngày; nguồn đọc được ghi 07:00-22:00."
+  },
+  "cho-dem-da-lat": {
+   "address": "Đường Nguyễn Thị Minh Khai, trước chợ Đà Lạt",
+   "hours": "Từ khoảng 17:00 đến khuya",
+   "open": [
+    17,
+    22
+   ],
+   "closedDays": null,
+   "cost": [
+    10,
+    45
+   ],
+   "tips": "Đông nhất 19h-22h. Gửi xe ở các bãi quanh chợ (10-20k) rồi đi bộ. Giá mỗi món khoảng 10-45k, hỏi giá trước khi ăn và mua.",
+   "src": "https://merperle.vn/vi/properties/merperle-dalat-hotel/articles/cho-dem-da-lat",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://merperle.vn/vi/properties/merperle-dalat-hotel/articles/cho-dem-da-lat",
+     "date": "2026-12",
+     "says": "Đường Nguyễn Thị Minh Khai trước chợ; dựng hàng từ 17:00, đông 19-22h, vài quầy bán tới 3-5h; món ăn 10-45k; gửi xe máy 10-20k."
+    },
+    {
+     "url": "https://lamdongtours.com/dia-diem-du-lich-da-lat/du-lich-van-hoa/cho-dem-da-lat/",
+     "date": "2026-07",
+     "says": "Một số hàng bán khuya; gửi xe máy khoảng 10k."
+    }
+   ],
+   "_conflicts": "Cost là giá một món; ăn vài món sẽ cao hơn."
+  },
+  "lau-ga-la-e-tao-ngo": {
+   "address": "5 đường 3 Tháng 4, Đà Lạt",
+   "hours": "10:00-21:00",
+   "open": [
+    10,
+    21
+   ],
+   "closedDays": null,
+   "cost": [
+    80,
+    150
+   ],
+   "tips": "Nhiều quán trùng tên, nhập đúng số 5 đường 3 Tháng 4. Một nồi nhỏ khoảng 200-250k cho 2-3 người. Tối cuối tuần đông, nên đi sớm.",
+   "src": "https://hoadalattravel.vn/mon-ngon-da-lat/quan-lau-ga-la-e-da-lat-ngon-re/",
+   "srcDate": "2026-11",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://hoadalattravel.vn/mon-ngon-da-lat/quan-lau-ga-la-e-da-lat-ngon-re/",
+     "date": "2026-11",
+     "says": "Tao Ngộ: CN1 số 5 đường 3/4, CN2 30 Bùi Thị Xuân; giá tham khảo 150-250k; tối đông."
+    },
+    {
+     "url": "https://agotourist.com/lau-ga-la-e-tao-ngo-da-lat/",
+     "date": "2026-10",
+     "says": "Địa chỉ 05 Ba Tháng Tư, mở 10:00-21:00; cảnh báo nhiều quán nhái tên."
+    },
+    {
+     "url": "https://laugataongo10bis3-4dalat.com/",
+     "date": null,
+     "says": "Một quán khác tự nhận là quán gốc ở 10 Bis đường 3/4, 8:00-22:00; lẩu nhỏ 200-250k."
+    }
+   ],
+   "_conflicts": "10 Bis đường 3/4 cũng xưng là quán gốc; giờ mở khác nhau (8-22h, 10-21h). Cost là ước tính chia đầu người từ giá nồi."
+  },
+  "chua-linh-quy-phap-an": {
+   "address": "Đồi 45, thôn 4, xã Lộc Thành, Bảo Lâm",
+   "hours": "Khoảng 04:00-18:00",
+   "open": [
+    4,
+    18
+   ],
+   "closedDays": null,
+   "cost": [
+    0,
+    0
+   ],
+   "area": "Bảo Lâm",
+   "tips": "Muốn săn mây thì có mặt trước 6h. Đường lên dốc gắt, tay lái yếu nên gửi ở bãi của chùa (tùy tâm) rồi đi bộ bậc thang. Ăn mặc kín đáo, giữ yên lặng.",
+   "src": "https://diadiembaoloc.net/dia-diem/linh-quy-phap-an/",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://diadiembaoloc.net/dia-diem/linh-quy-phap-an/",
+     "date": "2026-12",
+     "says": "Cập nhật 19/12/2026: đường đã đổ bê tông, xe máy lên tới cổng trời; bãi giữ xe của chùa trả tùy tâm; nên có mặt trước 6h."
+    },
+    {
+     "url": "https://hoadalattravel.vn/dia-diem-du-lich/chua-linh-quy-phap-an/",
+     "date": "2026-11",
+     "says": "Đồi 45, xã Lộc Thành, Bảo Lâm; 04:00-18:00; miễn phí."
+    },
+    {
+     "url": "https://lamdongtours.com/dia-diem-du-lich-da-lat/cong-trinh-ton-giao/linh-quy-phap-an/",
+     "date": "2026-08",
+     "says": "Thôn 4 xã Lộc Thành cũ, cách Bảo Lộc khoảng 20 km; không có vé niêm yết, chưa có giờ đón khách cố định."
+    }
+   ],
+   "_conflicts": "Giờ mở: một nguồn ghi 04:00-18:00, nguồn khác nói không niêm yết."
+  },
+  "thac-dambri": {
+   "address": "Thôn 14, xã Đamb'ri, Bảo Lộc",
+   "hours": "07:30-16:30",
+   "open": [
+    7.5,
+    16.5
+   ],
+   "closedDays": null,
+   "cost": [
+    250,
+    270
+   ],
+   "desc": "Một trong những thác cao và hùng vĩ nhất Lâm Đồng, nằm giữa rừng già. Khu du lịch có thang máy xuống thác, xe trượt máng xuyên rừng và nhiều trò ngoài trời.",
+   "tips": "Vé trọn gói khoảng 250k, gửi xe máy 10k. Cuối tuần máng trượt, thang máy phải chờ nên đi sớm. Mùa mưa thác đẹp nhưng trơn, mang giày bám và áo mưa.",
+   "src": "https://diadiembaoloc.net/dia-diem/thac-dambri/",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://diadiembaoloc.net/dia-diem/thac-dambri/",
+     "date": "2026-12",
+     "says": "Cập nhật 23/12/2026: vé trọn gói 250k gồm máng trượt, thang máy, khu vui chơi; khách tháng 10 báo 270k; gửi xe máy 10k; vài hạng mục xuống cấp."
+    },
+    {
+     "url": "https://hoadalattravel.vn/dia-diem-du-lich/thac-dambri/",
+     "date": "2026-11",
+     "says": "Thôn 14, xã Đamb'ri; giờ 07:30-16:30; có máng trượt Alpine Coaster."
+    },
+    {
+     "url": "http://dambri.com.vn/vi/tin-tuc/tin-tuc-damb-ri/sieu-uu-dai-happy-combo-mua-thap-diem-2026-tai-damb-ri-440.html",
+     "date": "2026-03",
+     "says": "Trang chính thức: combo mùa thấp điểm 2026 gồm vé, trò chơi, suất ăn 300k người lớn, không áp dụng lễ Tết."
+    }
+   ],
+   "_conflicts": "Có nguồn ghi vé 200k, giờ 07:00-17:00."
+  },
+  "tu-vien-bat-nha": {
+   "address": "511 Lý Thái Tổ, xã Đamb'ri, Bảo Lộc",
+   "hours": "09:00-17:00",
+   "open": [
+    9,
+    17
+   ],
+   "closedDays": null,
+   "cost": [
+    0,
+    0
+   ],
+   "desc": "Tu viện nằm giữa đồi chè và rừng thông, không gian tĩnh lặng, có hàng phượng vàng nở rực vào mùa hoa. Tiện ghé cùng chuyến đi thác Đamb'ri.",
+   "tips": "Phượng vàng thường nở khoảng tháng 12 đến tháng 4. Tiện ghé khi đi thác Đamb'ri. Ăn mặc kín đáo, đi nhẹ nói khẽ.",
+   "src": "https://diadiembaoloc.net/dia-diem/tu-vien-bat-nha/",
+   "srcDate": "2026-11",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://diadiembaoloc.net/dia-diem/tu-vien-bat-nha/",
+     "date": "2026-11",
+     "says": "Có clip chụp ngày 19/11/2026; xã Đamb'ri, cách thác Đamb'ri khoảng 2 km, trên đường đi thác; hàng phượng vàng nở (ghi nhận 9/1/2026)."
+    },
+    {
+     "url": "https://ticotravel.com.vn/tu-vien-bat-nha/",
+     "date": "2025-05",
+     "says": "511 Lý Thái Tổ, xã Đamb'ri; 09:00-17:00; miễn phí."
+    }
+   ]
+  },
+  "pho-kho-bao-loc": {
+   "address": "74 Lê Hồng Phong (Nam Hưng Ký), Bảo Lộc",
+   "hours": "Sáng, khoảng 06:00-11:00",
+   "open": [
+    6,
+    11
+   ],
+   "closedDays": null,
+   "cost": [
+    35,
+    60
+   ],
+   "desc": "Món đặc trưng của Bảo Lộc: một tô phở trộn khô kèm một tô nước dùng riêng. Các quán được nhắc nhiều: Nam Hưng Ký, Duy Ký (đường Lê Hồng Phong) và Hào Ký (đường Nguyễn Công Trứ).",
+   "tips": "Hợp ăn sáng sau buổi săn mây. Nam Hưng Ký 74 và Duy Ký 82 Lê Hồng Phong; Hào Ký nằm ở đường Nguyễn Công Trứ, không phải Lê Hồng Phong.",
+   "src": "https://travel.com.vn/kinh-nghiem-du-lich/du-lich-bao-loc.aspx",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://travel.com.vn/kinh-nghiem-du-lich/du-lich-bao-loc.aspx",
+     "date": "2026-12",
+     "says": "Nam Hưng Ký ở 74 Lê Hồng Phong vẫn đang phục vụ; Hào Ký ở 125 Nguyễn Công Trứ."
+    },
+    {
+     "url": "https://nhatquanghotel.com/pho-kho-bao-loc/",
+     "date": "2024-06",
+     "says": "Nam Hưng Ký 74 Lê Hồng Phong 6:00-11:00, 25-35k; Duy Ký 82 Lê Hồng Phong 6:00-12:00, 35-50k."
+    },
+    {
+     "url": "https://diadiembaoloc.net/dia-diem/pho-kho-hao-ky/",
+     "date": "2026-09",
+     "says": "Hào Ký: tô 50-70k, bán 6h-14h và 16h-21h."
+    }
+   ],
+   "_conflicts": "Giá và giờ mỗi nguồn một khác (Nam Hưng Ký 25-35k hoặc 50-60k). Duy Ký chưa có nguồn 2025-2026."
+  },
+  "ho-ta-dung-diem-ngam": {
+   "address": "Dọc QL28, xã Đắk Som (các homestay nhìn xuống hồ)",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    50,
+    50
+   ],
+   "tips": "Điểm ngắm đẹp nằm trong homestay, vé khoảng 50k. Từ Sài Gòn đi ngả Gia Nghĩa. Ngả Đà Lạt, Lâm Hà trên QL28 đang cấm do sụt lún, hỏi lại trước khi đi.",
+   "src": "https://vov.vn/xa-hoi/lam-dong-quoc-lo-28-sut-lun-nguy-co-dut-gay-cam-phuong-tien-luu-thong-post1345824.vov",
+   "srcDate": "2026-10",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://dulichcheckin.com/khu-du-lich-ta-dung/",
+     "date": "2026-01",
+     "says": "Tà Đùng Topview (Nhà chú Đông) vé khoảng 50k kèm nước hoặc trừ vào tiền ăn; ở lại thì miễn."
+    },
+    {
+     "url": "https://wikidulich.com/ho-ta-dung-dak-nong.html",
+     "date": "2026-09",
+     "says": "Hồ thuộc khu Đắk Som; vé vào 50k; Topview là chỗ ngắm toàn cảnh."
+    },
+    {
+     "url": "https://vov.vn/xa-hoi/lam-dong-quoc-lo-28-sut-lun-nguy-co-dut-gay-cam-phuong-tien-luu-thong-post1345824.vov",
+     "date": "2026-10",
+     "says": "QL28 cấm xe tại Km136+800 (xã Phúc Thọ Lâm Hà, giáp Tà Đùng) từ 30/10/2026 đến khi có thông báo mới."
+    }
+   ],
+   "_conflicts": "QL28 dự kiến thông đường tạm trước 1/1/2027 (theo tóm tắt tìm kiếm, chưa mở được bài gốc).",
+   "_unconfirmed": [
+    "hours"
+   ]
+  },
+  "di-thuyen-ho-ta-dung": {
+   "address": "Bến thuyền hồ Tà Đùng, xã Đắk Som",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    100,
+    150
+   ],
+   "tips": "Ghép thuyền khoảng 100-150k/người, thỏa thuận giá trước. Luôn mặc áo phao, chỉ đi khi trời yên. Từ Sài Gòn đi ngả Gia Nghĩa vì QL28 phía Lâm Hà đang cấm.",
+   "src": "https://wikidulich.com/ho-ta-dung-dak-nong.html",
+   "srcDate": "2026-09",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://dulichcheckin.com/khu-du-lich-ta-dung/",
+     "date": "2026-01",
+     "says": "Bến thuyền Tà Đùng: ghép thuyền 100-120k/người, bao thuyền khoảng 1,5 triệu, đi chừng 1 giờ; có cho thuê kayak, ván đứng."
+    },
+    {
+     "url": "https://wikidulich.com/ho-ta-dung-dak-nong.html",
+     "date": "2026-09",
+     "says": "Đi thuyền ngắm đảo giá 150-300k/người; tránh mùa mưa."
+    }
+   ],
+   "_conflicts": "Giá thuyền: 100-120k hoặc 150-300k/người.",
+   "_unconfirmed": [
+    "hours"
+   ]
+  },
+  "bau-sau": {
+   "address": "Trong Vườn quốc gia Cát Tiên (đi xe của vườn một đoạn rồi đi bộ xuyên rừng)",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    250,
+    250
+   ],
+   "tips": "Gần trọn một ngày, đăng ký ở trung tâm du khách. Vé 250k, chưa gồm vé vườn, xe và hướng dẫn. Đi buổi sáng, mang vớ chống vắt, đủ nước; mùa mưa đường lầy.",
+   "_addressUnconfirmed": true,
+   "src": "https://vnexpress.net/vuon-quoc-gia-cat-tien-mien-ve-tham-quan-bau-sau-trong-mot-tuan-5145978.html",
+   "srcDate": "2026-11",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://vnexpress.net/vuon-quoc-gia-cat-tien-mien-ve-tham-quan-bau-sau-trong-mot-tuan-5145978.html",
+     "date": "2026-11",
+     "says": "Bàu Sấu cách trung tâm 14 km (9 km xe, 5 km đi bộ); vé 250k; miễn vé 23-29/11/2026."
+    },
+    {
+     "url": "https://cattiennationalpark.com.vn/wp-content/uploads/2024/06/bang-gia-khach-noi-dia-2025.pdf",
+     "date": "2024-06",
+     "says": "Vé 250k chưa gồm xe và hướng dẫn viên; ô tô nhóm 1-7 người 700k; xe đạp đi trước 10h; không được cắm trại ở Bàu Sấu."
+    },
+    {
+     "url": "https://vnexpress.net/ngu-dem-o-dam-day-ca-sau-4147123.html",
+     "date": "2020-08",
+     "says": "Tại Bàu Sấu có chèo thuyền ngắm cá sấu 150k/thuyền hai người."
+    }
+   ],
+   "_conflicts": "Bảng giá chính thức không ghi dịch vụ xuồng; nguồn nói có xuồng đã cũ (2020).",
+   "_unconfirmed": [
+    "hours"
+   ]
+  },
+  "xem-thu-dem-cat-tien": {
+   "address": "Trung tâm Vườn quốc gia Cát Tiên, Nam Cát Tiên, Tân Phú",
+   "hours": "Từ 18:30",
+   "open": [
+    18.5,
+    22
+   ],
+   "closedDays": [],
+   "cost": [
+    180,
+    300
+   ],
+   "tips": "Đặt trước, có mặt sớm 10 phút. Giá 180k/người nếu đủ 4 khách, ít người thì đắt hơn (tới 900k đi một mình), chưa gồm vé vườn 60k. Lễ Tết tăng 20%.",
+   "src": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/vuon-quoc-gia-cat-tien",
+   "srcDate": "2026-10",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://cattiennationalpark.com.vn/wp-content/uploads/2024/06/bang-gia-khach-noi-dia-2025.pdf",
+     "date": "2024-06",
+     "says": "Giá chính thức theo người: 180k (từ 4 khách), 300k (3), 500k (2), 900k (1), chưa gồm vé vườn; đặt và chuyển khoản trước, trễ 5 phút là hủy."
+    },
+    {
+     "url": "https://vnexpress.net/cam-nang-du-lich-vuon-quoc-gia-cat-tien-4775984.html",
+     "date": "2026-05",
+     "says": "Khởi hành từ 18h30, đi xe khoảng một giờ, đăng ký sớm vì có hạn."
+    },
+    {
+     "url": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/vuon-quoc-gia-cat-tien",
+     "date": "2026-10",
+     "says": "Chạy khoảng 19h hằng ngày."
+    }
+   ],
+   "_conflicts": "VnExpress ghi giá 150-200k (1 khách 500k), thấp hơn bảng chính thức."
+  },
+  "thac-ben-cu-cay-tung": {
+   "address": "Tuyến đi bộ, đạp xe từ khu trung tâm Vườn quốc gia Cát Tiên",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    60,
+    60
+   ],
+   "name": "Ghềnh Bến Cự - cây Tung cổ thụ",
+   "tips": "Hợp buổi chiều ngày đầu. Đạp xe hoặc đi bộ tự do được; đi ô tô của vườn thì khoảng 550k/nhóm 1-7 người. Đi giày kín, mang nước.",
+   "_addressUnconfirmed": true,
+   "src": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/vuon-quoc-gia-cat-tien",
+   "srcDate": "2026-10",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://cattiennationalpark.com.vn/wp-content/uploads/2024/06/bang-gia-khach-noi-dia-2025.pdf",
+     "date": "2024-06",
+     "says": "Tuyến cây Tung - cây Gõ - ghềnh Bến Cự khoảng 3 km, 1 giờ; đi ô tô theo nhóm 550k, hoặc xe đạp."
+    },
+    {
+     "url": "https://vnexpress.net/cam-nang-du-lich-vuon-quoc-gia-cat-tien-4775984.html",
+     "date": "2026-05",
+     "says": "Có cây Tung 400 tuổi và ghềnh Bến Cự trong các tuyến tham quan; vé vườn 60k."
+    },
+    {
+     "url": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/vuon-quoc-gia-cat-tien",
+     "date": "2026-10",
+     "says": "Đường nhựa bằng phẳng, đạp xe từ bến phà tới cây Tung, ghềnh Bến Cự."
+    }
+   ],
+   "_unconfirmed": [
+    "hours"
+   ]
+  },
+  "dap-xe-xuyen-rung-cat-tien": {
+   "address": "Trung tâm du khách Vườn quốc gia Cát Tiên, Tân Phú",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    100,
+    150
+   ],
+   "tips": "Xe đạp 30k/giờ, 100k/buổi, 150k/ngày, chưa gồm vé vườn 60k. Mùa khô đường ráo, dễ đạp.",
+   "src": "https://vnexpress.net/cam-nang-du-lich-vuon-quoc-gia-cat-tien-4775984.html",
+   "srcDate": "2026-05",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://cattiennationalpark.com.vn/wp-content/uploads/2024/06/bang-gia-khach-noi-dia-2025.pdf",
+     "date": "2024-06",
+     "says": "Xe đạp 30k/giờ, 100k/buổi 4 tiếng, 150k/ngày tối đa 8 tiếng."
+    },
+    {
+     "url": "https://vnexpress.net/cam-nang-du-lich-vuon-quoc-gia-cat-tien-4775984.html",
+     "date": "2026-05",
+     "says": "Thuê xe đạp 30k/giờ hoặc 150k/ngày tại vườn."
+    }
+   ],
+   "_unconfirmed": [
+    "hours"
+   ]
+  }
+ },
+ "drop": {
+  "doi-che-tam-chau": "hai địa chỉ mâu thuẫn, không xác định được chỗ vào",
+  "thac-lieng-nung": "thác gần như hết nước theo hai nguồn, chưa có đường vào cho khách",
+  "dao-tien-cat-tien": "có nguồn 2026 báo đang đóng cửa, bảng giá vườn vẫn ghi có tour, không xác nhận được"
+ }
+}

@@ -10,6 +10,11 @@ describe('parseAddress', () => {
     expect(parseAddress('Số 2 Nguyễn Bỉnh Khiêm')).toEqual({ house: '2', num: 2, street: 'nguyen binh khiem' })
     expect(parseAddress('26-28 đường Hàm Nghi, Quận 1')?.num).toBe(26)
   })
+  test('bỏ qua tầng và tên toà nhà đứng trước', () => {
+    expect(parseAddress('Lầu 2, 9 Thái Văn Lung, Quận 1')).toMatchObject({ num: 9, street: 'thai van lung' })
+    expect(parseAddress('Tầng 5, khách sạn Rex, 141 Nguyễn Huệ, Quận 1')).toMatchObject({ num: 141 })
+    expect(parseAddress('Đường Vũ Tùng (cạnh 1 Vũ Tùng), Bình Thạnh')).toBeNull()
+  })
   test('không có số nhà thì null', () => {
     expect(parseAddress('Đường Nguyễn Văn Bình, Quận 1')).toBeNull()
     expect(parseAddress(null)).toBeNull()

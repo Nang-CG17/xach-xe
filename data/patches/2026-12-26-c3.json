@@ -1,0 +1,544 @@
+{
+ "date": "2026-12-26",
+ "note": "Xác minh địa điểm (lô c3)",
+ "places": {
+  "cho-ben-thanh-am-thuc": {
+   "address": "Chợ Bến Thành, đường Lê Lợi, Quận 1",
+   "hours": "Chợ ngày 06:00-18:00, chợ đêm quanh chợ 18:00-22:00",
+   "open": [
+    7,
+    18
+   ],
+   "closedDays": [],
+   "cost": [
+    55,
+    62
+   ],
+   "src": "https://mia.vn/cam-nang-du-lich/kham-pha-cho-ben-thanh-12521",
+   "srcDate": "2026-07",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/kham-pha-cho-ben-thanh-12521",
+     "date": "2026-07",
+     "says": "Chợ mở cả tuần: chợ ngày 6h-18h, chợ đêm 18h-22h; khu ăn uống có tô bún riêu 62.000đ, cháo lòng từ 55.000đ"
+    },
+    {
+     "url": "https://vinwonders.com/vi/wonderpedia/news/cho-ben-thanh-sai-gon/",
+     "date": null,
+     "says": "Chợ mở 7h-22h, ngành hàng ăn uống và tươi sống mở từ 4h sáng"
+    }
+   ],
+   "_conflicts": "Giờ đóng chợ ngày: MIA ghi 18h, VinWonders ghi chung 7h-22h. open lấy khung hẹp 7-18 cho các sạp ăn trong chợ."
+  },
+  "an-vat-cho-ba-chieu": {
+   "address": "Khu chợ Bà Chiểu (đường Vũ Tùng, Bùi Hữu Nghĩa), Bình Thạnh",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    30,
+    30
+   ],
+   "tips": "Xôi gà Bà Chiểu nằm khuất ở ngã tư Bùi Hữu Nghĩa - Vũ Tùng, không biển hiệu, chỉ mua mang đi. Đường quanh chợ đông giờ tan tầm, gửi xe ở bãi rồi đi bộ.",
+   "src": "https://tuoitre.vn/ghe-cho-ba-chieu-an-mien-mang-chao-ga-di-ai-10026111210105263.htm",
+   "srcDate": "2026-11",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://tuoitre.vn/ghe-cho-ba-chieu-an-mien-mang-chao-ga-di-ai-10026111210105263.htm",
+     "date": "2026-11",
+     "says": "Hàng miến măng, cháo gà dì Ái ở 33 Vũ Tùng, ngay khu chợ Bà Chiểu, vẫn bán"
+    },
+    {
+     "url": "https://tuoitre.vn/cho-ba-chieu-khoang-1-4-sap-ngung-kinh-doanh-ban-quan-ly-cho-len-ke-hoach-thay-doi-100260913172117204.htm",
+     "date": "2026-09",
+     "says": "Chợ vẫn hoạt động, khoảng 1/4 sạp nghỉ; ban quản lý tính cải tạo cơ sở vật chất từ nay tới cuối năm"
+    },
+    {
+     "url": "https://tuoitre.vn/quan-xoi-ga-ba-chieu-khong-co-cho-ngoi-lai-de-an-van-dong-khach-ba-chu-tot-bung-khong-ngo-20241107183149882.htm",
+     "date": "2024-11",
+     "says": "Xôi gà Bà Chiểu ở ngã tư Bùi Hữu Nghĩa - Vũ Tùng, không biển hiệu, không chỗ ngồi; phần xôi gà xá xíu 30.000đ (khách ghé 10/2022)"
+    }
+   ],
+   "_conflicts": "Số nhà 318/1 Bùi Hữu Nghĩa trong mẹo cũ không xác nhận được. Giá 30k là giá xôi năm 2022. Đầu 2026 phường dẹp lấn chiếm vỉa hè quanh chợ (Thanh Niên 27/01/2026).",
+   "_unconfirmed": [
+    "hours",
+    "open"
+   ]
+  },
+  "pho-am-thuc-nguoi-hoa-cho-lon": {
+   "address": "Khu Châu Văn Liêm - Nguyễn Trãi, Quận 5",
+   "hours": "Tuỳ quán, phần lớn trong khoảng 06:00-22:00",
+   "open": [
+    6,
+    22
+   ],
+   "closedDays": null,
+   "cost": [
+    50,
+    100
+   ],
+   "src": "https://muaban.net/blog/quan-an-nguoi-hoa-ngon-tai-phuong-cho-lon-600611/",
+   "srcDate": "2025-10",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://muaban.net/blog/quan-an-nguoi-hoa-ngon-tai-phuong-cho-lon-600611/",
+     "date": "2025-10",
+     "says": "Liệt kê các quán người Hoa trên Châu Văn Liêm, Nguyễn Trãi còn bán, giờ rải từ 6h đến 22h, nhiều quán nghỉ giữa buổi, giá khoảng 15.000-109.000đ/món"
+    },
+    {
+     "url": "https://vinwonders.com/vi/wonderpedia/news/pho-am-thuc-nguoi-hoa-quan-5/",
+     "date": null,
+     "says": "Mô tả phố ẩm thực người Hoa ở khu Chợ Lớn, các quán mở trong khoảng 6h-22h30"
+    }
+   ],
+   "_conflicts": "Đây là cả một khu, không có giờ chung; open chỉ là khung điển hình."
+  },
+  "pho-hoa-pasteur": {
+   "address": "260C Pasteur, Quận 3",
+   "hours": "06:00-22:30",
+   "open": [
+    6,
+    22.5
+   ],
+   "closedDays": [],
+   "cost": [
+    90,
+    105
+   ],
+   "src": "https://hdvlocal.com/blogs/du-lich/pho-hoa-pasteur",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://hdvlocal.com/blogs/du-lich/pho-hoa-pasteur",
+     "date": "2026-12",
+     "says": "260C Pasteur, mở hàng ngày 5h30-22h30 (có nguồn ghi 6h), tô khoảng 90.000-105.000đ"
+    },
+    {
+     "url": "https://vtcnews.vn/cam-100-000-dong-thuong-thuc-pho-hoa-pasteur-duoc-michelin-de-xuat-ar898474.html",
+     "date": "2024-09",
+     "says": "Bán 5h30-22h30, tô thường 90.000đ, tô đặc biệt 105.000đ"
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/pho-hoa-pasteur-sai-gon-16043",
+     "date": "2025-03",
+     "says": "Quán vẫn bán, mở 5h30-22h30"
+    }
+   ],
+   "_conflicts": "Giờ mở: 5h30 hay 6h tuỳ nguồn. MIA ghi 60C Pasteur, các nguồn khác ghi 260C."
+  },
+  "pho-le-nguyen-trai": {
+   "address": "413-415 Nguyễn Trãi, Quận 5",
+   "hours": "06:00-22:00",
+   "open": [
+    6,
+    22
+   ],
+   "closedDays": [],
+   "cost": [
+    80,
+    100
+   ],
+   "src": "https://misssaigontours.com/michelin-guide-ho-chi-minh-city/",
+   "srcDate": "2026-11",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://guide.michelin.com/en/ho-chi-minh/ho-chi-minh_2978179/restaurant/pho-le-district-5",
+     "date": null,
+     "says": "413-415 Nguyễn Trãi, mở cả tuần 6h-22h, mức giá rẻ nhất (₫), chỉ nhận tiền mặt"
+    },
+    {
+     "url": "https://misssaigontours.com/michelin-guide-ho-chi-minh-city/",
+     "date": "2026-11",
+     "says": "Phở Lệ ở phường An Đông giá khoảng 80.000-100.000đ một tô"
+    },
+    {
+     "url": "https://vnexpress.net/michelin-trao-sao-cho-11-nha-hang-viet-nam-5082062-p2.html",
+     "date": "2026-06",
+     "says": "Phở Lệ (An Đông) có trong danh sách Michelin 2026 công bố tháng 6/2026"
+    }
+   ],
+   "_conflicts": "MIA ghi bán tới 0h, Michelin ghi tới 22h (lấy Michelin). Không có nguồn về chuyện giữ xe miễn phí.",
+   "_unconfirmed": [
+    "tips"
+   ]
+  },
+  "com-tam-ba-ghien": {
+   "address": "84 Đặng Văn Ngữ, Phú Nhuận",
+   "hours": "Khoảng 09:00-20:30 (có nguồn ghi tới 21:30)",
+   "open": [
+    9,
+    20.5
+   ],
+   "closedDays": [],
+   "cost": [
+    75,
+    145
+   ],
+   "src": "https://mia.vn/cam-nang-du-lich/com-tam-ba-ghien-sai-gon-16039",
+   "srcDate": "2026-07",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/com-tam-ba-ghien-sai-gon-16039",
+     "date": "2026-07",
+     "says": "84 Đặng Văn Ngữ, mở 7h-20h30, phần ăn khoảng 75.000-145.000đ"
+    },
+    {
+     "url": "https://guide.michelin.com/en/ho-chi-minh/ho-chi-minh_2978179/restaurant/com-tam-ba-ghien",
+     "date": null,
+     "says": "Mở cả tuần 9h-21h30, chỉ nhận tiền mặt"
+    }
+   ],
+   "_conflicts": "Giờ: MIA 7h-20h30, Michelin 9h-21h30, Time Out 8h-20h30. open lấy phần chắc chắn 9-20h30."
+  },
+  "banh-mi-huynh-hoa": {
+   "address": "26 Lê Thị Riêng, Quận 1",
+   "hours": "06:00-22:00",
+   "open": [
+    6,
+    22
+   ],
+   "closedDays": null,
+   "cost": [
+    38,
+    78
+   ],
+   "src": "https://mia.vn/cam-nang-du-lich/banh-mi-huynh-hoa-20296",
+   "srcDate": "2026-04",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/banh-mi-huynh-hoa-20296",
+     "date": "2026-04",
+     "says": "Tiệm ở 26 Lê Thị Riêng, mở 6h-22h, bánh mì giá tham khảo 2026 từ 38.000 đến 78.000đ"
+    }
+   ],
+   "_conflicts": "Funliday ghi 11h-21h và nghỉ thứ 3, thứ 4 (chỉ thấy qua kết quả tìm kiếm, không mở trang)."
+  },
+  "banh-mi-hoa-ma": {
+   "address": "53 Cao Thắng, Quận 3",
+   "hours": "06:00-11:00",
+   "open": [
+    6,
+    11
+   ],
+   "closedDays": null,
+   "cost": [
+    42,
+    64
+   ],
+   "src": "https://mia.vn/cam-nang-du-lich/banh-mi-hoa-ma-21425",
+   "srcDate": "2026-09",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/banh-mi-hoa-ma-21425",
+     "date": "2026-09",
+     "says": "53 Cao Thắng, bán 6h-11h, có thể hết sớm; ổ khoảng 42.000đ, phần chảo 62.000-64.000đ"
+    }
+   ]
+  },
+  "banh-xeo-46a": {
+   "address": "46A Đinh Công Tráng, Tân Định, Quận 1",
+   "hours": "10:00-14:00, 16:00-21:00",
+   "open": [
+    10,
+    21
+   ],
+   "closedDays": [],
+   "cost": [
+    110,
+    180
+   ],
+   "tips": "Chỉ nhận tiền mặt, nghỉ giữa trưa. Bánh thường khoảng 110 nghìn, bánh đặc biệt 180 nghìn một cái, giá cao so với bánh xèo bình dân.",
+   "src": "https://vnexpress.net/michelin-trao-sao-cho-11-nha-hang-viet-nam-5082062-p2.html",
+   "srcDate": "2026-06",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://vnexpress.net/michelin-trao-sao-cho-11-nha-hang-viet-nam-5082062-p2.html",
+     "date": "2026-06",
+     "says": "Bánh xèo 46A có trong danh sách Michelin 2026 công bố tháng 6/2026"
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/banh-xeo-46a-dinh-cong-trang-18183",
+     "date": "2025-04",
+     "says": "46A Đinh Công Tráng, mở 10h-14h và 16h-21h, bánh thường 110.000đ, bánh đặc biệt 180.000đ"
+    },
+    {
+     "url": "https://guide.michelin.com/en/ho-chi-minh/ho-chi-minh_2978179/restaurant/banh-xeo-46a",
+     "date": null,
+     "says": "Mở cả tuần hai buổi 10h-13h50 và 16h-20h50, chỉ nhận tiền mặt"
+    }
+   ],
+   "_conflicts": "Michelin ghi địa chỉ số 46, quán và MIA ghi 46A."
+  },
+  "oc-dao-nguyen-trai": {
+   "address": "212B/D48 Nguyễn Trãi, Quận 1",
+   "hours": "11:00-22:00",
+   "open": [
+    11,
+    22
+   ],
+   "closedDays": [],
+   "cost": [
+    120,
+    250
+   ],
+   "tips": "Quán trong hẻm 212B, chỉ nhận tiền mặt. Mỗi món khoảng 60-110 nghìn, một người thường ăn hai món. Đừng nhầm với Ốc Đào 2 trên đường Vĩnh Khánh.",
+   "src": "https://vnexpress.net/michelin-trao-sao-cho-11-nha-hang-viet-nam-5082062-p2.html",
+   "srcDate": "2026-06",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://guide.michelin.com/en/ho-chi-minh/ho-chi-minh_2978179/restaurant/oc-%C4%91ao",
+     "date": null,
+     "says": "212B/D48 Nguyễn Trãi, mở cả tuần 11h-22h15, chỉ nhận tiền mặt, vẫn trong danh sách Michelin"
+    },
+    {
+     "url": "https://vnexpress.net/michelin-trao-sao-cho-11-nha-hang-viet-nam-5082062-p2.html",
+     "date": "2026-06",
+     "says": "Ốc Đào (Cầu Ông Lãnh) có trong danh sách Michelin 2026 công bố tháng 6/2026"
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/top-quan-oc-sai-gon-13895",
+     "date": "2025-01",
+     "says": "212B/D48 Nguyễn Trãi, mỗi món khoảng 60.000-110.000đ, mở 10h30-22h"
+    }
+   ],
+   "_conflicts": "Giờ đóng 22h hay 22h15. Trang Michelin không ghi ngày. MIA ghi thêm chi nhánh 132 Nguyễn Thái Học.",
+   "_unconfirmed": [
+    "tips"
+   ]
+  },
+  "che-hien-khanh": {
+   "address": "718 Nguyễn Đình Chiểu, Quận 3",
+   "hours": "09:00-12:30, 14:30-22:00",
+   "open": [
+    9,
+    22
+   ],
+   "closedDays": null,
+   "cost": [
+    17,
+    35
+   ],
+   "src": "https://quanche.vn/top-7-quan-che-lau-nam-nhat-tai-sai-gon/",
+   "srcDate": "2026-03",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://quanche.vn/top-7-quan-che-lau-nam-nhat-tai-sai-gon/",
+     "date": "2026-03",
+     "says": "Chè Hiển Khánh ở 718 Nguyễn Đình Chiểu, giá 20.000-35.000đ, mở từ 9h"
+    },
+    {
+     "url": "https://www.greensm.com/vn-vi/news/che-quan-3-ho-chi-minh",
+     "date": "2025-02",
+     "says": "718 Nguyễn Đình Chiểu, mở 9h-12h30 và 14h30-22h, giá khoảng 17.000-25.000đ"
+    },
+    {
+     "url": "https://top10tphcm.com/top-quan-an-ngon-o-quan-3-tp-ho-chi-minh-ban-nen-den",
+     "date": "2025-09",
+     "says": "Vẫn giới thiệu chè Hiển Khánh trong danh sách quán ngon Quận 3"
+    }
+   ],
+   "_conflicts": "Grab (không ghi ngày) ghi giờ 9h-21h. Bằng chứng mới đều là bài tổng hợp."
+  },
+  "thieu-ky-mi-gia": {
+   "address": "66/5 Lê Đại Hành, Quận 11",
+   "hours": "07:00-00:00",
+   "open": [
+    7,
+    24
+   ],
+   "closedDays": [],
+   "cost": null,
+   "src": "https://www.xanhsm.com/news/quan-mi-tau-ngon-o-sai-gon",
+   "srcDate": "2025-02",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/thieu-ky-mi-gia-sai-gon-17663",
+     "date": "2025-01",
+     "says": "Quán ở 66/5 Lê Đại Hành, mở từ 7h sáng đến 1h sáng hôm sau, không niêm yết giá"
+    },
+    {
+     "url": "https://www.xanhsm.com/news/quan-mi-tau-ngon-o-sai-gon",
+     "date": "2025-02",
+     "says": "66/5 Lê Đại Hành, giờ hoạt động 7h-0h các ngày trong tuần"
+    }
+   ],
+   "_conflicts": "Giờ đóng 0h hay 1h sáng. Không có tin 2026.",
+   "_unconfirmed": [
+    "cost"
+   ]
+  },
+  "pha-lau-co-thao": {
+   "address": "243/29G Tôn Đản, Quận 4",
+   "hours": "Khoảng 13:30-21:00",
+   "open": [
+    13.5,
+    21
+   ],
+   "closedDays": [],
+   "cost": [
+    25,
+    35
+   ],
+   "tips": "Quán sâu trong hẻm 243 Tôn Đản, đường quanh co, cứ hỏi người dân. Nên gọi hỏi quán còn bán không trước khi đi.",
+   "src": "https://www.greensm.com/vn-vi/news/pha-lau-quan-4-sai-gon",
+   "srcDate": "2025-03",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.greensm.com/vn-vi/news/pha-lau-quan-4-sai-gon",
+     "date": "2025-03",
+     "says": "Phá lấu Cô Thảo ở 243/29G Tôn Đản, giá khoảng 25.000-35.000đ (thời điểm 3/2025)"
+    },
+    {
+     "url": "https://cafef.vn/hang-pha-lau-nup-sau-trong-hem-van-khien-hoi-sanh-an-o-tphcm-truy-lung-bang-duoc-co-gi-ma-danh-bat-hu-truyen-188250211155656873.chn",
+     "date": "2025-02",
+     "says": "Quán sâu trong hẻm 243 Tôn Đản, mở 11h-21h, giá 30.000-35.000đ"
+    },
+    {
+     "url": "https://mytour.vn/vi/blog/bai-viet/top-4-quan-pha-lau-ngon-nhat-quan-4.html",
+     "date": "2024-07",
+     "says": "243/29G Tôn Đản, mở 13h30-22h từ thứ 2 đến Chủ nhật"
+    }
+   ],
+   "_conflicts": "Giờ: 11h-21h (CafeF) và 13h30-22h (Mytour), open lấy phần chung. Công cụ tìm kiếm báo trang Foody của quán có nhãn 'Tạm nghỉ' không ghi ngày, không mở kiểm tra được (403)."
+  },
+  "cho-hai-san-hang-duong": {
+   "address": "Đường Thạnh Thới, Long Hòa, Cần Giờ",
+   "hours": "05:00-18:00",
+   "open": [
+    5,
+    18
+   ],
+   "closedDays": [],
+   "cost": [
+    300,
+    400
+   ],
+   "src": "https://dantri.com.vn/du-lich/du-lich-tphcm-tu-trung-tam-den-ngoai-thanh-di-dau-choi-gi-chi-bao-nhieu-20260327154934990.htm",
+   "srcDate": "2026-03",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://dantri.com.vn/du-lich/du-lich-tphcm-tu-trung-tam-den-ngoai-thanh-di-dau-choi-gi-chi-bao-nhieu-20260327154934990.htm",
+     "date": "2026-03",
+     "says": "Chợ Hàng Dương: tôm, ghẹ, mực 150.000-400.000đ/kg, công chế biến 20.000-50.000đ/món"
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/bo-tui-ngay-kinh-nghiem-di-cho-hang-duong-12459",
+     "date": "2025-03",
+     "says": "Thạnh Thới, Long Hòa; mở 5h-18h các ngày; 2 người ăn khoảng 600.000đ, nhóm đông khoảng 400.000đ/người trở lại"
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/kinh-nghiem-di-pha-binh-khanh-17555",
+     "date": "2026-01",
+     "says": "Phà Bình Khánh vẫn chạy, ban ngày khoảng 15 phút một chuyến"
+    }
+   ],
+   "_conflicts": "Foody (qua tìm kiếm) ghi 5h-21h."
+  },
+  "cho-ba-hoa": {
+   "address": "Đường Trần Mai Ninh, khu Bảy Hiền, Tân Bình",
+   "hours": "07:00-19:00, tối vẫn còn hàng ăn",
+   "open": [
+    7,
+    19
+   ],
+   "closedDays": [],
+   "cost": null,
+   "tips": "Buổi sáng đông và đủ món nhất, buổi tối vẫn có hàng ăn. Đường Trần Mai Ninh đông người mua bán, gửi xe được ngay trong chợ.",
+   "src": "https://thanhnien.vn/cho-ba-hoa-co-gi-dac-biet-ma-cu-ba-70-tuoi-vuot-hon-30-km-chi-de-mua-mi-quang-185261123185908542.htm",
+   "srcDate": "2026-11",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://thanhnien.vn/cho-ba-hoa-co-gi-dac-biet-ma-cu-ba-70-tuoi-vuot-hon-30-km-chi-de-mua-mi-quang-185261123185908542.htm",
+     "date": "2026-11",
+     "says": "Chợ Bà Hoa vẫn hoạt động với 202 sạp, có mì Quảng, bánh tráng, mắm; hàng ăn bán cả buổi tối; gửi xe được trong chợ"
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/cho-ba-hoa-sai-gon-15383",
+     "date": "2025-03",
+     "says": "Đường Trần Mai Ninh, mở tất cả các ngày 7h-19h"
+    }
+   ],
+   "_conflicts": "VinWonders ghi giờ 6h-15h và buổi tối 15h-21h.",
+   "_unconfirmed": [
+    "cost"
+   ]
+  },
+  "cho-dem-hanh-thong-tay": {
+   "address": "10/2 Quang Trung, Gò Vấp",
+   "hours": "Chợ đêm khoảng 18:00-23:00",
+   "open": [
+    18,
+    23
+   ],
+   "closedDays": null,
+   "cost": null,
+   "tips": "Gửi xe ở bãi của lực lượng Thanh niên xung phong, tránh nhóm tự dựng bảng giữ xe trước cổng. Đeo balo ra trước, trả giá khi mua quần áo. Chợ giờ vắng hơn trước.",
+   "src": "https://tuoitre.vn/cat-cu-via-he-long-duong-truoc-cho-hanh-thong-tay-giu-xe-trai-phep-20260205075218315.htm",
+   "srcDate": "2026-02",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://tuoitre.vn/cat-cu-via-he-long-duong-truoc-cho-hanh-thong-tay-giu-xe-trai-phep-20260205075218315.htm",
+     "date": "2026-02",
+     "says": "Tối 31/1 và 1/2 vẫn có người đi chợ; có nhóm tự dựng bãi giữ xe trái phép trước cổng, chèo kéo khách khỏi bãi của Thanh niên xung phong"
+    },
+    {
+     "url": "https://www.greensm.com/vn-vi/news/cho-go-vap",
+     "date": "2025-03",
+     "says": "Chợ đêm ca 18h-23h bán thời trang và ăn uống"
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/cho-hanh-thong-tay-thu-phu-thoi-trang-gia-re-ngay-tai-sai-gon-12168",
+     "date": "2025-03",
+     "says": "Chợ Hạnh Thông Tây ở số 10/2 Quang Trung, đối diện nhà thờ Hạnh Thông Tây"
+    }
+   ],
+   "_conflicts": "Báo Dân trí (8/2026, chỉ đọc được tiêu đề) nói chợ đìu hiu.",
+   "_unconfirmed": [
+    "cost"
+   ]
+  },
+  "pho-nhat-le-thanh-ton": {
+   "address": "Hẻm 15B Lê Thánh Tôn và 8A Thái Văn Lung, Quận 1",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    100,
+    300
+   ],
+   "tips": "Gửi xe máy trên đường Thi Sách rồi đi bộ vào hẻm 15B Lê Thánh Tôn. Quán mở trễ, nên đi buổi tối. Một số quán là bar tiếp khách, chọn quán có thực đơn và giá rõ.",
+   "src": "https://mia.vn/cam-nang-du-lich/pho-nhat-sai-gon-13067",
+   "srcDate": "2025-09",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/pho-nhat-sai-gon-13067",
+     "date": "2025-09",
+     "says": "Khu quán Nhật ở hẻm 15B Lê Thánh Tôn và 8A Thái Văn Lung, quán mở khá trễ, giá tham khảo quán khoảng 100.000-300.000đ; xe máy gửi ở đường Thi Sách"
+    }
+   ],
+   "_conflicts": "Có dự án cải tạo đường Thái Văn Lung (Tuổi Trẻ 12/2024 dự kiến xong trước 2/9/2025), không tìm được tin đã thi công hay chưa.",
+   "_unconfirmed": [
+    "hours",
+    "open"
+   ]
+  }
+ },
+ "drop": {}
+}

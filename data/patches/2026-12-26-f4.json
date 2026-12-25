@@ -1,0 +1,606 @@
+{
+ "date": "2026-12-26",
+ "note": "Xác minh địa điểm (lô f4)",
+ "places": {
+  "annam-gallery": {
+   "address": "371/4 Hai Bà Trưng, Quận 3",
+   "hours": "09:00-20:00 cả tuần",
+   "open": [
+    9,
+    20
+   ],
+   "closedDays": [],
+   "cost": [
+    50,
+    50
+   ],
+   "tips": "Có vé vào cửa khoảng 50k. Xem trang của gallery để biết triển lãm đang diễn ra. Gần nhà thờ Tân Định, đi chung một buổi được.",
+   "src": "https://annamgallery.com/?p=13310",
+   "srcDate": "2026-05",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://annamgallery.com/",
+     "date": null,
+     "says": "Trang chính thức: địa chỉ 371/4 Hai Bà Trưng, mở thứ 2 - CN 09:00-20:00, vé tham quan 50.000đ/người; có nhắc triển lãm tại gallery tháng 10/2026."
+    },
+    {
+     "url": "https://annamgallery.com/?p=13310",
+     "date": "2026-05",
+     "says": "Triển lãm 6/6-5/7/2026 tại 371/4 Hai Bà Trưng, 9:00-20:00 cả tuần, vé 50.000đ."
+    }
+   ],
+   "_conflicts": "Dữ liệu cũ ghi miễn phí; trang chính thức ghi vé 50.000đ."
+  },
+  "lang-nhang-le-minh-xuan": {
+   "address": "Đường Mai Bá Hương, xã Bình Lợi (xã Lê Minh Xuân cũ), Bình Chánh",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "src": "https://thanhnien.vn/dien-luoi-thanh-pho-giup-doi-thay-lang-nghe-se-nhang-le-minh-xuan-185260517203012456.htm",
+   "srcDate": "2026-05",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://thanhnien.vn/dien-luoi-thanh-pho-giup-doi-thay-lang-nghe-se-nhang-le-minh-xuan-185260517203012456.htm",
+     "date": "2026-05",
+     "says": "Đầu tháng 4/2026 làng nhang dọc đường Mai Bá Hương vẫn đang sản xuất; nay thuộc xã Bình Lợi."
+    },
+    {
+     "url": "https://nhandan.vn/suc-song-moi-o-lang-nhang-le-minh-xuan-post937933.html",
+     "date": "2026-01",
+     "says": "Dọc đường Mai Bá Hương vẫn phơi nhang rực rỡ."
+    }
+   ],
+   "_conflicts": "Số hộ còn làm nghề: có nguồn ghi hơn 350, nguồn khác chỉ khoảng 50-58.",
+   "_unconfirmed": [
+    "cost"
+   ]
+  },
+  "tu-vien-khanh-an": {
+   "address": "1055/3D Võ Thị Thừa (Quốc lộ 1A), An Phú Đông, Quận 12",
+   "hours": "05:00-12:00, 13:30-20:30",
+   "open": [
+    5,
+    20.5
+   ],
+   "closedDays": [],
+   "cost": [
+    0,
+    0
+   ],
+   "src": "https://mia.vn/cam-nang-du-lich/co-gi-tai-tu-vien-khanh-an-ngoi-chua-voi-kien-truc-a-dong-truyen-thong-12209",
+   "srcDate": "2026-02",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/co-gi-tai-tu-vien-khanh-an-ngoi-chua-voi-kien-truc-a-dong-truyen-thong-12209",
+     "date": "2026-02",
+     "says": "Địa chỉ 1055/3D Võ Thị Thừa; mở tất cả các ngày, 05:00-12:00 và 13:30-20:30."
+    },
+    {
+     "url": "https://tuoitre.vn/tet-am-o-tu-vien-khanh-an-ngoi-chua-120-nam-tuoi-20260215180547566.htm",
+     "date": "2026-02",
+     "says": "Tu viện ở phường An Phú Đông vẫn sinh hoạt, tổ chức hoạt động Tết 2026."
+    }
+   ],
+   "_unconfirmed": [
+    "cost"
+   ]
+  },
+  "mieu-noi-phu-chau": {
+   "address": "97 Trần Bá Giao (bãi xe bến đò), Gò Vấp (đi đò qua)",
+   "hours": "08:00-18:00",
+   "open": [
+    8,
+    18
+   ],
+   "closedDays": null,
+   "cost": [
+    10,
+    30
+   ],
+   "src": "https://mia.vn/cam-nang-du-lich/mieu-noi-go-vap-13100",
+   "srcDate": "2026-02",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/mieu-noi-go-vap-13100",
+     "date": "2026-02",
+     "says": "Gửi xe ở bến đò số 97 Trần Bá Giao; miếu mở 8:00-18:00, lễ Tết tới khoảng 20:00; đò khoảng 15.000đ/lượt."
+    },
+    {
+     "url": "https://www.greensm.com/vn-vi/news/phu-chau-mieu",
+     "date": "2024-12",
+     "says": "Mở 8:00-18:00; đò khoảng 10.000đ/lượt, mất 5 phút."
+    }
+   ],
+   "_conflicts": "Giá đò: 10.000đ/lượt, 15.000đ/lượt, hoặc 15.000đ khứ hồi tuỳ nguồn. Greensm ghi địa chỉ khác (173/36/7B11 Quảng Hàm)."
+  },
+  "pho-di-bo-nguyen-hue": {
+   "address": "Đường Nguyễn Huệ, Quận 1",
+   "hours": "Cả ngày; tối thứ 7, CN cấm xe",
+   "open": [
+    0,
+    24
+   ],
+   "closedDays": [],
+   "cost": [
+    0,
+    0
+   ],
+   "src": "https://nld.com.vn/tphcm-dieu-chinh-giao-thong-khu-vuc-pho-di-bo-nguyen-hue-nguoi-dan-luu-y-196260609120343701.htm",
+   "srcDate": "2026-06",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://vinwonders.com/vi/wonderpedia/news/pho-di-bo-nguyen-hue/",
+     "date": null,
+     "says": "Phố mở cả ngày; tối thứ 7 và CN cấm xe; quanh đó có nhiều bãi gửi xe."
+    },
+    {
+     "url": "https://nld.com.vn/tphcm-dieu-chinh-giao-thong-khu-vuc-pho-di-bo-nguyen-hue-nguoi-dan-luu-y-196260609120343701.htm",
+     "date": "2026-06",
+     "says": "Phố đi bộ vẫn hoạt động, thỉnh thoảng rào lại, đổi giao thông để tổ chức sự kiện."
+    }
+   ],
+   "_unconfirmed": [
+    "cost"
+   ]
+  },
+  "chung-cu-42-nguyen-hue": {
+   "address": "42 Nguyễn Huệ, Quận 1",
+   "hours": "Các quán thường mở khoảng 08:30-21:00, mỗi quán một giờ",
+   "open": [
+    8.5,
+    21
+   ],
+   "closedDays": null,
+   "cost": [
+    40,
+    100
+   ],
+   "src": "https://thanhnien.vn/chung-cu-nguyen-hue-thay-ao-moi-binh-thuong-da-dep-nay-con-dep-hon-185260213160728181.htm",
+   "srcDate": "2026-02",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://thanhnien.vn/chung-cu-nguyen-hue-thay-ao-moi-binh-thuong-da-dep-nay-con-dep-hon-185260213160728181.htm",
+     "date": "2026-02",
+     "says": "Chung cư vừa được sơn mới trước Tết 2026, vẫn là điểm check-in quen thuộc."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/chung-cu-42-nguyen-hue-12503",
+     "date": "2025-07",
+     "says": "Các quán mở khoảng 8:00-22:00, giá đồ uống 30.000-100.000đ; thang máy thu phí, quán hoàn lại; gửi xe tầng trệt 8:00-22:00."
+    },
+    {
+     "url": "https://vietnamcoracle.com/the-cafe-apartment-on-saigons-walking-street",
+     "date": "2024-10",
+     "says": "Có thang bộ miễn phí và thang máy thu 3.000đ, một số quán trừ lại vào hoá đơn."
+    }
+   ]
+  },
+  "pho-tay-bui-vien": {
+   "address": "Đường Bùi Viện, Quận 1",
+   "hours": "Đông nhất 21:00-01:00; phố đi bộ tối cuối tuần 19:00-02:00",
+   "open": [
+    19,
+    2
+   ],
+   "closedDays": [],
+   "cost": [
+    50,
+    150
+   ],
+   "src": "https://www.vietnamtourism.com/vi/pho-bui-vien-thanh-pho-ho-chi-minh-gio-mo-cua-gia-ca-an-toan",
+   "srcDate": "2026-11",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.vietnamtourism.com/vi/pho-bui-vien-thanh-pho-ho-chi-minh-gio-mo-cua-gia-ca-an-toan",
+     "date": "2026-11",
+     "says": "Phố mở mọi giờ, quán đông 21:00-01:00; cấm xe tối cuối tuần; bia 15.000-80.000đ, đồ ăn vặt 20.000-60.000đ."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/pho-di-bo-bui-vien-12487",
+     "date": "2025-07",
+     "says": "Phố đi bộ 19:00-02:00 thứ 7 và CN, cấm xe đoạn Đề Thám - Đỗ Quang Đẩu."
+    }
+   ],
+   "_conflicts": "Tối cấm xe: nguồn thì ghi thứ 7-CN, nguồn thì ghi thứ 6 đến CN."
+  },
+  "cong-vien-van-hoa-dam-sen": {
+   "address": "3 Hoà Bình (cổng khác 1A Lạc Long Quân), Quận 11",
+   "hours": "Thứ 2-5 07:30-18:00; thứ 6-CN 07:30-20:00",
+   "open": [
+    7.5,
+    18
+   ],
+   "closedDays": [],
+   "cost": [
+    160,
+    300
+   ],
+   "tips": "Vé vào cổng khoảng 160-180k, trọn gói trò chơi khoảng 300k. Thứ 6 đến CN mở tới 20h. Cuối tuần và lễ rất đông, nên tới lúc mở cửa.",
+   "src": "https://www.vietnamtourism.com/vi/cong-vien-dam-sen-o-thanh-pho-ho-chi-minh-tro-choi-ve",
+   "srcDate": "2026-11",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://damsenpark.vn",
+     "date": "2026-03",
+     "says": "Trang chính thức: mở 7 ngày/tuần; thứ 2-5 7:30-18:00, thứ 6-CN 7:30-20:00; vé vào cổng 160.000đ, trọn gói mua ở cổng 300.000đ (cao trên 1,4m)."
+    },
+    {
+     "url": "https://www.vietnamtourism.com/vi/cong-vien-dam-sen-o-thanh-pho-ho-chi-minh-tro-choi-ve",
+     "date": "2026-11",
+     "says": "Công viên vẫn đón khách; một đánh giá ghi vé cổng 180.000đ."
+    }
+   ],
+   "_conflicts": "Vé cổng 160k (trang chính thức) và 180k (cẩm nang 11/2026)."
+  },
+  "cong-vien-nuoc-dam-sen": {
+   "address": "3 Hoà Bình, Quận 11",
+   "hours": "Nghỉ thứ 3; thứ 2, 4-7 09:00-18:00; CN, lễ 08:30-18:00",
+   "open": [
+    9,
+    18
+   ],
+   "closedDays": [
+    2
+   ],
+   "cost": [
+    220,
+    220
+   ],
+   "tips": "Nghỉ thứ 3 hàng tuần (trừ lễ, Tết). Vé trên 1m4 là 220k, bán tới 16:30, trò chơi dừng 17:30. Mang đồ bơi, thuê tủ khoá tại chỗ.",
+   "src": "https://damsenwaterpark.com.vn/gio-hoat-dong-dam-sen-nuoc/",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://damsenwaterpark.com.vn/gio-hoat-dong-dam-sen-nuoc/",
+     "date": "2026-12",
+     "says": "Lịch chính thức: nghỉ thứ Ba hàng tuần (trừ lễ, Tết); thứ 2, 4-7 09:00-18:00, CN và lễ từ 08:30; bán vé đến 16:30, trò chơi dừng 17:30."
+    },
+    {
+     "url": "https://damsenwaterpark.com.vn/gia-ve-dam-sen-nuoc/",
+     "date": "2026-12",
+     "says": "Giá 2026: cao trên 1,4m 220.000đ; 0,8-1,4m 180.000đ; dưới 0,8m miễn phí."
+    }
+   ],
+   "_conflicts": "Một cẩm nang 11/2026 vẫn ghi vé 200k, mở 08:30; chọn theo trang chính thức."
+  },
+  "khu-du-lich-suoi-tien": {
+   "address": "120 Xa lộ Hà Nội, Thủ Đức",
+   "hours": "Thứ 2-6 08:30-17:30; thứ 7, CN 08:00-18:00",
+   "open": [
+    8.5,
+    17
+   ],
+   "closedDays": null,
+   "cost": [
+    150,
+    200
+   ],
+   "tips": "Vé cổng khoảng 150k, trò chơi tính thêm 20-60k. Đi metro số 1 hoặc chạy Xa lộ Hà Nội. Bãi xe miễn phí ngoài khuôn viên đã trả lại, hỏi chỗ gửi ở cổng.",
+   "src": "https://suoitien.vn/suoi-tien-chinh-thuc-thong-tin-ve-viec-tu-nguyen-tra-lai-55397-m-dat-tai-tphcm",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.vietnamtourism.com/vi/cong-vien-suoi-tien-ve-tro-choi-ho-ca-sau-va-chuyen-metro-tu",
+     "date": "2026-11",
+     "says": "Vé cổng 150.000đ (giá công bố 2025), combo cơ bản 199.500đ, trò lẻ 20-60k; thứ 2-6 8:30-17:30, cuối tuần 8:00-18:00."
+    },
+    {
+     "url": "https://suoitien.vn/suoi-tien-chinh-thuc-thong-tin-ve-viec-tu-nguyen-tra-lai-55397-m-dat-tai-tphcm",
+     "date": "2026-12",
+     "says": "Suối Tiên trả lại khu đất ngoài khuôn viên từng làm bãi giữ xe miễn phí; khu du lịch vẫn hoạt động."
+    },
+    {
+     "url": "https://suoitien.vn/chon-ve",
+     "date": null,
+     "says": "Trang chính thức ghi giờ mở 8AM, đóng 5PM; địa chỉ 120 Xa lộ Hà Nội ở trang chủ."
+    }
+   ],
+   "_conflicts": "Giờ đóng cửa: trang chính thức ghi 17:00, cẩm nang ghi 17:30 (ngày thường) và 18:00 (cuối tuần)."
+  },
+  "thao-cam-vien-sai-gon": {
+   "address": "2 Nguyễn Bỉnh Khiêm, Quận 1",
+   "hours": "07:00-18:30",
+   "open": [
+    7,
+    18.5
+   ],
+   "closedDays": [],
+   "cost": [
+    60,
+    60
+   ],
+   "src": "https://focusvietnam.org/blog/thao-cam-vien-gia-ve/",
+   "srcDate": "2026-09",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://saigonzoo.net/",
+     "date": null,
+     "says": "Trang chính thức: 02 Nguyễn Bỉnh Khiêm, mở thứ 2 - CN 7:00-18:30, đang bán lịch 2027."
+    },
+    {
+     "url": "https://focusvietnam.org/blog/thao-cam-vien-gia-ve/",
+     "date": "2026-09",
+     "says": "Vé người lớn (cao trên 1,3m) 60.000đ; 1-1,3m 40.000đ; dưới 1m miễn phí."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/thao-cam-vien-sai-gon-12439",
+     "date": null,
+     "says": "Vé cổng 60.000đ; trang này ghi giờ 7:00-17:00."
+    }
+   ],
+   "_conflicts": "Giờ đóng cửa 17:00 / 18:00 / 18:30 tuỳ nguồn, chọn theo trang chính thức. Một cẩm nang 11/2026 ghi vé 50.000đ."
+  },
+  "landmark-81-skyview": {
+   "address": "720A Điện Biên Phủ, Bình Thạnh (tầng 79-81)",
+   "hours": "Khoảng 10:00-21:30, cuối tuần có thể tới 22:00",
+   "open": [
+    10,
+    21.5
+   ],
+   "closedDays": [],
+   "cost": [
+    300,
+    500
+   ],
+   "tips": "Vé thường khoảng 300k ngày thường, 500k cuối tuần và lễ; quầy ở tầng B1 Vincom. Lên lúc 17h để xem hoàng hôn và phố lên đèn; gửi xe hầm Vincom.",
+   "src": "https://saigonreview.vn/landmark-81-skyview-14568.html",
+   "srcDate": "2026-09",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.lanytrip.com/en/blogs/south-vietnam-attractions/landmark-81-skyview-guide",
+     "date": "2026-08",
+     "says": "Theo trang chính thức xem tháng 8/2026: vé thường 300.000đ ngày thường, 500.000đ cuối tuần, lễ; ngày thường mở 10:00-21:30; quầy vé ở tầng B1."
+    },
+    {
+     "url": "https://saigonreview.vn/landmark-81-skyview-14568.html",
+     "date": "2026-09",
+     "says": "Người lớn 300.000đ (thứ 2-6), 500.000đ (cuối tuần, lễ)."
+    }
+   ],
+   "_conflicts": "Giờ mở: 9:00 (mia, 2025) và 10:00 (Klook, Traveloka, lanytrip).",
+   "_unconfirmed": [
+    "address"
+   ]
+  },
+  "bitexco-saigon-skydeck": {
+   "address": "36 Hồ Tùng Mậu, Quận 1 (lối vào đài quan sát ở 2 Hải Triều)",
+   "hours": "09:30-21:30",
+   "open": [
+    9.5,
+    21.5
+   ],
+   "closedDays": [],
+   "cost": [
+    240,
+    240
+   ],
+   "tips": "Vé người lớn khoảng 240k, vào lối số 2 Hải Triều; nghỉ mùng 1 Tết. Thấp hơn Landmark 81 nhưng ngay trung tâm, nhìn phố rõ hơn.",
+   "src": "https://www.themystdongkhoihotel.com/bitexco-financial-tower-saigon-skydeck",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.themystdongkhoihotel.com/bitexco-financial-tower-saigon-skydeck",
+     "date": "2026-12",
+     "says": "Tầng 49, mở 9:30-21:30 hằng ngày, vé người lớn 240.000đ, lối vào số 2 Hải Triều, vé cuối trước giờ đóng 45 phút."
+    },
+    {
+     "url": "https://saigonobservationdeck.com/",
+     "date": null,
+     "says": "9:30-21:30, người lớn 240.000đ, nghỉ mùng 1 Tết."
+    }
+   ]
+  },
+  "saigon-waterbus": {
+   "address": "Ga tàu thuỷ Bạch Đằng, 10B Tôn Đức Thắng, Quận 1",
+   "hours": "Rời Bạch Đằng 08:30-21:20",
+   "open": [
+    8.5,
+    21.3
+   ],
+   "closedDays": [],
+   "cost": [
+    15,
+    30
+   ],
+   "desc": "Tàu buýt vàng chạy trên sông Sài Gòn từ bến Bạch Đằng qua Bình An, Thanh Đa, Hiệp Bình Chánh tới Linh Đông, đi hết tuyến khoảng một tiếng. Cách rẻ nhất để ngắm thành phố từ mặt nước.",
+   "tips": "Vé 15k một lượt. Ít chuyến đi hết tuyến và chuyến cuối đi ra không quay về, nhớ xem giờ về. Hoàng hôn cuối tuần hay hết vé, mua sớm; vé không đổi trả.",
+   "src": "https://saigonwaterbus.com/",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://saigonwaterbus.com/",
+     "date": "2026-12",
+     "says": "Trang chính thức: tuyến Bạch Đằng - Linh Đông, 8 bến, vé 15.000đ; có chuyến hằng ngày và chuyến thêm cuối tuần, gọi hotline xác nhận trước khi đi."
+    },
+    {
+     "url": "https://saigon-scene.com/water-bus-saigon/",
+     "date": "2026-11",
+     "says": "Chép từ lịch chính thức 9/2026: chuyến đầu 8:30, chuyến cuối 21:20 từ Bạch Đằng; đi hết tuyến khoảng 1 giờ, ít chuyến đi tới Linh Đông; chuyến cuối không quay về."
+    }
+   ]
+  },
+  "metro-so-1-ben-thanh-suoi-tien": {
+   "address": "Ga Bến Thành, Quận 1",
+   "hours": "Thứ 2-5 05:00-22:00; thứ 6-CN 05:00-23:00",
+   "open": [
+    5,
+    22
+   ],
+   "closedDays": [],
+   "cost": [
+    7,
+    20
+   ],
+   "src": "https://mia.vn/cam-nang-du-lich/tuyen-metro-so-1-ben-thanh-suoi-tien-17298",
+   "srcDate": "2026-09",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://voh.com.vn/giao-thong/tphcm-mien-phi-cho-hanh-khach-di-metro-vao-ngay-tet-duong-lich-641965.html",
+     "date": "2025-12",
+     "says": "Từ 2/1/2026: thứ 2-5 chạy 5:00-22:00; thứ 6 kéo dài hơn; thứ 7, CN 5:00-23:00."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/tuyen-metro-so-1-ben-thanh-suoi-tien-17298",
+     "date": "2026-09",
+     "says": "Vé lượt 7.000-20.000đ (không tiền mặt 6.000-19.000đ), vé ngày 40.000đ; 14 ga, gần 20 km."
+    }
+   ]
+  },
+  "xe-buyt-hai-tang-ngam-canh": {
+   "address": "Quầy vé trước Bưu điện Thành phố, Công xã Paris, Quận 1 (chiều tối: 92-96 Nguyễn Huệ)",
+   "hours": "Khoảng 08:00-22:30",
+   "open": [
+    8,
+    22.5
+   ],
+   "closedDays": [],
+   "cost": [
+    150,
+    200
+   ],
+   "tips": "Một vòng khoảng 150-200k. Ban ngày mua vé ở Bưu điện, từ khoảng 16h ra 92-96 Nguyễn Huệ. Đi chiều tối cho mát, cuối tuần nên đặt trước.",
+   "src": "https://hello.hochiminhcity.gov.vn/vi/discover/xe-buyt-2-tang-tham-quan-thanh-pho",
+   "srcDate": "2026-11",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://hello.hochiminhcity.gov.vn/vi/discover/xe-buyt-2-tang-tham-quan-thanh-pho",
+     "date": "2026-11",
+     "says": "Trang du lịch thành phố: quầy ở Bưu điện khoảng 8:00-15:30, ở 92-96 Nguyễn Huệ khoảng 16:00-23:00; tuyến chạy khoảng 8:00-22:30; một vòng 150.000-200.000đ; tuyến mới DL06 từ 4/7/2026."
+    }
+   ]
+  },
+  "cho-ben-thanh": {
+   "address": "Đường Lê Lợi, Quận 1",
+   "hours": "Khoảng 06:00-18:00 (nhiều sạp tới 19:00); chợ đêm bên ngoài từ tối",
+   "open": [
+    6,
+    18
+   ],
+   "closedDays": [],
+   "cost": [
+    40,
+    80
+   ],
+   "src": "https://www.vietnamtourism.com/en/ben-thanh-market-the-complete-guide-to-saigon-s-landmark-market",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.vietnamtourism.com/en/ben-thanh-market-the-complete-guide-to-saigon-s-landmark-market",
+     "date": "2026-12",
+     "says": "Chợ chính mở 6:00-19:00 hằng ngày, chợ đêm ngoài đường từ 19:00; tô bún, dĩa cơm 40.000-80.000đ."
+    },
+    {
+     "url": "https://dantri.com.vn/kinh-doanh/cho-truyen-thong-e-am-tphcm-tinh-mo-phien-cho-dac-san-hut-khach-dip-tet-20261225104313933.htm",
+     "date": "2026-12",
+     "says": "Chợ vẫn hoạt động, dự kiến có chương trình Tết 2027 trong tháng 1/2027."
+    }
+   ],
+   "_conflicts": "Giờ đóng: 18:00 (Vietnam Airlines, Wikipedia theo cẩm nang khác) và 19:00."
+  },
+  "cho-binh-tay": {
+   "address": "57A Tháp Mười, Quận 6",
+   "hours": "Chợ trong nhà khoảng 06:00-18:00",
+   "open": [
+    6,
+    18
+   ],
+   "closedDays": null,
+   "cost": [
+    30,
+    60
+   ],
+   "src": "https://dantri.com.vn/kinh-doanh/cho-truyen-thong-e-am-tphcm-tinh-mo-phien-cho-dac-san-hut-khach-dip-tet-20261225104313933.htm",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.vietnamtourism.com/vi/huong-dan-cho-binh-tay-gio-mo-cua-cach-di-chuyen-an-gi-va-co",
+     "date": "2026-10",
+     "says": "57A Tháp Mười; chợ trong nhà khoảng 6:00-18:00, cửa cuốn đóng dần từ 16:00; món ăn 30.000-60.000đ; nghỉ vài ngày dịp Tết."
+    },
+    {
+     "url": "https://dantri.com.vn/kinh-doanh/cho-truyen-thong-e-am-tphcm-tinh-mo-phien-cho-dac-san-hut-khach-dip-tet-20261225104313933.htm",
+     "date": "2026-12",
+     "says": "Chợ Bình Tây vẫn có khách tham quan, dù nhiều sạp đóng."
+    }
+   ],
+   "_conflicts": "Giờ công bố khác nhau: 06:00-18:00, 06:00-19:00, 02:00-23:00."
+  },
+  "cho-hoa-ho-thi-ky": {
+   "address": "Đường Hồ Thị Kỷ, Quận 10",
+   "hours": "Chợ hoa gần như suốt ngày đêm; ăn vặt khoảng 15:00-23:00",
+   "open": [
+    0,
+    24
+   ],
+   "closedDays": [],
+   "cost": [
+    50,
+    100
+   ],
+   "tips": "Hẻm hẹp và đông, từ chiều tối gửi xe ở đầu chợ (khoảng 10k) rồi đi bộ. Đồ ăn vặt tới khoảng 23h; hoa về nhiều nhất từ 23h đến 3h sáng.",
+   "src": "https://vuonhoatuoi.vn/kinh-nghiem-mua-hoa-cho-ho-thi-ky/",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://vuonhoatuoi.vn/kinh-nghiem-mua-hoa-cho-ho-thi-ky/",
+     "date": "2026-12",
+     "says": "Chợ dọc đường Hồ Thị Kỷ, hoạt động gần như suốt ngày đêm; hoa về nhiều 23h-3h; từ khoảng 18h gửi xe đầu chợ 10.000đ; quán ăn tới khoảng 23h."
+    },
+    {
+     "url": "https://ngocthachtravel.vn/ho-thi-ky/",
+     "date": "2026-04",
+     "says": "Ăn no khoảng 50.000-100.000đ; chợ hoa chạy gần như cả ngày, khu ăn uống không 24/24."
+    }
+   ]
+  },
+  "ho-ban-nguyet-cau-anh-sao": {
+   "address": "Tôn Dật Tiên, Phú Mỹ Hưng, Quận 7",
+   "hours": "Cả ngày, đẹp nhất chiều tối",
+   "open": [
+    0,
+    24
+   ],
+   "closedDays": [],
+   "cost": [
+    0,
+    0
+   ],
+   "src": "https://vinwonders.com/vi/wonderpedia/news/cau-anh-sao-sai-gon/",
+   "srcDate": null,
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://vinwonders.com/vi/wonderpedia/news/cau-anh-sao-sai-gon/",
+     "date": null,
+     "says": "Cầu đi bộ mở cả ngày, miễn phí; gửi xe ở bãi cạnh cầu (đường Trần Văn Trà) hoặc Crescent Mall."
+    }
+   ],
+   "_unconfirmed": [
+    "address"
+   ]
+  }
+ },
+ "drop": {
+  "bao-tang-phu-nu-nam-bo": "closed: Đóng tạm thời, không phải đóng hẳn."
+ }
+}

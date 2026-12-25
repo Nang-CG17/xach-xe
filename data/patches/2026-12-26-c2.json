@@ -1,0 +1,602 @@
+{
+ "date": "2026-12-26",
+ "note": "Xác minh địa điểm (lô c2)",
+ "places": {
+  "bistro-song-vie": {
+   "address": "197/2 Nguyễn Văn Hưởng, Thảo Điền, Thủ Đức",
+   "hours": "06:30-23:30 (thứ 3 tới 23:00)",
+   "open": [
+    6.5,
+    23
+   ],
+   "closedDays": [],
+   "cost": null,
+   "src": "https://wanderlog.com/place/details/1083047",
+   "srcDate": "2026-02",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://wanderlog.com/place/details/1083047",
+     "date": "2026-02",
+     "says": "Ghi đang hoạt động ở 197/2 Nguyễn Văn Hưởng; mở cả tuần 06:30-23:30, thứ 3 tới 23:00; có đánh giá ngày 14/02/2026 khen không gian yên tĩnh."
+    },
+    {
+     "url": "https://www.greensm.com/vn-vi/news/bistro-song-vie-saigon-thu-duc",
+     "date": "2025-03",
+     "says": "Nhà hàng ven sông Sài Gòn tại 197/2 Nguyễn Văn Hưởng, Thảo Điền, có khu sân vườn sát bờ sông."
+    }
+   ],
+   "_conflicts": "Đánh giá trên mạng khen view nhưng chê giá cao so với đồ ăn. Chưa có nguồn cho giá một người.",
+   "_unconfirmed": [
+    "cost"
+   ]
+  },
+  "katinat-ben-bach-dang": {
+   "address": "10B Tôn Đức Thắng (công viên bến Bạch Đằng), Quận 1",
+   "hours": "07:00-02:00",
+   "open": [
+    7,
+    2
+   ],
+   "closedDays": [],
+   "cost": [
+    39,
+    65
+   ],
+   "tips": "Gửi xe ở bảo tàng Tôn Đức Thắng (khoảng 10 nghìn) rồi đi bộ sang; bãi cạnh quán dành cho khách đi waterbus. Quán đông, chờ nước hơi lâu. Trưa nắng gắt, nên đi sáng sớm hoặc sau 17h.",
+   "src": "https://wanderlog.com/place/details/9018289",
+   "srcDate": "2026-07",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://wanderlog.com/place/details/9018289",
+     "date": "2026-07",
+     "says": "Đang hoạt động tại 10B Tôn Đức Thắng; mở cả tuần 07:00 tới 02:00 hôm sau; có đánh giá tới 07/2026."
+    },
+    {
+     "url": "https://aeonmall-tanphuceladon-en.com/tin-tuc/menu-katinat.html",
+     "date": "2025-12",
+     "says": "Trang không chính thức liệt kê menu chuỗi Katinat: cà phê phin 35.000-60.000đ, cold brew 65.000đ."
+    },
+    {
+     "url": "https://ca.trip.com/moments/detail/ho-chi-minh-city-434-126713127/",
+     "date": "2024-11",
+     "says": "Khách kể quán đông, ngoài trời rộng, trong nhà nhỏ; gửi xe ở bảo tàng Tôn Đức Thắng 10 nghìn rồi đi bộ sang, bãi cạnh quán dành cho khách đi waterbus."
+    }
+   ],
+   "_conflicts": "Giá lấy từ menu chung của chuỗi (trang không chính thức); khách kể chi nhánh bến Bạch Đằng bán giá cao hơn chi nhánh khác."
+  },
+  "tiem-ca-phe-duoi-tan-cay": {
+   "address": "353/7A Bình Quới, Thanh Đa, Bình Thạnh",
+   "hours": "08:00-22:30",
+   "open": [
+    8,
+    22.5
+   ],
+   "closedDays": null,
+   "cost": [
+    33,
+    65
+   ],
+   "src": "https://truecafe.vn/ban-tin/quan-ca-phe-dep-binh-thanh/",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://truecafe.vn/ban-tin/quan-ca-phe-dep-binh-thanh/",
+     "date": "2026-12",
+     "says": "Quán ven sông ở 353/7A Bình Quới, mở 08:00-22:30, nước từ khoảng 33.000đ, cuối tuần thường có acoustic; giờ đối chiếu Google Maps ngày 25/12/2026."
+    },
+    {
+     "url": "https://zalopay.vn/quan-cafe-binh-thanh-6020",
+     "date": null,
+     "says": "Sunset View Coffee, 353/7A Bình Quới; giá tham khảo 33.000-65.000đ, giờ 8:00-22:30."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/tiem-ca-phe-duoi-tan-cay-17121",
+     "date": "2025-12",
+     "says": "Giờ 8:00-22:30, giá từ 33.000đ, phí giữ xe 3.000đ một xe."
+    }
+   ]
+  },
+  "du-mien-garden-cafe": {
+   "address": "7 Phan Văn Trị, Gò Vấp",
+   "hours": "07:00-22:45",
+   "open": [
+    7,
+    22.5
+   ],
+   "closedDays": null,
+   "cost": [
+    48,
+    100
+   ],
+   "src": "https://truecafe.vn/ban-tin/quan-ca-phe-dep-go-vap/",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://truecafe.vn/ban-tin/quan-ca-phe-dep-go-vap/",
+     "date": "2026-12",
+     "says": "Du Miên ở 7 Phan Văn Trị, mở 07:00-22:45, giá tham khảo 48.000-77.000đ; giờ đối chiếu Google Maps ngày 25/12/2026."
+    },
+    {
+     "url": "https://www.greensm.com/vn-vi/news/du-mien-garden-cafe-go-vap",
+     "date": "2025-03",
+     "says": "Vườn khoảng 6.000 m² có thác, suối, nhà trên cây; giá 50.000-100.000đ, giờ 07:00-23:00."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/du-mien-garden-cafe-sai-gon-17746",
+     "date": "2026-07",
+     "says": "Số 7 Phan Văn Trị, giờ 07:00-22:30, có khu phòng lạnh, sân thượng, sân vườn."
+    }
+   ],
+   "_conflicts": "Giờ đóng cửa mỗi nguồn một khác: 22:30, 22:45, 23:00 (open lấy khung hẹp nhất)."
+  },
+  "mien-dong-thao": {
+   "address": "221A Nguyễn Trọng Tuyển, Phú Nhuận",
+   "hours": "07:00-22:30 (cuối tuần tới 23:00)",
+   "open": [
+    7,
+    22.5
+   ],
+   "closedDays": [],
+   "cost": [
+    20,
+    55
+   ],
+   "src": "https://truecafe.vn/ban-tin/quan-ca-phe-dep-phu-nhuan/",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://truecafe.vn/ban-tin/quan-ca-phe-dep-phu-nhuan/",
+     "date": "2026-12",
+     "says": "221A Nguyễn Trọng Tuyển, mở 07:00-22:30, quán lệch tầng có suối nhỏ; giờ đối chiếu Google Maps ngày 25/12/2026."
+    },
+    {
+     "url": "https://tripmap.vn/cafe-ca_phe_mien_dong_thao-ed7768f4-phuong_phu_nhuan.html",
+     "date": "2026-11",
+     "says": "Thứ 2-6 mở 07:00-22:30, thứ 7 06:00-23:00, Chủ nhật 07:00-23:00; ghi địa chỉ hẻm 217 Nguyễn Trọng Tuyển."
+    },
+    {
+     "url": "https://www.greensm.com/vn-vi/news/cafe-phu-nhuan",
+     "date": "2025-03",
+     "says": "221A Nguyễn Trọng Tuyển; giá tham khảo 20.000-55.000đ, giờ 7:00-23:00."
+    }
+   ],
+   "_conflicts": "Tripmap ghi địa chỉ hẻm 217 thay vì 221A. Giá lấy từ bài 03/2025."
+  },
+  "ca-phe-san-vuon-dong-ho": {
+   "address": "197 Cao Thắng (nối dài), Quận 10",
+   "hours": "06:00-21:00",
+   "open": [
+    6,
+    21
+   ],
+   "closedDays": null,
+   "cost": null,
+   "src": "https://mia.vn/cam-nang-du-lich/ca-phe-san-vuon-dong-ho-21743",
+   "srcDate": "2026-10",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/ca-phe-san-vuon-dong-ho-21743",
+     "date": "2026-10",
+     "says": "197 Cao Thắng, giờ 06:00-21:00, khuôn viên nhiều cây, hai bãi xe lớn, có cơm trưa văn phòng."
+    }
+   ],
+   "_conflicts": "Chỉ có một nguồn có ngày (mia.vn 10/2026); nên gọi hoặc xem fanpage Dong Ho Garden trước khi đi. Danh bạ cũ ghi 195-197 Cao Thắng.",
+   "_unconfirmed": [
+    "cost",
+    "closedDays"
+   ]
+  },
+  "okkio-caffe-thao-dien": {
+   "address": "110 Xuân Thủy, Thảo Điền, Thủ Đức",
+   "hours": "07:30-21:00",
+   "open": [
+    7.5,
+    21
+   ],
+   "closedDays": [],
+   "cost": [
+    35,
+    85
+   ],
+   "src": "https://thaodien.app/guide/best-coffee-shops-thao-dien",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://thaodien.app/guide/best-coffee-shops-thao-dien",
+     "date": "2026-12",
+     "says": "OKKIO ở 110 Xuân Thủy, mở 7:30-21:00 hằng ngày theo Google, chấm 4,5 sao; kiểm tra tháng 12/2026."
+    },
+    {
+     "url": "https://www.xanhsm.com/news/cafe-thao-dien-thu-duc",
+     "date": "2025-01",
+     "says": "110 Xuân Thủy; giá 35.000-85.000đ; ngày thường 07:30-20:00, cuối tuần 07:30-21:00."
+    }
+   ],
+   "_conflicts": "Giờ lệch: 20:00 ngày thường (01/2025), 21:00 (12/2026), 22:00 (danh bạ cũ). Wanderlog báo đóng cửa vĩnh viễn là của chi nhánh Lê Lợi, không phải Thảo Điền."
+  },
+  "ca-phe-bet-cong-vien-30-4": {
+   "address": "Công viên 30/4, đường Hàn Thuyên - Lê Duẩn, Quận 1",
+   "hours": "Sáng sớm tới tối",
+   "open": [
+    6,
+    22
+   ],
+   "closedDays": null,
+   "cost": [
+    25,
+    35
+   ],
+   "src": "https://mia.vn/cam-nang-du-lich/cong-vien-304-quan-1-19646",
+   "srcDate": "2026-04",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/cong-vien-304-quan-1-19646",
+     "date": "2026-04",
+     "says": "Công viên mở tự do, vẫn đông người ngồi uống cà phê bệt."
+    },
+    {
+     "url": "https://www.greensm.com/vn-vi/news/cafe-bet-quan-1",
+     "date": "2025-01",
+     "says": "Cà phê bệt cạnh Nhà thờ Đức Bà, bán từ khoảng 6h tới tối muộn; một điểm ở số 1 Công xã Paris 6h-23h, giá 25.000-35.000đ."
+    }
+   ],
+   "_conflicts": "Tuổi Trẻ 02/2025 từng phản ánh hàng rong xí chỗ quanh Nhà thờ Đức Bà. Chưa thấy lệnh cấm hay rào công viên.",
+   "_unconfirmed": [
+    "closedDays"
+   ]
+  },
+  "pho-am-thuc-ho-thi-ky": {
+   "address": "Hẻm 52 Hồ Thị Kỷ, Quận 10",
+   "hours": "15:00-23:00",
+   "open": [
+    15,
+    23
+   ],
+   "closedDays": null,
+   "cost": [
+    50,
+    100
+   ],
+   "src": "https://www.toilanguoisaigon.com/bai-viet/top-pho-dem-cho-dem-sai-gon",
+   "srcDate": "2026-11",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.toilanguoisaigon.com/bai-viet/top-pho-dem-cho-dem-sai-gon",
+     "date": "2026-11",
+     "says": "Khu ăn vặt ở hẻm 52 Hồ Thị Kỷ, hơn trăm sạp, mở 15:00-23:00, món 7.000-70.000đ; hẻm hẹp nên gửi xe ngoài đầu hẻm."
+    },
+    {
+     "url": "https://ngocthachtravel.vn/ho-thi-ky/",
+     "date": "2026-04",
+     "says": "Khu ăn đông từ khoảng 16h; khoảng 50.000-100.000đ là ăn no."
+    },
+    {
+     "url": "https://thanhnien.vn/pho-am-thuc-ho-thi-ky-vang-danh-bo-nuong-campuchia-185250304161653331.htm",
+     "date": "2025-03",
+     "says": "Khu ẩm thực trong chợ Hồ Thị Kỷ, nối Lý Thái Tổ và Hùng Vương, mở từ 15 giờ."
+    }
+   ]
+  },
+  "pho-oc-vinh-khanh": {
+   "address": "Đường Vĩnh Khánh, Quận 4",
+   "hours": "Khoảng 14:00-02:00 tuỳ quán",
+   "open": [
+    16,
+    24
+   ],
+   "closedDays": null,
+   "cost": [
+    100,
+    250
+   ],
+   "src": "https://www.toilanguoisaigon.com/bai-viet/top-pho-dem-cho-dem-sai-gon",
+   "srcDate": "2026-11",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.toilanguoisaigon.com/bai-viet/top-pho-dem-cho-dem-sai-gon",
+     "date": "2026-11",
+     "says": "Quán ốc, nướng trên đường Vĩnh Khánh mở khoảng 14:00-02:00 tuỳ quán, ốc khoảng 100.000đ một phần, có chỗ gửi xe máy; Ốc Oanh được Michelin Selected."
+    },
+    {
+     "url": "https://tuoitre.vn/dulichtphcm/pho-oc-vinh-khanh-cua-tp-hcm-vao-top-31-con-duong-hap-dan-nhat-the-gioi-107106562.htm",
+     "date": "2025-11",
+     "says": "Phố ốc Vĩnh Khánh được Time Out xếp vào nhóm đường phố hấp dẫn, khách quốc tế đông."
+    }
+   ],
+   "_conflicts": "Số nhà các quán trong mẹo cũ (Ốc Vũ 37, Ốc Thảo 383) chưa kiểm tra.",
+   "_unconfirmed": [
+    "cost"
+   ]
+  },
+  "pho-an-vat-nguyen-thuong-hien": {
+   "address": "Đường Nguyễn Thượng Hiền (đoạn Điện Biên Phủ - Nguyễn Đình Chiểu), Quận 3",
+   "hours": "19:00-23:00 (phố đêm); có xe bán từ ban ngày",
+   "open": [
+    19,
+    23
+   ],
+   "closedDays": null,
+   "cost": [
+    20,
+    50
+   ],
+   "tips": "Phố đêm chạy từ 19h tới 23h, gửi xe ở chợ Vườn Chuối. Đường nhỏ, xe máy chạy một chiều. Bánh tráng trộn chú Viên (số 38) nên ghé sớm, trước 18h30.",
+   "src": "https://www.toilanguoisaigon.com/bai-viet/top-pho-dem-cho-dem-sai-gon",
+   "srcDate": "2026-11",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.toilanguoisaigon.com/bai-viet/top-pho-dem-cho-dem-sai-gon",
+     "date": "2026-11",
+     "says": "Phố ẩm thực đêm đoạn Điện Biên Phủ - Nguyễn Đình Chiểu, mở 19:00-23:00, món 20.000-50.000đ lúc ra mắt cuối 2022, gửi xe ở chợ Vườn Chuối."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/pho-am-thuc-sai-gon-13338",
+     "date": "2025-01",
+     "says": "Đường bán bánh tráng, tré trộn, xiên que, hột vịt lộn trên xe đẩy; đường bé, chỗ ngồi chật."
+    }
+   ],
+   "_conflicts": "Giờ phố đêm 19-23 khác giờ cũ 10-22. Bánh tráng trộn chú Viên số 38: Foody ghi 11:30-19:00, không rõ còn đúng.",
+   "_unconfirmed": [
+    "closedDays"
+   ]
+  },
+  "pho-am-thuc-phan-xich-long": {
+   "address": "Đường Phan Xích Long, Phú Nhuận",
+   "hours": "Cả ngày, đông nhất 18:00-22:00",
+   "open": [
+    10,
+    22
+   ],
+   "closedDays": null,
+   "cost": [
+    100,
+    200
+   ],
+   "src": "https://plo.vn/pho-am-thuc-phan-xich-long-muon-thuc-khuya-hon-post873038.html",
+   "srcDate": "2025-10",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://plo.vn/pho-am-thuc-phan-xich-long-muon-thuc-khuya-hon-post873038.html",
+     "date": "2025-10",
+     "says": "Phố ẩm thực Phan Xích Long đang hoạt động, có đề xuất kéo dài giờ; thuộc phường Cầu Kiệu."
+    },
+    {
+     "url": "https://www.xanhsm.com/news/pho-am-thuc-phan-xich-long-sai-gon",
+     "date": "2025-02",
+     "says": "Đường dài khoảng 1,5 km, hàng quán mở cả ngày, đông 18h-22h, giá khoảng 100.000-200.000đ."
+    }
+   ],
+   "_conflicts": "Không nguồn nào ghi giờ chung; open là khung an toàn suy từ 'mở cả ngày, đông 18-22h'. Con số 250 hàng quán chưa kiểm tra.",
+   "_unconfirmed": [
+    "closedDays",
+    "open"
+   ]
+  },
+  "pho-an-vat-van-kiep": {
+   "address": "Đường Vạn Kiếp, Bình Thạnh",
+   "hours": "Đông nhất buổi tối, nhiều quán mở từ 17:00",
+   "open": [
+    17,
+    23
+   ],
+   "closedDays": null,
+   "cost": null,
+   "src": "https://khainamtransport.com/duong-van-kiep/",
+   "srcDate": "2026-05",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://saigonhottakes.substack.com/p/food-streets-van-kiep-food-edition",
+     "date": "2026-02",
+     "says": "Phố ăn uống nhộn nhịp, nên đi buổi tối; ban ngày cũng có quán; ví dụ hủ tiếu sa tế nai 17:00-23:00."
+    },
+    {
+     "url": "https://khainamtransport.com/duong-van-kiep/",
+     "date": "2026-05",
+     "says": "Đường hẹp, hàng quán san sát, giờ cao điểm trưa và tối xe máy đông."
+    }
+   ],
+   "_conflicts": "open [17,23] suy từ giờ một quán tiêu biểu và khuyên đi buổi tối.",
+   "_unconfirmed": [
+    "cost",
+    "closedDays",
+    "open"
+   ]
+  },
+  "pho-sui-cao-ha-ton-quyen": {
+   "address": "Đường Hà Tôn Quyền, Quận 11",
+   "hours": "Chiều tối, nhiều quán bán tới khuya",
+   "open": [
+    17,
+    23
+   ],
+   "closedDays": null,
+   "cost": [
+    60,
+    90
+   ],
+   "src": "https://www.toilanguoisaigon.com/bai-viet/top-pho-dem-cho-dem-sai-gon",
+   "srcDate": "2026-11",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.toilanguoisaigon.com/bai-viet/top-pho-dem-cho-dem-sai-gon",
+     "date": "2026-11",
+     "says": "Hơn chục quán sủi cảo trên đường Hà Tôn Quyền, một phần từ 60.000đ, tối hai bên kín ghế, nhiều quán bán khuya."
+    },
+    {
+     "url": "https://www.xanhsm.com/news/cho-ha-ton-quyen-tphcm",
+     "date": "2025-03",
+     "says": "Ngọc Ý ở 187 và Thiên Thiên ở 195 Hà Tôn Quyền; Ngọc Ý giá 70.000-90.000đ, giờ 9:00-24:00."
+    }
+   ],
+   "_conflicts": "Giờ cũ 15-23 không nguồn nào xác nhận đúng khung; open [17,23] là khung tối an toàn.",
+   "_unconfirmed": [
+    "closedDays",
+    "open"
+   ]
+  },
+  "hem-200-xom-chieu": {
+   "address": "Hẻm 200 Xóm Chiếu, Quận 4",
+   "hours": "Đông từ khoảng 16:00",
+   "open": [
+    16,
+    21
+   ],
+   "closedDays": null,
+   "cost": [
+    30,
+    70
+   ],
+   "tips": "Hẻm chật, xe máy chạy giữa các hàng, nên gửi xe ở đầu hẻm rồi đi bộ. Đi từ khoảng 16h là đông vui, đủ món.",
+   "src": "https://www.toilanguoisaigon.com/bai-viet/top-pho-dem-cho-dem-sai-gon",
+   "srcDate": "2026-11",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.toilanguoisaigon.com/bai-viet/top-pho-dem-cho-dem-sai-gon",
+     "date": "2026-11",
+     "says": "Chợ 200 dài gần 300 m, hơn 50 hàng phá lấu, súp cua, chè; 15.000-35.000đ một món; đông từ khoảng 16:00; gửi xe đầu hẻm."
+    },
+    {
+     "url": "https://ghiensaigon.com/cho-200/",
+     "date": "2026-06",
+     "says": "Chợ 200 vẫn tấp nập buổi chiều; giờ chợ 05:00-23:00."
+    }
+   ],
+   "_conflicts": "Nguồn ghi giờ rất khác nhau (chợ 05:00-23:00, ăn vặt đông từ 16h); open [16,21] là khung an toàn.",
+   "_unconfirmed": [
+    "closedDays",
+    "open"
+   ]
+  },
+  "cho-tan-dinh-am-thuc": {
+   "address": "Chợ Tân Định, 336 Hai Bà Trưng, Quận 1",
+   "hours": "Chợ mở ngày; hàng ăn tối từ khoảng 17:00",
+   "open": [
+    6,
+    22
+   ],
+   "closedDays": null,
+   "cost": [
+    60,
+    90
+   ],
+   "src": "https://dantri.com.vn/kinh-doanh/cho-ben-thanh-tan-dinh-binh-tay-dang-lam-gi-de-tranh-canh-vang-khach-20261013174509054.htm",
+   "srcDate": "2026-10",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://dantri.com.vn/kinh-doanh/cho-ben-thanh-tan-dinh-binh-tay-dang-lam-gi-de-tranh-canh-vang-khach-20261013174509054.htm",
+     "date": "2026-10",
+     "says": "Chợ Tân Định đang đón khách, đã chỉnh trang mặt tiền; đang xin chủ trương cải tạo mặt hông bán ăn uống."
+    },
+    {
+     "url": "https://www.xanhsm.com/news/pho-am-thuc-quan-1",
+     "date": "2025-01",
+     "says": "Khu ăn đêm chợ Tân Định ở 336 Hai Bà Trưng, 17:00-02:00, giá 60.000-90.000đ, có cháo ếch, cháo sườn, hủ tiếu."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/pho-am-thuc-sai-gon-13338",
+     "date": "2025-01",
+     "says": "Ban ngày chợ bán hàng, tối có sạp ăn: cơm tấm, cháo sườn, cháo ếch, chè."
+    }
+   ],
+   "_conflicts": "Giờ hàng ăn tối: xanhsm ghi tới 02:00, dữ liệu cũ ghi tới 22:00. Khu ăn mặt hông có thể được cải tạo (chưa khởi công).",
+   "_unconfirmed": [
+    "closedDays",
+    "open"
+   ]
+  },
+  "pho-am-thuc-co-giang": {
+   "address": "Đường Cô Giang, Quận 1",
+   "hours": "Từ khoảng 17:00 tới khuya",
+   "open": [
+    17,
+    22
+   ],
+   "closedDays": null,
+   "cost": [
+    30,
+    60
+   ],
+   "src": "https://luhanhvietnam.com.vn/du-lich/pho-am-thuc-co-giang-thien-duong-an-vat-ngon-re.html",
+   "srcDate": "2025-06",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://luhanhvietnam.com.vn/du-lich/pho-am-thuc-co-giang-thien-duong-an-vat-ngon-re.html",
+     "date": "2025-06",
+     "says": "Phố ăn uống trên đường Cô Giang, sôi động từ khoảng 17h tới khuya."
+    },
+    {
+     "url": "https://www.xanhsm.com/news/pho-am-thuc-quan-1",
+     "date": "2025-01",
+     "says": "Đường Cô Giang đông sau 17h, giá tham khảo 10.000-60.000đ."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/pho-am-thuc-sai-gon-13338",
+     "date": "2025-01",
+     "says": "Đường Cô Giang có cơm gà xối mỡ, bò né, bò lá lốt, mì xào giòn; nên đi sau 17h, hỏi giá nếu không có thực đơn."
+    }
+   ],
+   "_conflicts": "Không có tin nào của 2026 về phố này.",
+   "_unconfirmed": [
+    "closedDays"
+   ]
+  },
+  "an-vat-ho-con-rua": {
+   "address": "Công trường Quốc tế (Hồ Con Rùa), Quận 3",
+   "hours": "Đông từ chiều tối",
+   "open": [
+    17,
+    23
+   ],
+   "closedDays": null,
+   "cost": null,
+   "tips": "Gửi xe ở Nhà Văn hoá Thanh Niên hoặc toà nhà gần đó, tránh bãi tự phát. Người bán hay trải bạt mời ngồi, hỏi giá trước khi gọi.",
+   "src": "https://bship.vn/ho-con-rua-tphcm/",
+   "srcDate": "2026-03",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://bship.vn/ho-con-rua-tphcm/",
+     "date": "2026-03",
+     "says": "Sau đợt chỉnh trang đầu 2026 vẫn có ăn vặt (trà đào, bánh tráng trộn), sắp xếp trật tự hơn; nên gửi xe ở Nhà Văn hoá Thanh Niên hoặc toà nhà gần đó."
+    },
+    {
+     "url": "https://plo.vn/nguoi-dan-check-in-ho-con-rua-sau-khi-duoc-chinh-trang-post894611.html",
+     "date": "2026-02",
+     "says": "Chỉnh trang xong, đã gỡ rào, người dân ra chơi lại."
+    },
+    {
+     "url": "https://tuoitre.vn/ho-con-rua-khu-vuc-truoc-buu-dien-tp-hcm-bi-xi-cho-buon-ban-20250226121033913.htm",
+     "date": "2025-02",
+     "says": "Tối hàng rong trải bạt giữ chỗ quanh hồ, muốn ngồi thường bị mời mua."
+    }
+   ],
+   "_conflicts": "Việc bán hàng rong quanh hồ bị phản ánh, có thể bị dẹp bất cứ lúc nào.",
+   "_unconfirmed": [
+    "cost",
+    "closedDays",
+    "open",
+    "hours"
+   ]
+  }
+ },
+ "drop": {
+  "hem-an-vat-76-hai-ba-trung": "closed: Nhiều bài tổng hợp vẫn liệt kê hẻm này. Chưa thấy tin mở lại."
+ }
+}

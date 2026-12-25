@@ -3,8 +3,9 @@
 import { existsSync, readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import type { Place } from '../../src/types.ts'
+import { GEO_NAMES } from './geo-rules.ts'
 import { loadCatalog, ROOT } from './load.ts'
-import type { Hit } from './match.ts'
+import { type Hit, streetOnly } from './match.ts'
 
 const CACHE = join(ROOT, 'data/geocode-cache.json')
 const PAUSE_MS = 1100
@@ -25,17 +26,22 @@ export function queriesFor(p: Place): string[] {
   const out = [bare(p.name)]
   const first = p.address?.split(',')[0]
   if (first && /\d/.test(first)) out.push(bare(first))
+  const alias = GEO_NAMES[p.id]
+  if (alias) out.unshift(alias)
+  const street = streetOnly(p.address)
+  if (street) out.push(street)
   return out
 }
 
 const cache: Record<string, Hit[]> = existsSync(CACHE) ? JSON.parse(readFileSync(CACHE, 'utf8')) : {}
 
-async function photon(q: string, p: Place): Promise<Hit[]> {
+async function photon(q: string, p: Place, cacheOnly: boolean): Promise<Hit[]> {
   const b = BOX[p.region]
   const bbox = [p.lng - b, p.lat - b, p.lng + b, p.lat + b].map((v) => v.toFixed(3)).join(',')
   const key = `${q}|${bbox}`
   const cached = cache[key]
   if (cached) return cached
+  if (cacheOnly) return []
   const url = `https://photon.komoot.io/api/?q=${encodeURIComponent(q)}&bbox=${bbox}&lat=${p.lat}&lon=${p.lng}&limit=10`
   const res = await fetch(url, { headers: { 'user-agent': 'xach-xe-data-check' }, signal: AbortSignal.timeout(20_000) })
   if (!res.ok) throw new Error(`photon ${res.status}`)
@@ -53,11 +59,11 @@ async function photon(q: string, p: Place): Promise<Hit[]> {
   return hits
 }
 
-export async function hitsFor(p: Place): Promise<Hit[]> {
+export async function hitsFor(p: Place, cacheOnly = false): Promise<Hit[]> {
   const out: Hit[] = []
   for (const q of queriesFor(p)) {
     try {
-      out.push(...(await photon(q, p)))
+      out.push(...(await photon(q, p, cacheOnly)))
     } catch (e) {
       console.error(`${p.id}: ${e instanceof Error ? e.message : e}`)
       await new Promise((r) => setTimeout(r, 5000))
@@ -67,7 +73,7 @@ export async function hitsFor(p: Place): Promise<Hit[]> {
 }
 
 if (import.meta.main) {
-  const { places } = loadCatalog()
+  const { places } = loadCatalog({ geo: false })
   let n = 0
   for (const p of places) {
     await hitsFor(p)

@@ -1,0 +1,627 @@
+{
+ "date": "2026-12-26",
+ "note": "Xác minh địa điểm (lô x5)",
+ "places": {
+  "trekking-ong-dung": {
+   "address": "Vườn quốc gia Côn Đảo, lối đi từ khu cầu Ma Thiên Lãnh, phía tây thị trấn",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    0,
+    0
+   ],
+   "tips": "Vườn đang tạm không thu vé (từ 20/12/2026), nhớ đăng ký miễn phí. Mùa mưa hỏi trước xem tuyến có mở. Mặc kín, xịt chống côn trùng, mang đủ nước; đừng cho khỉ ăn.",
+   "src": "https://vov.vn/xa-hoi/vuon-quoc-gia-con-dao-tam-dung-thu-phi-tham-quan-post1360049.vov",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://vov.vn/xa-hoi/vuon-quoc-gia-con-dao-tam-dung-thu-phi-tham-quan-post1360049.vov",
+     "date": "2026-12",
+     "says": "Vườn quốc gia Côn Đảo tạm dừng thu phí tham quan từ 20/12/2026 đến khi có nghị quyết mới; khách đăng ký miễn phí, dịch vụ (cano, hướng dẫn viên) vẫn tính tiền."
+    },
+    {
+     "url": "https://phuquocexpress.com/trekking-con-dao",
+     "date": "2026-12",
+     "says": "Đường Ma Thiên Lãnh - Bãi Ông Đụng đi bộ khoảng 1 giờ qua rừng, tắm và lặn ống thở; tuyến từng tạm đóng mùa mưa, mở lại từ 15/11/2025."
+    },
+    {
+     "url": "https://vnexpress.net/cam-nang-du-lich-con-dao-4445727.html",
+     "date": "2026-02",
+     "says": "Trekking khoảng 1 giờ qua rừng nguyên sinh Ông Đụng ra bãi biển (bài còn ghi vé 60.000đ, nay đã lỗi thời)."
+    }
+   ],
+   "_conflicts": "Nhiều bài cũ ghi vé 60.000đ (VOV ghi tuyến rừng 50.000đ) - đã tạm dừng thu từ 20/12/2026, có thể thu lại khi có nghị quyết mới."
+  },
+  "cho-con-dao": {
+   "address": "Khu 7, góc Phạm Văn Đồng - Võ Thị Sáu, trung tâm Côn Sơn",
+   "hours": "05:00-10:00, 15:00-19:00",
+   "open": [
+    5,
+    19
+   ],
+   "closedDays": [],
+   "cost": null,
+   "src": "https://vnexpress.net/cam-nang-du-lich-con-dao-4445727.html",
+   "srcDate": "2026-02",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://sundaygo.vn/cho-con-dao/",
+     "date": "2025-12",
+     "says": "Chợ ở khu 7, giao đường Phạm Văn Đồng - Võ Thị Sáu; họp sáng khoảng 5:00-10:00, chiều từ 15:00-16:00 đến chập tối; có chợ đêm khoảng 17:00-23:00."
+    },
+    {
+     "url": "https://vnexpress.net/cam-nang-du-lich-con-dao-4445727.html",
+     "date": "2026-02",
+     "says": "Đặc sản bán nhiều ở chợ Côn Đảo: hải sản tươi, khô, mứt hạt bàng."
+    }
+   ],
+   "_conflicts": "Giờ phiên chiều: nguồn ghi bắt đầu 15:00 hoặc 16:00.",
+   "_unconfirmed": [
+    "cost"
+   ]
+  },
+  "bai-sao": {
+   "address": "An Thới, phía nam đảo Phú Quốc",
+   "hours": "Cả ngày",
+   "open": [
+    0,
+    24
+   ],
+   "closedDays": [],
+   "cost": [
+    0,
+    0
+   ],
+   "tips": "Vào miễn phí; gửi xe, ghế (100-200 nghìn) tính tiền, hỏi giá trước. Đi bộ về đầu nam cho vắng. Tháng 6-9 sóng to, hay có rác. Đường vào không đèn, về trước khi tối.",
+   "_addressUnconfirmed": true,
+   "src": "https://www.vietnamtourism.com/vi/bai-sao-o-phu-quoc-cam-nang-ay-u-ve-bai-cat-trang-nhat-viet",
+   "srcDate": "2026-10",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.vietnamtourism.com/vi/bai-sao-o-phu-quoc-cam-nang-ay-u-ve-bai-cat-trang-nhat-viet",
+     "date": "2026-10",
+     "says": "Bờ đông nam, cách Dương Đông khoảng 25 km; không cổng, không vé, vào được suốt ngày đêm; hàng quán khoảng 7:00-18:00; ghế nằm 100-200 nghìn; tháng 6-9 sóng đẩy rác vào; đường vào không đèn."
+    },
+    {
+     "url": "https://mytour.vn/vi/blog/du-lich/top-20-dia-diem-chup-anh-dep-o-dac-khu-phu-quoc-an-giang-mytour.html",
+     "date": "2025-07",
+     "says": "Bãi Sao miễn phí, mở 24/24."
+    }
+   ]
+  },
+  "nha-tu-phu-quoc": {
+   "address": "350 Nguyễn Văn Cừ, An Thới, Phú Quốc",
+   "hours": "07:30-11:00, 13:30-17:00 hằng ngày",
+   "open": [
+    7.5,
+    17
+   ],
+   "closedDays": [],
+   "cost": [
+    0,
+    0
+   ],
+   "tips": "Nghỉ trưa, nên tới trước 10:00 hoặc sau 13:30. Nội dung khá nặng nề với trẻ nhỏ. Gần bãi Sao và chùa Hộ Quốc, đi chung một buổi.",
+   "src": "https://www.vietnamtourism.com/vi/bao-tang-nha-tu-phu-quoc-nha-lao-cay-dua-lich-su-nhung-gi",
+   "srcDate": "2026-11",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.vietnamtourism.com/vi/bao-tang-nha-tu-phu-quoc-nha-lao-cay-dua-lich-su-nhung-gi",
+     "date": "2026-11",
+     "says": "350 Nguyễn Văn Cừ, An Thới; mở hàng ngày 7:30-11:00 hoặc 11:30 và 13:30-17:00; vào cửa miễn phí, thuyết minh tùy chọn 100-200 nghìn."
+    },
+    {
+     "url": "https://vnexpress.net/8-diem-tham-quan-o-phu-quoc-4063578.html",
+     "date": "2020-03",
+     "says": "Mở 7:00-17:00 hàng ngày, miễn phí (nguồn cũ)."
+    }
+   ],
+   "_conflicts": "Giờ nghỉ trưa bắt đầu 11:00 hay 11:30 tùy nguồn; VnExpress 2020 ghi 7:00-17:00 liên tục."
+  },
+  "dinh-cau": {
+   "address": "Khu phố 2, cửa sông Dương Đông, Phú Quốc",
+   "hours": "07:00-20:30",
+   "open": [
+    7,
+    20.5
+   ],
+   "closedDays": [],
+   "cost": [
+    0,
+    0
+   ],
+   "tips": "Tới khoảng 17:00-18:00 để kịp hoàng hôn. Chợ đêm Bạch Đằng gần đó đã ngừng từ cuối 2/2026.",
+   "src": "https://vietnamnews.vn/sunday/features/1800513/dinh-cau-phu-quoc-s-sunset-landmark.html",
+   "srcDate": "2026-09",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://vietnamnews.vn/sunday/features/1800513/dinh-cau-phu-quoc-s-sunset-landmark.html",
+     "date": "2026-09",
+     "says": "Miếu trên mỏm đá ở cửa sông Dương Đông, nơi ngư dân cầu an; đẹp lúc hoàng hôn, nên tới 17:00-18:00."
+    },
+    {
+     "url": "https://vinwonders.com/vi/wonderpedia/news/cam-nang-kham-pha-dinh-cau-phu-quoc-khong-nen-bo-lo/",
+     "date": "2025-12",
+     "says": "Khu phố 2; miễn phí; mở 7:00-20:30 mỗi ngày."
+    }
+   ],
+   "_conflicts": "Dữ liệu cũ và vài trang ghi mở cả ngày; VinWonders ghi 7:00-20:30."
+  },
+  "chua-ho-quoc": {
+   "address": "Suối Lớn, phía đông nam Phú Quốc",
+   "hours": "06:00-18:00",
+   "open": [
+    6,
+    18
+   ],
+   "closedDays": [],
+   "cost": [
+    0,
+    0
+   ],
+   "src": "https://phuquocislandguide.com/things-to-do/ho-quoc-pagoda/",
+   "srcDate": "2026-10",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://phuquocislandguide.com/things-to-do/ho-quoc-pagoda/",
+     "date": "2026-10",
+     "says": "Google Maps (10/2026) ghi mở 6:00-18:00; vào cửa và gửi xe miễn phí."
+    },
+    {
+     "url": "https://vinwonders.com/vi/wonderpedia/news/chua-ho-quoc-diem-tham-quan-chiem-bai-noi-tieng-phu-quoc/",
+     "date": null,
+     "says": "Thiền viện Trúc Lâm Hộ Quốc ở Suối Lớn, lưng tựa núi mặt hướng biển, gỗ lim và đá; không thu vé; 6:00-18:00 các ngày trong tuần."
+    }
+   ]
+  },
+  "lang-chai-rach-vem": {
+   "address": "Khu phố Rạch Vẹm, xã Gành Dầu cũ, bắc Phú Quốc",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "tips": "Khoảng 2 km cuối là đường đất pha cát, mưa dễ trơn, đổ đầy xăng trước khi đi. Sao biển nhiều mùa khô (tháng 11-4); đừng nhấc sao biển khỏi nước.",
+   "src": "https://newlifetravel.vn/tour-rach-vem-phu-quoc/",
+   "srcDate": "2026-11",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://newlifetravel.vn/tour-rach-vem-phu-quoc/",
+     "date": "2026-11",
+     "says": "Đang bán tour 12/2026: cầu gỗ Rạch Vẹm, ăn trưa trên nhà bè, cano ra Hàm Rồng ngắm sao biển."
+    },
+    {
+     "url": "https://daivietourist.vn/lang-chai-rach-vem-phu-quoc/",
+     "date": "2026-09",
+     "says": "Xã Gành Dầu; sao biển nhiều tháng 11-4; khoảng 2 km cuối là đường đất pha cát; quanh làng không có cây xăng."
+    },
+    {
+     "url": "https://doanhnghiephoinhap.vn/phu-quoc-quyet-lap-lai-trat-tu-ky-cuong-quan-ly-dat-dai-141108.html",
+     "date": "2026-06",
+     "says": "Khu phố Rạch Vẹm có đợt cưỡng chế các trường hợp lấn chiếm đất rừng, đất công."
+    }
+   ],
+   "_conflicts": "6/2026 chính quyền cưỡng chế đất lấn chiếm ở khu phố Rạch Vẹm; không thấy nguồn nào nói nhà bè bị dẹp. Có nguồn nói sao biển ngắm ở Hàm Rồng (đi cano).",
+   "_unconfirmed": [
+    "hours",
+    "cost"
+   ]
+  },
+  "bun-quay-kien-xay": {
+   "address": "28 Bạch Đằng, Dương Đông, Phú Quốc",
+   "hours": "07:00-23:45",
+   "open": [
+    7,
+    23.75
+   ],
+   "closedDays": [],
+   "cost": [
+    35,
+    75
+   ],
+   "src": "https://sunparadiseland.com/SunParadiseLandPhuQuoc/tin-tuc/dia-chi-bun-quay-kien-xay-goc-tai-phu-quoc-va-kinh-nghiem-thuong-thuc-25967",
+   "srcDate": "2026-08",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://sunparadiseland.com/SunParadiseLandPhuQuoc/tin-tuc/dia-chi-bun-quay-kien-xay-goc-tai-phu-quoc-va-kinh-nghiem-thuong-thuc-25967",
+     "date": "2026-08",
+     "says": "Cơ sở 28 Bạch Đằng, Dương Đông; thường mở từ khoảng 7:00 đến gần 23:45 mỗi ngày (ngày đăng lấy từ kết quả tìm kiếm)."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/bun-quay-kien-xay-phu-quoc-18003",
+     "date": "2025-03",
+     "says": "Một tô khoảng 35.000-75.000đ; khách tự pha nước chấm; có nhiều chi nhánh."
+    }
+   ],
+   "_conflicts": "Có nguồn ghi 07:00-23:00."
+  },
+  "bai-cay-men": {
+   "address": "Hòn Lớn, Nam Du (cách cầu cảng khoảng 7 km đường bộ)",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "_addressUnconfirmed": true,
+   "src": "https://sundaygo.vn/bai-cay-men-nam-du/",
+   "srcDate": "2026-07",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://sundaygo.vn/bai-cay-men-nam-du/",
+     "date": "2026-07",
+     "says": "Phía tây Hòn Lớn, cách cảng khoảng 7 km đường quanh đảo có dốc; vịnh kín gió, cát trắng, hàng dừa; có lán bán hải sản, dừa."
+    },
+    {
+     "url": "https://vinwonders.com/vi/wonderpedia/news/bai-cay-men-nam-du/",
+     "date": null,
+     "says": "Cách trung tâm đảo khoảng 7 km, sóng êm; thuê xe máy khoảng 150.000đ/ngày."
+    }
+   ],
+   "_unconfirmed": [
+    "hours",
+    "open",
+    "cost"
+   ]
+  },
+  "hai-dang-nam-du": {
+   "address": "Đỉnh Hòn Lớn, Nam Du",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "tips": "Dốc gắt và hẹp, xe yếu thì đi xe ôm. Hải đăng là công trình hàng hải cạnh đồn biên phòng, hỏi trước có cho vào không. Mang theo nước, trên đó không có quán.",
+   "_addressUnconfirmed": true,
+   "src": "https://mia.vn/cam-nang-du-lich/len-hai-dang-nam-du-tren-dinh-hon-lon-20760",
+   "srcDate": "2026-06",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/len-hai-dang-nam-du-tren-dinh-hon-lon-20760",
+     "date": "2026-06",
+     "says": "Đi xe máy hoặc xe ôm 20-30 phút từ cảng, qua ba quả đồi; cạnh đồn biên phòng; không có hàng quán."
+    },
+    {
+     "url": "https://vnexpress.net/cam-nang-du-lich-nam-du-4764453.html",
+     "date": "2026-04",
+     "says": "Du khách có thể lên hải đăng trên Hòn Lớn, cao khoảng 300 m, ngắm toàn cảnh Nam Du."
+    },
+    {
+     "url": "https://sunworld.vn/vi/hon-thom/di-chuyen/kinh-nghiem-chinh-phuc-duong-len-hai-dang-nam-du-cho-khach-du-lich-34746",
+     "date": null,
+     "says": "Hải đăng là công trình hàng hải, không phải điểm tham quan tự do; hỏi trước lối nào được phép đi."
+    }
+   ],
+   "_conflicts": "Phần lớn bài nói lên được; Sunworld lưu ý có khu vực hạn chế. Độ cao ghi 296-308 m.",
+   "_unconfirmed": [
+    "hours",
+    "cost"
+   ]
+  },
+  "hon-mau": {
+   "address": "Hòn Mấu, Nam Du (đi ghe từ Hòn Lớn)",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "desc": "Đảo làng chài nhỏ với mấy bãi tự nhiên: Bãi Chướng, Bãi Nam cát trắng nước trong, Bãi Bắc nhiều đá, nhịp sống chậm.",
+   "_addressUnconfirmed": true,
+   "src": "https://vnexpress.net/cam-nang-du-lich-nam-du-4764453.html",
+   "srcDate": "2026-04",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://vnexpress.net/cam-nang-du-lich-nam-du-4764453.html",
+     "date": "2026-04",
+     "says": "Hòn Mấu có hơn 120 hộ; 5 bãi: Bãi Chướng và Bãi Nam cát trắng, còn Bãi Bắc, Đá Đen, Đá Trắng là bãi đá; tàu đậu ở Bãi Nam."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/du-lich-dao-nam-du-13936",
+     "date": null,
+     "says": "Đi ghe ra Hòn Mấu; có thể thuê qua chủ homestay, ghép chuyến cho rẻ."
+    }
+   ],
+   "_unconfirmed": [
+    "hours",
+    "cost"
+   ]
+  },
+  "hon-hai-bo-dap": {
+   "address": "Hòn Hai Bờ Đập, Nam Du (đi ghe từ Hòn Lớn)",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "_addressUnconfirmed": true,
+   "src": "https://mia.vn/cam-nang-du-lich/hon-hai-bo-dap-nam-du-20756",
+   "srcDate": "2026-06",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/hon-hai-bo-dap-nam-du-20756",
+     "date": "2026-06",
+     "says": "Hai khối đảo nối bằng dải đá sỏi; thuê thuyền ngư dân hoặc mua tour từ đảo lớn; lặn ngắm san hô, bắt nhum, không có nhà hàng."
+    },
+    {
+     "url": "https://tapchicongthuong.vn/vo-van-thu-vi-o--hoang-dao-bi-mat--hon-hai-bo-dap--kien-giang-109314.htm",
+     "date": "2023-08",
+     "says": "Không có nhà nghỉ hay hàng quán; nước nông, nhiều đá, có san hô."
+    }
+   ],
+   "_unconfirmed": [
+    "hours",
+    "cost"
+   ]
+  },
+  "vong-quanh-hon-lon-nam-du": {
+   "address": "Đường quanh đảo Hòn Lớn, Nam Du",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    100,
+    150
+   ],
+   "tips": "Thuê xe khoảng 100-150 nghìn/ngày. Kiểm tra thắng và xăng trước khi nhận xe; có đoạn dốc cao, cua gắt, đi chậm.",
+   "_addressUnconfirmed": true,
+   "src": "https://sundaygo.vn/bai-cay-men-nam-du/",
+   "srcDate": "2026-07",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://vnexpress.net/cam-nang-du-lich-nam-du-4764453.html",
+     "date": "2026-04",
+     "says": "Hòn Lớn có đường vòng quanh đảo dẫn tới các bãi; thuê xe máy ở nhà nghỉ khoảng 100.000-150.000đ/ngày."
+    },
+    {
+     "url": "https://sundaygo.vn/bai-cay-men-nam-du/",
+     "date": "2026-07",
+     "says": "Đường ven đảo từ cảng tới bãi Cây Mến uốn theo núi đá, có đoạn dốc."
+    }
+   ],
+   "_unconfirmed": [
+    "hours"
+   ]
+  },
+  "bai-bang-hon-son": {
+   "address": "Đảo Hòn Sơn (xã Lại Sơn)",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "_addressUnconfirmed": true,
+   "src": "https://vnexpress.net/cam-nang-du-lich-dao-hon-son-5054670.html",
+   "srcDate": "2026-04",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://vnexpress.net/cam-nang-du-lich-dao-hon-son-5054670.html",
+     "date": "2026-04",
+     "says": "Bãi Bàng được xem là bãi đẹp nhất đảo, ngắm bình minh và hoàng hôn; cách khoảng 500 m là đường lên Ma Thiên Lãnh."
+    }
+   ],
+   "_unconfirmed": [
+    "hours",
+    "open",
+    "cost"
+   ]
+  },
+  "dinh-ma-thien-lanh": {
+   "address": "Đảo Hòn Sơn, lối lên gần Bãi Bàng",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "desc": "Đỉnh cao nhất Hòn Sơn, khoảng 450 m, trên đỉnh có tảng đá phẳng gọi là Sân Tiên. Lối chính có bậc đá xuyên rừng, lên tới nơi nhìn được gần trọn đảo và biển.",
+   "tips": "Đường chính leo khoảng 3 tiếng; đường tắt rất dốc, chỉ hợp người quen leo. Đi lúc trời mát, mang đủ nước và giày bám; xuống trước khi tối.",
+   "_addressUnconfirmed": true,
+   "src": "https://vnexpress.net/cam-nang-du-lich-dao-hon-son-5054670.html",
+   "srcDate": "2026-04",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://vnexpress.net/cam-nang-du-lich-dao-hon-son-5054670.html",
+     "date": "2026-04",
+     "says": "Đỉnh cao 454 m; đường chính có bậc đá, leo khoảng 3 giờ; đường tắt còn một nửa nhưng rất dốc; lối lên cách Bãi Bàng khoảng 500 m."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/ma-thien-lanh-hon-son-ngon-nui-ky-bi-dang-kham-pha-nhat-11654",
+     "date": "2023-10",
+     "says": "Sân Tiên là tảng đá phẳng trên đỉnh Ma Thiên Lãnh, không phải tên khác của đỉnh."
+    }
+   ],
+   "_unconfirmed": [
+    "cost",
+    "hours"
+   ]
+  },
+  "bai-bac-hon-son": {
+   "address": "Đảo Hòn Sơn (xã Lại Sơn)",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "_addressUnconfirmed": true,
+   "src": "https://vnexpress.net/cam-nang-du-lich-dao-hon-son-5054670.html",
+   "srcDate": "2026-04",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://vnexpress.net/cam-nang-du-lich-dao-hon-son-5054670.html",
+     "date": "2026-04",
+     "says": "Bãi Bấc đông dân nhất đảo, có tượng Ông Rùa; tiện dừng nghỉ rồi ghé Bãi Nhà, Bãi Giếng, Bãi Thiên Tuế."
+    }
+   ],
+   "_unconfirmed": [
+    "hours",
+    "open",
+    "cost"
+   ]
+  },
+  "chua-doi-soc-trang": {
+   "address": "Đường Văn Ngọc Chính, phường 3, TP Sóc Trăng",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    0,
+    0
+   ],
+   "desc": "Ngôi chùa Khmer cổ sơn vàng rực giữa vườn cây cổ thụ, nơi đàn dơi quạ treo mình trên cành suốt ngày.",
+   "tips": "Khoảng 6 giờ chiều dơi bắt đầu bay đi kiếm ăn. Đàn dơi nay thưa hơn xưa. Ăn mặc kín đáo, bỏ giày dép khi vào chánh điện, giữ yên lặng.",
+   "src": "https://nucuoimekong.com/chua-doi-soc-trang",
+   "srcDate": "2026-07",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://nucuoimekong.com/chua-doi-soc-trang",
+     "date": "2026-07",
+     "says": "Miễn phí, công đức tùy tâm; ban ngày dơi treo trên cây, khoảng 18:00 bay đi kiếm ăn."
+    },
+    {
+     "url": "https://soctrangtourism.vn/kham-pha-chua-doi-ngoi-chua-400-nam-tuoi-va-nhung-dieu-dac-biet-tai-soc-trang/",
+     "date": "2026-01",
+     "says": "Đường Văn Ngọc Chính, phường 3; di tích cấp quốc gia."
+    },
+    {
+     "url": "https://vnexpress.net/chua-doi-o-soc-trang-4059264.html",
+     "date": "2020-02",
+     "says": "Đàn dơi đã giảm nhiều so với mấy chục năm trước do bị săn bắt."
+    }
+   ],
+   "_conflicts": "VnExpress (2020) và Lao Động cho biết dơi giảm nhiều, mô tả cũ nói 'hàng nghìn con' chưa chắc còn đúng.",
+   "_unconfirmed": [
+    "hours"
+   ]
+  },
+  "chua-chen-kieu": {
+   "address": "Quốc lộ 1A, xã Đại Tâm cũ (nay phường Mỹ Xuyên), cách Sóc Trăng khoảng 12 km",
+   "hours": "06:30-18:00",
+   "open": [
+    6.5,
+    18
+   ],
+   "closedDays": [],
+   "cost": [
+    0,
+    0
+   ],
+   "src": "https://sundaygo.vn/chua-chen-kieu-soc-trang/",
+   "srcDate": "2026-07",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://sundaygo.vn/chua-chen-kieu-soc-trang/",
+     "date": "2026-07",
+     "says": "Mặt tiền QL1A, nay thuộc phường Mỹ Xuyên (xã Đại Tâm cũ), cách trung tâm Sóc Trăng khoảng 12 km; mở 6:30-18:00; miễn phí."
+    },
+    {
+     "url": "https://thesaigontimes.vn/chua-chen-kieu-o-soc-trang/",
+     "date": "2013-12",
+     "says": "Xây kiên cố từ 1969; khoảng 1980 ốp tường bằng mảnh chén dĩa vì thiếu kinh phí."
+    }
+   ]
+  },
+  "chua-som-rong": {
+   "address": "Đường Tôn Đức Thắng, phường 5 cũ, TP Sóc Trăng",
+   "hours": "07:00-18:00",
+   "open": [
+    7,
+    18
+   ],
+   "closedDays": [],
+   "cost": [
+    0,
+    0
+   ],
+   "tips": "Có tượng Phật nằm dài 63 m rất đáng xem. Sân rộng, nắng gắt: đi 7-9 giờ sáng hoặc 16-17 giờ. Ăn mặc kín đáo.",
+   "src": "https://nucuoimekong.com/chua-som-rong-soc-trang",
+   "srcDate": "2026-07",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://nucuoimekong.com/chua-som-rong-soc-trang",
+     "date": "2026-07",
+     "says": "Đường Tôn Đức Thắng, phường Sóc Trăng; miễn phí, mở 7:00-18:00 hằng ngày; có tượng Phật nằm 63 m."
+    },
+    {
+     "url": "https://vnexpress.net/chua-co-tuong-phat-nam-lon-nhat-viet-nam-4846162.html",
+     "date": "2025-02",
+     "says": "Chùa ở đường Tôn Đức Thắng, phường 5 cũ, tượng Phật nằm lớn nhất Việt Nam, đông khách."
+    }
+   ]
+  },
+  "cho-noi-nga-nam": {
+   "address": "Phường Ngã Năm (thị xã Ngã Năm cũ), Sóc Trăng cũ",
+   "hours": "Sáng sớm, từ khoảng 3h",
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "tips": "Chợ giờ thưa ghe, họp thất thường: hỏi người địa phương trước khi đi. Ngủ lại Ngã Năm đêm trước, ra chợ thật sớm, chốt giá ghe trước khi xuống.",
+   "src": "https://www.vietnamtourism.com/vi/nhung-cho-noi-ep-nhat-viet-nam-la-gi-huong-dan-ay-u-nam-2026",
+   "srcDate": "2026-06",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://nucuoimekong.com/cho-noi-mien-tay",
+     "date": "2026-05",
+     "says": "Chợ nổi Ngã Năm còn hoạt động nhưng hiu quạnh, vẫn có ghe chở khách."
+    },
+    {
+     "url": "https://www.vietnamtourism.com/vi/nhung-cho-noi-ep-nhat-viet-nam-la-gi-huong-dan-ay-u-nam-2026",
+     "date": "2026-06",
+     "says": "Chợ Ngã Năm hoạt động thất thường, khó tiếp cận."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/kham-pha-cho-noi-nga-nam-va-khong-khi-nhon-nhip-sang-tinh-mo-10862",
+     "date": "2023-10",
+     "says": "Họp từ khoảng 3 giờ sáng; cách TP Sóc Trăng chừng 80 km theo đường QL1 - QL61B."
+    }
+   ],
+   "_conflicts": "Quãng đường từ TP Sóc Trăng: dữ liệu cũ ghi khoảng 60 km, lộ trình MIA là 60 km QL1A cộng 24 km QL61B.",
+   "_unconfirmed": [
+    "open",
+    "cost"
+   ]
+  },
+  "bun-nuoc-leo-cay-nhan": {
+   "address": "18 Võ Đình Sâm, phường 6 cũ, TP Sóc Trăng",
+   "hours": "11:00-22:00",
+   "open": [
+    11,
+    22
+   ],
+   "closedDays": [],
+   "cost": [
+    10,
+    33
+   ],
+   "src": "https://kontumtourism.com.vn/cam-nang-du-lich-am-thuc-trai-nghiem-mon-ngon-dac-san-soc-trang-tai-bun-nuoc-leo-cay-nhan/",
+   "srcDate": "2026-03",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://saigonesebaguette.vn/bun-nuoc-leo-cay-nhan/",
+     "date": "2026-02",
+     "says": "18 Võ Đình Sâm; mở 11:00-22:00 hằng ngày; 10.000-33.000đ; hơn 40 năm, ba đời."
+    },
+    {
+     "url": "https://kontumtourism.com.vn/cam-nang-du-lich-am-thuc-trai-nghiem-mon-ngon-dac-san-soc-trang-tai-bun-nuoc-leo-cay-nhan/",
+     "date": "2026-03",
+     "says": "Cùng địa chỉ, giờ 11:00-22:00, giá 10.000-33.000đ."
+    }
+   ],
+   "_conflicts": "Số nhà: đa số ghi 18, có trang ghi 20 hoặc 26. Một trang ghi giờ 08:00-23:59."
+  }
+ },
+ "drop": {
+  "cho-dem-phu-quoc": "closed: rootytrip.com (cập nhật 11/2026) nói vẫn còn bán sâu trong khu cũ, nhưng bài báo nó dẫn không nói vậy. Chợ khác còn mở: Sonasea, VUI-Fest Bazaar, Grand World."
+ }
+}

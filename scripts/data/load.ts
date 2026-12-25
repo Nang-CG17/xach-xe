@@ -17,8 +17,8 @@ export function loadPatches(): Patch[] {
     .map((f) => readJson<Patch>(`data/patches/${f}`))
 }
 
-/** Dữ liệu thô -> gộp trùng -> chồng các file vá -> toạ độ đã đối chiếu. */
-export function loadCatalog(): Catalog & { mergedCount: number } {
+/** Dữ liệu thô -> gộp trùng -> chồng các file vá -> toạ độ đã đối chiếu. geo: false để lấy toạ độ ước lượng ban đầu. */
+export function loadCatalog({ geo: useGeo = true } = {}): Catalog & { mergedCount: number } {
   const raw = Object.fromEntries(RAW_FILES.map((f) => [f, readJson<RawData>(`data/raw/${f}.json`)]))
   const merged = mergeRaw(raw, {
     mergePlaces: MERGE_PLACES,
@@ -28,7 +28,7 @@ export function loadCatalog(): Catalog & { mergedCount: number } {
   })
   let catalog: Catalog = { places: merged.places, destinations: merged.destinations, events: [] }
   for (const patch of loadPatches()) catalog = applyPatch(catalog, patch)
-  if (existsSync(join(ROOT, 'data/geo.json'))) {
+  if (useGeo && existsSync(join(ROOT, 'data/geo.json'))) {
     const geo = readJson<Record<string, { lat: number; lng: number }>>('data/geo.json')
     catalog.places = catalog.places.map((p) => {
       const g = geo[p.id]

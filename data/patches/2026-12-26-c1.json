@@ -1,0 +1,546 @@
+{
+ "date": "2026-12-26",
+ "note": "Xác minh địa điểm (lô c1)",
+ "places": {
+  "phens-coffee-ngam-may-bay": {
+   "address": "142 Nguyễn Văn Công, Gò Vấp",
+   "hours": "07:00-22:00",
+   "open": [
+    7,
+    22
+   ],
+   "closedDays": null,
+   "cost": [
+    40,
+    70
+   ],
+   "src": "https://mia.vn/cam-nang-du-lich/top-quan-cafe-ngam-may-bay-20205",
+   "srcDate": "2026-08",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/top-quan-cafe-ngam-may-bay-20205",
+     "date": "2026-08",
+     "says": "Phen’s ở 142 Nguyễn Văn Công, giờ 07:00-22:00, giá 35-75 nghìn"
+    },
+    {
+     "url": "https://znews.vn/trend-di-ca-phe-ngam-may-bay-tro-lai-day-la-5-quan-co-view-xin-post1644510.html",
+     "date": "2026-04",
+     "says": "Quán 3 tầng sát sân bay, 40-70 nghìn, cuối tuần đông"
+    }
+   ],
+   "_conflicts": "Có nguồn cũ ghi giờ mở từ 6:00 hoặc đóng sớm hơn 22:00."
+  },
+  "chung-cu-14-ton-that-dam": {
+   "address": "14 Tôn Thất Đạm, Quận 1",
+   "hours": "Tuỳ quán, khoảng 10:00-21:00",
+   "open": [
+    10,
+    21
+   ],
+   "closedDays": null,
+   "cost": [
+    45,
+    80
+   ],
+   "src": "https://www.lemon8-app.com/@lamlamdichoi/7525410687297421844?region=vn",
+   "srcDate": "2025-07",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.lemon8-app.com/@lamlamdichoi/7525410687297421844?region=vn",
+     "date": "2025-07",
+     "says": "Somewhere in Saigon ở lầu 2 số 14 Tôn Thất Đạm, nước từ khoảng 45 nghìn"
+    },
+    {
+     "url": "https://vietcetera.com/en/ideas-for-a-weekend-coffee-date-step-inside-saigons-vintage-apartments",
+     "date": "2024-12",
+     "says": "V’nilah (10:00-22:00, nghỉ thứ 2) và Cafe Haru (10:00-21:00) ở lầu 2"
+    }
+   ],
+   "_conflicts": "Mỗi quán một giờ, có quán nghỉ thứ 2. Mức trên 45 nghìn chưa được nguồn đã mở xác nhận.",
+   "_unconfirmed": [
+    "cost"
+   ]
+  },
+  "cheo-leo-cafe": {
+   "address": "109/36 Nguyễn Thiện Thuật, Quận 3",
+   "hours": "06:00-18:00",
+   "open": [
+    6,
+    18
+   ],
+   "closedDays": [],
+   "cost": [
+    15,
+    25
+   ],
+   "src": "https://luhanhvietnam.com.vn/du-lich/ca-phe-vot-sai-gon.html",
+   "srcDate": "2026-06",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://luhanhvietnam.com.vn/du-lich/ca-phe-vot-sai-gon.html",
+     "date": "2026-06",
+     "says": "Cheo Leo ở 109/36 Nguyễn Thiện Thuật, mở 06:00-18:00 hằng ngày, 15-25 nghìn"
+    },
+    {
+     "url": "https://thanhnien.vn/nhung-quan-ca-phe-vot-lung-danh-lau-doi-nhat-tphcm-ban-da-ghe-chua-185250616162555189.htm",
+     "date": "2025-06",
+     "says": "Quán mở từ 1938, chị em bà Sương vẫn bán, đón khách đều"
+    }
+   ]
+  },
+  "ca-phe-vot-phan-dinh-phung": {
+   "address": "330/2 Phan Đình Phùng, Phú Nhuận",
+   "hours": "Mở 24/24",
+   "open": [
+    0,
+    24
+   ],
+   "closedDays": [],
+   "cost": [
+    15,
+    15
+   ],
+   "src": "https://www.vietnameseiced.coffee/places/ho-chi-minh-city/ca-phe-vot-phan-dinh-phung/",
+   "srcDate": "2026-11",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.vietnameseiced.coffee/places/ho-chi-minh-city/ca-phe-vot-phan-dinh-phung/",
+     "date": "2026-11",
+     "says": "Mở 24 giờ, khoảng 15 nghìn một ly (giá theo VietNamNet 2023), kiểm tra 11/2026"
+    },
+    {
+     "url": "https://thanhnien.vn/nhung-quan-ca-phe-vot-lung-danh-lau-doi-nhat-tphcm-ban-da-ghe-chua-185250616162555189.htm",
+     "date": "2025-06",
+     "says": "Quán ở 330/2 Phan Đình Phùng, gia đình thay phiên bán 24/24"
+    }
+   ],
+   "_conflicts": "Vài trang cũ ghi 06:00-21:00 hoặc 09:00-22:00."
+  },
+  "ca-phe-do-phu": {
+   "address": "113A Đặng Dung, Quận 1",
+   "hours": "07:00-22:00",
+   "open": [
+    7,
+    22
+   ],
+   "closedDays": null,
+   "cost": null,
+   "src": "https://baovanhoa.vn/van-hoa/quan-ca-phe-do-phu-com-tam-dai-han-duoc-de-nghi-xep-hang-di-tich-181548.html",
+   "srcDate": "2025-11",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://baovanhoa.vn/van-hoa/quan-ca-phe-do-phu-com-tam-dai-han-duoc-de-nghi-xep-hang-di-tich-181548.html",
+     "date": "2025-11",
+     "says": "Quán ở 113A Đặng Dung, được đề nghị xếp hạng di tích, có hầm nổi và hộp thư bí mật"
+    },
+    {
+     "url": "https://www.grab.com/vn/food-blog/lay-lung-lich-su-ca-phe-do-phu-com-tam-dai-han/",
+     "date": "2019-09",
+     "says": "Mở cửa 07:00-22:00 tại 113A Đặng Dung"
+    }
+   ],
+   "_conflicts": "Giờ mở cửa chỉ có nguồn từ 2019.",
+   "_unconfirmed": [
+    "cost"
+   ]
+  },
+  "bang-khuang-cafe": {
+   "address": "Lầu 2, 9 Thái Văn Lung, Quận 1",
+   "hours": "08:00-22:00",
+   "open": [
+    8,
+    22
+   ],
+   "closedDays": [],
+   "cost": [
+    40,
+    110
+   ],
+   "tips": "Lên quán bằng cầu thang cũ, hơi tối, để ý biển nhỏ. Xe máy gửi bãi đối diện cổng, phía đường Nguyễn Siêu (khoảng 12 nghìn).",
+   "src": "https://saigonhottakes.substack.com/p/nostalgic-saigon-cafes",
+   "srcDate": "2026-11",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/bang-khuang-cafe-sai-gon-21767",
+     "date": "2026-10",
+     "says": "Ở 9 Thái Văn Lung, mở 08:00-23:00 hằng ngày, 40-110 nghìn/món, gửi xe bãi đối diện bên đường Nguyễn Siêu 12 nghìn"
+    },
+    {
+     "url": "https://saigonhottakes.substack.com/p/nostalgic-saigon-cafes",
+     "date": "2026-11",
+     "says": "Bâng Khuâng Café, giờ 7:00-22:00, 9 Thái Văn Lung"
+    },
+    {
+     "url": "https://vinwonders.com/vi/wonderpedia/news/cafe-sai-gon-xua/",
+     "date": null,
+     "says": "Tầng 2, 9 Thái Văn Lung, 8:00-23:00"
+    }
+   ],
+   "_conflicts": "Giờ lệch: 08:00-23:00 (mia, vinwonders) và 07:00-22:00 (substack); ghi khung chung."
+  },
+  "cafe-slow": {
+   "address": "27/63A Huỳnh Tịnh Của, Quận 3",
+   "hours": "07:00-19:00, nghỉ thứ 2",
+   "open": [
+    7,
+    19
+   ],
+   "closedDays": [
+    1
+   ],
+   "cost": [
+    50,
+    135
+   ],
+   "tips": "Quán nghỉ thứ 2 và đóng khá sớm (19h). Hẻm ngoằn ngoèo, bật bản đồ và chạy chậm. Quán nhỏ nên không hợp nhóm đông.",
+   "src": "https://mia.vn/cam-nang-du-lich/ghe-cafe-slow-sai-gon-13171",
+   "srcDate": "2025-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/ghe-cafe-slow-sai-gon-13171",
+     "date": "2025-12",
+     "says": "Chi nhánh 27/63A Huỳnh Tịnh Của mở 7:00-19:00, nghỉ thứ 2"
+    },
+    {
+     "url": "https://www.greensm.com/vn-vi/news/quan-ca-phe-quan-3-yen-tinh",
+     "date": "2025-02",
+     "says": "Café Slow ở 27/63A Huỳnh Tịnh Của, giá 50-135 nghìn (giá tính tại 01/2024)"
+    }
+   ],
+   "_conflicts": "Thương hiệu còn chi nhánh 39 Lê Văn Miến, Thảo Điền."
+  },
+  "soo-kafe-ben-thanh": {
+   "address": "Lầu 2, 35 Phan Chu Trinh, Quận 1",
+   "hours": "08:00-23:00",
+   "open": [
+    8,
+    23
+   ],
+   "closedDays": [],
+   "cost": [
+    40,
+    70
+   ],
+   "src": "https://spacet.vn/blog/nguon-cam-hung/review-top-19-khong-gian-quan-cafe-sach-yen-tinh-o-sai-gon",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://spacet.vn/blog/nguon-cam-hung/review-top-19-khong-gian-quan-cafe-sach-yen-tinh-o-sai-gon",
+     "date": "2026-12",
+     "says": "Lầu 2, 35 Phan Chu Trinh, 8:00-23:00, nước từ 40 nghìn (ngày là ngày cập nhật trang)"
+    },
+    {
+     "url": "https://www.greensm.com/vn-vi/news/cafe-sach-quan-1",
+     "date": "2025-01",
+     "says": "Soo Kafe Bến Thành ở 35 Phan Chu Trinh, 8:00-23:00"
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/soo-kafe-sai-gon-12596",
+     "date": "2024-09",
+     "says": "Mở 8:00-23:00 từ thứ 2 đến Chủ nhật"
+    }
+   ],
+   "_conflicts": "Chưa có đánh giá trực tiếp ghi ngày rõ trong 2025-2026. Còn chi nhánh 10 Phan Kế Bính."
+  },
+  "vung-oi-mo-ra": {
+   "address": "61 Trần Quốc Thảo, Quận 3",
+   "hours": "17:00-23:00, đêm nhạc khoảng 20:30-22:00",
+   "open": [
+    17,
+    23
+   ],
+   "closedDays": null,
+   "cost": null,
+   "tips": "Đêm nhạc thường bắt đầu khoảng 20:30, nên đặt bàn trước và xem lịch trên fanpage của quán.",
+   "src": "https://vioapp.vn/vi-vn/event/vung-oi-mo-ra-dem-nhac-thai-chi",
+   "srcDate": "2026-08",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://vioapp.vn/vi-vn/event/vung-oi-mo-ra-dem-nhac-thai-chi",
+     "date": "2026-08",
+     "says": "Đêm nhạc 30/08/2026, 20:30-22:00 tại 61 Trần Quốc Thảo"
+    },
+    {
+     "url": "https://vioapp.io/vi-vn/event/dem-nhac-trinh-vung-oi-mo-ra",
+     "date": "2026-06",
+     "says": "Đêm nhạc Trịnh 03/06/2026, 20:30-22:00"
+    },
+    {
+     "url": "https://www.greensm.com/vn-vi/news/cafe-nhac-song-sai-gon",
+     "date": "2025-01",
+     "says": "Quán mở 17:00-23:00, có nhạc acoustic tối cuối tuần"
+    }
+   ],
+   "_conflicts": "Trang cũ (Lyon Coffee) ghi 9:00-22:00.",
+   "_unconfirmed": [
+    "cost"
+   ]
+  },
+  "yoko-cafe": {
+   "address": "22A Nguyễn Thị Diệu, Quận 3",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    150,
+    250
+   ],
+   "tips": "Đêm diễn thường mở cửa khoảng 20h, chơi từ 20h30. Nhiều đêm bán vé 150-250 nghìn, đặt online rẻ hơn. Xem lịch trên fanpage trước khi đi.",
+   "src": "https://saigoneer.com/saigon-events/29180-david-alfie-ward-friends-yoko-cafe",
+   "srcDate": "2026-08",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://saigoneer.com/saigon-events/29180-david-alfie-ward-friends-yoko-cafe",
+     "date": "2026-08",
+     "says": "Đêm diễn 11/9/2026 ở Yoko, mở cửa 20:00, diễn 20:30; vé 200 nghìn đặt trước, 250 nghìn tại cửa"
+    },
+    {
+     "url": "https://saigoneer.com/saigon-events/29172-hem-homies-fest-~-a-sunday-afternoon-yoko-cafe",
+     "date": "2026-08",
+     "says": "Buổi diễn chiều 6/9/2026 ở Yoko, vé cửa 150 nghìn"
+    }
+   ],
+   "_conflicts": "Giờ quán chỉ có nguồn cũ (sáng tới nửa đêm, khoảng 2016)."
+  },
+  "phong-tra-khong-ten": {
+   "address": "112 Lê Thánh Tôn, Quận 1",
+   "hours": "Đêm nhạc từ 20:00",
+   "open": [
+    20,
+    22
+   ],
+   "closedDays": null,
+   "cost": null,
+   "tips": "Đêm nhạc thường bắt đầu 20h. Vé theo từng đêm diễn, xem lịch trên trang của phòng trà và đặt chỗ trước.",
+   "src": "https://phongtrakhongten.vn/etn/bai-thanh-ca-buon/",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://phongtrakhongten.vn/etn/bai-thanh-ca-buon/",
+     "date": "2026-12",
+     "says": "Đêm 25/12/2026, 20:00-22:00, tại 112 Lê Thánh Tôn"
+    },
+    {
+     "url": "https://phongtrakhongten.vn/lich-dien/",
+     "date": "2026-09",
+     "says": "Trang chính thức có lịch diễn kéo sang tháng 1/2027"
+    },
+    {
+     "url": "https://phongtrakhongten.vn/etn/tinh-xua-nghia-cu/",
+     "date": "2026-12",
+     "says": "Đêm 11/02/2027 diễn 20:00-23:30"
+    }
+   ],
+   "_conflicts": "mia.vn ghi giờ 09:00-23:00. Giá vé đêm hiện tại chưa rõ."
+  },
+  "chill-skybar": {
+   "address": "Tầng 26, AB Tower, 76A Lê Lai, Quận 1",
+   "hours": "17:30-01:30",
+   "open": [
+    17.5,
+    1.5
+   ],
+   "closedDays": [],
+   "cost": null,
+   "tips": "Cấm dép xỏ ngón, áo ba lỗ, quần đùi nam. Nên đặt chỗ trước. Đêm 31/12/2026 bán vé riêng khoảng 1,5 triệu.",
+   "src": "https://skybar.chillsaigon.com/",
+   "srcDate": "2026-11",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://skybar.chillsaigon.com/",
+     "date": "2026-11",
+     "says": "Trang chính thức có sự kiện ngày 27/08/2026"
+    },
+    {
+     "url": "https://book.chillsaigon.com/english",
+     "date": null,
+     "says": "Bán vé đêm giao thừa 31/12/2026 giá 1,5 triệu; tầng thượng Level 26; không dép xỏ ngón, áo ba lỗ, quần đùi nam"
+    },
+    {
+     "url": "https://www.therooftopguide.com/rooftop-bars-in-ho-chi-minh/chill-sky-bar.html",
+     "date": "2026-06",
+     "says": "Mở 17:30-01:30 mỗi ngày, nên đặt trước, ăn mặc smart casual"
+    }
+   ],
+   "_unconfirmed": [
+    "cost"
+   ]
+  },
+  "saigon-saigon-rooftop-bar": {
+   "address": "Tầng 9, khách sạn Caravelle, 19-23 Công trường Lam Sơn, Quận 1",
+   "hours": "16:00 tới khuya",
+   "open": [
+    16,
+    23.75
+   ],
+   "closedDays": [],
+   "cost": null,
+   "desc": "Quán bar lâu năm trên tầng 9 khách sạn Caravelle, nơi phóng viên quốc tế tụ họp thời chiến, nhìn xuống Nhà hát Thành phố. Mới nâng cấp và mở lại cuối 2026.",
+   "tips": "Quán vừa làm mới, mở lại cuối 9/2026. Đi thang máy khách sạn lên tầng 9, tới sớm lúc hoàng hôn để có bàn đẹp.",
+   "src": "https://www.caravellehotel.com/saigon-saigon-bar/",
+   "srcDate": "2026-10",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.caravellehotel.com/saigon-saigon-bar/",
+     "date": "2026-10",
+     "says": "Trang chính thức: mở lại 28/9/2026 sau nâng cấp, tầng 9, hằng ngày từ 16:00 tới khuya"
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/quan-rooftop-bar-sai-gon-17622",
+     "date": "2026-10",
+     "says": "Giờ 17:00-23:45, tầng 9 Caravelle"
+    }
+   ],
+   "_conflicts": "Trang chính thức không ghi giờ đóng; 23:45 lấy từ mia.vn. Trang khác ghi tầng 10.",
+   "_unconfirmed": [
+    "cost"
+   ]
+  },
+  "rex-rooftop-garden-bar": {
+   "address": "Tầng 5, khách sạn Rex, 141 Nguyễn Huệ, Quận 1",
+   "hours": "10:00-23:00 (có nơi ghi 06:00-01:00)",
+   "open": [
+    10,
+    23
+   ],
+   "closedDays": [],
+   "cost": null,
+   "tips": "Quầy ở tầng 5 khách sạn. Buổi tối thường có nhạc sống. Giờ các nơi ghi khác nhau, đi sớm hoặc khuya thì gọi hỏi trước.",
+   "src": "https://mia.vn/cam-nang-du-lich/quan-rooftop-bar-sai-gon-17622",
+   "srcDate": "2026-10",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/quan-rooftop-bar-sai-gon-17622",
+     "date": "2026-10",
+     "says": "Rooftop Garden Bar, Rex, 141 Nguyễn Huệ, giờ 06:00-01:00"
+    },
+    {
+     "url": "https://www.therooftopguide.com/rooftop-bars-in-ho-chi-minh/rooftop-garden-at-rex-hotel",
+     "date": "2026-06",
+     "says": "Tầng 5, mở 10:00-23:00, tối nào cũng có nhạc sống"
+    },
+    {
+     "url": "https://www.rexhotelsaigon.com/dining/rooftop-garden-bar/",
+     "date": null,
+     "says": "Trang khách sạn vẫn giới thiệu Rooftop Garden Bar"
+    }
+   ],
+   "_conflicts": "Giờ lệch giữa các nguồn: 10:00-23:00 và 06:00-01:00.",
+   "_unconfirmed": [
+    "cost"
+   ]
+  },
+  "level-23-wine-bar": {
+   "address": "Tầng 23, Sheraton Saigon, 88 Đồng Khởi, Quận 1",
+   "hours": "17:00-01:00",
+   "open": [
+    17,
+    1
+   ],
+   "closedDays": [],
+   "cost": null,
+   "name": "Hai Bar (tầng 23 Sheraton)",
+   "desc": "Quầy cocktail ngoài trời Hai Bar trên tầng 23 của Sheraton, mới cải tạo năm 2026, nhìn ra Nhà hát Thành phố, nhà thờ Đức Bà và sông Sài Gòn.",
+   "src": "https://e.vnexpress.net/news/business/sheraton-saigon-unveils-level-23-with-new-event-space-and-rooftop-bar-5096001.html",
+   "srcDate": "2026-07",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.marriott.com/en-us/hotels/sgnsi-sheraton-saigon-grand-opera-hotel/dining/",
+     "date": null,
+     "says": "Hai Bar, quầy cocktail ngoài trời tầng 23, hằng ngày 17:00-01:00"
+    },
+    {
+     "url": "https://e.vnexpress.net/news/business/sheraton-saigon-unveils-level-23-with-new-event-space-and-rooftop-bar-5096001.html",
+     "date": "2026-07",
+     "says": "Sheraton ra mắt Level 23 ngày 26/6/2026; Hai Bar là quầy rooftop được cải tạo, mở từ 17:00"
+    }
+   ],
+   "_conflicts": "Trang tổng hợp vẫn dùng tên Wine Bar at Level 23, 17:00-24:00. Việc Hai Bar thay Wine Bar là suy ra từ mô tả \"quầy được cải tạo\".",
+   "_unconfirmed": [
+    "cost"
+   ]
+  },
+  "social-club-rooftop": {
+   "address": "Tầng 24, Hôtel des Arts Saigon, 76-78 Nguyễn Thị Minh Khai, Quận 3",
+   "hours": "15:00-24:00, thứ 6-7 tới 01:00",
+   "open": [
+    15,
+    24
+   ],
+   "closedDays": [],
+   "cost": null,
+   "tips": "Hồ bơi chỉ dành cho khách lưu trú. Happy hour 15-19h giảm 50% tạm ngưng từ 20/12/2026 tới 5/1/2027, không áp dụng ngày lễ.",
+   "src": "https://www.hoteldesartssaigon.com/?p=476",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.hoteldesartssaigon.com/?p=476",
+     "date": "2026-12",
+     "says": "Tầng 24; CN đến thứ 5 mở 15:00-00:00, thứ 6-7 tới 01:00; happy hour tạm ngưng 20/12/2026-5/1/2027"
+    },
+    {
+     "url": "https://www.therooftopguide.com/rooftop-bars-in-ho-chi-minh/social-club-at-hotel-des-arts-saigon",
+     "date": "2026-06",
+     "says": "Rooftop bar tầng 24, giờ tương tự"
+    }
+   ],
+   "_unconfirmed": [
+    "cost"
+   ]
+  },
+  "the-deck-saigon": {
+   "address": "38 Nguyễn Ư Dĩ, Thảo Điền, Thủ Đức",
+   "hours": "08:00 tới khuya (khoảng 24:00)",
+   "open": [
+    8,
+    24
+   ],
+   "closedDays": [],
+   "cost": null,
+   "tips": "Giá thuộc hàng cao. Đi ngắm hoàng hôn khung happy hour 16-19h. Cuối tuần nên đặt bàn sát mép sông.",
+   "src": "https://www.greensm.com/vn-vi/news/cafe-view-song-sai-gon",
+   "srcDate": "2025-03",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.thedecksaigon.com/",
+     "date": null,
+     "says": "Trang chính thức: nhà hàng 8:00 tới khuya hằng ngày; bar từ 16:00 ngày thường, 12:00 cuối tuần; happy hour 16-19h"
+    },
+    {
+     "url": "https://maps.apple.com/place?place-id=I22F795D44910DBC1",
+     "date": null,
+     "says": "Hằng ngày 8:00-24:00, có đánh giá khoảng 10 tháng trước"
+    },
+    {
+     "url": "https://www.greensm.com/vn-vi/news/cafe-view-song-sai-gon",
+     "date": "2025-03",
+     "says": "38 Nguyễn Ư Dĩ, 08:00-00:00, đồ uống 45-700 nghìn (giá 02/2025)"
+    }
+   ],
+   "_unconfirmed": [
+    "cost"
+   ]
+  }
+ },
+ "drop": {
+  "ca-chep-book-coffee": "closed: Mặt bằng cũ hiện là DA The Godfather (Công ty Văn hóa Đông A), một quán khác.",
+  "phong-tra-dong-dao": "closed: Một số trang danh bạ cũ vẫn ghi Đồng Dao ở 164 Pasteur, 18:00-23:00."
+ }
+}

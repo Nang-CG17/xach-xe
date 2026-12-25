@@ -1,0 +1,617 @@
+{
+ "date": "2026-12-26",
+ "note": "Xác minh địa điểm (lô f1)",
+ "places": {
+  "cong-vien-tao-dan": {
+   "address": "Đường Trương Định, Quận 1 (cổng lớn phía 55C Nguyễn Thị Minh Khai)",
+   "hours": "07:00-22:00",
+   "open": [
+    7,
+    22
+   ],
+   "closedDays": [],
+   "cost": [
+    0,
+    0
+   ],
+   "tips": "Đang làm ga metro: CMT8 và Nguyễn Thị Minh Khai cạnh công viên có đoạn chạy một chiều. Gửi xe ở góc Minh Khai - Trương Định (5-10k). Sáng sớm có chim cảnh; Hội hoa xuân cận Tết thu vé.",
+   "src": "https://www.vietnamtourism.com/vi/cong-vien-tao-dan-tp-hcm-lich-su-quan-ca-phe-chim-canh",
+   "srcDate": "2026-11",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.vietnamtourism.com/vi/cong-vien-tao-dan-tp-hcm-lich-su-quan-ca-phe-chim-canh",
+     "date": "2026-11",
+     "says": "Vào cửa miễn phí, giờ công bố 7:00-22:00 hằng ngày, gửi xe máy 5.000-10.000đ."
+    },
+    {
+     "url": "https://www.vietnamplus.vn/tp-ho-chi-minh-phan-luong-giao-thong-phuc-vu-thi-cong-ga-tao-dan-bay-hien-post1139640.vnp",
+     "date": "2026-10",
+     "says": "Từ 10/10/2026 rào chắn làm ga Tao Đàn, một số đoạn CMT8 và Nguyễn Thị Minh Khai chuyển một chiều."
+    },
+    {
+     "url": "https://vinwonders.com/vi/wonderpedia/news/kham-pha-cong-vien-tao-dan-sai-gon/",
+     "date": null,
+     "says": "Bãi gửi xe ở góc Nguyễn Thị Minh Khai - Trương Định."
+    }
+   ],
+   "_conflicts": "File cũ ghi 05:00-22:00; hai nguồn mới ghi 07:00-22:00, dù người tập thể dục vào từ khoảng 6h."
+  },
+  "cong-vien-23-thang-9": {
+   "address": "Giữa đường Lê Lai và Phạm Ngũ Lão, Quận 1",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    0,
+    0
+   ],
+   "tips": "Từ cuối 11/2026 công viên bị rào tôn một phần để làm ga đường sắt Bến Thành - Cần Giờ, chỗ ngồi có thể bị thu hẹp. Buổi tối đông khách, nhớ giữ kỹ điện thoại và túi xách.",
+   "src": "https://dantri.com.vn/dt360/cong-vien-239-duoc-rao-chan-chuan-bi-xay-ga-duong-sat-ben-thanh-can-gio-20261127143503307.htm",
+   "srcDate": "2026-11",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://dantri.com.vn/dt360/cong-vien-239-duoc-rao-chan-chuan-bi-xay-ga-duong-sat-ben-thanh-can-gio-20261127143503307.htm",
+     "date": "2026-11",
+     "says": "Sáng 27/11 hàng rào tôn bao quanh công viên 23/9 để xây ga đường sắt Bến Thành - Cần Giờ."
+    },
+    {
+     "url": "https://thanhnien.vn/do-san-khau-sen-hong-va-khu-thuong-mai-ngam-cong-vien-239-lam-ga-metro-185261028085912314.htm",
+     "date": "2026-10",
+     "says": "Tháo sân khấu Sen Hồng và khu thương mại ngầm; một phần công viên rào tạm làm công trường, làm xong sẽ trả lại."
+    }
+   ],
+   "_conflicts": "Chưa rõ phần nào còn vào được và rộng bao nhiêu sau khi rào. Giờ 'mở cả ngày' không có nguồn xác nhận.",
+   "_unconfirmed": [
+    "hours",
+    "open",
+    "cost"
+   ]
+  },
+  "cong-vien-le-van-tam": {
+   "address": "Giữa các đường Hai Bà Trưng, Điện Biên Phủ, Võ Thị Sáu, Quận 1",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    0,
+    0
+   ],
+   "src": "https://muctim.tuoitre.vn/nhung-dia-diem-choi-the-thao-mien-phi-khong-can-mua-ve-101260615151438866.htm",
+   "srcDate": "2026-06",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://muctim.tuoitre.vn/nhung-dia-diem-choi-the-thao-mien-phi-khong-can-mua-ve-101260615151438866.htm",
+     "date": "2026-06",
+     "says": "Công viên vẫn mở cho người dân chơi bóng rổ, bóng đá; có chỗ gửi xe và nhà vệ sinh."
+    },
+    {
+     "url": "https://www.greensm.com/vn-vi/news/cong-vien-le-van-tam",
+     "date": null,
+     "says": "Không thu vé vào cổng; gửi xe có tính phí."
+    }
+   ],
+   "_conflicts": "Có dự án bãi xe ngầm dưới công viên, chưa thấy khởi công.",
+   "_unconfirmed": [
+    "open"
+   ]
+  },
+  "cong-vien-30-thang-4": {
+   "address": "Đường Lê Duẩn - Pasteur - Nam Kỳ Khởi Nghĩa, Quận 1",
+   "hours": "Mở cả ngày",
+   "open": [
+    0,
+    24
+   ],
+   "closedDays": [],
+   "cost": [
+    0,
+    30
+   ],
+   "src": "https://mia.vn/cam-nang-du-lich/cong-vien-304-quan-1-19646",
+   "srcDate": "2026-04",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/cong-vien-304-quan-1-19646",
+     "date": "2026-04",
+     "says": "Công viên ở 6 Lê Duẩn, mở xuyên suốt, vào miễn phí."
+    }
+   ],
+   "_unconfirmed": [
+    "cost"
+   ]
+  },
+  "cong-vien-ben-bach-dang": {
+   "address": "Đường Tôn Đức Thắng, Quận 1",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    0,
+    0
+   ],
+   "tips": "Đang làm cầu đi bộ qua sông và cầu bộ hành qua Tôn Đức Thắng nên có chỗ rào chắn. Băng đường theo vạch có đèn. Ngay công viên có bến buýt sông.",
+   "src": "https://vnexpress.net/ben-bach-dang-truoc-khi-xay-hai-cau-di-bo-5141339.html",
+   "srcDate": "2026-11",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://vnexpress.net/ben-bach-dang-truoc-khi-xay-hai-cau-di-bo-5141339.html",
+     "date": "2026-11",
+     "says": "Móng cầu đi bộ từ Nguyễn Huệ qua Tôn Đức Thắng đang rào chắn thi công hai bên đường."
+    },
+    {
+     "url": "https://cafef.vn/nguoi-dan-tphcm-do-ve-ben-bach-dang-tram-tro-truoc-canh-tuong-chua-tung-thay-188261020055906247.chn",
+     "date": "2026-10",
+     "says": "Người dân đổ ra bến Bạch Đằng xem nhịp vòm cầu đi bộ qua sông cập bến."
+    }
+   ],
+   "_conflicts": "Không thấy thông báo đóng công viên; chưa rõ rào chắn chiếm bao nhiêu diện tích.",
+   "_unconfirmed": [
+    "hours",
+    "open",
+    "cost"
+   ]
+  },
+  "cong-vien-bo-song-sai-gon-thu-thiem": {
+   "address": "Bờ sông Thủ Thiêm, đoạn từ nóc hầm Thủ Thiêm đến cầu Ba Son, phường An Khánh, Thủ Đức",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    0,
+    10
+   ],
+   "src": "https://dantri.com.vn/du-lich/5-diem-ngam-phao-hoa-mung-ngay-van-hoa-viet-nam-2411-o-tphcm-20261123172015199.htm",
+   "srcDate": "2026-11",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://dantri.com.vn/du-lich/5-diem-ngam-phao-hoa-mung-ngay-van-hoa-viet-nam-2411-o-tphcm-20261123172015199.htm",
+     "date": "2026-11",
+     "says": "Công viên bờ sông phía Thủ Thiêm là chỗ miễn phí, rộng, xem pháo hoa được."
+    },
+    {
+     "url": "https://tuoitre.vn/bo-song-sai-gon-phia-thu-thiem-ruc-sac-hoa-huong-duong-nguoi-dan-no-nuc-tham-quan-20260104151717502.htm",
+     "date": "2026-01",
+     "says": "Công viên đang đón khách, hướng dương nở rộ đầu năm 2026."
+    },
+    {
+     "url": "https://vinwonders.com/vi/wonderpedia/news/cong-vien-bo-song-sai-gon/",
+     "date": null,
+     "says": "Có bãi gửi xe rộng khoảng 4.700 m2 gần công viên."
+    }
+   ],
+   "_conflicts": "Giá gửi xe 5.000đ trong mẹo cũ chưa thấy nguồn xác nhận.",
+   "_unconfirmed": [
+    "hours",
+    "open",
+    "address",
+    "cost"
+   ]
+  },
+  "cong-vien-sang-tao-thu-thiem": {
+   "address": "Bờ sông Thủ Thiêm, đoạn từ cầu Ba Son đến cầu Thủ Thiêm, Thủ Đức",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    0,
+    0
+   ],
+   "tips": "Gửi xe ở bãi công viên bờ sông Thủ Thiêm. Nơi này hay tổ chức đại nhạc hội, có hôm bán vé và rất kẹt; nhất là dịp lễ, cuối năm nên xem lịch sự kiện trước khi đi.",
+   "src": "https://marieclaire.vn/pha-bang-nam-cu-bang-loat-su-kien-nghe-thuat-cuoi-thang-12-2026",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://marieclaire.vn/pha-bang-nam-cu-bang-loat-su-kien-nghe-thuat-cuoi-thang-12-2026",
+     "date": "2026-12",
+     "says": "Đêm nhạc Concert SAY HI 2027 diễn ra 26/12/2026 tại Công viên Sáng Tạo, phường An Khánh."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/cong-vien-sang-tao-sai-gon-17874",
+     "date": "2025-02",
+     "says": "Có bãi đỗ xe công viên bờ sông Thủ Thiêm; công viên hay tổ chức sự kiện."
+    },
+    {
+     "url": "https://nongnghiepmoitruong.vn/khanh-thanh-cong-vien-sang-tao-rong-hon-10ha-d417151.html",
+     "date": "2025-01",
+     "says": "Công viên rộng khoảng 10 ha, mở từ 11/1/2025, có đường đi bộ ven sông, khu thể thao, sân trượt ván."
+    }
+   ],
+   "_conflicts": "Tối 26/12/2026 có đại nhạc hội SAY HI tại công viên, khu vực sẽ rất đông.",
+   "_unconfirmed": [
+    "hours",
+    "open",
+    "cost"
+   ]
+  },
+  "noc-ham-thu-thiem": {
+   "address": "Phía trên cửa hầm Thủ Thiêm, đường Mai Chí Thọ, phường An Khánh, Thủ Đức",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    0,
+    50
+   ],
+   "tips": "Vào xem miễn phí. Đêm bắn pháo hoa (có đêm 31/12) rất đông, nên tới từ 18h trở về trước, gửi xe và ra về mất nhiều thời gian; để ý biển cấm đường. Gửi xe ở khu công viên bờ sông.",
+   "src": "https://dantri.com.vn/du-lich/5-diem-ngam-phao-hoa-mung-ngay-van-hoa-viet-nam-2411-o-tphcm-20261123172015199.htm",
+   "srcDate": "2026-11",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://dantri.com.vn/du-lich/5-diem-ngam-phao-hoa-mung-ngay-van-hoa-viet-nam-2411-o-tphcm-20261123172015199.htm",
+     "date": "2026-11",
+     "says": "Công viên nóc hầm Thủ Thiêm là điểm ngắm pháo hoa miễn phí, đông, nên đến khoảng 18-19h."
+    }
+   ],
+   "_conflicts": "Kế hoạch countdown 2027 dự kiến bắn pháo hoa ở đầu hầm sông Sài Gòn; có thể bị rào hoặc cấm đường, chưa có thông báo chính thức.",
+   "_unconfirmed": [
+    "hours",
+    "open",
+    "cost",
+    "address"
+   ]
+  },
+  "cau-ba-son": {
+   "address": "Nối đường Tôn Đức Thắng (Quận 1) với Thủ Thiêm (Thủ Đức)",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    0,
+    0
+   ],
+   "tips": "Tuyệt đối không dừng, đậu xe trên cầu: CSGT đang xử phạt nhiều, từ 600.000đ. Gửi xe ở công viên bờ sông Thủ Thiêm rồi đi bộ lên lề bộ hành. Gió mạnh, giữ chắc nón và điện thoại.",
+   "src": "https://dantri.com.vn/phap-luat/xu-ly-gan-2000-truong-hop-dung-xe-ngam-canh-chup-anh-tren-cau-ba-son-20261201162314999.htm",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://dantri.com.vn/phap-luat/xu-ly-gan-2000-truong-hop-dung-xe-ngam-canh-chup-anh-tren-cau-ba-son-20261201162314999.htm",
+     "date": "2026-12",
+     "says": "Năm 2026 CSGT đã lập biên bản 1.961 trường hợp dừng đỗ trên cầu Ba Son; mức phạt từ 600.000đ đến 3 triệu tùy loại xe."
+    }
+   ],
+   "_unconfirmed": [
+    "hours",
+    "open",
+    "cost"
+   ]
+  },
+  "cau-mong": {
+   "address": "Bắc qua kênh Bến Nghé, nối đường Võ Văn Kiệt (Quận 1) với Bến Vân Đồn (Quận 4)",
+   "hours": "Mở cả ngày",
+   "open": [
+    0,
+    24
+   ],
+   "closedDays": [],
+   "cost": [
+    0,
+    0
+   ],
+   "src": "https://thanhnien.vn/cau-di-bo-ngan-ti-vua-hop-long-tphcm-con-co-cau-mong-hon-130-nam-tuoi-185261022143800906.htm",
+   "srcDate": "2026-10",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://thanhnien.vn/cau-di-bo-ngan-ti-vua-hop-long-tphcm-con-co-cau-mong-hon-130-nam-tuoi-185261022143800906.htm",
+     "date": "2026-10",
+     "says": "Cầu chỉ dành cho người đi bộ, giờ nào cũng có người tới chụp hình; có thang lên từ Võ Văn Kiệt và Bến Vân Đồn."
+    }
+   ],
+   "_unconfirmed": [
+    "cost"
+   ]
+  },
+  "kenh-nhieu-loc-thi-nghe": {
+   "address": "Đường Hoàng Sa và Trường Sa, từ cầu Thị Nghè (Quận 1) qua Quận 3, Phú Nhuận đến Tân Bình",
+   "hours": "Mở cả ngày",
+   "open": [
+    0,
+    24
+   ],
+   "closedDays": [],
+   "cost": [
+    0,
+    0
+   ],
+   "src": "https://tuoitre.vn/tp-hcm-tinh-lam-cau-nhanh-tu-hoang-sa-truong-sa-len-cac-cau-chinh-ngang-kenh-nhieu-loc-giam-un-tac-20260331190431196.htm",
+   "srcDate": "2026-03",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.sggp.org.vn/nhieu-loc-thi-nghe-cong-trinh-cua-long-dan-post778263.html",
+     "date": null,
+     "says": "Lối đi bộ sát bờ kè, người dân đi dạo, tập thể dục bất cứ lúc nào."
+    },
+    {
+     "url": "https://tuoitre.vn/tp-hcm-tinh-lam-cau-nhanh-tu-hoang-sa-truong-sa-len-cac-cau-chinh-ngang-kenh-nhieu-loc-giam-un-tac-20260331190431196.htm",
+     "date": "2026-03",
+     "says": "Đường Hoàng Sa, Trường Sa đang lưu thông; Sở Xây dựng đề xuất làm nhánh cầu dẫn để giảm ùn tắc."
+    }
+   ],
+   "_conflicts": "Chưa thấy nguồn xác nhận hai đường là một chiều ngược hướng như mẹo cũ. Đề xuất làm nhánh cầu dẫn có thể kéo theo thi công.",
+   "_unconfirmed": [
+    "cost"
+   ]
+  },
+  "cong-vien-phan-dinh-phung": {
+   "address": "8 Võ Văn Tần, Quận 3",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    0,
+    0
+   ],
+   "src": "https://muctim.tuoitre.vn/check-in-cong-vien-moi-toanh-ngay-trung-tam-tphcm-dip-tet-nguyen-dan-2026-101260127044216997.htm",
+   "srcDate": "2026-01",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://muctim.tuoitre.vn/check-in-cong-vien-moi-toanh-ngay-trung-tam-tphcm-dip-tet-nguyen-dan-2026-101260127044216997.htm",
+     "date": "2026-01",
+     "says": "Công viên trên đất nhà thi đấu Phan Đình Phùng đã mở, người dân đến đi bộ, tập thể dục."
+    },
+    {
+     "url": "https://tienphong.vn/dat-vang-bo-hoang-giua-trung-tam-tphcm-thanh-cong-vien-dong-vui-dip-tet-post1816497.html",
+     "date": "2026-01",
+     "says": "Công viên 8 Võ Văn Tần đã đón khách, một số hạng mục còn làm; không nêu giờ."
+    }
+   ],
+   "_conflicts": "Đây là công viên tạm trên đất dự án, có thể thay đổi; chưa có tin mới hơn đầu 2026."
+  },
+  "cong-vien-so-1-ly-thai-to": {
+   "address": "1 Lý Thái Tổ, Quận 10 (gần Ngã Sáu Cộng Hòa)",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    0,
+    0
+   ],
+   "src": "https://vov.vn/xa-hoi/xu-ly-tinh-trang-ban-hang-rong-khu-vuc-cong-vien-so-1-ly-thai-to-tphcm-post1319915.vov",
+   "srcDate": "2026-07",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://vov.vn/xa-hoi/xu-ly-tinh-trang-ban-hang-rong-khu-vuc-cong-vien-so-1-ly-thai-to-tphcm-post1319915.vov",
+     "date": "2026-07",
+     "says": "Công viên đang hoạt động, đông người sau giờ hành chính, có hàng rong tụ quanh."
+    },
+    {
+     "url": "https://www.sggp.org.vn/cuoi-tuan-nguoi-dan-hao-huc-di-xem-nhac-nuoc-tai-cong-vien-so-1-ly-thai-to-post841684.html",
+     "date": "2026-03",
+     "says": "Tối cuối tuần nhiều người đến đi bộ, xem nhạc nước."
+    }
+   ],
+   "_unconfirmed": [
+    "cost"
+   ]
+  },
+  "cong-vien-hoang-van-thu": {
+   "address": "Giữa các đường Hoàng Văn Thụ, Phan Đình Giót, Trần Quốc Hoàn, Tân Bình",
+   "hours": "Mở cả ngày",
+   "open": [
+    0,
+    24
+   ],
+   "closedDays": [],
+   "cost": [
+    0,
+    0
+   ],
+   "src": "https://htv.vn/phuong-tan-son-hoa-ra-mat-21-to-cong-nghe-so-cong-dong-ho-tro-nguoi-dan-chuyen-doi-so-222261018113513821.htm",
+   "srcDate": "2026-10",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://htv.vn/phuong-tan-son-hoa-ra-mat-21-to-cong-nghe-so-cong-dong-ho-tro-nguoi-dan-chuyen-doi-so-222261018113513821.htm",
+     "date": "2026-10",
+     "says": "Phường tổ chức ngày hội ngay tại Công viên Hoàng Văn Thụ."
+    },
+    {
+     "url": "https://www.greensm.com/vn-vi/news/cong-vien-hoang-van-thu",
+     "date": "2024-12",
+     "says": "Mở 24/24 mọi ngày, miễn phí, gửi xe 5.000đ."
+    }
+   ]
+  },
+  "cong-vien-gia-dinh": {
+   "address": "Đường Hoàng Minh Giám, Gò Vấp (một phần thuộc Phú Nhuận)",
+   "hours": "04:00-22:00",
+   "open": [
+    4,
+    22
+   ],
+   "closedDays": [],
+   "cost": [
+    0,
+    0
+   ],
+   "src": "https://www.sggp.org.vn/thong-bao-ve-viec-to-chuc-cho-hoa-tet-binh-ngo-nam-2026-post834853.html",
+   "srcDate": "2026-01",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.greensm.com/vn-vi/news/cong-vien-gia-dinh-sai-gon",
+     "date": "2025-03",
+     "says": "Hoạt động 04:00-22:00 mỗi ngày; bãi xe ở cổng Hoàng Minh Giám, khoảng 5.000đ."
+    },
+    {
+     "url": "https://www.sggp.org.vn/thong-bao-ve-viec-to-chuc-cho-hoa-tet-binh-ngo-nam-2026-post834853.html",
+     "date": "2026-01",
+     "says": "Công viên Gia Định là một trong ba điểm chợ hoa Tết 2026."
+    }
+   ],
+   "_conflicts": "Mia.vn ghi 6h00-22h00.",
+   "_unconfirmed": [
+    "cost"
+   ]
+  },
+  "cong-vien-lang-hoa-go-vap": {
+   "address": "Góc Lê Văn Thọ - Nguyễn Văn Khối (Cây Trâm cũ), Gò Vấp",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    0,
+    0
+   ],
+   "src": "https://timdiem.edu.vn/cong-vien-lang-hoa-go-vap",
+   "srcDate": "2026-06",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://tuoitre.vn/khoi-cong-xoa-ron-ngap-nguyen-van-khoi-quan-go-vap-mong-hoan-thanh-som-cho-dan-do-kho-20250514090855369.htm",
+     "date": "2025-05",
+     "says": "Khởi công thoát nước Nguyễn Văn Khối - Lê Văn Thọ, giảm ngập cho khu công viên Làng Hoa, dự kiến xong 2026."
+    },
+    {
+     "url": "https://timdiem.edu.vn/cong-vien-lang-hoa-go-vap",
+     "date": "2026-06",
+     "says": "Công viên ở ngã tư Lê Văn Thọ - Cây Trâm, khoảng 2,1 ha."
+    }
+   ],
+   "_conflicts": "Chưa rõ công trình thoát nước quanh công viên đã xong chưa.",
+   "_unconfirmed": [
+    "cost"
+   ]
+  },
+  "cong-vien-vinhomes-central-park": {
+   "address": "208 Nguyễn Hữu Cảnh, Bình Thạnh",
+   "hours": "05:00-21:30",
+   "open": [
+    5,
+    21.5
+   ],
+   "closedDays": [],
+   "cost": [
+    0,
+    0
+   ],
+   "src": "https://www.greensm.com/vn-vi/news/cong-vien-sai-gon",
+   "srcDate": "2025-02",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.greensm.com/vn-vi/news/cong-vien-sai-gon",
+     "date": "2025-02",
+     "says": "Công viên Vinhomes Central Park mở 05:00-21:30 tất cả các ngày."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/cong-vien-vinhomes-central-park-12486",
+     "date": "2023-08",
+     "says": "Miễn phí, mở cho cả khách ngoài lẫn cư dân."
+    }
+   ],
+   "_conflicts": "Một số trang ghi 6:00-21:30. Không thấy nội quy 2026 cấm người ngoài."
+  },
+  "khu-du-lich-van-thanh": {
+   "address": "48/10 Điện Biên Phủ, Bình Thạnh",
+   "hours": "07:00-21:00",
+   "open": [
+    7,
+    21
+   ],
+   "closedDays": [],
+   "cost": [
+    0,
+    70
+   ],
+   "src": "https://tway-air.vn/khu-du-lich-van-thanh/",
+   "srcDate": "2026-08",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://bazaarvietnam.vn/khu-du-lich-van-thanh-co-gi-choi/",
+     "date": "2025-08",
+     "says": "Mở 7h-21h cả tuần, vào cổng miễn phí, hồ bơi 30.000-70.000đ, buffet thứ 7 và CN 299.000đ người lớn."
+    },
+    {
+     "url": "https://tway-air.vn/khu-du-lich-van-thanh/",
+     "date": "2026-08",
+     "says": "Giờ 7:00-21:00 mọi ngày, vào cổng miễn phí."
+    },
+    {
+     "url": "https://tuoitre.vn/le-hoi-am-thuc-mon-ngon-2026-dong-nghet-khach-ngay-cuoi-tuan-20260328210723916.htm",
+     "date": "2026-03",
+     "says": "Khu du lịch ở 48/10 Điện Biên Phủ vẫn hoạt động, tổ chức lễ hội ẩm thực 26-29/3."
+    }
+   ],
+   "_conflicts": "Mia.vn (2023) ghi 9h-17h và giá hồ bơi 10.000-30.000đ."
+  },
+  "bo-ke-thanh-da": {
+   "address": "Ven sông Sài Gòn khu cư xá Thanh Đa, Bình Thạnh",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    0,
+    100
+   ],
+   "tips": "Có đoạn kè sạt lở từ 2023, đang rào chắn và chờ xây lại (dự kiến xong 2027): đừng lại gần mép sông chỗ có cảnh báo. Đông nhất buổi tối; qua cầu Kinh giờ tan tầm hay kẹt.",
+   "src": "https://tuoitre.vn/gan-3-nam-sau-sat-lo-doan-ke-thanh-da-sap-khoi-cong-20260402163247541.htm",
+   "srcDate": "2026-04",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://tuoitre.vn/gan-3-nam-sau-sat-lo-doan-ke-thanh-da-sap-khoi-cong-20260402163247541.htm",
+     "date": "2026-04",
+     "says": "Đoạn kè sạt lở vẫn có cảnh báo, dự kiến khởi công 6/2026, xong 2027."
+    },
+    {
+     "url": "https://www.greensm.com/vn-vi/news/bo-ke-thanh-da-tp-hcm",
+     "date": "2024-12",
+     "says": "Quán ăn ven kè, mỗi món 30.000-100.000đ, đông từ 20h30 đến 23h."
+    }
+   ],
+   "_conflicts": "Chưa rõ đã khởi công hay chưa.",
+   "_unconfirmed": [
+    "hours",
+    "open"
+   ]
+  },
+  "cong-vien-sala": {
+   "address": "Khu đô thị Sala, 10 Mai Chí Thọ, Thủ Đức",
+   "hours": "Mở cả ngày",
+   "open": [
+    0,
+    24
+   ],
+   "closedDays": [],
+   "cost": [
+    0,
+    0
+   ],
+   "src": "https://muctim.tuoitre.vn/nhung-dia-diem-choi-the-thao-mien-phi-khong-can-mua-ve-101260615151438866.htm",
+   "srcDate": "2026-06",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://muctim.tuoitre.vn/nhung-dia-diem-choi-the-thao-mien-phi-khong-can-mua-ve-101260615151438866.htm",
+     "date": "2026-06",
+     "says": "Khu đô thị Sala vẫn đông người chạy bộ, nhất là 6-9h và 19-21h."
+    },
+    {
+     "url": "https://www.xanhsm.com/news/cong-vien-sa-la-ho-chi-minh",
+     "date": "2024-12",
+     "says": "Mở 24/24, có bảo vệ, vào miễn phí; dịp lễ Tết đông có thể hạn chế."
+    }
+   ],
+   "_unconfirmed": [
+    "address"
+   ]
+  }
+ },
+ "drop": {
+  "cong-vien-le-thi-rieng": "đang khai quật, quy tập hài cốt liệt sĩ, sẽ cải tạo thành công viên tưởng niệm"
+ }
+}

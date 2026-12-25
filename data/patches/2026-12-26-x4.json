@@ -1,0 +1,675 @@
+{
+ "date": "2026-12-26",
+ "note": "Xác minh địa điểm (lô x4)",
+ "places": {
+  "con-son": {
+   "address": "Cồn Sơn giữa sông Hậu, phường Bình Thủy (qua đò)",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    250,
+    250
+   ],
+   "tips": "Gọi đặt trước để nhà vườn chuẩn bị; gửi xe ở bến đò rồi qua cồn. Tour ghép khoảng 250k/người, cơm thường tính riêng (giá năm 2023, hỏi lại).",
+   "src": "https://sggp.org.vn/can-tho-du-lich-sinh-thai-thang-lon-dip-he-post865635.html",
+   "srcDate": "2026-08",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://sggp.org.vn/can-tho-du-lich-sinh-thai-thang-lon-dip-he-post865635.html",
+     "date": "2026-08",
+     "says": "Cồn Sơn (phường Bình Thủy) đón 8.000-9.000 lượt khách/tháng hè 2026, nhà vườn hoạt động nhộn nhịp."
+    },
+    {
+     "url": "https://vnexpress.net/48-gio-o-can-tho-4669250.html",
+     "date": "2023-10",
+     "says": "Xem cá lóc bay, ăn trưa tại nhà dân; tour từ trung tâm khởi hành 8h hoặc 14h, khoảng 250.000 đồng/người, bữa ăn thường trả riêng."
+    }
+   ],
+   "_conflicts": "Giá 250k là giá tour năm 2023; một trang bán tour không ghi ngày báo 599k/người cho tour 1 ngày."
+  },
+  "lo-hu-tieu-sau-hoai": {
+   "address": "476/14 Lộ Vòng Cung, phường An Bình, Ninh Kiều",
+   "hours": "Khoảng 6:00-18:00",
+   "open": [
+    6,
+    18
+   ],
+   "closedDays": null,
+   "cost": [
+    50,
+    50
+   ],
+   "src": "https://diachiviet.com/dia-diem-an-uong/lo-hu-tieu-sau-hoai-lo-vong-cung/",
+   "srcDate": "2026-10",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://nucuoimekong.com/hu-tieu-sau-hoai",
+     "date": "2026-07",
+     "says": "Địa chỉ 476/14 Lộ Vòng Cung, An Bình; mở 6h-18h; vé tham quan miễn phí, pizza hủ tiếu 50.000đ/phần; khách được thử làm hủ tiếu."
+    },
+    {
+     "url": "https://tuoitre.vn/nld/video-doc-la-mon-pizza-hu-tieu-sau-hoai-o-can-tho-196260102192035073.htm",
+     "date": "2026-02",
+     "says": "Lò của ông Huỳnh Hữu Hoài, cách chợ nổi Cái Răng khoảng 1 km, vẫn đón du khách, nổi tiếng với pizza hủ tiếu."
+    },
+    {
+     "url": "https://diachiviet.com/dia-diem-an-uong/lo-hu-tieu-sau-hoai-lo-vong-cung/",
+     "date": "2026-10",
+     "says": "476/14 Lộ Vòng Cung, phường An Bình; khoảng 6:00-18:00; xem miễn phí, pizza khoảng 50.000đ."
+    }
+   ],
+   "_conflicts": "Khoảng cách tới chợ nổi Cái Răng: nguồn ghi 1 km, nguồn ghi 2 km."
+  },
+  "nem-nuong-thanh-van": {
+   "address": "17 Đại lộ Hòa Bình, Ninh Kiều",
+   "hours": "Khoảng 8:00-21:30 (nguồn ghi lệch nhau)",
+   "open": [
+    8,
+    21.5
+   ],
+   "closedDays": [],
+   "cost": null,
+   "src": "https://wanderlog.com/place/details/5071967/nem-nướng-thanh-vân",
+   "srcDate": "2026-10",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://wanderlog.com/place/details/5071967/nem-nướng-thanh-vân",
+     "date": "2026-10",
+     "says": "17 Đại lộ Hòa Bình; giờ 6:30-21:30 cả tuần; có đánh giá Google ngày 26/10/2026 khen quán đông khách."
+    },
+    {
+     "url": "https://vnguide.vn/restaurant/nem-nuong-thanh-van",
+     "date": null,
+     "says": "17 Đại lộ Hòa Bình, phường Tân An; giờ 08:00-22:00; mức giá bình dân."
+    }
+   ],
+   "_conflicts": "Giờ: Wanderlog 6:30-21:30, vnguide 08:00-22:00. Không đọc được giá suất hiện hành."
+  },
+  "vuon-quoc-gia-tram-chim": {
+   "address": "Thị trấn Tràm Chim, Tam Nông",
+   "hours": "7:00-17:00 (vào cuối 15:30)",
+   "open": [
+    7,
+    17
+   ],
+   "closedDays": [],
+   "cost": [
+    60,
+    60
+   ],
+   "tips": "Vé cổng 60k, thuyền tính riêng (ghép khoảng 500k tối đa 6 người). Vào trước 15:30. Chim nhiều lúc sáng sớm, chiều muộn; mang nón, kem chống nắng. Dịp Tết có thể đóng cửa vài ngày.",
+   "_addressUnconfirmed": true,
+   "src": "https://www.vietnamtourism.com/vi/vuon-quoc-gia-tram-chim-cam-nang-ay-u-ve-ong-thap-muoi",
+   "srcDate": "2026-10",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.vietnamtourism.com/vi/vuon-quoc-gia-tram-chim-cam-nang-ay-u-ve-ong-thap-muoi",
+     "date": "2026-10",
+     "says": "Mở hằng ngày 7:00-17:00, thuyền chạy đến 16:00, lượt vào cuối 15:30; vé người lớn 60.000đ; thuyền tính riêng, thuyền ghép khoảng 500.000đ tối đa 6 người; Tết có thể đóng vài ngày."
+    }
+   ]
+  },
+  "khu-di-tich-xeo-quyt": {
+   "address": "Xã Mỹ Hiệp, huyện Cao Lãnh",
+   "hours": "7:30-18:00",
+   "open": [
+    7.5,
+    18
+   ],
+   "closedDays": [],
+   "cost": [
+    10,
+    25
+   ],
+   "_addressUnconfirmed": true,
+   "src": "https://vov.vn/du-lich/khu-di-tich-xeo-quyt-tu-can-cu-dia-cach-mang-den-diem-sang-du-lich-post1329800.vov",
+   "srcDate": "2026-09",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://vov.vn/du-lich/khu-di-tich-xeo-quyt-tu-can-cu-dia-cach-mang-den-diem-sang-du-lich-post1329800.vov",
+     "date": "2026-09",
+     "says": "Khu di tích ở xã Mỹ Hiệp, nay là điểm du lịch sinh thái, về nguồn đang đón khách."
+    },
+    {
+     "url": "https://www.vietnamairlines.com/go/vi/plan-book/travel/travel-guide/xeo-quyt",
+     "date": null,
+     "says": "Mở 07:30-18:00; vé tham quan 10.000đ, đi xuồng ba lá 15.000đ, gửi xe 3.000đ."
+    },
+    {
+     "url": "https://sundaygo.vn/khu-di-tich-xeo-quyt-dong-thap/",
+     "date": "2026-08",
+     "says": "Mở tất cả các ngày kể cả lễ Tết từ 7:30; vé vào khoảng 5.000-20.000đ tùy đối tượng."
+    }
+   ]
+  },
+  "khu-du-lich-gao-giong": {
+   "address": "Ấp 6, xã Gáo Giồng cũ (nay là xã Phong Mỹ), cách trung tâm Cao Lãnh khoảng 17 km",
+   "hours": "8:00-17:00",
+   "open": [
+    8,
+    17
+   ],
+   "closedDays": [],
+   "cost": [
+    70,
+    170
+   ],
+   "tips": "Vé cổng 20k, xuồng xem sân chim 150k/chuyến tối đa 3 người, đi đông chia cho rẻ. Mùa nước nổi có nhiều món đồng quê.",
+   "src": "https://baodongthap.vn/en/phong-my-over-1-100-runners-join-the-2026-gao-giong-bamboo-route-cross-country-race-a240105.html",
+   "srcDate": "2026-04",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://baodongthap.vn/en/phong-my-over-1-100-runners-join-the-2026-gao-giong-bamboo-route-cross-country-race-a240105.html",
+     "date": "2026-04",
+     "says": "Ngày 25/4/2026 khu du lịch sinh thái Gáo Giồng tổ chức giải chạy hơn 1.100 người."
+    },
+    {
+     "url": "https://dulich.dongthap.gov.vn/vi/dulichgaogiong",
+     "date": null,
+     "says": "Cổng du lịch tỉnh: mở 8:00-17:00, giá 20.000đ, địa chỉ xã Phong Mỹ."
+    },
+    {
+     "url": "https://www.vietnamairlines.com/at/vi/plan-book/travel/travel-guide/gao-giong",
+     "date": null,
+     "says": "Mở 8:00-17:00 hằng ngày; vé cổng 20.000đ, xuồng ba lá xem sân chim 150.000đ/chuyến tối đa 3 người."
+    }
+   ],
+   "_conflicts": "Dữ liệu cũ và một số blog ghi giờ 7:00-18:00; cổng du lịch tỉnh và Vietnam Airlines ghi 8:00-17:00."
+  },
+  "dong-sen-thap-muoi": {
+   "address": "Ấp 1, xã Mỹ Hòa cũ, huyện Tháp Mười",
+   "hours": "7:00-17:00",
+   "open": [
+    7,
+    17
+   ],
+   "closedDays": null,
+   "cost": [
+    30,
+    60
+   ],
+   "tips": "Sen đẹp nhất lúc sáng sớm. Vé cổng có nơi ghi miễn phí, có nơi 20-30k, đi xuồng khoảng 30k/người; nên hỏi trước khi vào.",
+   "src": "https://thanktrip.com/vi/cam-nang-du-lich/khu-du-lich-dong-sen-thap-muoi",
+   "srcDate": "2026-06",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://thanktrip.com/vi/cam-nang-du-lich/khu-du-lich-dong-sen-thap-muoi",
+     "date": "2026-06",
+     "says": "Khu du lịch Đồng sen Tháp Mười đang đón khách, có chèo xuồng; vé vào khoảng 20.000đ/người."
+    },
+    {
+     "url": "https://nucuoimekong.com/dong-sen-thap-muoi",
+     "date": "2025-07",
+     "says": "Ấp 1, xã Mỹ Hòa; mở 7:00-17:00; vào cửa miễn phí, đi xuồng lẻ 30.000đ/người hoặc 100.000đ/xuồng."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/du-ngoan-dong-sen-thap-muoi-13812",
+     "date": "2023-11",
+     "says": "Giờ 7h-17h (năm 2023); vé 20.000đ ngày thường, 30.000đ cuối tuần."
+    }
+   ],
+   "_conflicts": "Vé cổng mâu thuẫn: miễn phí / 20k / 20-30k. Chỉ có blog du lịch, không thấy nguồn chính thức."
+  },
+  "rung-tram-tra-su": {
+   "address": "Xã An Cư (Văn Giáo cũ), Tịnh Biên, cách Châu Đốc khoảng 30 km",
+   "hours": "6:30-18:00",
+   "open": [
+    6.5,
+    18
+   ],
+   "closedDays": null,
+   "cost": [
+    120,
+    270
+   ],
+   "tips": "Vé cổng 120k; tàu máy 80k, xuồng chèo 70k/người, đi đủ là 270k. Mùa nước nổi (khoảng tháng 9-11) đẹp nhất; đi sáng sớm hoặc chiều để thấy chim.",
+   "src": "https://merperle.vn/vi/properties/merperle-nui-sam-resort/articles/rung-tram-tra-su",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://merperle.vn/vi/properties/merperle-nui-sam-resort/articles/rung-tram-tra-su",
+     "date": "2026-12",
+     "says": "Xã An Cư; mở 06:30-18:00; từ 15/5/2026 vé cổng 120.000đ, tàu máy 80.000đ, xuồng chèo 70.000đ/khách (kiểm tra tháng 10/2026 trên trang khu du lịch)."
+    },
+    {
+     "url": "https://trasu.vn",
+     "date": null,
+     "says": "Trang chính thức đang bán vé trực tuyến, có mục thông báo cập nhật giá vé mới."
+    }
+   ],
+   "_conflicts": "Nhiều trang cũ còn ghi vé cổng 100.000đ và giá tàu thấp hơn."
+  },
+  "mieu-ba-chua-xu-nui-sam": {
+   "address": "Chân núi Sam, phường Vĩnh Tế (Núi Sam cũ), Châu Đốc",
+   "hours": "Cả ngày",
+   "open": [
+    0,
+    24
+   ],
+   "closedDays": [],
+   "cost": [
+    0,
+    0
+   ],
+   "tips": "Coi chừng móc túi và người chèo kéo mua lễ vật. Gửi xe máy ở bãi cáp treo đối diện miếu khoảng 10k. Mùa Vía Bà (cuối tháng 4 âm lịch) rất đông.",
+   "src": "https://merperle.vn/vi/properties/merperle-nui-sam-resort/articles/kinh-nghiem-di-mieu-ba-chua-xu",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://merperle.vn/vi/properties/merperle-nui-sam-resort/articles/kinh-nghiem-di-mieu-ba-chua-xu",
+     "date": "2026-12",
+     "says": "Miễn phí vào cổng từ tháng 1/2026, mở cả ngày, thứ Hai đến Chủ nhật; bãi xe khu cáp treo đối diện miếu thu 10.000đ/xe máy."
+    },
+    {
+     "url": "https://linhdia.vn/blog/di-chua-ba-chau-doc-can-biet",
+     "date": "2026-10",
+     "says": "Miếu mở 24/24, không thu vé; phí khu du lịch núi Sam tạm dừng từ 14/1/2026."
+    }
+   ],
+   "_conflicts": "Phí tham quan Núi Sam mới là tạm dừng thu từ 14/1/2026, việc bỏ hẳn còn chờ HĐND tỉnh."
+  },
+  "nui-cam": {
+   "address": "Lâm Viên Núi Cấm, xã An Hảo cũ, Tịnh Biên",
+   "hours": "7:00-17:00 (cáp treo 6:00-17:00)",
+   "open": [
+    7,
+    17
+   ],
+   "closedDays": [],
+   "cost": [
+    370,
+    370
+   ],
+   "tips": "Đi cáp treo là an toàn nhất cho người đi xe máy: khứ hồi 350k cộng vé cổng 20k (giá áp dụng hết 31/12/2026, qua 2027 hỏi lại). Thử bánh xèo rau rừng.",
+   "src": "https://merperle.vn/vi/properties/merperle-nui-sam-resort/articles/nui-cam-an-giang",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.nuicam.vn/p/captreonuicam.html",
+     "date": "2026",
+     "says": "Bảng giá 01/01-31/12/2026: vé cổng 20.000đ, cáp treo khứ hồi người lớn 350.000đ; cáp treo chạy 6h-17h, thứ 2 đến Chủ nhật."
+    },
+    {
+     "url": "https://merperle.vn/vi/properties/merperle-nui-sam-resort/articles/nui-cam-an-giang",
+     "date": "2026-12",
+     "says": "Lâm Viên Núi Cấm mở 07:00-17:00; cáp treo dưới 15 phút; trên đỉnh có tượng Di Lặc, hồ Thủy Liêm, chùa."
+    }
+   ],
+   "_conflicts": "Một số trang tổng hợp ghi giá cáp treo thấp hơn; lấy theo nuicam.vn."
+  },
+  "lang-cham-chau-giang": {
+   "address": "Xã Châu Phong, bên kia sông Hậu đối diện Châu Đốc (đi qua cầu Châu Đốc)",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "desc": "Làng của người Chăm theo đạo Hồi bên kia sông Hậu, có nhà sàn gỗ, các thánh đường mái vòm và nghề dệt thổ cẩm; từ Châu Đốc đi qua cầu Châu Đốc.",
+   "tips": "Phà Châu Giang đã ngưng từ 5/2024, chạy xe qua cầu Châu Đốc. Mặc quần dài, áo có tay; xin phép trước khi vào thánh đường hay chụp ảnh người dân.",
+   "src": "https://vietnamnews.vn/life-style/1692160/masjid-mubarak-mosque-preserves-cham-muslim-heritage.html",
+   "srcDate": "2025-02",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://thesaigontimes.vn/ben-pha-chau-giang-qua-song-hau-sap-dung-hoat-dong",
+     "date": "2024-04",
+     "says": "Bến phà Châu Giang sắp dừng hoạt động khi cầu Châu Đốc thông xe."
+    },
+    {
+     "url": "https://cafeland.vn/su-kien/cay-cau-thu-3-vuot-song-hau-khanh-thanh-chinh-thuc-dung-hoat-dong-ben-pha-chau-giang-128505.html",
+     "date": "2024-04",
+     "says": "UBND tỉnh thông báo phà Châu Giang dừng từ 19h ngày 5/5; đi qua cầu Châu Đốc cách bến khoảng 1,4 km về phía hạ lưu."
+    },
+    {
+     "url": "https://vietnamnews.vn/life-style/1692160/masjid-mubarak-mosque-preserves-cham-muslim-heritage.html",
+     "date": "2025-02",
+     "says": "Thánh đường Mubarak vẫn là nơi sinh hoạt, gìn giữ di sản của người Chăm Hồi giáo."
+    }
+   ],
+   "_conflicts": "Vài trang du lịch vẫn viết là đi phà Châu Giang (thông tin cũ). Nhà sàn và dệt thổ cẩm chưa đối chiếu lại."
+  },
+  "cho-chau-doc": {
+   "address": "44 Phan Văn Vàng, khu chợ trung tâm Châu Đốc",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "src": "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be",
+   "srcDate": "2026-11",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.vietnamtourism.com/vi/huong-dan-du-lich-chau-doc-nui-sam-rung-tra-su-nha-be",
+     "date": "2026-11",
+     "says": "Gợi ý đi chợ Châu Đốc và các quầy mắm trong lịch trình 2 ngày."
+    },
+    {
+     "url": "https://vnexpress.net/cam-nang-du-lich-chau-doc-4733356.html",
+     "date": "2024-04",
+     "says": "Chợ bán đủ loại mắm; quanh đó có bún cá, lẩu mắm, bún mắm và nhiều món ăn."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/dac-san-chau-doc-13968",
+     "date": "2026-06",
+     "says": "Chợ Châu Đốc ở 44 Phan Văn Vàng; nơi mua mắm, khô."
+    }
+   ],
+   "_conflicts": "Giờ mở cửa không có nguồn đáng tin (Foody ghi 05:00-21:00, chỉ thấy qua kết quả tìm kiếm).",
+   "_unconfirmed": [
+    "hours",
+    "open"
+   ]
+  },
+  "mui-nai": {
+   "address": "Khu du lịch Mũi Nai, Tỉnh lộ 28, phường Pháo Đài cũ, Hà Tiên",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    30,
+    30
+   ],
+   "tips": "Vé vào cổng 30k/người. Hỏi giá hải sản trước khi gọi.",
+   "src": "https://www.vietnamtourism.com/vi/cam-nang-du-lich-ha-tien-2026-cach-en-xem-gi-o-au-va-khi-nao",
+   "srcDate": "2026-11",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://angiangpromotion.vn/15H1980b868d243",
+     "date": null,
+     "says": "Khu phố 3, Tỉnh lộ 28, phường Pháo Đài; vé vào cổng 30.000đ/người, trẻ dưới 16 tuổi miễn phí."
+    },
+    {
+     "url": "https://vnexpress.net/48-gio-o-ha-tien-4791990.html",
+     "date": "2024-09",
+     "says": "Khu du lịch biển Mũi Nai cách trung tâm Hà Tiên khoảng 6 km, ngắm cảnh và ăn uống tại chỗ."
+    },
+    {
+     "url": "https://www.vietnamtourism.com/vi/cam-nang-du-lich-ha-tien-2026-cach-en-xem-gi-o-au-va-khi-nao",
+     "date": "2026-11",
+     "says": "Mũi Nai vẫn là điểm tham quan ven biển của Hà Tiên."
+    }
+   ],
+   "_conflicts": "Cẩm nang vietnamtourism 2026 ghi Mũi Nai miễn phí; trang xúc tiến An Giang ghi 30k."
+  },
+  "thach-dong": {
+   "address": "Phường Mỹ Đức, cách trung tâm Hà Tiên vài km về phía biên giới",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    20,
+    20
+   ],
+   "_addressUnconfirmed": true,
+   "src": "https://www.vietnamtourism.com/vi/cam-nang-du-lich-ha-tien-2026-cach-en-xem-gi-o-au-va-khi-nao",
+   "srcDate": "2026-11",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.vietnamtourism.com/vi/cam-nang-du-lich-ha-tien-2026-cach-en-xem-gi-o-au-va-khi-nao",
+     "date": "2026-11",
+     "says": "Hang Thạch Động vẫn được tham quan nhiều, cách trung tâm khoảng 5 km, có thu phí nhỏ; nên mang giày bám."
+    },
+    {
+     "url": "https://vinwonders.com/vi/wonderpedia/news/kinh-nghiem-kham-pha-thach-dong-ha-tien/",
+     "date": null,
+     "says": "Phường Mỹ Đức; giá vé tham khảo 20.000đ/người; có chùa Tiên Sơn, gắn với truyện Thạch Sanh."
+    }
+   ]
+  },
+  "lang-mac-cuu": {
+   "address": "Chân núi Bình San, trung tâm Hà Tiên",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    0,
+    0
+   ],
+   "_addressUnconfirmed": true,
+   "src": "https://www.vietnamtourism.com/vi/cam-nang-du-lich-ha-tien-2026-cach-en-xem-gi-o-au-va-khi-nao",
+   "srcDate": "2026-11",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.vietnamtourism.com/vi/cam-nang-du-lich-ha-tien-2026-cach-en-xem-gi-o-au-va-khi-nao",
+     "date": "2026-11",
+     "says": "Khu lăng mộ và đền Mạc Cửu trên đồi Bình San, vào cửa miễn phí."
+    },
+    {
+     "url": "https://baovanhoa.vn/van-hoa/le-hoi-truyen-thong-va-ngay-hoi-du-lich-am-thuc-ha-tien-2026-242574.html",
+     "date": "2026-07",
+     "says": "Lễ giỗ Mạc Cửu 7/2026 có nghi thức tại đền thờ họ Mạc."
+    }
+   ]
+  },
+  "cho-dem-ha-tien": {
+   "address": "Trước công viên Đông Hồ Ấn Nguyệt, phường Hà Tiên",
+   "hours": "17:00-24:00",
+   "open": [
+    17,
+    24
+   ],
+   "closedDays": [],
+   "cost": null,
+   "src": "https://mia.vn/cam-nang-du-lich/kham-pha-cho-ha-tien-14050",
+   "srcDate": "2025-08",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/kham-pha-cho-ha-tien-14050",
+     "date": "2025-08",
+     "says": "Trước công viên Đông Hồ Ấn Nguyệt, phường Hà Tiên; mở 17h00-00h00 các ngày trong tuần."
+    }
+   ],
+   "_conflicts": "Chỉ có một trang cẩm nang ghi giờ và địa điểm; không thấy tin di dời mới."
+  },
+  "hon-phu-tu": {
+   "address": "Khu Chùa Hang - Bãi Dương, xã Bình An cũ, Kiên Lương",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    20,
+    20
+   ],
+   "desc": "Thắng cảnh biển Kiên Lương: hòn Phụ (khối lớn) đã đổ năm 2006, nay chỉ còn hòn Tử đứng giữa biển; gần đó có Chùa Hang, Bãi Dương.",
+   "tips": "Hòn Phụ đã đổ từ 2006, giờ chỉ còn hòn Tử. Ghé luôn Chùa Hang, Bãi Dương khi đi Rạch Giá - Hà Tiên; muốn đi thuyền thì chốt giá trước.",
+   "src": "https://news.tuoitre.vn/vietnams-hon-phu-tu-landmark-still-awaits-restoration-nearly-20-years-after-collapse-103260702173158538.htm",
+   "srcDate": "2026-07",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://news.tuoitre.vn/vietnams-hon-phu-tu-landmark-still-awaits-restoration-nearly-20-years-after-collapse-103260702173158538.htm",
+     "date": "2026-07",
+     "says": "Hòn Phụ (khối lớn) đổ xuống biển năm 2006, chỉ còn hòn Tử; khu vực vẫn đông khách và hàng quán, gần Chùa Hang, Bãi Dương."
+    },
+    {
+     "url": "https://vinwonders.com/vi/wonderpedia/news/cam-nang-du-lich-hon-phu-tu/",
+     "date": null,
+     "says": "Xã Bình An, Kiên Lương; vé 20.000đ/khách gồm Hòn Phụ Tử, Chùa Hang, Bãi Dương."
+    }
+   ],
+   "_conflicts": "Giá vé 20k từ trang không ghi ngày; cẩm nang vietnamtourism 2026 ghi điểm ngắm miễn phí. Chưa xác nhận còn thuyền tham quan quanh đảo."
+  },
+  "quan-dao-hai-tac": {
+   "address": "Xã đảo Tiên Hải, đi tàu từ bến Hà Tiên",
+   "hours": null,
+   "open": null,
+   "closedDays": [],
+   "cost": [
+    150,
+    220
+   ],
+   "tips": "Tàu chạy hằng ngày, nhiều chuyến sáng và đầu giờ chiều, khoảng 76-110k/lượt. Giờ đổi theo mùa và sóng gió: đặt vé hoặc hỏi bến trước, nhớ giờ chuyến về.",
+   "_addressUnconfirmed": true,
+   "src": "https://go365.vn/transport/ha-tien-to-tien-hai",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://go365.vn/transport/ha-tien-to-tien-hai",
+     "date": "2026-12",
+     "says": "Tàu Hà Tiên - Tiên Hải chạy hằng ngày, 4 chuyến, vé từ 80.000đ (lịch đang bán từ 26/12/2026)."
+    },
+    {
+     "url": "https://taucaotochatien.vn/lich-tau/ha-tien-dao-hai-tac",
+     "date": null,
+     "says": "Tàu Minh Nga đi 7h00, 8h00, 8h30, 13h30; chiều về có chuyến đến 14h30; vé 110.000đ (cao tốc) hoặc 76.000đ (tàu thường) một lượt."
+    }
+   ],
+   "_conflicts": "Số chuyến và giá khác nhau giữa các trang đại lý; blog cũ ghi ngày thường chỉ 1 chuyến mỗi chiều. Cost là vé tàu khứ hồi."
+  },
+  "nghia-trang-hang-duong": {
+   "address": "Đường Nguyễn Anh Ninh, thị trấn Côn Đảo",
+   "hours": "7:00-11:30, 13:30-24:00 (có nơi ghi mở 24/24)",
+   "open": [
+    7,
+    24
+   ],
+   "closedDays": [],
+   "cost": [
+    0,
+    0
+   ],
+   "desc": "Nghĩa trang lớn nhất Côn Đảo, nơi yên nghỉ của hàng nghìn chiến sĩ và người tù đã ngã xuống, trong đó có mộ chị Võ Thị Sáu ở khu B. Nhiều người chọn viếng vào ban đêm.",
+   "tips": "Mặc quần dài, áo có tay, giữ trang nghiêm. Đi viếng đêm được nhiều người chọn; nghỉ trưa có thể đóng nên hỏi chỗ ở trước.",
+   "_addressUnconfirmed": true,
+   "src": "https://vov.vn/xa-hoi/thang-7-dong-nguoi-do-ve-dia-nguc-tran-gian-tri-an-liet-si-post1318484.vov",
+   "srcDate": "2026-07",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://vov.vn/xa-hoi/thang-7-dong-nguoi-do-ve-dia-nguc-tran-gian-tri-an-liet-si-post1318484.vov",
+     "date": "2026-07",
+     "says": "Người dân viếng đông cả ban đêm, có mộ Võ Thị Sáu; hơn 20.000 chiến sĩ đã nằm lại Côn Đảo."
+    },
+    {
+     "url": "https://www.vietnamairlines.com/at/vi/plan-book/travel/travel-guide/con-dao-vo-thi-sau",
+     "date": null,
+     "says": "Giờ mở cửa 7:00-11:30 và 13:30-24:00; mộ Võ Thị Sáu ở khu B."
+    },
+    {
+     "url": "https://sunparadiseland.com/SunParadiseLandVungTau/tin-tuc/nghia-trang-hang-duong-con-dao-dia-chi-tam-linh-thieng-lieng-35125",
+     "date": null,
+     "says": "Mở 24/24; nơi an nghỉ của hàng nghìn chiến sĩ cách mạng và tù chính trị."
+    }
+   ],
+   "_conflicts": "Mô tả cũ 'hàng vạn người' an nghỉ tại đây là sai: hàng vạn là số hy sinh cả Côn Đảo; vnexpress ghi nghĩa trang có hơn 2.000 liệt sĩ. Giờ: nguồn ghi khác nhau."
+  },
+  "nha-tu-con-dao": {
+   "address": "Bảo tàng: số 2 Nguyễn Huệ, trung tâm Côn Đảo",
+   "hours": "7:30-11:30, 13:30-17:00",
+   "open": [
+    7.5,
+    17
+   ],
+   "closedDays": [],
+   "cost": [
+    60,
+    60
+   ],
+   "tips": "Vào bảo tàng trước cho hiểu bối cảnh rồi mới đi các trại giam. Vé 60k chung cụm 5 điểm (từ 10/2026), giữ cuống vé. Nghỉ trưa 11:30-13:30.",
+   "src": "https://condao.express/nha-tu-con-dao/",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://phuquocexpress.com/en/bao-tang-con-dao",
+     "date": "2026-10",
+     "says": "Bảo tàng ở số 2 Nguyễn Huệ, mở 07:00-11:30 và 13:30-17:00 cả tuần; từ 01/10/2026 vé 60.000đ chung cụm 5 điểm."
+    },
+    {
+     "url": "https://condao.express/nha-tu-con-dao/",
+     "date": "2026-12",
+     "says": "Vé 60.000đ theo trang bán vé của Trung tâm Bảo tồn Di tích (10/2026); ghi giờ 08:00-17:00 hằng ngày."
+    },
+    {
+     "url": "https://junglebosstours.com/vi/kham-pha/blog-du-lich/nha-tu-con-dao",
+     "date": "2026-08",
+     "says": "Mở mọi ngày, 07:30-11:30 và 13:30-17:00."
+    }
+   ],
+   "_conflicts": "Giờ mở: 7:00 / 7:30 / 8:00 tùy nguồn. vnexpress (2022) ghi giá cũ 20k-40k."
+  },
+  "bai-dam-trau": {
+   "address": "Gần sân bay Côn Đảo (Cỏ Ống), cách thị trấn khoảng 14 km",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "_addressUnconfirmed": true,
+   "src": "https://condao.express/bai-dam-trau/",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://condao.express/bai-dam-trau/",
+     "date": "2026-12",
+     "says": "Bãi gần sân bay Côn Đảo, cách trung tâm 12-14 km, vẫn là điểm ngắm máy bay; có xe buýt tới gần."
+    },
+    {
+     "url": "https://sundaygo.vn/bai-dam-trau-con-dao/",
+     "date": "2026-10",
+     "says": "Bãi nằm gần đường băng Cỏ Ống, xem máy bay hạ cánh rất thấp; có bãi gửi xe."
+    },
+    {
+     "url": "https://vnexpress.net/cam-nang-du-lich-con-dao-4445727.html",
+     "date": "2022-03",
+     "says": "Bãi Đầm Trầu lặng sóng, sát sân bay, cách trung tâm khoảng 15 km."
+    }
+   ],
+   "_conflicts": "Một nguồn (chỉ thấy qua tìm kiếm) nhắc phí 3.000đ/người, chưa đọc được trang xác nhận. Chưa kiểm được chuyện không có cứu hộ.",
+   "_unconfirmed": [
+    "hours",
+    "open",
+    "cost"
+   ]
+  },
+  "hon-bay-canh": {
+   "address": "Đảo thuộc Vườn quốc gia Côn Đảo, đi ca nô từ thị trấn",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    1750,
+    5100
+   ],
+   "tips": "Rùa đẻ khoảng tháng 4-10, cao điểm 7-9; mùa đông gần như không có. Đăng ký sớm qua Vườn quốc gia (36 Tôn Đức Thắng) hoặc đơn vị tour. Không dùng đèn flash.",
+   "_addressUnconfirmed": true,
+   "src": "https://vietmaptravel.vn/hon-bay-canh-con-dao.html",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.sggp.org.vn/san-pham-du-lich-doc-dao-o-con-dao-post863716.html",
+     "date": "2026-07",
+     "says": "Tháng 4-11 rùa lên đẻ, cao điểm 7-9, riêng Bảy Cạnh có đêm hơn 20 rùa mẹ; khách đăng ký tour canh rùa và thả rùa con."
+    },
+    {
+     "url": "https://vietmaptravel.vn/hon-bay-canh-con-dao.html",
+     "date": "2026-12",
+     "says": "Tour Vườn quốc gia: một buổi 680.000-2.200.000đ, một ngày một đêm xem rùa đẻ 2.150.000-5.100.000đ; tập trung tại 36 Tôn Đức Thắng; số khách có thể bị giới hạn."
+    },
+    {
+     "url": "https://puolotrip.com/package/tour-xem-rua-de-trung-tai-hon-bay-canh-con-dao/",
+     "date": "2024-06",
+     "says": "Tour 1.750.000đ/khách, mùa từ tháng 4 đến tháng 10."
+    }
+   ],
+   "_conflicts": "Giá lệch nhiều giữa các đơn vị tour và cách tính theo nhóm. Cost là tour qua đêm; tour trong ngày rẻ hơn (từ khoảng 680k)."
+  }
+ },
+ "drop": {}
+}

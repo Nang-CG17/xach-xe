@@ -1,0 +1,669 @@
+{
+ "date": "2026-12-26",
+ "note": "Xác minh địa điểm (lô f2)",
+ "places": {
+  "cong-vien-lich-su-van-hoa-dan-toc": {
+   "address": "Đường 16, phường Long Bình, Thủ Đức (Quận 9 cũ)",
+   "hours": "08:00-16:00 (đền tưởng niệm)",
+   "open": [
+    8,
+    16
+   ],
+   "closedDays": [],
+   "cost": null,
+   "src": "https://www.sggp.org.vn/tphcm-trang-trong-to-chuc-le-gio-to-hung-vuong-post849903.html",
+   "srcDate": "2026-04",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.sggp.org.vn/tphcm-trang-trong-to-chuc-le-gio-to-hung-vuong-post849903.html",
+     "date": "2026-04",
+     "says": "Lễ Giỗ Tổ 2026 tổ chức tại Đền tưởng niệm các Vua Hùng trong công viên, phường Long Bình."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/den-tuong-niem-cac-vua-hung-quan-9-19312",
+     "date": "2026-04",
+     "says": "Đền ở Đường 16, Long Bình; mở 8h-16h hằng ngày, dịp Giỗ Tổ có thể đổi."
+    }
+   ],
+   "_conflicts": "Một số trang khác ghi đền mở đến 18h."
+  },
+  "khu-du-lich-nha-vuon-long-phuoc": {
+   "address": "327 đường số 5, khu phố Lân Ngoài, Long Phước, Thủ Đức (Quận 9 cũ)",
+   "hours": "07:00-18:00",
+   "open": [
+    7,
+    18
+   ],
+   "closedDays": null,
+   "cost": [
+    120,
+    499
+   ],
+   "tips": "Giá đăng mỗi nơi một khác (vé khoảng 120k, gói ăn chơi trong ngày khoảng 499k): nhớ gọi đặt trước. Đi Nguyễn Xiển - Long Thuận, đoạn cuối đường nhỏ. Mang thuốc chống muỗi, đồ thay.",
+   "src": "https://holdall.vn/khu-du-lich-sinh-thai-long-phuoc-quan-9",
+   "srcDate": "2026-06",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/khu-du-lich-vuon-sinh-thai-long-phuoc-19446",
+     "date": "2025-10",
+     "says": "Địa chỉ 327 đường số 5; gói trong ngày 7h-18h từ 499.000đ gồm BBQ, nước, trò chơi."
+    },
+    {
+     "url": "https://holdall.vn/khu-du-lich-sinh-thai-long-phuoc-quan-9",
+     "date": "2026-06",
+     "says": "Ghi khu này thường mở cửa hằng ngày, gói trong ngày 499.000đ."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/top-khu-du-lich-sinh-thai-quan-9-19429",
+     "date": "2025-10",
+     "says": "Giá vé tham khảo từ 120.000đ/người."
+    }
+   ],
+   "_conflicts": "Giá: 50k (soctrangtourism 2026-04, ghi cả địa chỉ 101 Long Phước), 99k (GreenSM 2024-12), 120k, gói 499k. Giờ: cả ngày / 7-18 / 8-18. Không có trang chính thức."
+  },
+  "dam-sen-tam-da": {
+   "address": "361/20 Tam Đa, Trường Thạnh, Thủ Đức (Quận 9 cũ)",
+   "hours": "05:00-17:00",
+   "open": [
+    5,
+    17
+   ],
+   "closedDays": null,
+   "cost": [
+    25,
+    50
+   ],
+   "src": "https://gaonauchupanh.vn/blog/chup-anh-sen-sai-gon-tam-da-2026",
+   "srcDate": "2026-06",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://nucuoimekong.com/dam-sen-tam-da-quan-9",
+     "date": "2025-07",
+     "says": "Đầm trên đường Tam Đa, mở 05:00-17:00, vé 25.000đ."
+    },
+    {
+     "url": "https://gaonauchupanh.vn/blog/chup-anh-sen-sai-gon-tam-da-2026",
+     "date": "2026-06",
+     "says": "Studio ảnh vẫn chào gói chụp ngoại cảnh ở đầm sen Tam Đa trong mùa sen 2026."
+    },
+    {
+     "url": "https://vinwonders.com/vi/wonderpedia/news/dam-sen-tam-da-sai-gon/",
+     "date": null,
+     "says": "Địa chỉ 361/20 Tam Đa, vé tham khảo 50.000đ."
+    }
+   ],
+   "_conflicts": "Vé 25k / 40k / 50k; giờ 5-17 hoặc 6-18 (GreenSM 2025-01). Khu vực có nhiều ao sen (ví dụ đầm Hồ Nhà cạnh cầu Rạch Mơn, Thanh Niên 2024). Dịch vụ câu cá chưa có nguồn mới."
+  },
+  "cong-vien-du-lich-sinh-thai-hoc-mon": {
+   "address": "106 Xuân Thới Thượng 6, Hóc Môn",
+   "hours": "05:00-22:00",
+   "open": [
+    5,
+    22
+   ],
+   "closedDays": null,
+   "cost": [
+    0,
+    0
+   ],
+   "src": "https://blog.vexere.com/cong-vien-du-lich-sinh-thai-hoc-mon/",
+   "srcDate": "2025-10",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/cong-vien-du-lich-sinh-thai-hoc-mon-12280",
+     "date": "2025-04",
+     "says": "106 Xuân Thới Thượng, mở 5h-22h, vào cửa miễn phí."
+    },
+    {
+     "url": "https://blog.vexere.com/cong-vien-du-lich-sinh-thai-hoc-mon/",
+     "date": "2025-10",
+     "says": "Cẩm nang đăng 10/2025 vẫn giới thiệu công viên, miễn phí vào cổng."
+    },
+    {
+     "url": "https://vnexpress.net/cong-vien-thiet-ke-hinh-tuong-trau-cau-o-tp-hcm-4606877.html",
+     "date": "2023-05",
+     "says": "Công viên đường Xuân Thới Thượng 6, xã Xuân Thới Sơn, mở miễn phí từ 18/5/2023."
+    }
+   ],
+   "_conflicts": "Bài \"chỉnh trang Công viên Hóc Môn\" 37,6 tỷ (11/2026) là công viên khác ở Dinh Quận Hóc Môn, không phải chỗ này."
+  },
+  "vuon-trai-cay-trung-an": {
+   "address": "Xã Trung An, Củ Chi (các vườn dọc đường Sông Lu)",
+   "hours": "Khoảng 08:00-18:00, tuỳ vườn",
+   "open": [
+    9,
+    17
+   ],
+   "closedDays": null,
+   "cost": [
+    50,
+    80
+   ],
+   "src": "https://mia.vn/cam-nang-du-lich/du-lich-cu-chi-21711",
+   "srcDate": "2026-10",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/du-lich-cu-chi-21711",
+     "date": "2026-10",
+     "says": "Vườn trái cây Trung An mở 8:00-18:00, vé 50.000-80.000đ."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/vuon-trai-cay-cu-chi-13224",
+     "date": "2025-01",
+     "says": "Các vườn ở Sông Lu, Trung An; mỗi vườn giờ khác nhau (9h-17h, 9h-18h), vé 40.000-100.000đ."
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=LUKekOqkei4",
+     "date": "2025-06",
+     "says": "Video báo vườn Trung An mở cửa đón khách ăn trái đầu mùa."
+    }
+   ],
+   "_conflicts": "Đây là cả vùng nhiều vườn, giờ và giá riêng từng vườn; ngoài mùa (5-8) có thể không đón khách."
+  },
+  "nong-trang-xanh-green-noen": {
+   "address": "816 Nguyễn Thị Rành, xã An Nhơn Tây, Củ Chi",
+   "hours": "Khoảng 08:00-17:00",
+   "open": [
+    8,
+    17
+   ],
+   "closedDays": null,
+   "cost": [
+    50,
+    50
+   ],
+   "tips": "Có nơi ghi khách lẻ chỉ đón thứ Bảy, Chủ nhật: nhớ gọi đặt trước. Cách trung tâm khoảng 60 km (gần 2 tiếng xe máy), đi sớm và ghép địa đạo Củ Chi.",
+   "src": "https://mia.vn/cam-nang-du-lich/du-lich-cu-chi-21711",
+   "srcDate": "2026-10",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/du-lich-cu-chi-21711",
+     "date": "2026-10",
+     "says": "Vẫn giới thiệu Nông Trang Xanh Green Noen với hoạt động bắt cá, vắt sữa, hái nấm."
+    },
+    {
+     "url": "https://dibui.vn/review-nong-trang-xanh-greenoen-cu-chi-kinh-nghiem-du-lich-thuc-te",
+     "date": "2025-11",
+     "says": "Địa chỉ 816 Nguyễn Thị Rành, An Nhơn Tây."
+    },
+    {
+     "url": "https://mytour.vn/vi/blog/bai-viet/nong-trang-xanh-noi-ly-tuong-cho-ky-nghi-cuoi-tuan-tai-sai-gon.html",
+     "date": null,
+     "says": "Giờ tham khảo 8:00-17:00 (thứ 7, Chủ nhật), vé cổng 50.000đ."
+    }
+   ],
+   "_conflicts": "Địa chỉ: 816 Nguyễn Thị Rành hoặc 236 Bến Đình (cùng xã An Nhơn Tây; file cũ ghi xã An Phú, tên trước sáp nhập). Giờ: T7-CN 8-17 hay hằng ngày 8-23 (tatinta)."
+  },
+  "lang-sinh-thai-fosaco": {
+   "address": "Ấp Ngã Tư, xã Nhuận Đức, Củ Chi",
+   "hours": "08:00-17:00",
+   "open": [
+    8,
+    17
+   ],
+   "closedDays": null,
+   "cost": [
+    30,
+    30
+   ],
+   "src": "https://mia.vn/cam-nang-du-lich/khu-du-lich-sinh-thai-cu-chi-fosaco-19523",
+   "srcDate": "2026-10",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/khu-du-lich-sinh-thai-cu-chi-fosaco-19523",
+     "date": "2026-10",
+     "says": "Ấp Ngã Tư, Nhuận Đức; 8:00-17:00; vé cổng 30.000đ, câu cá tính riêng."
+    },
+    {
+     "url": "https://baodanang.vn/tay-nguyen-thu-nho-giua-long-cu-chi-3343970.html",
+     "date": "2026-07",
+     "says": "Bài báo tả khu Fosaco với nhà rông, nhà sàn, tượng gỗ."
+    }
+   ]
+  },
+  "lang-mai-binh-loi": {
+   "address": "Đường Vườn Thơm, xã Bình Lợi, Bình Chánh",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "src": "https://www.sggp.org.vn/cac-lang-hoa-o-tphcm-tat-bat-vao-vu-tet-post881963.html",
+   "srcDate": "2026-11",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.sggp.org.vn/cac-lang-hoa-o-tphcm-tat-bat-vao-vu-tet-post881963.html",
+     "date": "2026-11",
+     "says": "Vùng mai Bình Lợi đang chuẩn bị vụ Tết 2027, đã đắp bờ bao ở đường Vườn Thơm sau đợt ngập 10/2025."
+    },
+    {
+     "url": "https://www.sggp.org.vn/xa-binh-loi-khai-mac-duong-mai-post837883.html",
+     "date": "2026-02",
+     "says": "Đường mai khai mạc ngày 9/2/2026 (22 tháng Chạp) trên tuyến Vườn Thơm."
+    }
+   ],
+   "_conflicts": "Chưa thấy lịch đường mai Tết 2027.",
+   "_unconfirmed": [
+    "cost"
+   ]
+  },
+  "cong-vien-van-hoa-lang-le": {
+   "address": "Khu di tích Láng Le - Bàu Cò, đường Trần Đại Nghĩa, xã Bình Lợi (Bình Chánh)",
+   "hours": "07:00-18:00",
+   "open": [
+    7,
+    18
+   ],
+   "closedDays": null,
+   "cost": [
+    0,
+    0
+   ],
+   "src": "https://tuoitre.vn/tp-hcm-trong-hon-500-cay-xanh-tai-cong-vien-van-hoa-lang-le-20260519124900409.htm",
+   "srcDate": "2026-05",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://tuoitre.vn/tp-hcm-trong-hon-500-cay-xanh-tai-cong-vien-van-hoa-lang-le-20260519124900409.htm",
+     "date": "2026-05",
+     "says": "Lễ trồng hơn 500 cây tại công viên văn hoá Láng Le, xã Bình Lợi."
+    },
+    {
+     "url": "https://www.dulichbinhloi.com/explore/cong-vien-van-hoa-lang-le",
+     "date": null,
+     "says": "Giờ mở cửa 07:00-18:00, miễn phí."
+    },
+    {
+     "url": "https://doanhnghiephoinhap.vn/tp-ho-chi-minh-cong-vien-van-hoa-lang-le-thay-ao-moi-mung-dai-le-102313.html",
+     "date": "2025-04",
+     "says": "Công viên đã sửa chữa, chỉnh trang xong dịp 30/4/2025."
+    }
+   ],
+   "_unconfirmed": [
+    "address"
+   ]
+  },
+  "duong-rung-sac-can-gio": {
+   "address": "Đường Rừng Sác, từ phà Bình Khánh đến Cần Thạnh, Cần Giờ",
+   "hours": "Mở cả ngày",
+   "open": [
+    0,
+    24
+   ],
+   "closedDays": [],
+   "cost": [
+    18,
+    18
+   ],
+   "tips": "Xe máy qua phà Bình Khánh, 9.000đ/lượt, không đi cao tốc được. Cuối tuần, lễ nên tới phà trước 7h. Đang thi công nút giao Rừng Sác, chạy chậm, đúng làn. Đổ đầy xăng ở Bình Khánh.",
+   "src": "https://www.tinnhanhchungkhoan.vn/anh-nut-giao-rung-sac-gan-3000-ty-tang-toc-thi-cong-chuan-bi-thong-xe-ky-thuat-post403591.html",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://vnexpress.net/hai-ben-pha-lon-nhat-tp-hcm-tang-gia-ve-tu-28-10-5136370.html",
+     "date": "2026-10",
+     "says": "Từ 28/10/2026 vé xe máy qua phà Bình Khánh 9.000đ/lượt."
+    },
+    {
+     "url": "https://www.tinnhanhchungkhoan.vn/anh-nut-giao-rung-sac-gan-3000-ty-tang-toc-thi-cong-chuan-bi-thong-xe-ky-thuat-post403591.html",
+     "date": "2026-12",
+     "says": "Nút giao Rừng Sác với cao tốc đang thi công."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/kinh-nghiem-di-pha-binh-khanh-17555",
+     "date": "2026-01",
+     "says": "Phà chạy cả ngày đêm: 5h-20h mỗi 15 phút, đêm 30-45 phút một chuyến."
+    }
+   ],
+   "_conflicts": "Có tiêu đề tin 12/2026 nói nút giao thông xe từ 15/1/2027, ô tô đi Cần Giờ không cần qua phà; xe máy vẫn đi phà."
+  },
+  "khu-du-lich-sinh-thai-dan-xay": {
+   "address": "1541 Rừng Sác, xã An Thới Đông, Cần Giờ (gần cầu Dần Xây)",
+   "hours": "07:30-17:00",
+   "open": [
+    7.5,
+    17
+   ],
+   "closedDays": null,
+   "cost": null,
+   "src": "https://www.sggp.org.vn/quy-hoach-4-tuyen-duong-du-lich-sinh-thai-tai-rung-ngap-man-can-gio-post842721.html",
+   "srcDate": "2026-03",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/khu-du-lich-sinh-thai-dan-xay-13277",
+     "date": "2025-07",
+     "says": "1541 Rừng Sác, An Thới Đông; mở 07:30-17:00."
+    },
+    {
+     "url": "https://www.sggp.org.vn/quy-hoach-4-tuyen-duong-du-lich-sinh-thai-tai-rung-ngap-man-can-gio-post842721.html",
+     "date": "2026-03",
+     "says": "Đề án du lịch rừng Cần Giờ lấy điểm Dần Xây làm đầu mối các tuyến; không nói đóng cửa."
+    }
+   ],
+   "_conflicts": "Không tìm thấy tin năm 2026 về việc đang đón khách; nên gọi trước."
+  },
+  "khu-du-lich-sinh-thai-vam-sat": {
+   "address": "Tiểu khu 15A, xã Lý Nhơn, Cần Giờ",
+   "hours": "08:00-17:00",
+   "open": [
+    8,
+    17
+   ],
+   "closedDays": [],
+   "cost": [
+    60,
+    60
+   ],
+   "src": "https://www.sggp.org.vn/quy-hoach-4-tuyen-duong-du-lich-sinh-thai-tai-rung-ngap-man-can-gio-post842721.html",
+   "srcDate": "2026-03",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://vamsat.vn/bang-gia-dich-vu/",
+     "date": null,
+     "says": "Trang chính thức: mở 8-17 giờ mỗi ngày, Tiểu khu 15A Lý Nhơn; có mức 60.000đ/khách, trò chơi và ca nô tính riêng."
+    },
+    {
+     "url": "https://vnexpress.net/cam-nang-du-lich-can-gio-4673430.html",
+     "date": "2025-02",
+     "says": "Vé cổng 60.000đ gồm xe trung chuyển, dịch vụ 20.000-65.000đ."
+    },
+    {
+     "url": "https://www.sggp.org.vn/quy-hoach-4-tuyen-duong-du-lich-sinh-thai-tai-rung-ngap-man-can-gio-post842721.html",
+     "date": "2026-03",
+     "says": "Đề án 2026 có tuyến nối Dần Xây tới Khu du lịch sinh thái Vàm Sát."
+    }
+   ]
+  },
+  "dao-khi-can-gio": {
+   "address": "Lâm viên Cần Giờ, đường Rừng Sác, xã Long Hòa, Cần Giờ",
+   "hours": "07:00-17:00",
+   "open": [
+    7,
+    17
+   ],
+   "closedDays": [],
+   "cost": [
+    35,
+    35
+   ],
+   "src": "https://vnexpress.net/cam-nang-du-lich-can-gio-4673430.html",
+   "srcDate": "2025-02",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/dao-khi-can-gio-12524",
+     "date": "2025-01",
+     "says": "Mở 7h-17h mọi ngày, vé 35.000đ (giá ghi cho năm 2023)."
+    },
+    {
+     "url": "https://vnexpress.net/cam-nang-du-lich-can-gio-4673430.html",
+     "date": "2025-02",
+     "says": "Đảo khỉ vẫn là điểm tham quan, có xe điện từ cổng soát vé vào."
+    }
+   ],
+   "_conflicts": "Một số trang ghi 60-70k (kèm xe điện). Chưa thấy nguồn 2026."
+  },
+  "bien-30-thang-4-can-gio": {
+   "address": "Khu du lịch 30/4, đường Thạnh Thới, xã Long Hòa, Cần Giờ",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    0,
+    0
+   ],
+   "src": "https://blog.vexere.com/bai-bien-can-gio/",
+   "srcDate": "2025-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://blog.vexere.com/bai-bien-can-gio/",
+     "date": "2025-12",
+     "says": "Bãi biển Cần Giờ vào miễn phí, gửi xe và dịch vụ tính riêng 5.000-30.000đ."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/dao-khi-can-gio-12524",
+     "date": "2025-01",
+     "says": "Biển 30/4 ở Thạnh Thới, Long Hòa, nước và cát đen do phù sa."
+    }
+   ],
+   "_conflicts": "Dự án lấn biển thi công sát bên; không tìm được thông báo đóng bãi hay rào chắn năm 2026, cũng không có tin hiện trạng mới."
+  },
+  "dao-thanh-an": {
+   "address": "Xã đảo Thạnh An, Cần Giờ (đi tàu từ bến Tắc Suất, Cần Thạnh)",
+   "hours": "Tàu khoảng 5-6 chuyến/ngày (06:30-17:00)",
+   "open": null,
+   "closedDays": [],
+   "cost": [
+    20,
+    20
+   ],
+   "src": "https://muctim.tuoitre.vn/chong-chanh-song-nuoc-thanh-an-bai-2-qua-bien-thi-phai-luy-do-101250414162652359.htm",
+   "srcDate": "2025-04",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://muctim.tuoitre.vn/chong-chanh-song-nuoc-thanh-an-bai-2-qua-bien-thi-phai-luy-do-101250414162652359.htm",
+     "date": "2025-04",
+     "says": "Đò Tắc Suất - Thạnh An mỗi ngày 6 chuyến từ 6h30 đến 17h, đi khoảng 45 phút."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/dao-thanh-an-can-gio-12418",
+     "date": "2024-12",
+     "says": "Vé 10.000đ/lượt; ra đảo 6h30, 9h30, 12h, 14h, 17h; gửi xe gần Co.opmart."
+    }
+   ],
+   "_conflicts": "Danh sách giờ tàu khác nhau giữa các nguồn; giá vé 10-15k/lượt."
+  },
+  "lang-muoi-thieng-lieng": {
+   "address": "Ấp Thiềng Liềng, xã Thạnh An, Cần Giờ",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    660,
+    990
+   ],
+   "src": "https://www.thienglieng.com/2026/01/cach-i-ao-thanh-ao-thanh-co-gi-choi.html",
+   "srcDate": "2026-01",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.vietnam.vn/danh-thuc-dao-thieng-lieng",
+     "date": "2025-12",
+     "says": "Du lịch cộng đồng đang hoạt động; có tàu từ đảo qua Thạnh An về bến Tắc Xuất; tour từ Bạch Đằng khoảng 1,5 triệu."
+    },
+    {
+     "url": "https://www.thienglieng.com/2026/01/cach-i-ao-thanh-ao-thanh-co-gi-choi.html",
+     "date": "2026-01",
+     "says": "Dịch vụ trải nghiệm trong ngày từ 660.000đ/khách; trọn gói đón ở Cần Thạnh từ 990.000đ."
+    },
+    {
+     "url": "https://vinwonders.com/vi/wonderpedia/news/dao-thieng-lieng-tphcm/",
+     "date": null,
+     "says": "Thuê vỏ lãi từ chợ Tam Thôn Hiệp khoảng 350.000đ, gửi xe ở chợ; đảo không có ATM."
+    }
+   ]
+  },
+  "bao-tang-my-thuat-tphcm": {
+   "address": "97A Phó Đức Chính, Quận 1",
+   "hours": "08:00-17:00",
+   "open": [
+    8,
+    17
+   ],
+   "closedDays": [],
+   "cost": [
+    60,
+    60
+   ],
+   "src": "https://mia.vn/cam-nang-du-lich/bao-tang-my-thuat-thanh-pho-ho-chi-minh-12419",
+   "srcDate": "2026-09",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://voh.com.vn/tin-tp-ho-chi-minh/tp-ho-chi-minh-thong-qua-gia-ve-tham-quan-bao-tang-di-tich-cao-nhat-60000-dong-665877.html",
+     "date": "2026-08",
+     "says": "HĐND TP.HCM thông qua vé 60.000đ cho bảo tàng Chứng tích, Mỹ thuật, TP.HCM, Lịch sử."
+    },
+    {
+     "url": "https://vinwonders.com/vi/wonderpedia/news/bao-tang-my-thuat-thanh-pho-ho-chi-minh/",
+     "date": null,
+     "says": "Mở thứ Hai đến Chủ nhật, 08:00-17:00."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/bao-tang-my-thuat-thanh-pho-ho-chi-minh-12419",
+     "date": "2026-09",
+     "says": "Thứ 2-5 mở 8h-17h, thứ 6-CN mở đến 20h."
+    }
+   ],
+   "_conflicts": "Giờ tối cuối tuần (đến 20h) chỉ một nguồn ghi. Nguồn cũ ghi vé 30k (trước 01/10/2026)."
+  },
+  "bao-tang-chung-tich-chien-tranh": {
+   "address": "28 Võ Văn Tần, Quận 3",
+   "hours": "07:30-17:30 (quầy vé đóng 17:00)",
+   "open": [
+    7.5,
+    17.5
+   ],
+   "closedDays": [],
+   "cost": [
+    60,
+    60
+   ],
+   "src": "https://hcmc-museum.edu.vn/luu-tru/5482",
+   "srcDate": "2026-09",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.sggp.org.vn/bao-tang-chung-tich-chien-tranh-van-hanh-he-thong-ban-ve-truc-tuyen-post838106.html",
+     "date": "2026-02",
+     "says": "28 Võ Văn Tần; 7:30-17:30 hằng ngày, quầy vé đóng 17h; có bán vé online."
+    },
+    {
+     "url": "https://voh.com.vn/tin-tp-ho-chi-minh/tp-ho-chi-minh-thong-qua-gia-ve-tham-quan-bao-tang-di-tich-cao-nhat-60000-dong-665877.html",
+     "date": "2026-08",
+     "says": "HĐND TP.HCM thông qua vé 60.000đ cho bảo tàng Chứng tích, Mỹ thuật, TP.HCM, Lịch sử."
+    },
+    {
+     "url": "https://hcmc-museum.edu.vn/luu-tru/5482",
+     "date": "2026-09",
+     "says": "Theo Nghị quyết 29/2026, phí mới 60.000đ áp dụng từ 01/10/2026 (thông báo của Bảo tàng TP.HCM)."
+    }
+   ],
+   "_conflicts": "Vé 40k trong các bài trước 10/2026. vietnamtourism ghi đóng 18h."
+  },
+  "bao-tang-lich-su-tphcm": {
+   "address": "2 Nguyễn Bỉnh Khiêm, Quận 1",
+   "hours": "Thứ 3-CN 08:00-11:30, 13:00-17:00 (nghỉ thứ 2)",
+   "open": [
+    8,
+    17
+   ],
+   "closedDays": [
+    1
+   ],
+   "cost": [
+    60,
+    60
+   ],
+   "src": "https://www.vietnamtourism.com/vi/bao-tang-lich-su-tp-hcm-xem-gi-gia-ve-va-meo-tham-quan-thuc",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "http://www.baotanglichsutphcm.com.vn/ban-tin/thong-bao-thay-doi-muc-phi-tham-quan-bao-tang",
+     "date": "2026-09",
+     "says": "Trang chính thức: phí 60.000đ từ 01/10/2026."
+    },
+    {
+     "url": "https://baotanglichsutphcm.com.vn",
+     "date": null,
+     "says": "Giờ mở 8:00-11:30 và 13:00-17:00, thứ Hai đóng cửa."
+    },
+    {
+     "url": "https://www.vietnamtourism.com/vi/bao-tang-lich-su-tp-hcm-xem-gi-gia-ve-va-meo-tham-quan-thuc",
+     "date": "2026-12",
+     "says": "Nghỉ thứ Hai, có nghỉ trưa."
+    }
+   ],
+   "_conflicts": "Buổi chiều mở 13:00 (trang chính thức) hay 13:30 (vietnamtourism, còn ghi vé 30k cũ)."
+  },
+  "bao-tang-tphcm": {
+   "address": "65 Lý Tự Trọng, Quận 1",
+   "hours": "08:00-17:00",
+   "open": [
+    8,
+    17
+   ],
+   "closedDays": [],
+   "cost": [
+    60,
+    60
+   ],
+   "src": "https://hcmc-museum.edu.vn/luu-tru/5482",
+   "srcDate": "2026-09",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://hcmc-museum.edu.vn/luu-tru/5482",
+     "date": "2026-09",
+     "says": "Theo Nghị quyết 29/2026, phí mới 60.000đ áp dụng từ 01/10/2026 (thông báo của Bảo tàng TP.HCM)."
+    },
+    {
+     "url": "https://hcmc-museum.edu.vn",
+     "date": "2026-02",
+     "says": "Trang chính thức: tham quan 8h-17h, thứ Hai đến Chủ nhật."
+    }
+   ]
+  },
+  "bao-tang-ao-dai": {
+   "address": "206/19/30 Long Thuận, Long Phước, Thủ Đức",
+   "hours": "08:30-17:30 (có thể nghỉ thứ 2)",
+   "open": [
+    8.5,
+    17.5
+   ],
+   "closedDays": [
+    1
+   ],
+   "cost": [
+    50,
+    50
+   ],
+   "tips": "Có nơi ghi nghỉ thứ Hai, muốn đi hôm đó nhớ gọi trước. Cách trung tâm khoảng 25 km, đường Long Thuận nhỏ, vắng, chạy thong thả. Ghép được với chùa Bửu Long.",
+   "src": "https://govietnam.travel/destination/ao-dai-museum-thu-duc-ho-chi-minh/",
+   "srcDate": "2026-07",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://govietnam.travel/destination/ao-dai-museum-thu-duc-ho-chi-minh/",
+     "date": "2026-07",
+     "says": "Mở thứ 3-CN 8h30-17h30, nghỉ thứ Hai, vé 50.000đ."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/bao-tang-ao-dai-13081",
+     "date": "2025-12",
+     "says": "Mở 8h30-17h30 từ thứ 2 đến Chủ nhật, vé người lớn 50.000đ."
+    },
+    {
+     "url": "https://tuoitre.vn/thao-cam-vien-sai-gon-bao-tang-ao-dai-giam-gia-ve-cho-khach-mac-ao-dai-20260228195111497.htm",
+     "date": "2026-02",
+     "says": "Bảo tàng vẫn hoạt động, giảm giá cho khách mặc áo dài trong tháng 3/2026."
+    }
+   ],
+   "_conflicts": "Ngày nghỉ mâu thuẫn: govietnam (mới nhất) nghỉ thứ Hai; mia 2025-12 và vinwonders 2025-08 ghi mở cả tuần."
+  }
+ },
+ "drop": {}
+}

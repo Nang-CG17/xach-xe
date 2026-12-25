@@ -1,0 +1,504 @@
+{
+ "date": "2026-12-26",
+ "note": "Xác minh địa điểm (lô f5)",
+ "places": {
+  "khu-thao-dien": {
+   "address": "Đường Xuân Thuỷ - Thảo Điền - Quốc Hương, Thảo Điền, Quận 2 cũ",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "tips": "Đi metro tới ga Thảo Điền hoặc chạy qua cầu Sài Gòn. Đường nhỏ, giờ tan tầm hay kẹt; mưa lớn gặp triều cường dễ ngập sâu, công trình thoát nước dự kiến tới 2027 mới xong.",
+   "src": "https://tienphong.vn/khu-nha-giau-thao-dien-bao-gio-het-ngap-post1876601.tpo",
+   "srcDate": "2026-09",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://tienphong.vn/khu-nha-giau-thao-dien-bao-gio-het-ngap-post1876601.tpo",
+     "date": "2026-09",
+     "says": "Thảo Điền, Quốc Hương, Xuân Thuỷ, Nguyễn Văn Hưởng vẫn ngập khi mưa lớn gặp triều cường; dự án thoát nước thi công từ 10/2025, dự kiến xong 2027, còn hai trạm bơm đang làm."
+    }
+   ],
+   "_unconfirmed": [
+    "cost",
+    "hours",
+    "open"
+   ]
+  },
+  "city-park-the-global-city": {
+   "address": "The Global City, đường Đỗ Xuân Hợp, An Phú, Quận 2 cũ",
+   "hours": "10:00-22:30; cuối tuần và lễ 09:00-22:30",
+   "open": [
+    10,
+    22.5
+   ],
+   "closedDays": [],
+   "cost": [
+    50,
+    100
+   ],
+   "src": "https://mia.vn/cam-nang-du-lich/city-park-the-global-city-co-gi-21348",
+   "srcDate": "2026-08",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/city-park-the-global-city-co-gi-21348",
+     "date": "2026-08",
+     "says": "Công viên mở 10:00-22:30 ngày thường, 09:00-22:30 cuối tuần, lễ; vé cổng 50.000đ ngày thường, 100.000đ sau 17h, cuối tuần, lễ (khách từ 1m)."
+    },
+    {
+     "url": "https://nhatoreview.com/trai-nghiem-go-kart-global-city-dinh-cao-ngay-tai-quan-2/",
+     "date": "2026-01",
+     "says": "City Park mở thứ 2-6 từ 10:00 đến 22:30; vé 100.000đ sau 17h, cuối tuần, lễ."
+    }
+   ],
+   "_conflicts": "Bài mia.vn vừa nói dạo bộ ở bãi cỏ ngoài trời miễn phí, vừa ghi vé cổng 50-100k. Chưa đọc được bảng giá chính thức."
+  },
+  "cong-vien-vinhomes-grand-park": {
+   "address": "Nguyễn Xiển, Long Bình, Quận 9 cũ",
+   "hours": "Công viên 05:00-21:30; VinWonders 16:00-21:00 (T2-T6), 13:00-21:00 (cuối tuần, lễ); công viên nước 10:00-18:00",
+   "open": [
+    5,
+    21.5
+   ],
+   "closedDays": null,
+   "cost": [
+    0,
+    200
+   ],
+   "tips": "Cách trung tâm khoảng 25 km, ghép được với chùa Bửu Long. Công viên vào miễn phí; VinWonders và công viên nước mua vé riêng, khoảng 100-350k.",
+   "src": "https://www.xanhsm.com/news/cong-vien-anh-sang-vinhomes-grand-park",
+   "srcDate": "2024-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://vinwonders.com/vi/grand-park/",
+     "date": null,
+     "says": "VinWonders Grand Park: khu trò chơi 16:00-21:00 T2-T6, 13:00-21:00 T7, CN, lễ; công viên nước 10:00-18:00; trang đang giới thiệu chuỗi sự kiện Giáng sinh 2026."
+    },
+    {
+     "url": "https://vinwonders.com/vi/grand-park-noi-quy-gia-ve-official-website/",
+     "date": null,
+     "says": "Vé người từ 140cm: Vườn Mộng Mơ 100k ngày thường, 150k cuối tuần; công viên nước 200k/250k; combo 300k/350k."
+    },
+    {
+     "url": "https://www.xanhsm.com/news/cong-vien-anh-sang-vinhomes-grand-park",
+     "date": "2024-12",
+     "says": "Công viên Ánh Sáng mở 05:00-21:30 hằng ngày, miễn phí cho cả khách ngoài."
+    }
+   ],
+   "_conflicts": "Giờ công viên: dữ liệu cũ ghi 05:30, xanhsm ghi 05:00."
+  },
+  "hao-si-phuong": {
+   "address": "206 Trần Hưng Đạo, Quận 5",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "src": "https://mia.vn/cam-nang-du-lich/hao-si-phuong-sai-gon-18313",
+   "srcDate": "2026-01",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/hao-si-phuong-sai-gon-18313",
+     "date": "2026-01",
+     "says": "Hẻm ở 206/17 Trần Hưng Đạo, Quận 5, vẫn có cư dân sinh sống; khách nên hạn chế quay phim, chụp hình."
+    }
+   ],
+   "_conflicts": "Một số bài (chỉ thấy qua tìm kiếm) nói hẻm cấm chụp ảnh hẳn; khu chung cư cũ thuộc diện chờ giải toả theo báo cũ.",
+   "_unconfirmed": [
+    "cost",
+    "hours",
+    "open"
+   ]
+  },
+  "pho-long-den-luong-nhu-hoc": {
+   "address": "Đường Lương Nhữ Học, Quận 5",
+   "hours": "Đông nhất buổi tối mùa Trung thu",
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "src": "https://dantri.com.vn/du-lich/pho-long-den-lon-nhat-tphcm-dong-nghit-nguoi-truoc-them-trung-thu-20260917224550736.htm",
+   "srcDate": "2026-09",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://dantri.com.vn/du-lich/pho-long-den-lon-nhat-tphcm-dong-nghit-nguoi-truoc-them-trung-thu-20260917224550736.htm",
+     "date": "2026-09",
+     "says": "Một tuần trước Trung thu 2026, phố lồng đèn Lương Nhữ Học và Phú Định treo hàng ngàn lồng đèn, đông nghịt người tham quan, mua sắm."
+    }
+   ],
+   "_unconfirmed": [
+    "cost",
+    "open"
+   ]
+  },
+  "push-climbing-cwall": {
+   "address": "101 Tôn Dật Tiên (Crescent Mall), Quận 7",
+   "hours": "10:00-22:00",
+   "open": [
+    10,
+    22
+   ],
+   "closedDays": [],
+   "cost": [
+    285,
+    385
+   ],
+   "tips": "Người mới nên chọn buổi nhập môn 3 giờ khoảng 285k, gồm đồ và hướng dẫn. Tự leo: vé 3 giờ 200k, thuê bộ đồ 100k, bảo hiểm 35k. Mang vớ, mặc đồ co giãn.",
+   "src": "https://www.climbsea.com/gyms/crescent-wall-ho-chi-minh-city",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.pushclimbing.vn/",
+     "date": "2026-07",
+     "says": "CWALL Climbing Center & Push Climbing, 101 Tôn Dật Tiên, Quận 7, mở thứ 2 đến Chủ nhật 10h-22h."
+    },
+    {
+     "url": "https://www.climbsea.com/gyms/crescent-wall-ho-chi-minh-city",
+     "date": "2026-12",
+     "says": "Giá kiểm ngày 14/12/2026: buổi nhập môn 3 giờ gồm đồ và hướng dẫn 285k; vé leo 3 giờ 200k chưa gồm đồ, bộ đồ 100k, bảo hiểm 35k."
+    },
+    {
+     "url": "https://omnispacevn.com/indoor-climbing-bouldering-saigon/",
+     "date": "2026-11",
+     "says": "Vé ngày người lớn khoảng 385k gồm đai và giày; mở 10:00-22:00 hằng ngày."
+    }
+   ]
+  },
+  "vincom-ice-rink-landmark-81": {
+   "address": "Tầng B1 Landmark 81, 720A Điện Biên Phủ, Bình Thạnh",
+   "hours": "10:00-22:00",
+   "open": [
+    10,
+    22
+   ],
+   "closedDays": null,
+   "cost": [
+    195,
+    250
+   ],
+   "tips": "Nhớ mang vớ dài (thiếu thì mua tại quầy) và áo khoác mỏng. Vé khoảng 195k ngày thường, 250k cuối tuần, giày có thể tính thêm 30k; cuối tuần đông. Gửi xe hầm Vincom.",
+   "src": "https://mia.vn/cam-nang-du-lich/trai-nghiem-san-truot-bang-landmark-8-17922",
+   "srcDate": "2025-02",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://vincom.com.vn/vincom-center-landmark-81/gioi-thieu",
+     "date": null,
+     "says": "Trang chính thức của Vincom: sân trượt băng ở tầng B1 Vincom Center Landmark 81, có cho thuê giày và hỗ trợ người mới."
+    },
+    {
+     "url": "https://vinwonders.com/vi/wonderpedia/news/truot-bang-o-sai-gon/",
+     "date": null,
+     "says": "Giờ 10h-22h; vé khách từ 140cm 195k (T2-T6), 250k (cuối tuần, lễ); dưới 140cm 115k/170k; thuê giày 30k, vớ 15k."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/trai-nghiem-san-truot-bang-landmark-8-17922",
+     "date": "2025-02",
+     "says": "Giờ 10:00-22:00; vé người lớn 220k, trẻ em 150k, thuê giày 30k."
+    }
+   ],
+   "_conflicts": "Giá lệch nhau: mia.vn 220k; Vinpearl (chỉ thấy qua tìm kiếm, trang chặn) 170k/230k. Vincom ghi địa chỉ trung tâm là 772 Điện Biên Phủ, nơi khác ghi 720A. Trang chính thức của Vincom không ghi ngày."
+  },
+  "go-kart-city-park-global-city": {
+   "address": "City Park, The Global City, Đỗ Xuân Hợp, An Phú, Quận 2 cũ",
+   "hours": "Theo giờ City Park: 10:00-22:30; cuối tuần và lễ từ 09:00",
+   "open": [
+    10,
+    22.5
+   ],
+   "closedDays": null,
+   "cost": [
+    350,
+    400
+   ],
+   "tips": "Người lớn khoảng 350k một lượt ngày thường, 400k sau 17h và cuối tuần, chưa gồm vé cổng City Park. Mang giày bít mũi; muốn lái xe xăng thì hỏi trước điều kiện.",
+   "src": "https://mia.vn/cam-nang-du-lich/city-park-the-global-city-co-gi-21348",
+   "srcDate": "2026-08",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/city-park-the-global-city-co-gi-21348",
+     "date": "2026-08",
+     "says": "Đường đua TGC Speedway trong nhà và ngoài trời dài 1,4-1,5 km, có xe điện và xe xăng; người lớn 350k ngày thường, 400k sau 17h, cuối tuần, lễ; xe đôi 425k/475k."
+    },
+    {
+     "url": "https://nhatoreview.com/trai-nghiem-go-kart-global-city-dinh-cao-ngay-tai-quan-2/",
+     "date": "2026-01",
+     "says": "Giá go-kart từ 300k đến 475k; City Park mở từ 10:00 đến 22:30 ngày thường."
+    }
+   ],
+   "_conflicts": "Giờ ghi ở đây là giờ công viên, chưa có giờ riêng của đường đua."
+  },
+  "boardgame-era-cafe": {
+   "address": "13 đường số 7, Cư xá Đô Thành, Quận 3",
+   "hours": "07:00 đến gần nửa đêm",
+   "open": [
+    7,
+    23.75
+   ],
+   "closedDays": null,
+   "cost": [
+    25,
+    55
+   ],
+   "src": "https://luma.com/xoz14brq?locale=vi",
+   "srcDate": "2026-04",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://luma.com/xoz14brq?locale=vi",
+     "date": "2026-04",
+     "says": "Sự kiện board game Convert Station 2026 tổ chức ngày 12/04/2026 tại Board Game Era, 13 Số 7, Cư xá Đô Thành, Q.3."
+    },
+    {
+     "url": "https://www.zonevietnam.com/food/18189/boardgame-era-coffee",
+     "date": null,
+     "says": "Quán ở 13 Số 7, Cư xá Đô Thành; giờ hiển thị 07:00-23:55."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/quan-cafe-board-game-sai-gon-15469",
+     "date": "2024-05",
+     "says": "Địa chỉ 13 số 7 Cư xá Đô Thành; giá tham khảo 25.000-55.000đ."
+    }
+   ],
+   "_conflicts": "Giờ đóng cửa các trang tổng hợp ghi 23:45 đến 23:59. zonevietnam ghi nhầm Quận 1.",
+   "_unconfirmed": [
+    "closedDays"
+   ]
+  },
+  "d-joy-thu-thiem": {
+   "address": "Cuối đường N12, dưới chân cầu Ba Son, Thủ Thiêm, Quận 2 cũ",
+   "hours": "07:00-23:00",
+   "open": [
+    7,
+    23
+   ],
+   "closedDays": null,
+   "cost": [
+    30,
+    60
+   ],
+   "tips": "Thuê sân khoảng 100-220k một giờ, chia 4 người chừng 30-60k mỗi người. Từ Quận 1 qua cầu Ba Son là tới; chơi tối cho mát, nhớ gọi đặt sân trước.",
+   "src": "https://mia.vn/cam-nang-du-lich/san-pickleball-quan-2-dang-cap-20368",
+   "srcDate": "2026-04",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/san-pickleball-quan-2-dang-cap-20368",
+     "date": "2026-04",
+     "says": "D-Joy dưới chân cầu Ba Son/cuối đường N12, mở 07:00-23:00, 100k-220k một giờ; tổ hợp gần 2 ha, 11 sân pickleball, hơn 20 trò chơi."
+    },
+    {
+     "url": "https://tuanviet.vn/danh-sach-san-pickleball-thanh-pho-thu-duc",
+     "date": null,
+     "says": "Sân Pickleball D-Joy: 15/1B Lương Định Của, cuối đường N12, trong công viên Thủ Thiêm dưới chân cầu Ba Son."
+    }
+   ],
+   "_conflicts": "Số sân lệch: mia.vn ghi 11, trang đặt sân D-Joy (qua tìm kiếm) ghi 7. Giá giờ cao điểm có nguồn ghi 250-290k. Một số nguồn ghi giờ 6h-22h. Chưa thấy tin chính thức 2026 riêng về khu trò chơi."
+  },
+  "san-tap-golf-him-lam": {
+   "address": "234 Ngô Tất Tố, Bình Thạnh",
+   "hours": "06:00-21:30",
+   "open": [
+    6,
+    21.5
+   ],
+   "closedDays": [],
+   "cost": [
+    200,
+    200
+   ],
+   "tips": "Khoảng 200k cho 100 bóng; thuê gậy tính thêm. Chưa từng chơi thì nên đặt một buổi học thử với huấn luyện viên, mang giày thể thao là đủ.",
+   "src": "https://alegolf.com/san-tap-golf-him-lam/",
+   "srcDate": "2026-05",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/san-tap-golf-tai-tphcm-20373",
+     "date": "2026-04",
+     "says": "Sân Him Lam, 234 Ngô Tất Tố, mở 06:00-21:30 mỗi ngày, 3 tầng 100 thảm tập, có học viện cho người mới."
+    },
+    {
+     "url": "https://alegolf.com/san-tap-golf-him-lam/",
+     "date": "2026-05",
+     "says": "Giá tham khảo 200.000đ cho 100 bóng; sân mở 6h-21h30 hằng ngày."
+    }
+   ]
+  },
+  "san-tap-golf-rach-chiec": {
+   "address": "150 Võ Nguyên Giáp (Xa lộ Hà Nội), An Phú, Quận 2 cũ",
+   "hours": "07:00-22:00",
+   "open": [
+    7,
+    22
+   ],
+   "closedDays": null,
+   "cost": [
+    100,
+    150
+   ],
+   "tips": "Lối vào trên đường song hành Xa lộ Hà Nội, đi đúng làn xe máy. Khu đất sắp làm dự án thể thao lớn nên nhớ gọi hỏi trước khi đi.",
+   "src": "https://www.nguoiduatin.vn/sieu-du-an-the-thao-rach-chiec-hon-145600-ty-dong-van-cho-giai-phong-mat-bang-204260629210140929.htm",
+   "srcDate": "2026-06",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.nguoiduatin.vn/sieu-du-an-the-thao-rach-chiec-hon-145600-ty-dong-van-cho-giai-phong-mat-bang-204260629210140929.htm",
+     "date": "2026-06",
+     "says": "Sân tập golf Rạch Chiếc ở phía tây bắc khu dự án liên hợp thể thao, vẫn đang được quản lý và sử dụng; dự án đang chuẩn bị thu hồi đất."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/san-tap-golf-tai-tphcm-20373",
+     "date": "2026-04",
+     "says": "150 Võ Nguyên Giáp, mở 07:00-22:00."
+    },
+    {
+     "url": "https://golfcity.com.vn/review/san-tap-golf-rach-chiec",
+     "date": "2025-03",
+     "says": "50 bóng 100.000đ, 100 bóng 150.000đ; mở mọi ngày kể cả lễ, Tết."
+    }
+   ],
+   "_conflicts": "Giờ lệch nhau giữa các trang (6-23h, 8-20h, 7-22h). Khu đất nằm trong dự án liên hợp thể thao Rạch Chiếc đang giải phóng mặt bằng."
+  },
+  "bopbi-house-lam-gom": {
+   "address": "6C Tú Xương, Quận 3",
+   "hours": "Thứ 2-5 09:00-18:00; thứ 6-CN 09:00-21:00",
+   "open": [
+    9,
+    18
+   ],
+   "closedDays": [],
+   "cost": [
+    450,
+    450
+   ],
+   "src": "https://www.finhay.com.vn/workshop-o-tphcm",
+   "srcDate": "2026-01",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.finhay.com.vn/workshop-o-tphcm",
+     "date": "2026-01",
+     "says": "Bopbi House, 6C Tú Xương: thứ 2-5 09:00-18:00, thứ 6-CN 09:00-21:00."
+    },
+    {
+     "url": "https://mytour.vn/vi/blog/bai-viet/kham-pha-6-dia-chi-lam-gom-thu-vi-cho-ca-gia-dinh.html",
+     "date": null,
+     "says": "6C Tú Xương, khoảng 450.000đ/người, cùng khung giờ như trên; buổi 3 tiếng, sản phẩm nung 15-20 ngày."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/workshop-lam-gom-sai-gon-12795",
+     "date": "2025-01",
+     "says": "Bopbi House 6C Tú Xương, vé tham khảo khoảng 450.000đ/buổi, nung 15-20 ngày."
+    }
+   ],
+   "_conflicts": "toplist.vn ghi giờ 8:00-18:00. Chưa đọc được trang chính thức."
+  },
+  "diy-house-workshop": {
+   "address": "187/3 Hai Bà Trưng, Quận 3",
+   "hours": "08:00-22:00, nhận khách cuối 20:00",
+   "open": [
+    8,
+    22
+   ],
+   "closedDays": [],
+   "cost": null,
+   "tips": "Giá tuỳ món, nhắn fanpage hỏi và giữ chỗ trước, nhất là khi định đi thứ Hai. Tới trước 20:00.",
+   "src": "https://www.finhay.com.vn/workshop-o-tphcm",
+   "srcDate": "2026-01",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.threads.com/@diyhousevietnam/post/DMpZ9tkvhqw/",
+     "date": null,
+     "says": "Bài của chính DIY House: 187/3 Hai Bà Trưng, Quận 3, mở cửa mỗi ngày 8:00-22:00."
+    },
+    {
+     "url": "https://www.finhay.com.vn/workshop-o-tphcm",
+     "date": "2026-01",
+     "says": "187/3 Hai Bà Trưng, mở 09:30-21:30 thứ 3 đến Chủ nhật."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/top-dia-diem-workshop-lam-nen-thom-tphcm-19293",
+     "date": "2025-09",
+     "says": "187/3 Hai Bà Trưng, 8:00-22:00, nhận khách cuối 20:00, làm nến thơm."
+    }
+   ],
+   "_conflicts": "finhay (01/2026) ghi 09:30-21:30, nghỉ thứ 2; bài của quán và mia.vn ghi 8:00-22:00 mỗi ngày.",
+   "_unconfirmed": [
+    "cost"
+   ]
+  },
+  "timeo-tuft-club": {
+   "address": "29/23 Đoàn Thị Điểm, Phú Nhuận",
+   "hours": "Thứ 3-CN 10:00-19:30",
+   "open": [
+    10,
+    19.5
+   ],
+   "closedDays": [
+    1
+   ],
+   "cost": null,
+   "area": "Phú Nhuận",
+   "tips": "Giá tính theo khung, một tấm mất vài tiếng nên đi từ đầu buổi. Vài trang còn ghi địa chỉ cũ ở Nguyễn Thị Minh Khai, nhớ nhắn fanpage xác nhận và đặt chỗ trước.",
+   "src": "https://hochiminh-vi.mypl.net/article/funspot_hochiminh_vi/112127",
+   "srcDate": "2026-09",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://hochiminh-vi.mypl.net/article/funspot_hochiminh_vi/112127",
+     "date": "2026-09",
+     "says": "Timeo Tufting Studio làm thảm len bằng súng tufting, địa chỉ 29/23 Đoàn Thị Điểm, phường Cầu Kiệu."
+    },
+    {
+     "url": "https://www.finhay.com.vn/workshop-o-tphcm",
+     "date": "2026-01",
+     "says": "Timeo Tuft Club mở 10:00-19:30 thứ 3 đến Chủ nhật (trang này còn ghi địa chỉ 10F Nguyễn Thị Minh Khai)."
+    }
+   ],
+   "_conflicts": "Địa chỉ cũ 10F Nguyễn Thị Minh Khai, Quận 1 (finhay 01/2026, bài 2022). Nguồn 09/2026 và Tripadvisor (qua tìm kiếm) ghi 29/23 Đoàn Thị Điểm. Giờ lấy từ bài còn ghi địa chỉ cũ; nơi khác ghi đóng 19:00.",
+   "_unconfirmed": [
+    "cost"
+   ]
+  },
+  "xe-dap-cong-cong-tngo": {
+   "address": null,
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    5,
+    20
+   ],
+   "tips": "Tải app TNGo rồi quét mã ở trạm, trả đúng trạm. Xe thường khoảng 5k/30 phút, xe điện khoảng 20k/30 phút. Sáng Chủ nhật đường vắng, đạp dễ chịu.",
+   "src": "https://news.tuoitre.vn/ho-chi-minh-city-launches-public-e-bike-service-with-free-trial-rides-103260315095350025.htm",
+   "srcDate": "2026-03",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://news.tuoitre.vn/ho-chi-minh-city-launches-public-e-bike-service-with-free-trial-rides-103260315095350025.htm",
+     "date": "2026-03",
+     "says": "Ngày 15/3/2026 TP.HCM mở thêm xe đạp điện công cộng bên cạnh xe đạp thường; hệ thống có 500 xe, 52 trạm khu trung tâm; dùng app TNGo-HCM."
+    },
+    {
+     "url": "https://vnexpress.net/tp-hcm-them-xe-dap-dien-vao-mang-luoi-giao-thong-cong-cong-5005435.html",
+     "date": "2026-01",
+     "says": "Xe đạp thường 5.000đ/30 phút, 10.000đ/giờ; xe đạp điện dự kiến 20.000đ/30 phút."
+    }
+   ],
+   "_unconfirmed": [
+    "hours",
+    "open"
+   ]
+  }
+ },
+ "drop": {
+  "cinestar-quoc-thanh": "closed: Thương hiệu còn chi nhánh khác: theo kết quả tìm kiếm (chưa mở trang), Cinestar giới thiệu khách sang Satra Quận 6, Hiệp Phú, Sinh Viên. Một số bài trước đó ghi mốc đóng 18/10.",
+  "the-open-space-lam-banh": "ba địa chỉ khác nhau trong các nguồn 2026, không biết cơ sở nào đang mở",
+  "chay-bo-kenh-nhieu-loc": "không có nguồn từ 2025 (mới nhất: 2023-06)"
+ }
+}

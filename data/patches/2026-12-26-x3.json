@@ -1,0 +1,509 @@
+{
+ "date": "2026-12-26",
+ "note": "Xác minh địa điểm (lô x3)",
+ "places": {
+  "com-ga-phuoc-thanh": {
+   "address": "3 Trần Quang Diệu, Phan Rang",
+   "hours": "Khoảng 6:30-21:00",
+   "open": [
+    7,
+    21
+   ],
+   "closedDays": null,
+   "cost": [
+    30,
+    55
+   ],
+   "src": "https://ticotravel.com.vn/com-ga-phan-rang/",
+   "srcDate": "2025-05",
+   "_status": "unsure",
+   "_evidence": [
+    {
+     "url": "https://phanrangland.com/top-10-quan-com-ga-phan-rang/",
+     "date": "2025-04",
+     "says": "Bài tổng hợp liệt kê quán Phước Thành, ghi 06:30-21:00, khoảng 30-90 nghìn (chỗ khác trong bài ghi khác)."
+    },
+    {
+     "url": "https://ticotravel.com.vn/com-ga-phan-rang/",
+     "date": "2025-05",
+     "says": "Gọi Phước Thành là tiệm cơm gà lâu đời hơn 30 năm, quán rộng rãi."
+    },
+    {
+     "url": "https://vnexpress.net/kham-pha-tour-am-thuc-dac-sac-o-phan-rang-3335630.html",
+     "date": null,
+     "says": "Cơm gà Phước Thành, 03 Trần Quang Diệu, gà tính theo miếng, 20-55 nghìn/phần (bài cũ)."
+    }
+   ],
+   "_conflicts": "Giờ mỗi nơi một kiểu (6:00-22:00, 6:30-21:00, 7:00-22:00). Không thấy đánh giá hay tin có ngày từ 07/2025, chỉ có bài tổng hợp."
+  },
+  "thap-ba-ponagar": {
+   "address": "Đồi Cù Lao, đường 2 Tháng 4, bắc Nha Trang",
+   "hours": "6:00-17:30 (có nguồn ghi 8:00-18:00)",
+   "open": [
+    8,
+    17.5
+   ],
+   "closedDays": [],
+   "cost": [
+    30,
+    30
+   ],
+   "tips": "Vào điện thờ phải mặc kín đáo (có cho mượn áo lam). Giờ mở cửa mỗi nơi ghi một khác, đi trong khoảng 8:00-17:00 là chắc.",
+   "src": "https://nhatrangland.org/cam-nang/trung-tam-nha-trang-choi-gi",
+   "srcDate": "2026-10",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://nhatrangland.org/cam-nang/trung-tam-nha-trang-choi-gi",
+     "date": "2026-10",
+     "says": "Tháp Bà 30.000đ (cổng du lịch tỉnh ghi 8:00-18:00, có kênh ghi từ 6:00); Hòn Chồng 30.000đ, khoảng 7:00-18:00/19:00; Bảo tàng Hải dương học 1 Cầu Đá, 40.000đ, 6:00-18:00 hằng ngày theo baotanghdh.vn."
+    },
+    {
+     "url": "https://vivunhatrang.vn/thap-ba-ponagar-nha-trang-4/",
+     "date": "2026-04",
+     "says": "Vé 30.000đ, mở 06:00-17:30 hằng ngày, có cho mượn áo lam vào điện thờ."
+    }
+   ],
+   "_conflicts": "Giờ: cổng du lịch tỉnh 8:00-18:00, nhiều trang ghi 6:00-17:30 hoặc 6:00-18:00."
+  },
+  "hon-chong": {
+   "address": "Chân đồi La San, bắc Nha Trang",
+   "hours": "Khoảng 7:00-18:00",
+   "open": [
+    7,
+    18
+   ],
+   "closedDays": [],
+   "cost": [
+    30,
+    30
+   ],
+   "tips": "Đi sáng sớm hoặc chiều mát. Đá trơn khi ướt, đi dép bám, sóng lớn đừng trèo ra mỏm đá.",
+   "src": "https://newlifetravel.vn/hon-chong-nha-trang/",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://nhatrangland.org/cam-nang/trung-tam-nha-trang-choi-gi",
+     "date": "2026-10",
+     "says": "Tháp Bà 30.000đ (cổng du lịch tỉnh ghi 8:00-18:00, có kênh ghi từ 6:00); Hòn Chồng 30.000đ, khoảng 7:00-18:00/19:00; Bảo tàng Hải dương học 1 Cầu Đá, 40.000đ, 6:00-18:00 hằng ngày theo baotanghdh.vn."
+    },
+    {
+     "url": "https://newlifetravel.vn/hon-chong-nha-trang/",
+     "date": "2026-12",
+     "says": "Vé 30.000đ người lớn, 15.000đ trẻ em; giờ 06:00-19:00 hằng ngày; cổng bán vé đường Nguyễn Đình Chiểu."
+    }
+   ],
+   "_conflicts": "Giờ mở các nguồn ghi 6:00-19:00, 7:00-19:00, 7:00-18:00. Một số trang còn ghi vé cũ 22.000đ."
+  },
+  "vien-hai-duong-hoc": {
+   "address": "1 Cầu Đá, Nha Trang",
+   "hours": "6:00-18:00",
+   "open": [
+    6,
+    18
+   ],
+   "closedDays": [],
+   "cost": [
+    40,
+    40
+   ],
+   "src": "https://newlifetravel.vn/vien-hai-duong-hoc-nha-trang/",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://nhatrangland.org/cam-nang/trung-tam-nha-trang-choi-gi",
+     "date": "2026-10",
+     "says": "Tháp Bà 30.000đ (cổng du lịch tỉnh ghi 8:00-18:00, có kênh ghi từ 6:00); Hòn Chồng 30.000đ, khoảng 7:00-18:00/19:00; Bảo tàng Hải dương học 1 Cầu Đá, 40.000đ, 6:00-18:00 hằng ngày theo baotanghdh.vn."
+    },
+    {
+     "url": "https://tuoitre.vn/nha-trang-lap-quy-hoach-ven-bien-ve-duong-cat-ngang-2-toa-nha-vien-hai-duong-hoc-104-tuoi-20260422183946992.htm",
+     "date": "2026-04",
+     "says": "Viện góp ý quy hoạch đường cắt ngang, nhắc việc du khách đang tham quan Bảo tàng Hải dương học."
+    },
+    {
+     "url": "https://newlifetravel.vn/vien-hai-duong-hoc-nha-trang/",
+     "date": "2026-12",
+     "says": "Mở 06:00-18:00 hằng ngày, xuyên trưa; vé 40.000đ người lớn, 20.000đ sinh viên, 10.000đ học sinh."
+    }
+   ]
+  },
+  "nem-nuong-dang-van-quyen": {
+   "address": "16A Lãn Ông, Nha Trang (gần chợ Đầm)",
+   "hours": "10:00-22:00",
+   "open": [
+    10,
+    22
+   ],
+   "closedDays": [],
+   "cost": [
+    50,
+    65
+   ],
+   "tips": "Còn cơ sở 02-04 Phan Bội Châu gần đó, rộng hơn. Mua nem chua hộp về làm quà.",
+   "src": "https://nemdangvanquyen.vn/",
+   "srcDate": "2026-05",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://nemdangvanquyen.vn/",
+     "date": "2026-05",
+     "says": "Trang của quán: hai cơ sở 16A Lãn Ông và 02-04 Phan Bội Châu, đều mở 10:00-22:00 hằng ngày."
+    },
+    {
+     "url": "https://newlifetravel.vn/nem-nuong-dang-van-quyen/",
+     "date": "2026-01",
+     "says": "Nem nướng một phần 55-65 nghìn; cơ sở gốc 16A Lãn Ông."
+    }
+   ],
+   "_conflicts": "Trang khác ghi 7:30-20:30, 7:00-21:15 hoặc 16:00-22:00; chọn theo trang của quán."
+  },
+  "ganh-hang-phu-quy": {
+   "address": "Đông bắc đảo Phú Quý, cách Bãi Nhỏ khoảng 650 m",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    0,
+    0
+   ],
+   "tips": "Đá bazan sắc và trơn, mang giày bám tốt. Sóng lớn tuyệt đối không xuống hồ; nên đi cùng người địa phương.",
+   "src": "https://vietmaptravel.vn/bai-nho-ganh-hang-phu-quy.html",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://vietmaptravel.vn/bai-nho-ganh-hang-phu-quy.html",
+     "date": "2026-12",
+     "says": "Bãi Nhỏ là dải cát trăng khuyết dưới chân đồi, cạnh ghềnh đá Gành Hang; biển êm thì nước trong và nông gần bờ."
+    },
+    {
+     "url": "https://phanvantravel.com/du-lich-dao-phu-quy",
+     "date": "2026",
+     "says": "Cẩm nang 2026: Bãi Nhỏ - Gành Hang, núi Cao Cát - chùa Linh Sơn, vịnh Triều Dương, Vạn An Thạnh đều miễn phí."
+    },
+    {
+     "url": "https://vnexpress.net/cam-nang-du-lich-dao-phu-quy-3775534.html",
+     "date": "2026-05",
+     "says": "Cẩm nang cập nhật 5/2026: vịnh Triều Dương nước xanh lặng; Gành Hang cách Bãi Nhỏ khoảng 650 m; đỉnh Cao Cát 106 m, có chùa Linh Sơn; bè và quán bán hải sản, đặc sản bò nóng."
+    }
+   ],
+   "_unconfirmed": [
+    "hours",
+    "open"
+   ]
+  },
+  "bai-nho-phu-quy": {
+   "address": "Đảo Phú Quý, ngay cạnh Gành Hang",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    0,
+    0
+   ],
+   "tips": "Chỉ tắm khi biển êm, sóng lớn thì đứng trên bờ. Tự mang nước và đồ ăn nhẹ.",
+   "src": "https://vietmaptravel.vn/bai-nho-ganh-hang-phu-quy.html",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://vietmaptravel.vn/bai-nho-ganh-hang-phu-quy.html",
+     "date": "2026-12",
+     "says": "Bãi Nhỏ là dải cát trăng khuyết dưới chân đồi, cạnh ghềnh đá Gành Hang; biển êm thì nước trong và nông gần bờ."
+    },
+    {
+     "url": "https://phanvantravel.com/du-lich-dao-phu-quy",
+     "date": "2026",
+     "says": "Cẩm nang 2026: Bãi Nhỏ - Gành Hang, núi Cao Cát - chùa Linh Sơn, vịnh Triều Dương, Vạn An Thạnh đều miễn phí."
+    },
+    {
+     "url": "https://vnexpress.net/cam-nang-du-lich-dao-phu-quy-3775534.html",
+     "date": "2026-05",
+     "says": "Cẩm nang cập nhật 5/2026: vịnh Triều Dương nước xanh lặng; Gành Hang cách Bãi Nhỏ khoảng 650 m; đỉnh Cao Cát 106 m, có chùa Linh Sơn; bè và quán bán hải sản, đặc sản bò nóng."
+    }
+   ],
+   "_unconfirmed": [
+    "hours",
+    "open"
+   ]
+  },
+  "nui-cao-cat-chua-linh-son": {
+   "address": "Phía bắc đảo Phú Quý",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    0,
+    0
+   ],
+   "src": "https://vnexpress.net/cam-nang-du-lich-dao-phu-quy-3775534.html",
+   "srcDate": "2026-05",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://vnexpress.net/cam-nang-du-lich-dao-phu-quy-3775534.html",
+     "date": "2026-05",
+     "says": "Cẩm nang cập nhật 5/2026: vịnh Triều Dương nước xanh lặng; Gành Hang cách Bãi Nhỏ khoảng 650 m; đỉnh Cao Cát 106 m, có chùa Linh Sơn; bè và quán bán hải sản, đặc sản bò nóng."
+    },
+    {
+     "url": "https://phanvantravel.com/du-lich-dao-phu-quy",
+     "date": "2026",
+     "says": "Cẩm nang 2026: Bãi Nhỏ - Gành Hang, núi Cao Cát - chùa Linh Sơn, vịnh Triều Dương, Vạn An Thạnh đều miễn phí."
+    }
+   ]
+  },
+  "vinh-trieu-duong": {
+   "address": "Xã Tam Thanh, đảo Phú Quý",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    0,
+    0
+   ],
+   "_addressUnconfirmed": true,
+   "src": "https://vnexpress.net/cam-nang-du-lich-dao-phu-quy-3775534.html",
+   "srcDate": "2026-05",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://vnexpress.net/cam-nang-du-lich-dao-phu-quy-3775534.html",
+     "date": "2026-05",
+     "says": "Cẩm nang cập nhật 5/2026: vịnh Triều Dương nước xanh lặng; Gành Hang cách Bãi Nhỏ khoảng 650 m; đỉnh Cao Cát 106 m, có chùa Linh Sơn; bè và quán bán hải sản, đặc sản bò nóng."
+    },
+    {
+     "url": "https://phanvantravel.com/du-lich-dao-phu-quy",
+     "date": "2026",
+     "says": "Cẩm nang 2026: Bãi Nhỏ - Gành Hang, núi Cao Cát - chùa Linh Sơn, vịnh Triều Dương, Vạn An Thạnh đều miễn phí."
+    }
+   ],
+   "_unconfirmed": [
+    "hours",
+    "open"
+   ]
+  },
+  "hon-tranh-phu-quy": {
+   "address": "Đảo nhỏ phía đông nam Phú Quý, đi cano từ đảo lớn",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    250,
+    250
+   ],
+   "tips": "Mang CCCD để làm thủ tục biên phòng. Mùa gió bấc tour hay tạm ngưng, tàu ra Phú Quý cũng hay huỷ, hỏi trước. Chỉ đi khi biển êm, mặc áo phao.",
+   "src": "https://diphuquy.com/tin-tuc/1037-hon-tranh-don-khach-tro-lai/",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://diphuquy.com/tin-tuc/1037-hon-tranh-don-khach-tro-lai/",
+     "date": "2026-12",
+     "says": "Tour tham quan Hòn Tranh hoạt động lại từ 5/12/2026 sau mấy ngày tạm nghỉ."
+    },
+    {
+     "url": "https://vietmaptravel.vn/hon-tranh-phu-quy.html",
+     "date": "2026-12",
+     "says": "Đi cano vài phút đến mười mấy phút; Hòn Tranh là khu vực quốc phòng, cần đăng ký với biên phòng."
+    },
+    {
+     "url": "https://vetauphuquy.vn/speedboat-tour-to-hon-tranh-island-exploration-snorkeling/",
+     "date": null,
+     "says": "Tour cano Hòn Tranh từ 250.000đ/người lớn."
+    }
+   ],
+   "_conflicts": "Tour tạm dừng nhiều đợt trong 2026 do thời tiết (2, 7, 8, đầu 12)."
+  },
+  "van-an-thanh": {
+   "address": "Thôn Triều Dương, đảo Phú Quý (xã Tam Thanh cũ), cách cảng khoảng 400 m",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    0,
+    0
+   ],
+   "desc": "Di tích cấp quốc gia, vạn dựng năm 1781, thờ thần Nam Hải (cá Ông). Trưng bày bộ xương cá nhà táng dài khoảng 17 m cùng nhiều bộ cốt cá Ông khác.",
+   "tips": "Nhà trưng bày bộ xương thường khoá, chỉ mở khi các cụ trong Ban quản lý có mặt hoặc dịp lễ; cửa đóng thì hỏi bà con nhờ gọi. Ăn mặc lịch sự.",
+   "src": "https://phuquocexpress.com/van-an-thanh-phu-quy",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://phuquocexpress.com/van-an-thanh-phu-quy",
+     "date": "2026-12",
+     "says": "Miễn phí; không có giờ mở cố định, sân luôn mở nhưng nhà trưng bày bộ xương thường đóng, chỉ mở khi Ban quản lý có mặt hoặc dịp lễ; xương cá nhà táng dài khoảng 15-17 m."
+    },
+    {
+     "url": "https://phanvantravel.com/du-lich-dao-phu-quy",
+     "date": "2026",
+     "says": "Cẩm nang 2026: Bãi Nhỏ - Gành Hang, núi Cao Cát - chùa Linh Sơn, vịnh Triều Dương, Vạn An Thạnh đều miễn phí."
+    },
+    {
+     "url": "https://diphuquy.com/tin-tuc/1051-danh-muc-11-di-tich-lich-su-van-hoa-dao-phu-quy-da-duoc-xep-hang/",
+     "date": "2026-12",
+     "says": "Vạn An Thạnh, Tam Thanh có trong danh mục di tích được xếp hạng."
+    }
+   ]
+  },
+  "hai-san-phu-quy": {
+   "address": null,
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "tips": "Giá hải sản lên xuống theo mùa (2026 đã tăng), hỏi giá theo ký trước khi gọi. Cua huỳnh đế, cua mặt trăng nên nhờ homestay đặt trước.",
+   "src": "https://vnexpress.net/cam-nang-du-lich-dao-phu-quy-3775534.html",
+   "srcDate": "2026-05",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://baolamdong.vn/khach-du-lich-me-hai-san-phu-quy-436864.html",
+     "date": "2026-04",
+     "says": "Hải sản trên đảo dồi dào, giá tăng khoảng 30%; cá mú đỏ 430.000đ/kg."
+    },
+    {
+     "url": "https://vnexpress.net/cam-nang-du-lich-dao-phu-quy-3775534.html",
+     "date": "2026-05",
+     "says": "Cẩm nang cập nhật 5/2026: vịnh Triều Dương nước xanh lặng; Gành Hang cách Bãi Nhỏ khoảng 650 m; đỉnh Cao Cát 106 m, có chùa Linh Sơn; bè và quán bán hải sản, đặc sản bò nóng."
+    }
+   ]
+  },
+  "cho-noi-cai-rang": {
+   "address": "Sông Cần Thơ, cách bến Ninh Kiều khoảng 6 km (đi ghe 15-30 phút)",
+   "hours": "Khoảng 5:00-8:00",
+   "open": [
+    5,
+    8
+   ],
+   "closedDays": [],
+   "cost": [
+    80,
+    130
+   ],
+   "src": "https://nucuoimekong.com/cho-noi-cai-rang-can-tho",
+   "srcDate": "2026-07",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://nucuoimekong.com/cho-noi-cai-rang-can-tho",
+     "date": "2026-07",
+     "says": "Đẹp nhất 5h-8h; cách bến Ninh Kiều khoảng 6 km, 15-20 phút ghe; vé ghép đoàn từ 128.000đ, thuê ghe riêng từ 600.000đ/2 giờ."
+    },
+    {
+     "url": "https://tuoitre.vn/nld/goi-y-khai-thac-cho-noi-cai-rang-ca-ngay-lan-dem-19626011514404754.htm",
+     "date": "2026-01",
+     "says": "Lãnh đạo TP Cần Thơ nói chợ hiện khai thác vào buổi sáng."
+    },
+    {
+     "url": "https://vnexpress.net/48-gio-o-can-tho-4669250.html",
+     "date": "2023-10",
+     "says": "Tham quan chợ không mất phí, vé thuyền 80-100 nghìn/người."
+    }
+   ]
+  },
+  "ben-ninh-kieu": {
+   "address": "Đường Hai Bà Trưng, quận Ninh Kiều",
+   "hours": "Cả ngày",
+   "open": [
+    0,
+    24
+   ],
+   "closedDays": [],
+   "cost": [
+    0,
+    0
+   ],
+   "src": "https://vnexpress.net/cam-nang-du-lich-can-tho-3801041.html",
+   "srcDate": "2026-04",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://vnexpress.net/cam-nang-du-lich-can-tho-3801041.html",
+     "date": "2026-04",
+     "says": "Công viên bên ngã ba sông Hậu - sông Cần Thơ, tối đông người ra ngắm cảnh."
+    },
+    {
+     "url": "https://dichoithoi.com/diem-den/ben-ninh-kieu-can-tho",
+     "date": null,
+     "says": "Luôn mở cửa, miễn phí."
+    },
+    {
+     "url": "https://htv.vn/doanhnhansaigon/tp-can-tho-chuan-bi-cai-tao-cong-vien-ben-ninh-kieu-trong-giai-doan-2026-2030-325270.html",
+     "date": "2025-10",
+     "says": "Có chủ trương cải tạo công viên giai đoạn 2026-2030, chưa thấy nói đóng cửa."
+    }
+   ],
+   "_conflicts": "Có dự án cải tạo 2026-2030; chưa thấy tin khởi công hay rào chắn."
+  },
+  "nha-co-binh-thuy": {
+   "address": "144 Bùi Hữu Nghĩa, quận Bình Thủy",
+   "hours": "7:30-11:30, 13:30-17:00",
+   "open": [
+    7.5,
+    17
+   ],
+   "closedDays": [],
+   "cost": [
+    20,
+    20
+   ],
+   "tips": "Nghỉ trưa 11:30-13:30. Có thu vé tham quan, nhà vẫn có người ở nên đi nhẹ nói khẽ.",
+   "src": "https://emdep.vn/tin-trong-nuoc/ghe-tham-nha-co-binh-thuy-hon-100-nam-tuoi-boi-canh-phim-nguoi-tinh-20260603145541289.htm",
+   "srcDate": "2026-06",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://tourismcantho.vn/nha-co-binh-thuy/",
+     "date": "2025-11",
+     "says": "144 Bùi Hữu Nghĩa; mở 7:30-11:30 và 13:30-17:00 hằng ngày; 20.000đ khách Việt, 40.000đ khách nước ngoài."
+    },
+    {
+     "url": "https://emdep.vn/tin-trong-nuoc/ghe-tham-nha-co-binh-thuy-hon-100-nam-tuoi-boi-canh-phim-nguoi-tinh-20260603145541289.htm",
+     "date": "2026-06",
+     "says": "Nhà cổ vẫn đón khách, gia đình trông nom bằng nguồn thu phí tham quan."
+    }
+   ],
+   "_conflicts": "Giờ: nơi ghi 8-12, 14-18 (VnExpress) hoặc 7:30-12, 13-18. Vé 15.000đ (VnExpress) hay 20.000đ. Địa chỉ có trang ghi 26/1A Bùi Hữu Nghĩa."
+  },
+  "thien-vien-truc-lam-phuong-nam": {
+   "address": "Xã Mỹ Khánh, Phong Điền, cách trung tâm khoảng 15 km",
+   "hours": "Nên đến 7:00-17:00",
+   "open": [
+    7,
+    17
+   ],
+   "closedDays": [],
+   "cost": [
+    0,
+    0
+   ],
+   "src": "https://tourismcantho.vn/thien-vien-truc-lam-phuong-nam-diem-du-lich-tam-linh-can-tho/",
+   "srcDate": "2026-10",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://tourismcantho.vn/thien-vien-truc-lam-phuong-nam-diem-du-lich-tam-linh-can-tho/",
+     "date": "2026-10",
+     "says": "Ấp Nhơn Mỹ, xã Mỹ Khánh; nên đến 7:00-17:00; miễn phí (cập nhật 03/2026), có thể thu phí gửi xe."
+    },
+    {
+     "url": "https://vnexpress.net/cam-nang-du-lich-can-tho-3801041.html",
+     "date": "2026-04",
+     "says": "Thiền viện ở xã Mỹ Khánh, Phong Điền, kiến trúc kiểu Lý - Trần."
+    }
+   ],
+   "_conflicts": "Giờ đóng cửa các trang ghi từ 17:00 đến 22:00; tên ấp ghi Nhơn Mỹ hoặc Mỹ Nhơn."
+  }
+ },
+ "drop": {
+  "dao-binh-ba": "closed: Nhiều web tour, cẩm nang vẫn quảng cáo đi đảo như bình thường; lệnh cấm của tỉnh là nguồn chính thức nên theo lệnh cấm.",
+  "lan-san-ho-bai-nha-cu": "closed: Nhiều web tour, cẩm nang vẫn quảng cáo đi đảo như bình thường; lệnh cấm của tỉnh là nguồn chính thức nên theo lệnh cấm.",
+  "tom-hum-binh-ba": "closed: Nhiều web tour, cẩm nang vẫn quảng cáo đi đảo như bình thường; lệnh cấm của tỉnh là nguồn chính thức nên theo lệnh cấm.",
+  "dao-binh-hung": "closed: Nhiều web tour, cẩm nang vẫn quảng cáo đi đảo như bình thường; lệnh cấm của tỉnh là nguồn chính thức nên theo lệnh cấm. Trước lệnh, Bãi Kinh từng đưa khách ra đảo tự phát.",
+  "hai-dang-hon-chut": "closed: Cẩm nang mia.vn (cập nhật 01/2026) vẫn giới thiệu hải đăng hơn 100 tuổi, ra trước lệnh nhắc lại 6/2026.",
+  "lan-ngam-san-ho-hon-mun": "closed: Nhiều trang bán tour vẫn quảng cáo lặn Hòn Mun; tour đi ngắm cảnh đảo vẫn có, chỉ hoạt động lặn ở vùng lõi bị dừng."
+ }
+}

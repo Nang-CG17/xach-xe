@@ -1,0 +1,660 @@
+{
+ "date": "2026-12-26",
+ "note": "Xác minh địa điểm (lô x2)",
+ "places": {
+  "doi-cat-bay-mui-ne": {
+   "address": "Đường Võ Nguyên Giáp, phường Mũi Né",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    0,
+    50
+   ],
+   "tips": "Vào cửa miễn phí; ván trượt khoảng 50k, mặc cả trước vì có thể bị hét 100-150k. Đi sáng sớm hoặc chiều, tránh trưa vì cát bỏng chân.",
+   "src": "https://mia.vn/cam-nang-du-lich/doi-cat-do-mui-ne-20793",
+   "srcDate": "2026-06",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/doi-cat-do-mui-ne-20793",
+     "date": "2026-06",
+     "says": "Vào cửa miễn phí; thuê ván trượt khoảng 50.000đ, hay bị hét 100-150 nghìn; đi từ Phan Thiết theo đường Võ Nguyên Giáp."
+    },
+    {
+     "url": "https://phanthietchill.com/doi-cat-do-mui-ne",
+     "date": "2026-05",
+     "says": "Đồi cát đỏ trên đường Võ Nguyên Giáp, tham quan miễn phí, nên thỏa thuận giá thuê ván trước."
+    }
+   ],
+   "_conflicts": "Nguồn mia ghi địa chỉ '01 Hòn Rơm', nguồn khác ghi đường Võ Nguyên Giáp.",
+   "_unconfirmed": [
+    "hours",
+    "open"
+   ]
+  },
+  "bau-trang": {
+   "address": "Xã Hòa Thắng, Bắc Bình (ven đường Mũi Né - Hòa Thắng)",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "tips": "Muốn kịp bình minh thì rời Mũi Né khoảng 4h30. Xe jeep, xe địa hình khoảng 300-800k một xe cho 20-30 phút, hỏi rõ giá trước. Ven biển gió mạnh, chạy chậm.",
+   "src": "https://baolamdong.vn/trai-nghiem-du-lich-xuyen-tieu-sa-mac-bang-xe-jeep-410945.html",
+   "srcDate": "2025-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://baolamdong.vn/trai-nghiem-du-lich-xuyen-tieu-sa-mac-bang-xe-jeep-410945.html",
+     "date": "2025-12",
+     "says": "Bàu Trắng đang đón khách: hồ nước ngọt cạnh đồi cát trắng; xe jeep đón lúc 4h30, lên đỉnh đồi bằng xe địa hình bán tải hoặc ATV."
+    },
+    {
+     "url": "https://momo.vn/blog/du-lich-bau-trang-mui-ne-c101dt852",
+     "date": "2025-09",
+     "says": "Thuê jeep/xe địa hình 300.000-800.000đ/xe cho 20-30 phút; sen nở tháng 4-5."
+    }
+   ],
+   "_conflicts": "Khoảng cách từ Mũi Né không khớp: dữ liệu cũ ghi 35 km, MoMo ghi khoảng 12 km dọc biển tính từ chợ Mũi Né. Không thấy giá vé cổng.",
+   "_unconfirmed": [
+    "hours",
+    "open",
+    "cost"
+   ]
+  },
+  "suoi-tien-mui-ne": {
+   "address": "Đường Huỳnh Thúc Kháng, phường Mũi Né (khu Hàm Tiến cũ)",
+   "hours": "06:30-17:30",
+   "open": [
+    6.5,
+    17.5
+   ],
+   "closedDays": null,
+   "cost": [
+    0,
+    15
+   ],
+   "tips": "Mang dép dễ tháo, mặc quần ngắn. Thường vào miễn phí, có lúc thu 15k; có ai thu thì đòi vé. Đường Huỳnh Thúc Kháng đang thi công, chạy chậm.",
+   "src": "https://www.vietnamtourism.com/vi/suoi-tien-o-mui-ne-huong-dan-day-du-ve-chuyen-di-bo-chan",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.vietnamtourism.com/vi/suoi-tien-o-mui-ne-huong-dan-day-du-ve-chuyen-di-bo-chan",
+     "date": "2026-12",
+     "says": "Suối trên đường Huỳnh Thúc Kháng; giờ công bố 6:30-17:30; danh mục tới 11/2026 ghi vào miễn phí, hướng dẫn cũ 2021 có vé."
+    },
+    {
+     "url": "https://www.sggp.org.vn/cham-thi-cong-nang-cap-mui-ne-mat-da-post881423.html",
+     "date": "2026-11",
+     "says": "Đường Nguyễn Đình Chiểu, Huỳnh Thúc Kháng thi công dang dở, đi lại khó."
+    }
+   ],
+   "_conflicts": "Vé: nguồn mới ghi miễn phí; VinWonders (không ngày) ghi 15.000đ người lớn. Nguồn giờ là trang tổng hợp, không phải thông báo chính thức. 'Khu phố 4' không xác nhận được."
+  },
+  "lang-chai-mui-ne": {
+   "address": "Đường Huỳnh Thúc Kháng, phường Mũi Né",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "src": "https://baolamdong.vn/ben-ca-du-lich-lang-chai-mui-ne-giu-ban-sac-nang-tam-diem-den-469741.html",
+   "srcDate": "2026-10",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://baolamdong.vn/ben-ca-du-lich-lang-chai-mui-ne-giu-ban-sac-nang-tam-diem-den-469741.html",
+     "date": "2026-10",
+     "says": "Làng chài vẫn họp mua bán hải sản lúc sáng sớm; 7/2026 phường tháo lều quán trái phép, đang tính lập 'Bến cá Du lịch'."
+    }
+   ],
+   "_conflicts": "Đang có phương án chỉnh trang thành Bến cá Du lịch, bố trí bãi bờ có thể thay đổi.",
+   "_unconfirmed": [
+    "hours",
+    "open",
+    "cost",
+    "address"
+   ]
+  },
+  "thap-po-sah-inu": {
+   "address": "Đồi Bà Nài, phường Phú Thủy (Phú Hài cũ), Phan Thiết",
+   "hours": "07:00-17:00",
+   "open": [
+    7,
+    17
+   ],
+   "closedDays": [],
+   "cost": [
+    10,
+    15
+   ],
+   "tips": "Nắng gắt, mang nón và nước. Có nơi ghi 15h đã đóng, nên ghé trước giờ đó.",
+   "src": "https://vov.vn/van-hoa/ke-chuyen-van-hoa-cham-tren-doi-ba-nai-o-lam-dong-post1318004.vov",
+   "srcDate": "2026-07",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://vov.vn/van-hoa/ke-chuyen-van-hoa-cham-tren-doi-ba-nai-o-lam-dong-post1318004.vov",
+     "date": "2026-07",
+     "says": "Tháp trên đồi Bà Nài, phường Phú Thủy, đang đón khách đông, có hoạt động trải nghiệm văn hóa Chăm."
+    },
+    {
+     "url": "https://vinwonders.com/vi/wonderpedia/news/thap-po-sah-inu-binh-thuan/",
+     "date": null,
+     "says": "Mở cửa 7h-17h các ngày trong tuần, vé tham khảo 10.000-15.000đ."
+    },
+    {
+     "url": "https://www.momo.vn/du-lich-di-lai/diem-den/phan-thiet/thap-po-sah-inu-105",
+     "date": null,
+     "says": "Mở cửa 07:00-15:00, giá 10.000-15.000đ/người."
+    }
+   ],
+   "_conflicts": "Giờ đóng cửa: VinWonders 17:00, MoMo 15:00."
+  },
+  "hai-san-bo-ke-mui-ne": {
+   "address": "Đường Nguyễn Đình Chiểu, phường Mũi Né (Hàm Tiến cũ)",
+   "hours": "Khoảng 17:00-24:00, nhiều quán mở từ sáng",
+   "open": [
+    17,
+    23
+   ],
+   "closedDays": null,
+   "cost": null,
+   "tips": "Hỏi giá theo ký, nhìn cân trước khi gọi; nhiều món khoảng 100-600k. Đường Nguyễn Đình Chiểu đang thi công ngổn ngang, chạy xe cẩn thận.",
+   "src": "https://www.sggp.org.vn/cham-thi-cong-nang-cap-mui-ne-mat-da-post881423.html",
+   "srcDate": "2026-11",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/top-quan-hai-san-phan-thiet-19972",
+     "date": "2026-02",
+     "says": "Khu bờ kè Hàm Tiến có nhiều quán, ví dụ Mr. Crab (112 Nguyễn Đình Chiểu), giá tham khảo 100.000-600.000đ/món."
+    },
+    {
+     "url": "https://vinwonders.com/vi/wonderpedia/news/quan-hai-san-ngon-o-mui-ne/",
+     "date": null,
+     "says": "Khu ẩm thực bờ kè dọc Nguyễn Đình Chiểu mở 17h-24h; Bờ Kè 86 ở 118A, mở 10h-23h45."
+    },
+    {
+     "url": "https://www.sggp.org.vn/cham-thi-cong-nang-cap-mui-ne-mat-da-post881423.html",
+     "date": "2026-11",
+     "says": "Đường Nguyễn Đình Chiểu đang thi công kéo dài."
+    }
+   ],
+   "_conflicts": "Giờ từng quán khác nhau; open lấy khung khu bờ kè, lùi đóng về 23h cho chắc. Không thấy giá một suất/người.",
+   "_unconfirmed": [
+    "cost"
+   ]
+  },
+  "bien-cam-binh": {
+   "address": "Biển Cam Bình, phường Phước Hội (xã Tân Phước cũ), La Gi",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "src": "https://baolamdong.vn/phuoc-hoi-phat-huy-tiem-nang-kinh-te-bien-478574.html",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://baolamdong.vn/phuoc-hoi-phat-huy-tiem-nang-kinh-te-bien-478574.html",
+     "date": "2026-12",
+     "says": "Bãi biển Cam Bình, làng chài và hải sản là thế mạnh du lịch của phường Phước Hội; 2026 đón khoảng 116.400 lượt khách."
+    },
+    {
+     "url": "https://vnexpress.net/48-gio-song-cham-o-la-gi-4851917.html",
+     "date": "2025-02",
+     "says": "Biển Cam Bình cách trung tâm khoảng 7 km, còn hoang sơ, hợp ngắm bình minh, hoàng hôn."
+    },
+    {
+     "url": "https://www.vietnamtourism.com/vi/cam-nang-du-lich-la-gi-bai-bien-dao-hon-ba-am-thuc-va-cach",
+     "date": "2026-12",
+     "says": "Cam Bình thuộc xã Tân Phước cũ; có khu cắm trại, tiệc nướng."
+    }
+   ],
+   "_unconfirmed": [
+    "hours",
+    "open",
+    "cost"
+   ]
+  },
+  "hai-dang-ke-ga": {
+   "address": "Mũi Kê Gà, xã Tân Thành (đường ĐT719), Hàm Thuận Nam",
+   "hours": "Ca nô và đảo đón khách ban ngày, khoảng 07:30-17:30",
+   "open": [
+    7.5,
+    17.5
+   ],
+   "closedDays": null,
+   "cost": [
+    50,
+    100
+   ],
+   "tips": "Ca nô ra đảo khoảng 50-100k khứ hồi, mặc áo phao. Nước rút sâu có lúc đi bộ qua được, canh con nước kẻo kẹt. Lên tháp được không thì hỏi tại chỗ.",
+   "src": "https://vov.vn/du-lich/bien-phong-tan-thanh-giam-sat-chat-viec-dua-don-du-khach-tham-quan-hai-dang-ke-ga-post1329919.vov",
+   "srcDate": "2026-09",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://vov.vn/du-lich/bien-phong-tan-thanh-giam-sat-chat-viec-dua-don-du-khach-tham-quan-hai-dang-ke-ga-post1329919.vov",
+     "date": "2026-09",
+     "says": "5 ca nô đang đưa đón khách ra hải đăng, biên phòng giám sát, chỉ chở tối đa 50% sức chứa."
+    },
+    {
+     "url": "https://edenseekega.com/blogs/kham-pha-hai-dang-ke-ga-cao-nhat-viet-nam/",
+     "date": "2025-11",
+     "says": "Mở 7h30-17h30, miễn phí tham quan; ca nô 50.000-100.000đ/người khứ hồi."
+    },
+    {
+     "url": "https://baolamdong.vn/giu-an-toan-de-ke-ga-don-khach-dai-lau-457098.html",
+     "date": "2026-08",
+     "says": "Có lúc triều rút sâu lộ đường cát đi bộ ra đảo; ca nô từng tạm dừng vì chưa có bến được phép."
+    }
+   ],
+   "_conflicts": "Ca nô bị tạm dừng từ 17/7/2026, chạy lại khoảng 17/8/2026 (DTiNews). Vé lên tháp: nguồn ghi miễn phí, nguồn khác ghi 10-30 nghìn."
+  },
+  "dinh-thay-thim": {
+   "address": "Rừng Dầu Bàu Cái, xã Tân Hải (Tân Tiến cũ), La Gi",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "src": "https://baolamdong.vn/le-hoi-van-hoa-du-lich-dinh-thay-thim-2026-suc-hut-tu-di-san-mien-bien-470124.html",
+   "srcDate": "2026-10",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://baolamdong.vn/le-hoi-van-hoa-du-lich-dinh-thay-thim-2026-suc-hut-tu-di-san-mien-bien-470124.html",
+     "date": "2026-10",
+     "says": "Dinh ở xã Tân Hải, trong rừng Dầu Bàu Cái, đang đón khách; khu dinh và khu mộ cách nhau khoảng 3 km; lễ hội 23-25/10/2026."
+    },
+    {
+     "url": "https://www.greensm.com/vn-vi/news/dinh-thay-thim-tan-tien-tx-la-gi-binh-thuan",
+     "date": "2025-03",
+     "says": "Dinh được công nhận di tích kiến trúc nghệ thuật quốc gia năm 1997."
+    },
+    {
+     "url": "https://vov.vn/van-hoa/le-hoi-dinh-thay-thim-mang-dam-net-van-hoa-dan-gian-mien-bien-post1344436.vov",
+     "date": "2026-10",
+     "says": "Lễ hội hằng năm 14-16/9 âm lịch tại khu di tích, xã Tân Hải."
+    }
+   ],
+   "_unconfirmed": [
+    "hours",
+    "open",
+    "cost"
+   ]
+  },
+  "doi-duong-hon-ba-la-gi": {
+   "address": "Đường Tống Duy Tân, La Gi",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "tips": "Thuyền ra Hòn Bà từ khoảng 150k một người, chừng 40 phút. Chỉ đi khi biển êm, mặc áo phao, chốt giá và giờ quay về trước khi xuống thuyền.",
+   "src": "https://www.vietnamtourism.com/vi/cam-nang-du-lich-la-gi-bai-bien-dao-hon-ba-am-thuc-va-cach",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://www.vietnamtourism.com/vi/cam-nang-du-lich-la-gi-bai-bien-dao-hon-ba-am-thuc-va-cach",
+     "date": "2026-12",
+     "says": "Bãi Đồi Dương Bình Tân trên đường Tống Duy Tân, vịnh cát cong, rừng phi lao, nhìn ra Hòn Bà; thuyền khứ hồi từ 150.000đ."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/kham-pha-hon-ba-la-gi-21341",
+     "date": "2026-08",
+     "says": "Thuê tàu/cano ở bờ biển hoặc cửa biển, đi khoảng 40 phút, từ 150.000đ."
+    }
+   ],
+   "_conflicts": "Không thấy nguồn nói tàu xuất phát ngay tại Đồi Dương.",
+   "_unconfirmed": [
+    "hours",
+    "open",
+    "cost"
+   ]
+  },
+  "nganh-tam-tan": {
+   "address": "Xã Tân Hải (Tân Tiến cũ), gần Dinh Thầy Thím, La Gi",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "tips": "Ít dịch vụ, mang theo nước, đèn và gom rác về. Chỉ tắm chỗ có người tắm, đừng bơi ra cụm đá ngoài khơi.",
+   "src": "https://vietmaptravel.vn/bien-tan-hai-la-gi.html",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://vietmaptravel.vn/bien-tan-hai-la-gi.html",
+     "date": "2026-12",
+     "says": "Ngảnh Tam Tân nay thuộc xã Tân Hải: bãi cát dài, phi lao, cụm đá cách bờ khoảng 50 m; không nên bơi ra đá."
+    },
+    {
+     "url": "https://www.vietnambooking.com/du-lich/blog-du-lich/kham-pha-la-gi-dung-quen-ghe-dinh-thay-thim.html",
+     "date": "2020-01",
+     "says": "Cách Dinh Thầy Thím 1-2 km, hoang sơ, có thể tắm biển, cắm trại."
+    }
+   ],
+   "_conflicts": "Nguồn mới tả Ngảnh Tam Tân là cụm đá nhô giữa biển, không rõ là 'mũi đất' như mô tả cũ. Việc cắm trại chỉ có nguồn 2020. 6/2026 có khách tử vong khi tắm biển ở xã Tân Hải (Dân Trí), không rõ đúng bãi này không.",
+   "_unconfirmed": [
+    "hours",
+    "open",
+    "cost"
+   ]
+  },
+  "bai-da-bay-mau-co-thach": {
+   "address": "Bãi biển Cổ Thạch, xã Liên Hương (Bình Thạnh cũ), Tuy Phong",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "src": "https://baolamdong.vn/lien-huong-hanh-trinh-cham-vao-thien-nhien-va-tam-linh-434732.html",
+   "srcDate": "2026-04",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://baolamdong.vn/lien-huong-hanh-trinh-cham-vao-thien-nhien-va-tam-linh-434732.html",
+     "date": "2026-04",
+     "says": "Bãi đá 7 màu là danh thắng ở xã Liên Hương, đang đón khách, có mùa rêu xanh."
+    },
+    {
+     "url": "https://vietnam.travel/vi/node/1519",
+     "date": "2023-05",
+     "says": "Mùa rêu từ sau Tết đến tháng 4, đẹp nhất giữa tháng 3, lúc triều rút bình minh hoặc hoàng hôn."
+    },
+    {
+     "url": "https://baolamdong.vn/bai-da-ca-duoc-sac-mau-cua-bien-393538.html",
+     "date": "2025-09",
+     "says": "Bãi đá dài hơn 1 km, được khoanh vùng bảo vệ 10 ha."
+    }
+   ],
+   "_unconfirmed": [
+    "hours",
+    "open",
+    "cost"
+   ]
+  },
+  "chua-hang-co-thach": {
+   "address": "Khu du lịch Bình Thạnh, xã Liên Hương, Tuy Phong",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "src": "https://baolamdong.vn/lien-huong-hanh-trinh-cham-vao-thien-nhien-va-tam-linh-434732.html",
+   "srcDate": "2026-04",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://baolamdong.vn/lien-huong-hanh-trinh-cham-vao-thien-nhien-va-tam-linh-434732.html",
+     "date": "2026-04",
+     "says": "Chùa Cổ Thạch (chùa Hang) hơn 170 năm tuổi, trên núi đá sát biển, đang đón đông khách."
+    },
+    {
+     "url": "https://vietnam.travel/vi/node/1519",
+     "date": "2023-05",
+     "says": "Chùa dựng năm 1835, nằm trong hang đá, từ tượng Quan Âm nhìn xuống bãi đá."
+    }
+   ],
+   "_unconfirmed": [
+    "hours",
+    "open",
+    "cost"
+   ]
+  },
+  "ganh-son": {
+   "address": "Làng chài Chí Công, xã Phan Rí Cửa (Chí Công cũ), Tuy Phong",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    0,
+    0
+   ],
+   "tips": "Không quán, không nhà vệ sinh, mang đủ nước. Đi sáng sớm hoặc chiều muộn. Đừng trèo hay đứng sát mép, chân vách đất, dễ sạt nhất là sau mưa.",
+   "src": "https://vietmaptravel.vn/ganh-son-binh-thuan.html",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://vietmaptravel.vn/ganh-son-binh-thuan.html",
+     "date": "2026-12",
+     "says": "Gành ở khu Chí Công cũ, nay xã Phan Rí Cửa; chưa có vé, hầu như không dịch vụ; vách đất dễ sạt."
+    },
+    {
+     "url": "https://bietthunovaworldphanthiet.com.vn/tin-tuc/ganh-son-phan-ri-cua-vach-dat-do-bi-bo-quen-cua-bo-bien-tuy-phong/",
+     "date": null,
+     "says": "Không cổng, không vé, không quán, không nhà vệ sinh, không cứu hộ."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/ganh-son-binh-thuan-18876",
+     "date": "2025-07",
+     "says": "Đồi đất sét đỏ sát biển, cạnh làng chài."
+    }
+   ],
+   "_unconfirmed": [
+    "hours",
+    "open"
+   ]
+  },
+  "canh-dong-dien-gio-tuy-phong": {
+   "address": "Dọc QL1A, khu Bình Thạnh (đường đi biển Cổ Thạch), Tuy Phong",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "src": "https://momo.vn/blog/du-lich-binh-thuan-c101dt862",
+   "srcDate": "2022-09",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://momo.vn/blog/du-lich-binh-thuan-c101dt862",
+     "date": "2022-09",
+     "says": "Trên QL1A đường đến biển Cổ Thạch đi qua cánh đồng quạt gió Tuy Phong, điểm chụp ảnh quen thuộc."
+    }
+   ],
+   "_conflicts": "Không tìm được bài 2025-2026 về điểm chụp này; cũng không thấy tin tháo dỡ hay cấm.",
+   "_unconfirmed": [
+    "hours",
+    "open",
+    "cost"
+   ]
+  },
+  "vinh-vinh-hy": {
+   "address": "Thôn Vĩnh Hy, xã Vĩnh Hải, cách Phan Rang khoảng 40 km",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    80,
+    190
+   ],
+   "src": "https://cafef.vn/trai-nghiem-dang-cuc-hot-o-vinh-bien-dep-nhat-viet-nam-thue-han-ca-no-rieng-ngam-hoang-hon-moi-nguoi-chua-toi-300000-dong-188260804201842149.chn",
+   "srcDate": "2026-08",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://cafef.vn/trai-nghiem-dang-cuc-hot-o-vinh-bien-dep-nhat-viet-nam-thue-han-ca-no-rieng-ngam-hoang-hon-moi-nguoi-chua-toi-300000-dong-188260804201842149.chn",
+     "date": "2026-08",
+     "says": "Đang chạy tàu, cano trong vịnh; cano riêng khoảng 1,1 triệu/4 khách; cuối tuần, hè nên đặt trước."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/tau-day-kinh-vinh-hy-19049",
+     "date": "2025-08",
+     "says": "Tàu đáy kính ghép 80.000đ/người lớn; gói có tắm lặn 150.000đ, có SUP 190.000đ; chưa gồm VAT, không áp dụng lễ Tết."
+    }
+   ],
+   "_unconfirmed": [
+    "hours",
+    "open"
+   ]
+  },
+  "hang-rai": {
+   "address": "Thôn Thái An, xã Vĩnh Hải, cách Phan Rang khoảng 30 km",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    30,
+    40
+   ],
+   "src": "https://mia.vn/cam-nang-du-lich/hang-rai-tuyet-tac-ky-dieu-cua-thien-nhien-7457",
+   "srcDate": "2026-09",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/hang-rai-tuyet-tac-ky-dieu-cua-thien-nhien-7457",
+     "date": "2026-09",
+     "says": "Ở thôn Thái An; vé người lớn 30.000-40.000đ, xe điện 20.000đ khứ hồi; sóng tràn thềm đá thành thác; bình minh đẹp."
+    },
+    {
+     "url": "https://cafef.vn/trai-nghiem-dang-cuc-hot-o-vinh-bien-dep-nhat-viet-nam-thue-han-ca-no-rieng-ngam-hoang-hon-moi-nguoi-chua-toi-300000-dong-188260804201842149.chn",
+     "date": "2026-08",
+     "says": "Hang Rái cách vịnh Vĩnh Hy khoảng 7 km, điểm ngắm bình minh."
+    }
+   ],
+   "_conflicts": "Một số trang du lịch ghi vé 50.000đ gồm xe điện. Ngày 2026-09 là ngày cập nhật của bài đăng từ 2022.",
+   "_unconfirmed": [
+    "hours",
+    "open"
+   ]
+  },
+  "thap-po-klong-garai": {
+   "address": "Đồi Trầu, phường Đô Vinh, Phan Rang - Tháp Chàm",
+   "hours": "07:30-17:30",
+   "open": [
+    7.5,
+    17.5
+   ],
+   "closedDays": [],
+   "cost": [
+    20,
+    20
+   ],
+   "src": "https://newlifetravel.vn/thap-po-klong-garai/",
+   "srcDate": "2026-11",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://vinwonders.com/vi/wonderpedia/news/thap-poklong-garai-ninh-thuan/",
+     "date": null,
+     "says": "Mở 7h30-17h30 hằng ngày; vé 20.000đ người lớn, 10.000đ trẻ em; xe điện 25.000đ khứ hồi."
+    },
+    {
+     "url": "https://newlifetravel.vn/thap-po-klong-garai/",
+     "date": "2026-11",
+     "says": "Vé 2026: 20.000đ người lớn, xe điện 25.000đ khứ hồi; tháp trên đồi Trầu."
+    }
+   ],
+   "_conflicts": "Có trang ghi vé 15.000đ hoặc 30.000đ."
+  },
+  "doi-cat-nam-cuong": {
+   "address": "Thôn Nam Cương, xã Phước Dinh (An Hải cũ), cách Phan Rang khoảng 8 km",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": [
+    0,
+    0
+   ],
+   "src": "https://baolamdong.vn/doi-cat-nam-cuong-kham-pha-tieu-sa-mac-hoang-so-khanh-hoa-406472.html",
+   "srcDate": "2025-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://baolamdong.vn/doi-cat-nam-cuong-kham-pha-tieu-sa-mac-hoang-so-khanh-hoa-406472.html",
+     "date": "2025-12",
+     "says": "Đồi cát cách Phan Rang 8 km, nay thuộc xã Phước Dinh; không thu vé cổng; đẹp 5h30-7h và 16h-18h."
+    }
+   ],
+   "_unconfirmed": [
+    "hours",
+    "open",
+    "tips"
+   ]
+  },
+  "vuon-nho-ba-moi": {
+   "address": "Thôn Hiệp Hòa, xã Ninh Phước (Phước Thuận cũ), cách Phan Rang khoảng 7 km",
+   "hours": "07:00-17:30, thứ 2 đến thứ 7",
+   "open": [
+    7,
+    17.5
+   ],
+   "closedDays": [
+    0
+   ],
+   "cost": [
+    0,
+    0
+   ],
+   "tips": "Nho chín theo đợt, nhiều trái tầm tháng 7-9. Vườn mở thứ 2 đến thứ 7, muốn ghé Chủ nhật thì nhớ gọi trước.",
+   "src": "https://baolamdong.vn/vuon-nho-ba-moi-tham-quan-mien-phi-xu-so-nho-khanh-hoa-406467.html",
+   "srcDate": "2025-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://baolamdong.vn/vuon-nho-ba-moi-tham-quan-mien-phi-xu-so-nho-khanh-hoa-406467.html",
+     "date": "2025-12",
+     "says": "Ở thôn Hiệp Hòa, xã Ninh Phước; mở 7:00-17:30 thứ 2 đến thứ 7; vào cửa và nếm nho, sản phẩm miễn phí."
+    },
+    {
+     "url": "https://vinwonders.com/vi/wonderpedia/news/vuon-nho-ba-moi-ninh-thuan/",
+     "date": null,
+     "says": "Mở thứ 2 đến thứ 7, 7:00-17:30, miễn phí; nên đi tháng 7-9."
+    }
+   ]
+  },
+  "bien-ninh-chu": {
+   "address": "Bãi biển Bình Sơn - Ninh Chử, phường Ninh Chử (Khánh Hải cũ)",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "tips": "Tắm sáng sớm cho mát, giữa trưa nắng gắt. Có đợt rong và rác trôi vào bãi.",
+   "src": "https://doanhnghiephoinhap.vn/khanh-hoa-xay-dung-hinh-anh-diem-den-van-minh-than-thien-tai-bai-bien-ninh-chu-137686.html",
+   "srcDate": "2026-05",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://doanhnghiephoinhap.vn/khanh-hoa-xay-dung-hinh-anh-diem-den-van-minh-than-thien-tai-bai-bien-ninh-chu-137686.html",
+     "date": "2026-05",
+     "says": "Bãi vòng cung dài, cát mịn, thoải, đông khách; có lúc rong và rác nhựa dạt vào, địa phương đang dọn."
+    }
+   ],
+   "_unconfirmed": [
+    "hours",
+    "open",
+    "cost"
+   ]
+  },
+  "mui-dinh": {
+   "address": "Xã Phước Dinh, cách Phan Rang khoảng 30 km về phía nam",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "cost": null,
+   "tips": "Cát ven biển mềm, dễ lún: đừng chạy xe máy vào cát. Gửi xe rồi đi bộ hoặc đi xe địa hình; lên hải đăng đi bộ dốc khoảng 1 km. Mang nhiều nước.",
+   "src": "https://1thegioi.vn/kham-pha-mui-dinh-di-xe-dia-hinh-qua-doi-cat-cam-trai-ben-bien-262455.html",
+   "srcDate": "2026-12",
+   "_status": "open",
+   "_evidence": [
+    {
+     "url": "https://1thegioi.vn/kham-pha-mui-dinh-di-xe-dia-hinh-qua-doi-cat-cam-trai-ben-bien-262455.html",
+     "date": "2026-12",
+     "says": "Đang đón khách: đồi cát, xe địa hình, tắm biển Bãi Tràng, cắm trại; đi bộ khoảng 1 km lên hải đăng; cát có đoạn dễ lún."
+    },
+    {
+     "url": "https://baokhanhhoa.vn/chinh-tri/quoc-phong/202602/mat-bien-o-mui-dinh-92d363b/",
+     "date": "2026-02",
+     "says": "Hải đăng Mũi Dinh từ 1904, ở thôn Sơn Hải, xã Phước Dinh, vẫn hoạt động."
+    }
+   ],
+   "_unconfirmed": [
+    "hours",
+    "open",
+    "cost"
+   ]
+  }
+ },
+ "drop": {}
+}

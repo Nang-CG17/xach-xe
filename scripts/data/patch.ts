@@ -8,6 +8,8 @@ export interface Patch {
   note: string
   places?: Record<string, Fields<Place>>
   destinations?: Record<string, Fields<Destination>>
+  /** Đổi ngày hoặc thông tin của sự kiện đã có. Sự kiện bị huỷ thì cho start và end về hôm trước ngày chạy, app tự thôi hiện. */
+  events?: Record<string, Fields<PlaceEvent>>
   addPlaces?: (Fields<Place> & { id: string })[]
   addDestinations?: (Fields<Destination> & { id: string })[]
   addEvents?: (Fields<PlaceEvent> & { id: string })[]
@@ -25,7 +27,7 @@ export interface Catalog {
 
 const PLACE_DEFAULTS = { closedDays: null, geo: 'approx', srcDate: null, checkedAt: null, closed: null } as const
 
-function publicFields<T extends object>(fields: T): T {
+export function publicFields<T extends object>(fields: T): T {
   return Object.fromEntries(Object.entries(fields).filter(([k]) => !k.startsWith('_'))) as T
 }
 
@@ -44,6 +46,11 @@ export function applyPatch(base: Catalog, patch: Patch): Catalog {
     const d = destinations.get(id)
     if (!d) throw new Error(`${patch.note}: vá vùng không có: ${id}`)
     destinations.set(id, { ...d, checkedAt: patch.date, ...publicFields(fields), id })
+  }
+  for (const [id, fields] of Object.entries(patch.events ?? {})) {
+    const e = events.get(id)
+    if (!e) throw new Error(`${patch.note}: vá sự kiện không có: ${id}`)
+    events.set(id, { ...e, checkedAt: patch.date, ...publicFields(fields), id })
   }
   for (const p of patch.addPlaces ?? []) {
     if (places.has(p.id)) throw new Error(`${patch.note}: thêm chỗ đã có: ${p.id}`)

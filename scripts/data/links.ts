@@ -13,7 +13,7 @@ const COMMON = new Set(
   ),
 )
 
-type Verdict = 'ok' | 'không thấy tên' | 'chặn máy đọc' | 'chết' | 'không mở được'
+export type Verdict = 'ok' | 'không thấy tên' | 'chặn máy đọc' | 'chết' | 'không mở được'
 
 export function mentions(text: string, name: string): boolean {
   const page = ` ${fold(text)} `
@@ -25,7 +25,7 @@ export function mentions(text: string, name: string): boolean {
   return hit / words.length >= 0.6
 }
 
-async function open(url: string): Promise<{ verdict: Verdict; text: string }> {
+export async function open(url: string): Promise<{ verdict: Verdict; text: string }> {
   try {
     const res = await fetch(url, {
       headers: { 'user-agent': 'Mozilla/5.0 (compatible; xach-xe-data-check)' },

@@ -138,6 +138,7 @@ Dữ liệu app đọc nằm ở `public/data/{places,destinations,events}.json`
   "note": "Xác minh cơ sở kinh doanh nội thành",
   "places": { "<id>": { "hours": "08:00-17:00", "srcDate": "2026-05", "_evidence": ["https://..."] } },
   "destinations": { "<id>": { "motoNote": "..." } },
+  "events": { "<id>": { "start": "2027-02-02" } },
   "addPlaces": [ ... ],
   "addEvents": [ ... ],
   "drop": { "<id>": "lý do" },
@@ -145,6 +146,6 @@ Dữ liệu app đọc nằm ở `public/data/{places,destinations,events}.json`
 }
 ```
 
-- `places` và `destinations` chỉ ghi trường thay đổi. Trường bắt đầu bằng `_` là ghi chú của người kiểm tra, không vào app.
+- `places`, `destinations` và `events` chỉ ghi trường thay đổi. Trường bắt đầu bằng `_` là ghi chú của người kiểm tra, không vào app.
 - `drop` chỉ dùng cho chỗ chưa từng phát hành. Chỗ đã phát hành mà đóng cửa thì ghi `closed`.
 - `news` là điều đáng kể với người dùng (chỗ mới, sự kiện sắp tới, chỗ đóng cửa, đổi giờ hay giá), hiện ở mục "Mới tuần này" trong Cài đặt. Script gom thành `public/data/news.json`, giữ 4 lần gần nhất. `kind` là `closed` thì chỗ đó phải có `closed` trong dữ liệu.

@@ -121,7 +121,7 @@ Cách kiểm tra chung: chạy app thật trong trình duyệt ở khổ 375×81
 - **Kiểm tra:** chạy lại toàn bộ danh sách kiểm tra các giai đoạn trước ở khổ 375, 768 và 1280; bản build mở khi tắt mạng; dung lượng tải lần đầu dưới khoảng 400 KB nén (không tính dữ liệu và ô bản đồ).
 
 ### Giai đoạn 8 — Cập nhật hằng tuần
-- **Làm:** `scripts/weekly/` (bản hướng dẫn cho Claude, `check.mjs`, `apply.mjs`); chạy tay một vòng thật và ghi kết quả vào mục 7.
+- **Làm:** `scripts/weekly/` (bản hướng dẫn cho Claude, `pick.ts`, `apply.ts`, `publish.ts`); chạy tay một vòng thật và ghi kết quả vào mục 7.
 - Vòng chạy tay thành công thì tự tạo tác vụ hẹn giờ thứ 5 lúc 20:00, không cần hỏi.
 
 ### Giai đoạn 9 — Nghiệm thu
@@ -273,13 +273,14 @@ Cách ghi: `[x]` xong và đã kiểm tra, `[~]` đang làm, `[ ]` chưa làm.
 - **Chưa thử được:** cài thật trên iPhone và Android, Safari thật, bàn phím ảo, tai thỏ, đọc ngoài nắng.
 
 ### Giai đoạn 8: Cập nhật hằng tuần
-- [ ] 8.1 `scripts/weekly/check.mjs`: chọn việc của tuần (sự kiện sắp hết hạn, chỗ lâu chưa soát, lô xoay vòng), kiểm link nguồn
-- [ ] 8.2 `scripts/weekly/apply.mjs`: nhận file vá, chạy mọi kiểm tra, dựng lại dữ liệu, hỏng thì trả lại như cũ
-- [ ] 8.3 `scripts/weekly/HUONG-DAN.md`: hướng dẫn tự chứa cho lượt chạy hằng tuần
+- [x] 8.1 `scripts/weekly/pick.ts`: chọn việc của tuần (sự kiện sắp hết hạn, chỗ lâu chưa soát, lô xoay vòng), kiểm link nguồn
+- [x] 8.2 `scripts/weekly/apply.ts`: nhận file vá, chạy mọi kiểm tra, dựng lại dữ liệu, hỏng thì trả lại như cũ; `publish.ts`: đẩy, chờ CI, CI đỏ hai lần thì tự đảo ngược, xanh thì thử link thật
+- [x] 8.3 `scripts/weekly/HUONG-DAN.md`: hướng dẫn tự chứa cho lượt chạy hằng tuần
 - [ ] 8.4 Chạy tay một vòng thật theo đúng hướng dẫn, ghi kết quả
 - [ ] 8.5 Gọi công cụ tạo lịch thứ 5 lúc 20:00 đúng một lần; bị từ chối thì ghi lại và báo
 
 ### Quyết định đã thêm hoặc đổi so với plan
+- **Lượt tuần viết bằng TypeScript** (`pick.ts`, `apply.ts`, `publish.ts`) thay cho `.mjs` như plan, để dùng chung kiểu và luật với `scripts/data`, có unit test. Thêm hai cổng so với plan: báo đóng cửa phải có 2 trang khác nhau, và không được sửa toạ độ hay khu vực của chỗ đã có.
 - **Máy tính (từ 1024px):** thanh điều hướng qua bên trái; Khám phá, lịch trình và Hộ chiếu có bản đồ đứng yên bên phải (trang gắn `data-wide`, `useWide()`), các trang còn lại giữ một cột giữa trang. 768px dùng bố cục điện thoại canh giữa.
 - **Chỉ đường trên máy tính** dùng `travelmode=driving` kèm `avoid=highways,tolls`, có ghi rõ, vì Google Maps web không có đường xe máy ở Việt Nam. Điện thoại vẫn `two-wheeler`. Nhận ra điện thoại bằng `isPhone` trong `src/lib/device.ts`.
 - **"Mới tuần này" sinh từ trường `news` của file vá** (`scripts/data/news.ts` → `public/data/news.json`), nằm trong Cài đặt. Không có file ghi tay nào khác.

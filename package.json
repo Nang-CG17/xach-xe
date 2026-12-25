@@ -11,6 +11,8 @@
     "lint": "biome check --error-on-warnings .",
     "format": "biome check --write .",
     "test": "vitest run",
+    "data": "node scripts/data/build.ts",
+    "check:data": "node scripts/data/build.ts --check",
     "check:privacy": "node scripts/check-privacy.mjs"
   },
   "dependencies": {

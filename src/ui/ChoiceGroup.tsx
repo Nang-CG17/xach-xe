@@ -4,6 +4,8 @@ import { useId } from 'react'
 export interface Choice<T extends string> {
   value: T
   label: string
+  /** Dòng phụ nhỏ dưới nhãn, ví dụ ngày tháng. */
+  sub?: string
   icon?: LucideIcon
 }
 
@@ -24,10 +26,10 @@ export function ChoiceGroup<T extends string>({ legend, choices, value, onChange
     <fieldset>
       <legend className="mb-2 font-semibold">{legend}</legend>
       <div className={`grid gap-2 ${COLUMNS[columns]}`}>
-        {choices.map(({ value: v, label, icon: Icon }) => (
+        {choices.map(({ value: v, label, sub, icon: Icon }) => (
           <label
             key={v}
-            className="press flex min-h-12 cursor-pointer flex-wrap items-center justify-center gap-x-2 gap-y-1 rounded-control border-2 border-line-strong bg-surface px-2 py-2 text-center font-medium select-none has-checked:border-ink has-checked:bg-ink has-checked:font-semibold has-checked:text-bg has-focus-visible:outline-3 has-focus-visible:outline-offset-2 has-focus-visible:outline-brand-deep"
+            className="press flex min-h-12 cursor-pointer flex-wrap content-center items-center justify-center gap-x-2 gap-y-1 rounded-control border-2 border-line-strong bg-surface px-2 py-2 text-center font-medium select-none has-checked:border-ink has-checked:bg-ink has-checked:font-semibold has-checked:text-bg has-focus-visible:outline-3 has-focus-visible:outline-offset-2 has-focus-visible:outline-brand-deep"
           >
             <input
               type="radio"
@@ -39,6 +41,7 @@ export function ChoiceGroup<T extends string>({ legend, choices, value, onChange
             />
             {Icon ? <Icon size={20} aria-hidden="true" className="shrink-0" /> : null}
             {label}
+            {sub ? <span className="w-full text-small font-normal tabular-nums">{sub}</span> : null}
           </label>
         ))}
       </div>

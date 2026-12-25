@@ -6,11 +6,13 @@ import './index.css'
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import { App } from './app/App'
+import { catalogStore } from './store/catalog'
 import { restoreTheme } from './store/theme'
 import { userStore } from './store/user'
 
 restoreTheme()
 void userStore.getState().load()
+void catalogStore.getState().load()
 
 const root = document.getElementById('root')
 if (!root) throw new Error('Thiếu thẻ #root trong index.html')

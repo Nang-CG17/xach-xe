@@ -1,0 +1,111 @@
+import { ChevronDown, Dices } from 'lucide-react'
+import { useState } from 'react'
+import { VIBE_LABEL } from '../../engine'
+import { getNow, useNow } from '../../lib/clock'
+import type { Ask, Span, Vibe, Who } from '../../types'
+import { Button } from '../../ui/Button'
+import { ChoiceGroup } from '../../ui/ChoiceGroup'
+import { MultiChoice } from '../../ui/MultiChoice'
+import { initialQuick, needsPart, pickedWhen, type Quick, toAsk, whenOptions } from './quick'
+
+const SPANS: { value: Span; label: string }[] = [
+  { value: 'short', label: 'Vài tiếng' },
+  { value: 'half', label: 'Nửa ngày' },
+  { value: 'day', label: 'Cả ngày' },
+  { value: 'overnight', label: 'Qua đêm' },
+]
+const WHOS: { value: Who; label: string }[] = [
+  { value: 'solo', label: 'Một mình' },
+  { value: 'doi', label: 'Hai đứa' },
+  { value: 'ban', label: 'Nhóm bạn' },
+  { value: 'gia-dinh', label: 'Gia đình' },
+]
+const PARTS: { value: Quick['part']; label: string }[] = [
+  { value: 'morning', label: 'Sáng' },
+  { value: 'afternoon', label: 'Chiều' },
+  { value: 'evening', label: 'Tối' },
+]
+const BUDGETS = [
+  { value: '', label: 'Sao cũng được' },
+  { value: '100', label: 'Tới 100k' },
+  { value: '200', label: 'Tới 200k' },
+  { value: '500', label: 'Tới 500k' },
+]
+const MOODS = (Object.keys(VIBE_LABEL) as Vibe[]).map((value) => {
+  const label = VIBE_LABEL[value]
+  return { value, label: label.charAt(0).toUpperCase() + label.slice(1) }
+})
+
+interface Props {
+  last: Ask | null
+  /** Kho địa điểm còn đang tải thì chưa bốc được. */
+  disabled: boolean
+  onSubmit: (ask: Ask) => void
+}
+
+/** Chọn vài thứ rồi bốc. Mọi mục đều có sẵn mặc định nên bấm ngay cũng được. */
+export function QuickForm({ last, disabled, onSubmit }: Props) {
+  const now = useNow()
+  const [q, setQ] = useState(() => initialQuick(getNow(), last))
+  const set = (patch: Partial<Quick>) => setQ((old) => ({ ...old, ...patch }))
+  const extras = q.moods.length + (q.budget === null ? 0 : 1) + (q.text.trim() ? 1 : 0)
+
+  return (
+    <form
+      className="space-y-6"
+      onSubmit={(e) => {
+        e.preventDefault()
+        if (!disabled) onSubmit(toAsk(q, getNow()))
+      }}
+    >
+      <ChoiceGroup legend="Rảnh bao lâu?" choices={SPANS} value={q.span} onChange={(span) => set({ span })} />
+      <ChoiceGroup
+        legend="Đi lúc nào?"
+        choices={whenOptions(q.span, now)}
+        value={pickedWhen(q, now)}
+        onChange={(when) => set({ when })}
+        columns={3}
+      />
+      {needsPart(q, now) ? (
+        <ChoiceGroup legend="Buổi nào?" choices={PARTS} value={q.part} onChange={(part) => set({ part })} columns={3} />
+      ) : null}
+      <ChoiceGroup legend="Đi với ai?" choices={WHOS} value={q.who} onChange={(who) => set({ who })} />
+
+      <details className="group">
+        <summary className="press flex min-h-12 cursor-pointer list-none items-center justify-between font-semibold [&::-webkit-details-marker]:hidden">
+          Kén thêm chút{extras > 0 ? ` (đã chọn ${extras})` : ''}
+          <ChevronDown size={24} aria-hidden="true" className="group-open:rotate-180" />
+        </summary>
+        <div className="space-y-6 pt-2">
+          <label className="block">
+            <span className="mb-2 block font-semibold">Gõ điều bạn đang thèm</span>
+            <input
+              type="text"
+              value={q.text}
+              onChange={(e) => set({ text: e.target.value })}
+              placeholder="cà phê yên tĩnh, dưới 100k"
+              enterKeyHint="go"
+              autoComplete="off"
+              maxLength={120}
+              className="h-12 w-full rounded-control border-2 border-line-strong bg-surface px-3 placeholder:text-ink-soft"
+            />
+          </label>
+          <MultiChoice legend="Tâm trạng" choices={MOODS} values={q.moods} onChange={(moods) => set({ moods })} />
+          <ChoiceGroup
+            legend="Tiền chơi mỗi người"
+            choices={BUDGETS}
+            value={q.budget === null ? '' : String(q.budget)}
+            onChange={(v) => set({ budget: v === '' ? null : Number(v) })}
+          />
+        </div>
+      </details>
+
+      <div className="sticky bottom-nav -mx-4 bg-bg px-4 py-3">
+        <Button type="submit" disabled={disabled}>
+          <Dices size={24} aria-hidden="true" />
+          Bốc kèo
+        </Button>
+      </div>
+    </form>
+  )
+}

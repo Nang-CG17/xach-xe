@@ -176,6 +176,11 @@
   padding-bottom: calc(var(--spacing-nav) + env(safe-area-inset-bottom, 0px) + 1.5rem);
 }
 
+/* Dính ngay trên thanh điều hướng dưới. */
+@utility bottom-nav {
+  bottom: calc(var(--spacing-nav) + env(safe-area-inset-bottom, 0px));
+}
+
 /* Ẩn khung xương trong 300ms đầu, sau đó hiện ra. */
 @utility skeleton-delay {
   animation: skeleton-in 200ms var(--ease-out-soft) 300ms both;

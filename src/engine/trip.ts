@@ -1,11 +1,12 @@
 import { HCM_CENTER, haversine } from '../lib/geo'
+import { isCamping } from '../lib/hours'
 import { fold } from '../lib/query'
 import { atHour, HOUR } from '../lib/time'
 import { briefAt } from '../lib/weather'
 import type { Ask, Destination, Home, Keo, WeatherBrief } from '../types'
 import type { Prep } from './context'
-import { rankPlaces, schedule } from './schedule'
-import { RAINY, type Reason, type Scored, sumCost, topReasons } from './score'
+import { rankPlaces, scheduleWithSpares } from './schedule'
+import { overBudget, RAINY, type Reason, type Scored, sumCost, topReasons } from './score'
 
 export interface Ride {
   km: number
@@ -93,13 +94,17 @@ export function buildTrip(d: Destination, ask: Ask, P: Prep): Keo | null {
 
   const ranked = rankPlaces(list, arrive, ask, P)
   const foods = ranked.filter((r) => r.p.cat === 'food').slice(0, 1)
-  const others = ranked.filter((r) => r.p.cat !== 'food').slice(0, 3)
-  if (others.length === 0) return null
-  const sch = schedule(
-    [...others, ...foods].map((r) => r.p),
+  const pool = ranked.filter((r) => r.p.cat !== 'food' && !isCamping(r.p))
+  if (pool.length === 0) return null
+  const sch = scheduleWithSpares(
+    [...pool.slice(0, 3), ...foods].map((r) => r.p),
+    pool.slice(3, 9).map((r) => r.p),
     { from: arrive, to: leaveBy, origin: d, stayCap: 2.5 },
+    5,
   )
-  if (sch.stops.length === 0) return null
+  // Chỉ chấm và nêu lý do theo những chỗ thật sự có trong lịch.
+  const others = pool.filter((r) => sch.places.includes(r.p)).slice(0, 3)
+  if (others.length === 0) return null
 
   const reasons: Reason[] = highlights(others.slice(0, 2))
   const weather = briefAt(P.ctx.weather, d, arrive, sch.end)
@@ -107,6 +112,8 @@ export function buildTrip(d: Destination, ask: Ask, P: Prep): Keo | null {
   let score = mean + destScore(d, ride, arrive, P, reasons) + tripWeather(weather, reasons)
   if (ride.hours > 1.5) score -= (ride.hours - 1.5) * 5
   if (sch.stops.length < 2) score -= 12
+  const cost = sumCost(sch.places)
+  score += overBudget(cost, ask.budget ?? P.q.budget)
 
   return {
     id: `t:${d.id}`,
@@ -119,7 +126,7 @@ export function buildTrip(d: Destination, ask: Ask, P: Prep): Keo | null {
     end: sch.end + ride.hours * HOUR,
     km: ride.km * 2 + sch.km,
     rideMin: Math.round(ride.hours * 120) + sch.rideMin,
-    cost: sumCost(sch.places),
+    cost,
     weather,
     reasons: topReasons(reasons),
     score,

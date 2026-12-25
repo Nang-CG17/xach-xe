@@ -1,9 +1,10 @@
+import { isCamping } from '../lib/hours'
 import { atHour, DAY, HOUR, startOfDay } from '../lib/time'
 import { briefAt } from '../lib/weather'
 import type { Ask, Destination, Keo, Place } from '../types'
 import type { Prep } from './context'
-import { rankPlaces, schedule } from './schedule'
-import { type Reason, sumCost, topReasons } from './score'
+import { rankPlaces, scheduleWithSpares } from './schedule'
+import { overBudget, type Reason, sumCost, topReasons } from './score'
 import { destScore, highlights, rideFrom, tripWeather } from './trip'
 
 /** Chạy xa hơn mức này thì hai ngày là quá gấp. */
@@ -17,6 +18,11 @@ function splitDays(places: Place[], hours1: number, hours2: number): [Place[], P
   for (const p of places) {
     const early = p.best.includes('sang-som')
     const late = p.best.includes('hoang-hon') || p.best.includes('toi')
+    if (isCamping(p)) {
+      days[0].push(p)
+      load[0] += 3
+      continue
+    }
     const day = early !== late ? (early ? 1 : 0) : load[0] / hours1 > load[1] / hours2 ? 1 : 0
     days[day].push(p)
     load[day] += Math.min(p.dur, 3)
@@ -49,8 +55,15 @@ export function buildOvernight(d: Destination, ask: Ask, P: Prep): Keo | null {
   if (foods[0]) d1.push(foods[0].p)
   if (foods[1]) d2.push(foods[1].p)
 
-  const s1 = schedule(d1, { from: arrive, to: day1End, origin: d, stayCap: 3, day: 1 })
-  const s2 = schedule(d2, { from: day2Start, to: day2End, origin: s1.places.at(-1) ?? d, stayCap: 3, day: 2 })
+  const spares = ranked.filter((r) => r.p.cat !== 'food' && !others.includes(r)).map((r) => r.p)
+  const s1 = scheduleWithSpares(d1, spares, { from: arrive, to: day1End, origin: d, stayCap: 3, day: 1 }, 4)
+  const left = (p: Place) => !s1.places.includes(p)
+  const s2 = scheduleWithSpares(
+    d2.filter(left),
+    [...d1.filter((p) => p.cat !== 'food'), ...spares].filter(left),
+    { from: day2Start, to: day2End, origin: s1.places.at(-1) ?? d, stayCap: 3, day: 2 },
+    4,
+  )
   const stops = [...s1.stops, ...s2.stops]
   if (stops.length < 2) return null
 
@@ -61,6 +74,8 @@ export function buildOvernight(d: Destination, ask: Ask, P: Prep): Keo | null {
   const mean = top.reduce((a, r) => a + r.s.score, 0) / top.length
   let score = mean + destScore(d, ride, arrive, P, reasons) + tripWeather(weather, reasons)
   if (d.region === 'near') score -= 6
+  const cost = sumCost([...s1.places, ...s2.places])
+  score += overBudget(cost, ask.budget ?? P.q.budget)
   if (ride.hours > 5) score -= (ride.hours - 5) * 5
   if (ride.hours > LONG_RIDE_H) {
     score -= 10
@@ -78,7 +93,7 @@ export function buildOvernight(d: Destination, ask: Ask, P: Prep): Keo | null {
     end: leave + ride.hours * HOUR,
     km: ride.km * 2 + s1.km + s2.km,
     rideMin: Math.round(ride.hours * 120) + s1.rideMin + s2.rideMin,
-    cost: sumCost([...s1.places, ...s2.places]),
+    cost,
     weather,
     reasons: topReasons(reasons),
     score,

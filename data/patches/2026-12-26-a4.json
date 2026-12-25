@@ -1,0 +1,779 @@
+{
+ "date": "2026-12-26",
+ "note": "Địa điểm bổ sung (lô a4)",
+ "addPlaces": [
+  {
+   "id": "hai-san-bien-nho-2",
+   "name": "Nhà hàng hải sản Biển Nhớ 2",
+   "cat": "food",
+   "tags": [
+    "hải sản",
+    "sân vườn",
+    "ven sông"
+   ],
+   "area": "Nhà Bè",
+   "region": "hcm",
+   "dest": null,
+   "address": "583/1 Nguyễn Bình, Nhà Bè",
+   "lat": 10.67573,
+   "lng": 106.74287,
+   "desc": "Quán hải sản rộng, thoáng gió ở Nhà Bè, có tôm càng nướng, cua rang me và lẩu hải sản, hợp đi đông người.",
+   "hours": "09:30-22:30",
+   "open": [
+    9.5,
+    22.5
+   ],
+   "closedDays": null,
+   "best": [
+    "hoang-hon",
+    "toi"
+   ],
+   "dur": 2,
+   "cost": null,
+   "indoor": "mixed",
+   "vibes": [
+    "an-uong",
+    "chill"
+   ],
+   "who": [
+    "ban",
+    "gia-dinh"
+   ],
+   "months": null,
+   "tips": "Đường Nguyễn Bình có xe tải, tối nhớ chạy chậm. Hải sản tính theo cân thì hỏi giá trước.",
+   "src": "https://chothuenha.com.vn/quan-nhau-nha-be-duoc-danh-gia-cao",
+   "srcDate": "2026-01",
+   "_evidence": [
+    {
+     "url": "https://chothuenha.com.vn/quan-nhau-nha-be-duoc-danh-gia-cao",
+     "date": "2026-01",
+     "says": "Giới thiệu Biển Nhớ 2 ở 583/1 Nguyễn Bình, Nhà Bè, mở 09:00-22:30, món tôm càng nướng, cua rang me, lẩu hải sản."
+    },
+    {
+     "url": "https://toplist.vn/top-list/quan-an-binh-dan-huyen-nha-be-tp-hcm-38005.htm",
+     "date": null,
+     "says": "Cùng địa chỉ, giờ 9:30-22:30, hải sản."
+    }
+   ],
+   "_unconfirmed": [
+    "cost"
+   ],
+   "_coord": "ước lượng theo đường"
+  },
+  {
+   "id": "ben-binh-dong",
+   "name": "Bến Bình Đông",
+   "cat": "culture",
+   "tags": [
+    "kênh Tàu Hủ",
+    "nhà cổ",
+    "chợ hoa Tết"
+   ],
+   "area": "Quận 8",
+   "region": "hcm",
+   "dest": null,
+   "address": "Đường Bến Bình Đông, Quận 8",
+   "lat": 10.74666,
+   "lng": 106.65645,
+   "desc": "Dãy bến ven kênh Tàu Hủ còn nhiều nhà và kho kiểu cũ; giáp Tết thành chợ hoa trên bến dưới thuyền với ghe hoa từ miền Tây lên.",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "best": [
+    "sang",
+    "hoang-hon"
+   ],
+   "dur": 1,
+   "cost": null,
+   "indoor": false,
+   "vibes": [
+    "van-hoa",
+    "song-ao",
+    "kham-pha"
+   ],
+   "who": [
+    "solo",
+    "doi",
+    "ban",
+    "gia-dinh"
+   ],
+   "months": null,
+   "tips": "Chạy chậm dọc bến rồi gửi xe đi bộ. Mùa chợ hoa rất đông và có thể cấm xe từng đoạn.",
+   "src": "https://nhandan.vn/cho-hoa-tet-binh-dong-xuan-binh-ngo-khai-mac-tu-222026-post939361.html",
+   "srcDate": "2026",
+   "_evidence": [
+    {
+     "url": "https://nhandan.vn/cho-hoa-tet-binh-dong-xuan-binh-ngo-khai-mac-tu-222026-post939361.html",
+     "date": "2026",
+     "says": "Chợ hoa Tết Bình Đông Xuân Bính Ngọ khai mạc từ 2/2/2026."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/tham-quan-ben-binh-dong-13343",
+     "date": "2025-01",
+     "says": "Bến Bình Đông giữ không gian Sài Gòn xưa, nổi tiếng chợ hoa trên bến dưới thuyền dịp Tết."
+    }
+   ],
+   "_unconfirmed": [
+    "hours",
+    "cost"
+   ],
+   "_coord": "ước lượng theo đường"
+  },
+  {
+   "id": "com-tam-ba-ha",
+   "name": "Cơm tấm Ba Há",
+   "cat": "food",
+   "tags": [
+    "cơm tấm",
+    "chả trứng muối",
+    "lâu năm"
+   ],
+   "area": "Quận 8",
+   "region": "hcm",
+   "dest": null,
+   "address": "389 Hưng Phú, Quận 8",
+   "lat": 10.74885,
+   "lng": 106.67618,
+   "desc": "Hàng cơm tấm bán buổi xế chiều đã nhiều chục năm, ngoài sườn bì còn có chả trứng muối và chả cá.",
+   "hours": "16:00-18:30",
+   "open": [
+    16,
+    18.5
+   ],
+   "closedDays": [],
+   "best": [
+    "chieu",
+    "hoang-hon"
+   ],
+   "dur": 0.75,
+   "cost": [
+    35,
+    100
+   ],
+   "indoor": true,
+   "vibes": [
+    "an-uong"
+   ],
+   "who": [
+    "solo",
+    "doi",
+    "ban",
+    "gia-dinh"
+   ],
+   "months": null,
+   "tips": "Chỉ bán vài tiếng buổi chiều nên đi sớm kẻo hết món.",
+   "src": "https://kingfoodmart.com/bai-viet/hom-nay-an-gi-o-quan-8-tphcm",
+   "srcDate": "2026-09",
+   "_evidence": [
+    {
+     "url": "https://kingfoodmart.com/bai-viet/hom-nay-an-gi-o-quan-8-tphcm",
+     "date": "2026-09",
+     "says": "Ba Há ở 389 Hưng Phú, bán 16:00-18:30 hằng ngày, khoảng 35-100 nghìn một phần, hoạt động nhiều thập kỷ."
+    }
+   ],
+   "_unconfirmed": [],
+   "_coord": "ước lượng theo đường"
+  },
+  {
+   "id": "banh-canh-ba-tam-cho-cau",
+   "name": "Bánh canh Bà Tám Chợ Cầu",
+   "cat": "food",
+   "tags": [
+    "bánh canh",
+    "giò heo",
+    "lâu năm"
+   ],
+   "area": "Quận 12",
+   "region": "hcm",
+   "dest": null,
+   "address": "115A Tô Ký, Quận 12",
+   "lat": 10.85963,
+   "lng": 106.6172,
+   "desc": "Hàng bánh canh hơn 30 năm trên đường Tô Ký, chọn được giò, mọc, huyết, xương hay gà.",
+   "hours": "07:00-23:00",
+   "open": [
+    7,
+    23
+   ],
+   "closedDays": null,
+   "best": [
+    "sang",
+    "trua",
+    "toi"
+   ],
+   "dur": 0.75,
+   "cost": [
+    25,
+    25
+   ],
+   "indoor": true,
+   "vibes": [
+    "an-uong"
+   ],
+   "who": [
+    "solo",
+    "doi",
+    "ban",
+    "gia-dinh"
+   ],
+   "months": null,
+   "tips": "Toạ độ chỉ ước chừng, tìm theo số 115A Tô Ký, khu Chợ Cầu.",
+   "src": "https://kingfoodmart.com/bai-viet/hom-nay-an-gi-o-quan-12-tphcm",
+   "srcDate": "2026-09",
+   "_evidence": [
+    {
+     "url": "https://kingfoodmart.com/bai-viet/hom-nay-an-gi-o-quan-12-tphcm",
+     "date": "2026-09",
+     "says": "Quán ở 115A Tô Ký, hơn 30 năm, giờ tham khảo 07:00-23:00, giá từ khoảng 25 nghìn."
+    }
+   ],
+   "_unconfirmed": [
+    "closedDays"
+   ],
+   "_coord": "ước lượng theo đường"
+  },
+  {
+   "id": "aeon-mall-tan-phu-celadon",
+   "name": "AEON Mall Tân Phú Celadon",
+   "cat": "fun",
+   "tags": [
+    "trung tâm thương mại",
+    "rạp phim",
+    "ăn uống"
+   ],
+   "area": "Tân Phú",
+   "region": "hcm",
+   "dest": null,
+   "address": "30 Tân Thắng, Tân Phú",
+   "lat": 10.80141,
+   "lng": 106.61716,
+   "desc": "Trung tâm thương mại lớn cạnh khu Celadon, có siêu thị Nhật, khu ăn uống, rạp CGV và chỗ chơi cho trẻ; năm 2026 vừa làm mới nhiều gian.",
+   "hours": "10:00-22:00 (cuối tuần, lễ từ 09:00)",
+   "open": [
+    10,
+    22
+   ],
+   "closedDays": [],
+   "best": [
+    "trua",
+    "chieu",
+    "toi"
+   ],
+   "dur": 3,
+   "cost": null,
+   "indoor": true,
+   "vibes": [
+    "an-uong",
+    "nao-nhiet",
+    "chill"
+   ],
+   "who": [
+    "solo",
+    "doi",
+    "ban",
+    "gia-dinh"
+   ],
+   "months": null,
+   "tips": "Chiều tối cuối tuần bãi xe máy đông, nhớ chụp lại vị trí gửi xe.",
+   "src": "https://aeonmall-tanphuceladon-en.com/tin-tuc/aeon-mall-tan-phu-celadon-hanh-trinh-kien-tao-dien-mao-moi-khong-gian-moi-trai-nghiem-moi.html",
+   "srcDate": "2026-03",
+   "_evidence": [
+    {
+     "url": "https://aeonmall-tanphuceladon-en.com/tin-tuc/aeon-mall-tan-phu-celadon-hanh-trinh-kien-tao-dien-mao-moi-khong-gian-moi-trai-nghiem-moi.html",
+     "date": "2026-03",
+     "says": "Trung tâm đang đổi mới với hơn 100 thương hiệu trong 2026."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/aeon-mall-tan-phu-12440",
+     "date": null,
+     "says": "30 Tân Thắng; bách hoá 10:00-22:00 ngày thường, 09:00-22:00 cuối tuần và lễ; có rạp CGV."
+    }
+   ],
+   "_unconfirmed": [
+    "cost"
+   ],
+   "_coord": "khớp"
+  },
+  {
+   "id": "dia-dao-phu-tho-hoa",
+   "name": "Địa đạo Phú Thọ Hòa",
+   "cat": "culture",
+   "tags": [
+    "di tích",
+    "địa đạo",
+    "lịch sử"
+   ],
+   "area": "Tân Phú",
+   "region": "hcm",
+   "dest": null,
+   "address": "139 Phú Thọ Hòa, Tân Phú",
+   "lat": 10.78621,
+   "lng": 106.62947,
+   "desc": "Di tích quốc gia nằm lọt giữa khu dân cư, có đoạn hầm đào tay từ thời kháng chiến chống Pháp và nhà trưng bày hiện vật dưới rặng tre.",
+   "hours": "08:00-17:00",
+   "open": [
+    8,
+    17
+   ],
+   "closedDays": null,
+   "best": [
+    "sang",
+    "chieu"
+   ],
+   "dur": 1,
+   "cost": null,
+   "indoor": "mixed",
+   "vibes": [
+    "van-hoa",
+    "kham-pha",
+    "yen-tinh"
+   ],
+   "who": [
+    "solo",
+    "doi",
+    "ban",
+    "gia-dinh"
+   ],
+   "months": null,
+   "tips": "Mang giày dép dễ đi. Muốn xuống hầm hay đi nhóm đông nên hỏi người trông di tích trước.",
+   "src": "https://www.sggp.org.vn/nhung-can-cu-duoc-nhan-dan-che-cho-post887371.html",
+   "srcDate": "2026-12",
+   "_evidence": [
+    {
+     "url": "https://www.sggp.org.vn/nhung-can-cu-duoc-nhan-dan-che-cho-post887371.html",
+     "date": "2026-12",
+     "says": "Đường hầm và nhà trưng bày ở phường Phú Thọ Hòa vẫn được giữ, có đón học sinh nghe kể chuyện."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/dia-dao-phu-tho-hoa-18336",
+     "date": "2025-04",
+     "says": "139 Phú Thọ Hòa, mở 08:00-17:00 hằng ngày."
+    }
+   ],
+   "_unconfirmed": [
+    "cost",
+    "closedDays"
+   ],
+   "_coord": "ước lượng theo đường"
+  },
+  {
+   "id": "aeon-mall-binh-tan",
+   "name": "AEON Mall Bình Tân",
+   "cat": "fun",
+   "tags": [
+    "trung tâm thương mại",
+    "ăn uống",
+    "mua sắm"
+   ],
+   "area": "Bình Tân",
+   "region": "hcm",
+   "dest": null,
+   "address": "1 Đường số 17A, Bình Tân",
+   "lat": 10.74249,
+   "lng": 106.61158,
+   "desc": "Trung tâm thương mại kiểu Nhật nhiều tầng ở khu Tên Lửa, đủ chỗ ăn, mua sắm và vui chơi trong nhà.",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "best": [
+    "trua",
+    "chieu",
+    "toi"
+   ],
+   "dur": 3,
+   "cost": null,
+   "indoor": true,
+   "vibes": [
+    "an-uong",
+    "nao-nhiet",
+    "chill"
+   ],
+   "who": [
+    "solo",
+    "doi",
+    "ban",
+    "gia-dinh"
+   ],
+   "months": null,
+   "tips": "Có hầm xe máy rộng. Tối cuối tuần đường Tên Lửa hay kẹt.",
+   "src": "https://aeonmall-binhtan-en.com/tin-tuc/black-friday-2026-ngay-nao-kinh-nghiem-san-sale-tai-aeon-mall-binh-tan",
+   "srcDate": "2026-11",
+   "_evidence": [
+    {
+     "url": "https://aeonmall-binhtan-en.com/tin-tuc/black-friday-2026-ngay-nao-kinh-nghiem-san-sale-tai-aeon-mall-binh-tan",
+     "date": "2026-11",
+     "says": "Trang của trung tâm đăng bài Black Friday 2026."
+    },
+    {
+     "url": "https://cafef.vn/nhung-trai-nghiem-quen-thuoc-nhung-luon-moi-tai-aeon-mall-188261027214638334.chn",
+     "date": "2026-10",
+     "says": "AEON Mall Bình Tân nâng cấp năm 2025, thêm nhiều cửa hàng."
+    }
+   ],
+   "_unconfirmed": [
+    "hours",
+    "cost"
+   ],
+   "_coord": "khớp"
+  },
+  {
+   "id": "chua-hue-nghiem-binh-tan",
+   "name": "Chùa Huệ Nghiêm",
+   "cat": "culture",
+   "tags": [
+    "chùa",
+    "tổ đình",
+    "Phật học viện"
+   ],
+   "area": "Bình Tân",
+   "region": "hcm",
+   "dest": null,
+   "address": "220/110/1 Đỗ Năng Tế, Bình Tân",
+   "lat": 10.74269,
+   "lng": 106.61623,
+   "desc": "Ngôi chùa khuôn viên rất rộng, nhiều cây, là nơi tăng sinh học luật; có tháp Phổ Đồng cao và không khí tĩnh hẳn so với phố bên ngoài.",
+   "hours": "06:00-19:00",
+   "open": [
+    6,
+    19
+   ],
+   "closedDays": null,
+   "best": [
+    "sang",
+    "chieu"
+   ],
+   "dur": 1,
+   "cost": [
+    0,
+    0
+   ],
+   "indoor": "mixed",
+   "vibes": [
+    "van-hoa",
+    "yen-tinh"
+   ],
+   "who": [
+    "solo",
+    "doi",
+    "gia-dinh"
+   ],
+   "months": null,
+   "tips": "Mặc kín đáo, đi nhẹ nói khẽ. Đừng nhầm với chùa Huê Nghiêm bên Thủ Đức.",
+   "src": "https://www.phattuvietnam.net/le-ky-niem-35-nam-ngay-vien-tich-co-truong-lao-hoa-thuong-thich-buu-hue-dong-hiep-ky-chu-ton-tien-boi-huu-cong-va-15-nam-thanh-lap-va-phat-trien-gioi-dai-vien-hue-nghiem-tai-chua-hue-nghiem/",
+   "srcDate": "2026-12",
+   "_evidence": [
+    {
+     "url": "https://www.phattuvietnam.net/le-ky-niem-35-nam-ngay-vien-tich-co-truong-lao-hoa-thuong-thich-buu-hue-dong-hiep-ky-chu-ton-tien-boi-huu-cong-va-15-nam-thanh-lap-va-phat-trien-gioi-dai-vien-hue-nghiem-tai-chua-hue-nghiem/",
+     "date": "2026-12",
+     "says": "Ngày 5/12/2026 chùa Huệ Nghiêm (phường An Lạc) tổ chức đại lễ."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/tim-su-binh-yen-tai-chua-hue-nghiem-lau-doi-bac-nhat-sai-gon-12165",
+     "date": "2023-07",
+     "says": "220/110/1 Đỗ Năng Tế, mở 06:00-19:00."
+    }
+   ],
+   "_unconfirmed": [
+    "hours",
+    "closedDays"
+   ],
+   "_coord": "khớp"
+  },
+  {
+   "id": "bao-tang-luc-luong-vu-trang-mien-dong-nam-bo",
+   "name": "Bảo tàng Lực lượng vũ trang miền Đông Nam Bộ",
+   "cat": "culture",
+   "tags": [
+    "bảo tàng",
+    "quân sự",
+    "xe tăng"
+   ],
+   "area": "Tân Bình",
+   "region": "hcm",
+   "dest": null,
+   "address": "247 Hoàng Văn Thụ, Tân Bình",
+   "lat": 10.79941,
+   "lng": 106.66574,
+   "desc": "Còn gọi là Bảo tàng Quân khu 7: sân ngoài bày xe tăng, pháo, máy bay, bên trong kể chuyện hai cuộc kháng chiến ở miền Đông.",
+   "hours": "T3–CN 07:30-11:30, 13:30-16:30",
+   "open": [
+    7.5,
+    16.5
+   ],
+   "closedDays": [
+    1
+   ],
+   "best": [
+    "sang",
+    "chieu"
+   ],
+   "dur": 1.5,
+   "cost": [
+    0,
+    0
+   ],
+   "indoor": "mixed",
+   "vibes": [
+    "van-hoa",
+    "kham-pha"
+   ],
+   "who": [
+    "solo",
+    "doi",
+    "ban",
+    "gia-dinh"
+   ],
+   "months": null,
+   "tips": "Nghỉ trưa 11:30-13:30. Người Việt vào miễn phí; nhớ mang giấy tờ tuỳ thân.",
+   "src": "https://mia.vn/cam-nang-du-lich/bao-tang-luc-luong-vu-trang-mien-dong-nam-bo-18234",
+   "srcDate": "2025-04",
+   "_evidence": [
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/bao-tang-luc-luong-vu-trang-mien-dong-nam-bo-18234",
+     "date": "2025-04",
+     "says": "247 Hoàng Văn Thụ, T3-CN 7:30-11:30 và 13:30-16:30, người Việt miễn phí."
+    },
+    {
+     "url": "https://yootek.vn/kham-pha-bao-tang-luc-luong-vu-trang-mien-dong-nam-bo/",
+     "date": "2025-01",
+     "says": "Bài giới thiệu tham quan bảo tàng."
+    }
+   ],
+   "_unconfirmed": [],
+   "_coord": "khớp"
+  },
+  {
+   "id": "chua-pho-quang",
+   "name": "Chùa Phổ Quang",
+   "cat": "culture",
+   "tags": [
+    "chùa",
+    "kiến trúc",
+    "yên tĩnh"
+   ],
+   "area": "Tân Bình",
+   "region": "hcm",
+   "dest": null,
+   "address": "64/3 Huỳnh Lan Khanh, Tân Bình",
+   "lat": 10.80467,
+   "lng": 106.66773,
+   "desc": "Chùa lớn, lâu đời gần sân bay, sân rộng và chính điện thoáng, thường có khoá lễ buổi tối.",
+   "hours": "06:00-20:00",
+   "open": [
+    6,
+    20
+   ],
+   "closedDays": null,
+   "best": [
+    "sang",
+    "chieu",
+    "toi"
+   ],
+   "dur": 0.75,
+   "cost": [
+    0,
+    0
+   ],
+   "indoor": "mixed",
+   "vibes": [
+    "van-hoa",
+    "yen-tinh"
+   ],
+   "who": [
+    "solo",
+    "doi",
+    "gia-dinh"
+   ],
+   "months": null,
+   "tips": "Rằm, mùng một rất đông. Mặc kín đáo.",
+   "src": "https://baomoi.com/Tag/c%E1%BB%AD-h%C3%A0nh/trang7.epi",
+   "srcDate": "2026",
+   "_evidence": [
+    {
+     "url": "https://baomoi.com/Tag/c%E1%BB%AD-h%C3%A0nh/trang7.epi",
+     "date": "2026",
+     "says": "Đưa tin khoá lễ tối 15/6 âm lịch Bính Ngọ tại chùa Phổ Quang, phường Tân Sơn Hòa."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/chua-pho-quang-tai-tphcm-15099",
+     "date": "2026-02",
+     "says": "64/3 Huỳnh Lan Khanh, giờ tham khảo 06:00-20:00 hằng ngày."
+    }
+   ],
+   "_unconfirmed": [
+    "closedDays"
+   ],
+   "_coord": "ước lượng theo đường"
+  },
+  {
+   "id": "banh-canh-cua-co-nam-loan",
+   "name": "Bánh canh cua Cô Năm Loan",
+   "cat": "food",
+   "tags": [
+    "bánh canh cua",
+    "quẩy",
+    "lâu năm"
+   ],
+   "area": "Gò Vấp",
+   "region": "hcm",
+   "dest": null,
+   "address": "324 Thống Nhất, Gò Vấp",
+   "lat": 10.83629,
+   "lng": 106.66471,
+   "desc": "Bánh canh cua gần hai chục năm ở Gò Vấp, nước dùng thanh ngọt, nhiều loại đồ ăn kèm và có quẩy giòn.",
+   "hours": "07:00-13:00, 17:00-21:00",
+   "open": [
+    7,
+    21
+   ],
+   "closedDays": null,
+   "best": [
+    "sang",
+    "trua",
+    "toi"
+   ],
+   "dur": 0.75,
+   "cost": [
+    50,
+    200
+   ],
+   "indoor": true,
+   "vibes": [
+    "an-uong"
+   ],
+   "who": [
+    "solo",
+    "doi",
+    "ban",
+    "gia-dinh"
+   ],
+   "months": null,
+   "tips": "Buổi trưa đến chiều quán nghỉ. Tô đầy đủ giá cao hơn, hỏi trước khi gọi.",
+   "src": "https://ghiensaigon.com/banh-canh-cua-go-vap/",
+   "srcDate": "2025-07",
+   "_evidence": [
+    {
+     "url": "https://ghiensaigon.com/banh-canh-cua-go-vap/",
+     "date": "2025-07",
+     "says": "324 Thống Nhất, mở 07:00-13:00 và 17:00-21:00, phục vụ hơn 20 năm."
+    },
+    {
+     "url": "https://www.xanhsm.com/news/banh-canh-cua-go-vap",
+     "date": "2025-03",
+     "says": "324 Thống Nhất, khoảng 50-200 nghìn."
+    }
+   ],
+   "_unconfirmed": [
+    "closedDays"
+   ],
+   "_coord": "ước lượng theo đường"
+  },
+  {
+   "id": "dinh-thong-tay-hoi",
+   "name": "Đình Thông Tây Hội",
+   "cat": "culture",
+   "tags": [
+    "đình cổ",
+    "di tích quốc gia",
+    "kiến trúc"
+   ],
+   "area": "Gò Vấp",
+   "region": "hcm",
+   "dest": null,
+   "address": "Đường Thống Nhất, Gò Vấp",
+   "lat": 10.83997,
+   "lng": 106.66478,
+   "desc": "Ngôi đình dựng khoảng năm 1679, được xem là cổ nhất đất Gia Định còn lại, giữ nhiều cột kèo và chạm khắc gỗ xưa.",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "best": [
+    "sang",
+    "chieu"
+   ],
+   "dur": 0.75,
+   "cost": null,
+   "indoor": "mixed",
+   "vibes": [
+    "van-hoa",
+    "yen-tinh",
+    "kham-pha"
+   ],
+   "who": [
+    "solo",
+    "doi",
+    "gia-dinh"
+   ],
+   "months": null,
+   "tips": "Đình không phải lúc nào cũng mở gian trong; đi ban ngày và hỏi người giữ đình.",
+   "src": "https://vi.wikipedia.org/wiki/%C4%90%C3%ACnh_Th%C3%B4ng_T%C3%A2y_H%E1%BB%99i",
+   "srcDate": "2026-11",
+   "_evidence": [
+    {
+     "url": "https://vi.wikipedia.org/wiki/%C4%90%C3%ACnh_Th%C3%B4ng_T%C3%A2y_H%E1%BB%99i",
+     "date": "2026-11",
+     "says": "Đình xây khoảng 1679 trên đường Thống Nhất, Gò Vấp, di tích cấp quốc gia từ 1998."
+    }
+   ],
+   "_unconfirmed": [
+    "hours",
+    "cost",
+    "closedDays"
+   ],
+   "_coord": "khớp"
+  },
+  {
+   "id": "banh-he-le-quang-sung",
+   "name": "Bánh hẹ Lê Quang Sung",
+   "cat": "food",
+   "tags": [
+    "bánh hẹ",
+    "người Tiều",
+    "ăn xế"
+   ],
+   "area": "Quận 6",
+   "region": "hcm",
+   "dest": null,
+   "address": "143 Lê Quang Sung, Quận 6",
+   "lat": 10.75104,
+   "lng": 106.65239,
+   "desc": "Hàng bánh của gia đình người Tiều bán hơn 70 năm: bánh hẹ vỏ bột gạo dẻo chiên giòn mặt, thêm bánh khoai môn, củ sắn.",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "best": [
+    "chieu"
+   ],
+   "dur": 0.5,
+   "cost": null,
+   "indoor": true,
+   "vibes": [
+    "an-uong",
+    "kham-pha"
+   ],
+   "who": [
+    "solo",
+    "doi",
+    "ban",
+    "gia-dinh"
+   ],
+   "months": null,
+   "tips": "Bán trong khung giờ ngắn và hay hết sớm. Mỗi cái khoảng 5-15 nghìn.",
+   "src": "https://kingfoodmart.com/bai-viet/hom-nay-an-gi-o-quan-6-tphcm",
+   "srcDate": "2026-09",
+   "_evidence": [
+    {
+     "url": "https://kingfoodmart.com/bai-viet/hom-nay-an-gi-o-quan-6-tphcm",
+     "date": "2026-09",
+     "says": "143 Lê Quang Sung, gia đình người Tiều bán hơn 70 năm, 5-15 nghìn mỗi món, bán ngắn và dễ hết."
+    }
+   ],
+   "_unconfirmed": [
+    "hours",
+    "cost",
+    "closedDays"
+   ],
+   "_coord": "ước lượng theo đường"
+  }
+ ]
+}

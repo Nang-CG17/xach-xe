@@ -41,6 +41,10 @@ if (import.meta.main) {
         read.set(id, { lat: Number(c.lat), lng: Number(c.lng), url: String(c.url) })
       }
     }
+    for (const p of patch.addPlaces ?? []) {
+      if (p._coord === 'khớp' && p.lat && p.lng)
+        read.set(p.id, { lat: p.lat, lng: p.lng, url: 'OpenStreetMap, tra theo tên' })
+    }
   }
   const fixed = existsSync(join(ROOT, 'data/geo-fixed.json'))
     ? readJson<Record<string, GeoEntry>>('data/geo-fixed.json')

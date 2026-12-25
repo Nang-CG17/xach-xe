@@ -20,14 +20,31 @@ const USUAL: Record<Exclude<Cat, 'food'>, [number, number]> = {
   fun: [9, 21],
 }
 
+type Timed = Pick<Place, 'open' | 'cat' | 'best'> & { tags?: string[]; indoor?: Place['indoor']; dur?: number }
+
+const HIKE_TAG = /^(leo núi|trekking|leo bậc)/i
+/** Không có giờ quy định thì cũng phải xuống núi trước khi tối. */
+const HIKE_HOURS: [number, number] = [5, 16]
+
+/** Leo núi, đi rừng: cắt ngắn giữa chừng là không tới nơi, và không được kéo sang tối. */
+export function isHike(p: Pick<Place, 'cat'> & { tags?: string[]; indoor?: Place['indoor'] }): boolean {
+  return p.cat === 'activity' && p.indoor === false && (p.tags ?? []).some((t) => HIKE_TAG.test(t))
+}
+
+/** Cắm trại là để ngủ lại, không ghép vào chuyến đi về trong ngày. */
+export function isCamping(p: Pick<Place, 'cat'> & { tags?: string[]; indoor?: Place['indoor'] }): boolean {
+  return p.cat === 'activity' && !isHike(p) && (p.tags ?? []).includes('cắm trại')
+}
+
 export interface Hours {
   open: [number, number]
   /** false: suy ra từ loại và buổi đẹp nhất, phải ghi "chưa chắc" cho người dùng thấy. */
   sure: boolean
 }
 
-export function hoursFor(p: Pick<Place, 'open' | 'cat' | 'best'>): Hours {
+export function hoursFor(p: Timed): Hours {
   if (p.open) return { open: p.open, sure: true }
+  if (isHike(p)) return { open: HIKE_HOURS, sure: false }
   const spans = p.best.map((s) => SLOT_SPAN[s])
   if (p.cat !== 'food') spans.push(USUAL[p.cat])
   if (spans.length === 0) return { open: [10, 20], sure: false }
@@ -36,8 +53,9 @@ export function hoursFor(p: Pick<Place, 'open' | 'cat' | 'best'>): Hours {
 
 const EPS = 0.01
 
-/** Ở lại được ít nhất 45 phút, hoặc 60% thời lượng dự kiến, thì mới coi là kịp. */
-function minStay(stayH: number): number {
+/** Ở lại được ít nhất 45 phút, hoặc 60% thời lượng dự kiến, thì mới coi là kịp. Leo núi thì phải gần đủ cả chuyến. */
+export function minStay(p: Timed, stayH: number): number {
+  if (isHike(p)) return (p.dur ?? stayH) * 0.8
   return Math.max(0.75, Math.min(stayH, 2) * 0.6)
 }
 
@@ -45,11 +63,7 @@ function minStay(stayH: number): number {
  * Tới lúc arriveMs rồi ở lại stayH tiếng thì chỗ này có đang mở không.
  * Giờ đóng nhỏ hơn giờ mở nghĩa là mở qua đêm: 1 giờ sáng thứ 3 vẫn tính là ca của thứ 2.
  */
-export function isOpenAt(
-  p: Pick<Place, 'open' | 'cat' | 'best'> & { closedDays?: number[] | null },
-  arriveMs: number,
-  stayH: number,
-): boolean {
+export function isOpenAt(p: Timed & { closedDays?: number[] | null }, arriveMs: number, stayH: number): boolean {
   const [open, close] = hoursFor(p).open
   const allDay = open === 0 && close >= 24
   const overnight = close < open
@@ -62,11 +76,11 @@ export function isOpenAt(
   if (p.closedDays?.includes(new Date(dayMs).getDay())) return false
   if (allDay) return true
   const end = overnight ? close + 24 : close
-  return h >= open - EPS && h + minStay(stayH) <= end + EPS
+  return h >= open - EPS && h + minStay(p, stayH) <= end + EPS
 }
 
 /** Rút ngắn thời gian ở lại cho khỏi quá giờ đóng cửa. Giả định lúc arriveMs đang mở. */
-export function clipStay(p: Pick<Place, 'open' | 'cat' | 'best'>, arriveMs: number, stayH: number): number {
+export function clipStay(p: Timed, arriveMs: number, stayH: number): number {
   const [open, close] = hoursFor(p).open
   if (open === 0 && close >= 24) return stayH
   const h = hourOf(arriveMs)

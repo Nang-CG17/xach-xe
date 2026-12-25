@@ -1,0 +1,898 @@
+{
+ "date": "2026-12-26",
+ "note": "Địa điểm bổ sung (lô a2)",
+ "addPlaces": [
+  {
+   "id": "hu-tieu-pate-30-4-ben-tre",
+   "name": "Hủ tiếu patê đường 30/4",
+   "cat": "food",
+   "tags": [
+    "hủ tiếu",
+    "patê",
+    "lâu năm"
+   ],
+   "area": "TP. Bến Tre",
+   "region": "near",
+   "dest": "ben-tre",
+   "address": "226/1A đường 30/4 (hẻm Thống Nhất), phường An Hội, Bến Tre",
+   "lat": 10.242953,
+   "lng": 106.373759,
+   "desc": "Tô hủ tiếu ăn kèm những khoanh chả patê lưỡi và da heo nhà làm, nước lèo ninh xương với mực khô. Quán gia đình bán mấy chục năm, có cả kiểu khô.",
+   "hours": "06:00-11:00, 15:00-22:30",
+   "open": [
+    6,
+    22.5
+   ],
+   "closedDays": [],
+   "best": [
+    "sang",
+    "toi"
+   ],
+   "dur": 0.75,
+   "cost": [
+    50,
+    50
+   ],
+   "indoor": true,
+   "vibes": [
+    "an-uong",
+    "kham-pha"
+   ],
+   "who": [
+    "solo",
+    "doi",
+    "ban",
+    "gia-dinh"
+   ],
+   "months": null,
+   "tips": "Quán trong hẻm, gửi xe ở nhà đối diện. Nghỉ trưa từ 11h đến 15h, buổi chiều tối mới là ca bán chính.",
+   "src": "https://bentre.net/kham-pha/hu-tieu-pate-30-4-an-hoi",
+   "srcDate": "2026-10",
+   "_evidence": [
+    {
+     "url": "https://bentre.net/kham-pha/hu-tieu-pate-30-4-an-hoi",
+     "date": "2026-10",
+     "says": "Địa chỉ 226/1A đường 30/4, bán 6-11h và 15-22h30 hằng ngày, khoảng 50k một tô, hơn 35 năm."
+    }
+   ],
+   "_unconfirmed": [],
+   "_coord": "khớp"
+  },
+  {
+   "id": "bun-rieu-tu-dien",
+   "name": "Bún riêu Tú Điền",
+   "cat": "food",
+   "tags": [
+    "bún riêu",
+    "cua đồng",
+    "lâu năm"
+   ],
+   "area": "TP. Bến Tre",
+   "region": "near",
+   "dest": "ben-tre",
+   "address": "315 (số cũ 10F) Nguyễn Huệ, phường Phú Khương, Bến Tre",
+   "lat": 10.257145,
+   "lng": 106.382645,
+   "desc": "Bún riêu cua đồng có khoanh giò heo cuộn và cơm cháy giòn ăn kèm, quán quen của dân Bến Tre hơn 20 năm.",
+   "hours": "15:00-21:00",
+   "open": [
+    15,
+    20.5
+   ],
+   "closedDays": [],
+   "best": [
+    "chieu",
+    "toi"
+   ],
+   "dur": 0.75,
+   "cost": [
+    30,
+    55
+   ],
+   "indoor": true,
+   "vibes": [
+    "an-uong"
+   ],
+   "who": [
+    "solo",
+    "doi",
+    "ban",
+    "gia-dinh"
+   ],
+   "months": null,
+   "tips": "Chỉ bán xế chiều tới tối, đông nhất khoảng 16h-18h30. Có chỗ để xe ngay trước quán.",
+   "src": "https://bentre.net/kham-pha/bun-rieu-tu-dien-phu-khuong",
+   "srcDate": "2026-10",
+   "_evidence": [
+    {
+     "url": "https://bentre.net/kham-pha/bun-rieu-tu-dien-phu-khuong",
+     "date": "2026-10",
+     "says": "315 Nguyễn Huệ (số cũ 10F), bán 15-21h hằng ngày, 30-55k một tô, hơn 20 năm."
+    }
+   ],
+   "_unconfirmed": [],
+   "_coord": "khớp"
+  },
+  {
+   "id": "anns-coffee-ben-tre",
+   "name": "Ann's Coffee & Tea",
+   "cat": "cafe",
+   "tags": [
+    "cà phê",
+    "trà trái cây",
+    "sân trước"
+   ],
+   "area": "TP. Bến Tre",
+   "region": "near",
+   "dest": "ben-tre",
+   "address": "142 Đại lộ Đồng Khởi, phường Phú Khương, Bến Tre",
+   "lat": 10.246081,
+   "lng": 106.374573,
+   "desc": "Quán mở từ 2015, có gian trong ốp đá cửa vòm và sân trước lợp mái vải. Giá mềm, hợp ngồi nghỉ chân giữa buổi.",
+   "hours": "07:00-21:00",
+   "open": [
+    7,
+    21
+   ],
+   "closedDays": [],
+   "best": [
+    "sang",
+    "chieu",
+    "toi"
+   ],
+   "dur": 1,
+   "cost": [
+    15,
+    50
+   ],
+   "indoor": "mixed",
+   "vibes": [
+    "chill",
+    "song-ao"
+   ],
+   "who": [
+    "solo",
+    "doi",
+    "ban",
+    "gia-dinh"
+   ],
+   "months": null,
+   "tips": "Mặt tiền Đại lộ Đồng Khởi, có sân để xe phía trước. Ngồi sân mát nhất lúc sáng sớm và sau 16h30.",
+   "src": "https://bentre.net/kham-pha/anns-cafe-phu-khuong",
+   "srcDate": "2026-12",
+   "_evidence": [
+    {
+     "url": "https://bentre.net/kham-pha/anns-cafe-phu-khuong",
+     "date": "2026-12",
+     "says": "Hoạt động từ 2015 tại 142 Đại lộ Đồng Khởi, mở 7-21h cả tuần, 15-50k một ly."
+    },
+    {
+     "url": "https://mia.vn/cam-nang-du-lich/ann-s-coffee-tea-diem-hen-ly-tuong-cua-gioi-tre-ben-tre-10731",
+     "date": null,
+     "says": "Giới thiệu Ann's Coffee & Tea ở trung tâm Bến Tre."
+    }
+   ],
+   "_unconfirmed": [],
+   "_coord": "khớp"
+  },
+  {
+   "id": "quan-com-thanh-ha-tan-lap",
+   "name": "Quán cơm Thanh Hà (Tân Lập)",
+   "cat": "food",
+   "tags": [
+    "cơm nhà",
+    "món miền Tây",
+    "ven quốc lộ"
+   ],
+   "area": "Mộc Hóa",
+   "region": "near",
+   "dest": "tan-lap-moc-hoa",
+   "address": "Quốc lộ 62, xã Tân Lập, Mộc Hóa",
+   "lat": 10.7085513,
+   "lng": 105.9858455,
+   "desc": "Quán cơm bình dân mặt tiền quốc lộ gần làng nổi, nấu kiểu cơm nhà miền Tây với cá kho, canh chua, rau luộc chấm kho quẹt.",
+   "hours": "09:00-21:00",
+   "open": [
+    9,
+    21
+   ],
+   "closedDays": [],
+   "best": [
+    "trua",
+    "chieu"
+   ],
+   "dur": 1,
+   "cost": null,
+   "indoor": true,
+   "vibes": [
+    "an-uong"
+   ],
+   "who": [
+    "solo",
+    "doi",
+    "ban",
+    "gia-dinh"
+   ],
+   "months": null,
+   "tips": "Nằm ngay đường vào Làng nổi Tân Lập, tiện ăn trước hoặc sau khi đi rừng tràm.",
+   "src": "https://vantaivang.com/danh-sach-diem-an-uong-hap-dan-tai-lang-noi-tan-lap.html",
+   "srcDate": "2025-12",
+   "_evidence": [
+    {
+     "url": "https://vantaivang.com/danh-sach-diem-an-uong-hap-dan-tai-lang-noi-tan-lap.html",
+     "date": "2025-12",
+     "says": "Cơm Thanh Hà mặt tiền QL62, xã Tân Lập, phục vụ 9h-21h, hơn 40 món."
+    },
+    {
+     "url": "https://xaydungquanglong.com/goi-y-nhung-quan-an-ngon-tai-lang-noi-tan-lap-khong-the-bo-qua.html",
+     "date": "2025-08",
+     "says": "Quán mặt tiền QL62, mở 9h-21h hằng ngày."
+    },
+    {
+     "url": "https://chothuexehienthao.com/dia-diem-an-uong-ngon-mieng-khi-tham-quan-lang-noi-tan-lap.html",
+     "date": "2025-11",
+     "says": "Quán cơm bình dân trên trục QL62 dẫn vào làng nổi."
+    }
+   ],
+   "_unconfirmed": [
+    "cost",
+    "lat",
+    "lng"
+   ],
+   "_coord": "ước lượng theo đường"
+  },
+  {
+   "id": "hoi-quan-vam-co-tan-lap",
+   "name": "Hội quán Vàm Cỏ",
+   "cat": "food",
+   "tags": [
+    "sân vườn",
+    "cá lóc nướng",
+    "lẩu mắm"
+   ],
+   "area": "Mộc Hóa",
+   "region": "near",
+   "dest": "tan-lap-moc-hoa",
+   "address": "Ấp 3, xã Tân Lập (đối diện Làng nổi Tân Lập), Mộc Hóa",
+   "lat": 10.7085513,
+   "lng": 105.9858455,
+   "desc": "Quán sân vườn đối diện làng nổi, có cá lóc nướng trui, lẩu mắm và ốc nướng tiêu xanh, hợp đi đông người.",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "best": [
+    "trua",
+    "toi"
+   ],
+   "dur": 1.25,
+   "cost": null,
+   "indoor": "mixed",
+   "vibes": [
+    "an-uong",
+    "chill"
+   ],
+   "who": [
+    "solo",
+    "doi",
+    "ban",
+    "gia-dinh"
+   ],
+   "months": null,
+   "tips": "Ở ngay đối diện cổng Làng nổi. Đi đông nên gọi đặt trước.",
+   "src": "https://vantaivang.com/danh-sach-diem-an-uong-hap-dan-tai-lang-noi-tan-lap.html",
+   "srcDate": "2025-12",
+   "_evidence": [
+    {
+     "url": "https://vantaivang.com/danh-sach-diem-an-uong-hap-dan-tai-lang-noi-tan-lap.html",
+     "date": "2025-12",
+     "says": "Đối diện khu làng nổi, ấp 3, sân vườn, đặc sản miền Tây."
+    },
+    {
+     "url": "https://xaydungquanglong.com/goi-y-nhung-quan-an-ngon-tai-lang-noi-tan-lap-khong-the-bo-qua.html",
+     "date": "2025-08",
+     "says": "Hội quán Vàm Cỏ đối diện làng nổi, chuyên cá lóc nướng trui, lẩu mắm."
+    }
+   ],
+   "_unconfirmed": [
+    "hours",
+    "cost",
+    "lat",
+    "lng"
+   ],
+   "_coord": "ước lượng theo đường"
+  },
+  {
+   "id": "canh-dong-bat-tan-moc-hoa",
+   "name": "Cánh đồng bất tận (Trung tâm Dược liệu Đồng Tháp Mười)",
+   "cat": "nature",
+   "tags": [
+    "rừng tràm",
+    "dược liệu",
+    "đi xuồng"
+   ],
+   "area": "Mộc Hóa",
+   "region": "near",
+   "dest": "tan-lap-moc-hoa",
+   "address": "Khu phố 3, Bình Phong Thạnh, Mộc Hóa",
+   "lat": 10.7439969,
+   "lng": 106.0860471,
+   "desc": "Hơn nghìn héc-ta rừng tràm gió cùng vườn thảo dược và cánh đồng cỏ bàng từng lên phim. Có chèo xuồng, ngâm chân thảo dược và món ăn từ cây thuốc.",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "best": [
+    "sang",
+    "chieu"
+   ],
+   "dur": 3,
+   "cost": null,
+   "indoor": false,
+   "vibes": [
+    "thien-nhien",
+    "kham-pha",
+    "yen-tinh"
+   ],
+   "who": [
+    "solo",
+    "doi",
+    "ban",
+    "gia-dinh"
+   ],
+   "months": null,
+   "tips": "Cách làng nổi không xa, đi chung một ngày được. Nhớ mang nón, thuốc chống muỗi và gọi hỏi vé, dịch vụ trước khi đi.",
+   "src": "https://baotayninh.vn/tay-ninh-diem-den-cua-nhung-hanh-trinh-trai-nghiem-355062.html",
+   "srcDate": "2026-12",
+   "_evidence": [
+    {
+     "url": "https://baotayninh.vn/tay-ninh-diem-den-cua-nhung-hanh-trinh-trai-nghiem-355062.html",
+     "date": "2026-12",
+     "says": "Khu du lịch Cánh Đồng Bất Tận đang đón khách: rừng tràm, chưng cất tinh dầu, ngâm chân thảo dược, chèo xuồng."
+    },
+    {
+     "url": "https://www.traveloka.com/vi-vn/explore/destination/khu-du-lich-canh-dong-bat-tan/320477",
+     "date": "2025-06",
+     "says": "Địa chỉ khu phố 3, Bình Phong Thạnh, Mộc Hóa."
+    }
+   ],
+   "_unconfirmed": [
+    "hours",
+    "cost"
+   ],
+   "_coord": "khớp"
+  },
+  {
+   "id": "com-nieu-cai-be",
+   "name": "Cơm niêu Cái Bè",
+   "cat": "food",
+   "tags": [
+    "cơm niêu",
+    "cơm trưa"
+   ],
+   "area": "Cái Bè",
+   "region": "near",
+   "dest": "cai-be",
+   "address": "567 Trương Công Định, Cái Bè",
+   "lat": 10.3335852,
+   "lng": 106.0321652,
+   "desc": "Quán cơm niêu ở thị trấn Cái Bè, cơm cháy đáy niêu ăn cùng vài món mặn và canh, nêm hơi ngọt kiểu miền Tây.",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "best": [
+    "trua",
+    "toi"
+   ],
+   "dur": 1,
+   "cost": [
+    35,
+    35
+   ],
+   "indoor": true,
+   "vibes": [
+    "an-uong"
+   ],
+   "who": [
+    "solo",
+    "doi",
+    "ban",
+    "gia-dinh"
+   ],
+   "months": null,
+   "tips": "Gần khu chợ và bến tàu, tiện ghé ăn trưa. Nên gọi hỏi trước khi tới.",
+   "src": "https://tiengiangtoplist.vn/top-quan-com-nieu-tien-giang-ngon/",
+   "srcDate": "2025-12",
+   "_evidence": [
+    {
+     "url": "https://tiengiangtoplist.vn/top-quan-com-nieu-tien-giang-ngon/",
+     "date": "2025-12",
+     "says": "Cơm niêu Cái Bè ở 567 Trương Công Định, một phần khoảng 35k."
+    }
+   ],
+   "_unconfirmed": [
+    "hours"
+   ],
+   "_coord": "ước lượng theo đường"
+  },
+  {
+   "id": "nha-tho-cai-be",
+   "name": "Nhà thờ Cái Bè",
+   "cat": "culture",
+   "tags": [
+    "nhà thờ",
+    "kiến trúc",
+    "tháp chuông",
+    "ven sông"
+   ],
+   "area": "Cái Bè",
+   "region": "near",
+   "dest": "cai-be",
+   "address": "Đường Trưng Nữ Vương, Cái Bè",
+   "lat": 10.338028,
+   "lng": 106.0353021,
+   "desc": "Nhà thờ cổ bên sông với tháp chuông cao, đứng từ bến tàu hay từ sông đều thấy rõ.",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "best": [
+    "sang",
+    "hoang-hon"
+   ],
+   "dur": 0.5,
+   "cost": null,
+   "indoor": "mixed",
+   "vibes": [
+    "van-hoa",
+    "song-ao",
+    "yen-tinh"
+   ],
+   "who": [
+    "solo",
+    "doi",
+    "ban",
+    "gia-dinh"
+   ],
+   "months": null,
+   "tips": "Đối diện bến tàu du lịch nên ghép được với đi ghe. Ăn mặc kín đáo, giữ yên lặng giờ lễ.",
+   "src": "https://dulichbinhminh.com/ben-tau-du-lich-cai-be",
+   "srcDate": "2026-11",
+   "_evidence": [
+    {
+     "url": "https://dulichbinhminh.com/ben-tau-du-lich-cai-be",
+     "date": "2026-11",
+     "says": "Bến tàu Cái Bè nằm đối diện nhà thờ Cái Bè có tháp chuông cao."
+    }
+   ],
+   "_unconfirmed": [
+    "hours",
+    "cost"
+   ],
+   "_coord": "khớp"
+  },
+  {
+   "id": "quan-com-ba-tam-cao-lanh",
+   "name": "Quán cơm Ba Tâm",
+   "cat": "food",
+   "tags": [
+    "cơm trưa",
+    "cá lóc nướng trui",
+    "đặc sản"
+   ],
+   "area": "TP. Cao Lãnh",
+   "region": "far",
+   "dest": "dong-thap",
+   "address": "53 Phạm Hữu Lầu, phường Cao Lãnh",
+   "lat": 10.4452697,
+   "lng": 105.6306125,
+   "desc": "Quán cơm lâu đời của Cao Lãnh, có cá lóc nướng trui, cá rô đồng chiên xù, cá linh kho theo mùa.",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "best": [
+    "trua"
+   ],
+   "dur": 1,
+   "cost": null,
+   "indoor": true,
+   "vibes": [
+    "an-uong"
+   ],
+   "who": [
+    "solo",
+    "doi",
+    "ban",
+    "gia-dinh"
+   ],
+   "months": null,
+   "tips": "Bữa trưa khá đông, nên tới sớm.",
+   "src": "https://comtamghien.com/quan-com-ngon-o-cao-lanh/",
+   "srcDate": "2025-09",
+   "_evidence": [
+    {
+     "url": "https://comtamghien.com/quan-com-ngon-o-cao-lanh/",
+     "date": "2025-09",
+     "says": "Cơm Ba Tâm ở 53 Phạm Hữu Lầu, quán cơm trưa quen của dân văn phòng."
+    },
+    {
+     "url": "https://dulich.dongthap.gov.vn/vi/quancombatam",
+     "date": null,
+     "says": "Cổng du lịch Đồng Tháp: quán cơm rất lâu ở 53 Phạm Hữu Lầu, ghi theo phường mới."
+    },
+    {
+     "url": "https://familytravel.com.vn/quan-an-ngon-dac-san-cao-lanh-dong-thap.html",
+     "date": null,
+     "says": "Quán cơm có từ lâu đời, chuyên cơm trưa món Đồng Tháp."
+    }
+   ],
+   "_unconfirmed": [
+    "hours",
+    "cost"
+   ],
+   "_coord": "ước lượng theo đường"
+  },
+  {
+   "id": "banh-xeo-hong-ngoc-cao-lanh",
+   "name": "Bánh xèo Hồng Ngọc",
+   "cat": "food",
+   "tags": [
+    "bánh xèo",
+    "làng bánh xèo",
+    "lâu năm"
+   ],
+   "area": "TP. Cao Lãnh",
+   "region": "far",
+   "dest": "dong-thap",
+   "address": "228 Lê Duẩn, Cao Lãnh",
+   "lat": 10.4684834,
+   "lng": 105.6388292,
+   "desc": "Quán bánh xèo hơn 20 năm trên đoạn đường Lê Duẩn nhiều hàng bánh xèo, vỏ đổ mỏng giòn, nhân tôm thịt và giá.",
+   "hours": "07:00-20:45",
+   "open": [
+    7,
+    20.75
+   ],
+   "closedDays": null,
+   "best": [
+    "chieu",
+    "toi"
+   ],
+   "dur": 1,
+   "cost": [
+    50,
+    70
+   ],
+   "indoor": "mixed",
+   "vibes": [
+    "an-uong"
+   ],
+   "who": [
+    "solo",
+    "doi",
+    "ban",
+    "gia-dinh"
+   ],
+   "months": null,
+   "tips": "Đường Lê Duẩn có nhiều quán bánh xèo sát nhau, nhớ nhìn đúng số 228.",
+   "src": "https://www.hoclaixetphcm.com/an-sang-dong-thap/",
+   "srcDate": "2025-09",
+   "_evidence": [
+    {
+     "url": "https://www.hoclaixetphcm.com/an-sang-dong-thap/",
+     "date": "2025-09",
+     "says": "Bánh xèo Hồng Ngọc, 228 Lê Duẩn, phường Mỹ Phú, mở 07:00-20:45."
+    },
+    {
+     "url": "https://www.traveloka.com/vi-vn/explore/culinary/dac-san-dong-thap/164136",
+     "date": "2025-06",
+     "says": "228 Lê Duẩn; giá 50-70k một cái."
+    },
+    {
+     "url": "https://ticotravel.com.vn/banh-xeo-cao-lanh/",
+     "date": "2025-05",
+     "says": "Hơn hai thập kỷ ở làng bánh xèo Cao Lãnh."
+    }
+   ],
+   "_unconfirmed": [
+    "closedDays"
+   ],
+   "_coord": "ước lượng theo đường"
+  },
+  {
+   "id": "bob-rooftop-cao-lanh",
+   "name": "B.O.B Rooftop Cao Lãnh",
+   "cat": "cafe",
+   "tags": [
+    "cà phê",
+    "sân thượng",
+    "ngắm phố"
+   ],
+   "area": "TP. Cao Lãnh",
+   "region": "far",
+   "dest": "dong-thap",
+   "address": "Tầng thượng B.O.B Center, 103-105 Tôn Đức Thắng, phường Cao Lãnh",
+   "lat": 10.4649589,
+   "lng": 105.6340625,
+   "desc": "Quán trên sân thượng khách sạn B.O.B giữa trung tâm, thoáng gió, ngắm được phố xá buổi tối.",
+   "hours": "18:00-22:00",
+   "open": [
+    18,
+    22
+   ],
+   "closedDays": null,
+   "best": [
+    "toi"
+   ],
+   "dur": 1.5,
+   "cost": null,
+   "indoor": false,
+   "vibes": [
+    "chill",
+    "ngam-canh",
+    "lang-man"
+   ],
+   "who": [
+    "doi",
+    "ban",
+    "solo"
+   ],
+   "months": null,
+   "tips": "Chỉ mở buổi tối; trời mưa thì nên đổi quán.",
+   "src": "https://bobhotel.com.vn/top-10-quan-cafe-cao-lanh-duoc-gioi-tre-san-don",
+   "srcDate": "2026-02",
+   "_evidence": [
+    {
+     "url": "https://bobhotel.com.vn/top-10-quan-cafe-cao-lanh-duoc-gioi-tre-san-don",
+     "date": "2026-02",
+     "says": "Trang của B.O.B: rooftop tại 103-105 Tôn Đức Thắng, mở 18-22h."
+    }
+   ],
+   "_unconfirmed": [
+    "cost"
+   ],
+   "_coord": "ước lượng theo đường"
+  },
+  {
+   "id": "nha-hang-hien-hau-nam-du",
+   "name": "Nhà hàng Hiền Hậu",
+   "cat": "food",
+   "tags": [
+    "hải sản",
+    "cá bớp",
+    "Hòn Lớn"
+   ],
+   "area": "Nam Du",
+   "region": "far",
+   "dest": "nam-du",
+   "address": "Trung tâm xã An Sơn, Hòn Lớn, Nam Du",
+   "lat": 9.6925,
+   "lng": 104.353,
+   "desc": "Quán hải sản quen với khách ra đảo, có cá xương xanh nướng, cá bớp nướng muối ớt, tôm tích rang muối.",
+   "hours": "11:00-23:00",
+   "open": [
+    11,
+    23
+   ],
+   "closedDays": null,
+   "best": [
+    "trua",
+    "toi"
+   ],
+   "dur": 1.5,
+   "cost": [
+    100,
+    200
+   ],
+   "indoor": true,
+   "vibes": [
+    "an-uong"
+   ],
+   "who": [
+    "solo",
+    "doi",
+    "ban",
+    "gia-dinh"
+   ],
+   "months": null,
+   "tips": "Hỏi giá trước khi gọi hải sản.",
+   "src": "https://sunparadiseland.com/SunParadiseLandPhuQuoc/tin-tuc/top-5-quan-hai-san-nam-du-view-bien-dep-va-do-an-tuoi-ngon-20611",
+   "srcDate": "2026-06",
+   "_evidence": [
+    {
+     "url": "https://sunparadiseland.com/SunParadiseLandPhuQuoc/tin-tuc/top-5-quan-hai-san-nam-du-view-bien-dep-va-do-an-tuoi-ngon-20611",
+     "date": "2026-06",
+     "says": "Hiền Hậu ở trung tâm An Sơn, mở 11-23h, khoảng 100-200k."
+    },
+    {
+     "url": "https://datviettour.com.vn/tin-tuc/du-lich-dao-nam-du-cach-di-chuyen-an-gi-o-dau",
+     "date": "2026",
+     "says": "Gợi ý Nhà hàng Hiền Hậu ở trung tâm An Sơn để ăn cá xương xanh nướng."
+    }
+   ],
+   "_unconfirmed": [
+    "lat",
+    "lng",
+    "closedDays"
+   ],
+   "_coord": "ước lượng theo tâm vùng (không định vị được đường)"
+  },
+  {
+   "id": "dinh-than-lai-son",
+   "name": "Đình thần Lại Sơn",
+   "cat": "culture",
+   "tags": [
+    "đình làng",
+    "tín ngưỡng biển"
+   ],
+   "area": "Hòn Sơn",
+   "region": "far",
+   "dest": "hon-son",
+   "address": "Khu Bãi Nhà, xã Lại Sơn (Hòn Sơn)",
+   "lat": 9.8066893,
+   "lng": 104.6362718,
+   "desc": "Ngôi đình thờ thành hoàng của dân đảo, dựng từ thời người đi biển ra khai phá Hòn Sơn. Ghé để hiểu thêm đời sống tín ngưỡng ở làng chài.",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "best": [
+    "sang",
+    "chieu"
+   ],
+   "dur": 0.5,
+   "cost": null,
+   "indoor": "mixed",
+   "vibes": [
+    "van-hoa",
+    "yen-tinh"
+   ],
+   "who": [
+    "solo",
+    "doi",
+    "ban",
+    "gia-dinh"
+   ],
+   "months": null,
+   "tips": "Ở khu Bãi Nhà gần cầu cảng, ghé lúc mới lên đảo hoặc trước khi về. Ăn mặc kín đáo.",
+   "src": "https://cungphuot.info/kinh-nghiem-du-lich-hon-son-kien-giang-post28345.cp",
+   "srcDate": "2026-11",
+   "_evidence": [
+    {
+     "url": "https://cungphuot.info/kinh-nghiem-du-lich-hon-son-kien-giang-post28345.cp",
+     "date": "2026-11",
+     "says": "Có mục riêng về đình thần Lại Sơn, thờ Thành Hoàng Bổn Cảnh."
+    },
+    {
+     "url": "https://baocantho.com.vn/mieu-ba-co-chu-o-hon-son-a125363.html",
+     "date": "2020-09",
+     "says": "Kể đình Lại Sơn trong các công trình tín ngưỡng của đảo."
+    }
+   ],
+   "_unconfirmed": [
+    "hours",
+    "cost",
+    "address",
+    "lat",
+    "lng"
+   ],
+   "_coord": "ước lượng theo đường"
+  },
+  {
+   "id": "ca-phe-1985-can-tho",
+   "name": "Cà phê 1985",
+   "cat": "cafe",
+   "tags": [
+    "cà phê",
+    "acoustic",
+    "hoài cổ"
+   ],
+   "area": "Ninh Kiều",
+   "region": "far",
+   "dest": "can-tho",
+   "address": "138 Huỳnh Cương, Ninh Kiều",
+   "lat": 10.0381431,
+   "lng": 105.7786185,
+   "desc": "Quán ba tầng bày nhiều đồ xưa, lâu năm trong phong trào cà phê acoustic ở Cần Thơ.",
+   "hours": "06:30-22:00",
+   "open": [
+    6.5,
+    22
+   ],
+   "closedDays": null,
+   "best": [
+    "toi"
+   ],
+   "dur": 1.5,
+   "cost": null,
+   "indoor": "mixed",
+   "vibes": [
+    "chill",
+    "song-ao",
+    "lang-man"
+   ],
+   "who": [
+    "solo",
+    "doi",
+    "ban",
+    "gia-dinh"
+   ],
+   "months": null,
+   "tips": "Muốn nghe nhạc thì đi buổi tối và tới sớm để có bàn gần sân khấu.",
+   "src": "https://nucuoimekong.com/nhung-quan-cafe-dep-o-can-tho",
+   "srcDate": "2025-07",
+   "_evidence": [
+    {
+     "url": "https://nucuoimekong.com/nhung-quan-cafe-dep-o-can-tho",
+     "date": "2025-07",
+     "says": "Cà phê 1985 ở 138 Huỳnh Cương, phong cách xưa, có hát mỗi tối."
+    },
+    {
+     "url": "https://mytour.vn/vi/blog/doi-song/top-5-quan-ca-phe-dep-o-duong-huynh-cuong-phuong-ninh-kieu-tp-can-tho-mytour.html",
+     "date": "2025-07",
+     "says": "138 Huỳnh Cương, mở 06:30-22:00, có biểu diễn nhạc hằng tuần."
+    }
+   ],
+   "_unconfirmed": [
+    "cost",
+    "closedDays"
+   ],
+   "_coord": "ước lượng theo đường"
+  },
+  {
+   "id": "tiem-tra-co-ngot",
+   "name": "Tiệm trà Cỏ Ngọt",
+   "cat": "cafe",
+   "tags": [
+    "trà",
+    "sân vườn",
+    "sách"
+   ],
+   "area": "Ninh Kiều",
+   "region": "far",
+   "dest": "can-tho",
+   "address": "228K Trần Hưng Đạo, Ninh Kiều",
+   "lat": 10.0365084,
+   "lng": 105.7759679,
+   "desc": "Tiệm trà ba tầng có khoảng sân nhiều cây và góc sách, hợp ngồi lâu với ấm trà thảo mộc.",
+   "hours": null,
+   "open": null,
+   "closedDays": null,
+   "best": [
+    "chieu",
+    "toi"
+   ],
+   "dur": 1.5,
+   "cost": null,
+   "indoor": "mixed",
+   "vibes": [
+    "chill",
+    "yen-tinh",
+    "song-ao"
+   ],
+   "who": [
+    "solo",
+    "doi",
+    "ban",
+    "gia-dinh"
+   ],
+   "months": null,
+   "tips": "Đặt xe hay bật chỉ đường thì chọn đúng địa chỉ Trần Hưng Đạo vì quán có chỗ khác ở Lê Lai.",
+   "src": "https://dulichchat.com/7-quan-ca-phe-dep-o-can-tho/",
+   "srcDate": "2026-12",
+   "_evidence": [
+    {
+     "url": "https://dulichchat.com/7-quan-ca-phe-dep-o-can-tho/",
+     "date": "2026-12",
+     "says": "Cỏ Ngọt ở 228K Trần Hưng Đạo, ba tầng, có sân cây."
+    },
+    {
+     "url": "https://toplist.vn/top-list/quan-ca-phe-noi-tieng-quan-ninh-kieu-can-tho-36483.htm",
+     "date": null,
+     "says": "Tiệm trà được nhiều người Cần Thơ thích, có tiệm sách trong khuôn viên."
+    }
+   ],
+   "_unconfirmed": [
+    "hours",
+    "cost"
+   ],
+   "_coord": "ước lượng theo đường"
+  }
+ ]
+}

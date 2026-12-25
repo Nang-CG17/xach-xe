@@ -1,5 +1,5 @@
 import { rideMinutes, roadKm } from '../lib/geo'
-import { clipStay, isOpenAt } from '../lib/hours'
+import { clipStay, isCamping, isHike, isOpenAt, minStay } from '../lib/hours'
 import { atHour, HOUR, startOfDay } from '../lib/time'
 import type { Ask, LatLng, Place, Slot, Stop } from '../types'
 import type { Prep } from './context'
@@ -40,7 +40,9 @@ export interface Schedule {
 function targetTime(p: Place, meal: number | null, { from, to }: Leg): number {
   const day = startOfDay(from)
   if (p.cat === 'food') return meal ?? from
-  const slots = p.best.length > 0 ? p.best : (['sang', 'chieu'] satisfies Slot[])
+  if (isHike(p)) return from
+  // Dựng lều lúc chiều, không phải lúc bình minh.
+  const slots: Slot[] = isCamping(p) ? ['chieu'] : p.best.length > 0 ? p.best : ['sang', 'chieu']
   for (const slot of SLOT_SEQ) {
     if (!slots.includes(slot)) continue
     const at = atHour(day, SLOT_HOUR[slot])
@@ -76,6 +78,9 @@ export function schedule(items: Place[], leg: Leg): Schedule {
     // Tới giờ nào thì đi chỗ hẹn giờ đó; hẹn sát nhau thì đi chỗ gần trước cho đỡ chạy lòng vòng.
     const soonest = Math.min(...waiting.map((w) => Math.max(w.at, out.end)))
     waiting.sort((a, b) => {
+      // Leo núi đi trước nhất: tránh nắng trưa và còn đủ giờ xuống.
+      const hike = Number(isHike(b.p)) - Number(isHike(a.p))
+      if (hike !== 0 && a.p.cat !== 'food' && b.p.cat !== 'food') return hike
       const lateA = Math.max(a.at, out.end) > soonest + HOUR / 2 ? 1 : 0
       const lateB = Math.max(b.at, out.end) > soonest + HOUR / 2 ? 1 : 0
       return lateA - lateB || (lateA ? a.at - b.at : roadKm(cur, a.p) - roadKm(cur, b.p))
@@ -87,8 +92,8 @@ export function schedule(items: Place[], leg: Leg): Schedule {
     const min = rideMinutes(km)
     const arrive = Math.max(out.end + min * 60_000, at)
     const room = (leg.to - arrive) / HOUR
-    const wanted = Math.min(p.dur, leg.stayCap)
-    if (room < Math.min(wanted, 1) || !isOpenAt(p, arrive, wanted)) continue
+    const wanted = isHike(p) ? p.dur : Math.min(p.dur, leg.stayCap)
+    if (room < (isHike(p) ? minStay(p, wanted) : Math.min(wanted, 1)) || !isOpenAt(p, arrive, wanted)) continue
     const stay = Math.min(clipStay(p, arrive, wanted), room)
     out.stops.push({ placeId: p.id, arrive, stay, ...(leg.day ? { day: leg.day } : {}) })
     out.places.push(p)
@@ -113,4 +118,21 @@ export function rankPlaces(list: Place[], at: number, ask: Ask, P: Prep): { p: P
   }
   const first = (x: { p: Place }) => (P.must.has(x.p.id) ? 1 : 0)
   return out.sort((a, b) => first(b) - first(a) || b.s.score - a.s.score)
+}
+
+/**
+ * Xếp danh sách chính, rồi thử thêm từng chỗ dự bị: chỉ nhận khi nó lấp được giờ trống
+ * mà không làm rớt hay dời chỗ nào đã xếp quá nửa tiếng.
+ */
+export function scheduleWithSpares(items: Place[], spares: Place[], leg: Leg, max: number): Schedule {
+  let best = schedule(items, leg)
+  for (const p of spares) {
+    if (best.stops.length >= max) break
+    const next = schedule([...best.places, p], leg)
+    if (next.stops.length <= best.stops.length) continue
+    const was = new Map(best.stops.map((x) => [x.placeId, x.arrive]))
+    const shifted = next.stops.some((x) => Math.abs(x.arrive - (was.get(x.placeId) ?? x.arrive)) > HOUR / 2)
+    if (!shifted) best = next
+  }
+  return best
 }

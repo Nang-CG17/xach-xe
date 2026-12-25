@@ -1,10 +1,10 @@
 import { haversine, rideMinutes, roadKm } from '../lib/geo'
-import { clipStay, isOpenAt } from '../lib/hours'
+import { clipStay, isHike, isOpenAt, minStay } from '../lib/hours'
 import { HOUR, hourOf } from '../lib/time'
 import { briefAt } from '../lib/weather'
 import type { Ask, Cat, Keo, LatLng, Place, Stop } from '../types'
 import type { Prep } from './context'
-import { type Scored, scorePlace, sumCost, topReasons } from './score'
+import { overBudget, type Scored, scorePlace, sumCost, topReasons } from './score'
 
 export type CitySpan = 'short' | 'half' | 'day'
 
@@ -69,6 +69,13 @@ export function buildCity(anchor: Place, anchorScore: Scored, ask: Ask, P: Prep,
   let t = ask.start
   let km = 0
   let rideMin = 0
+  const budget = ask.budget ?? P.q.budget
+  /** Chỗ ghép thêm chỉ được tiêu phần tiền còn lại. */
+  const rest = (): Ask => {
+    if (budget === null) return ask
+    const spent = sumCost(chosen)
+    return { ...ask, budget: Math.max(0, budget - (spent ? (spent[0] + spent[1]) / 2 : 0)) }
+  }
 
   /** Thêm chặng nếu đi xong vẫn kịp về nhà đúng hạn. */
   const add = (p: Place, legKm: number, wanted: number): boolean => {
@@ -78,7 +85,7 @@ export function buildCity(anchor: Place, anchorScore: Scored, ask: Ask, P: Prep,
     const backMs = rideMinutes(roadKm(p, home)) * 60_000
     const room = (latest - backMs - arrive) / HOUR
     const stay = Math.min(clipStay(p, arrive, wanted), Math.floor(room * 4) / 4)
-    if (stay < Math.min(0.75, wanted)) return false
+    if (stay < (isHike(p) ? minStay(p, wanted) : Math.min(0.75, wanted))) return false
     stops.push({ placeId: p.id, arrive, stay })
     chosen.push(p)
     t = arrive + stay * HOUR
@@ -106,8 +113,8 @@ export function buildCity(anchor: Place, anchorScore: Scored, ask: Ask, P: Prep,
     if (isMealTime(hourOf(t)) && !hasFood) want = ['food']
     else if (!hasFood && !hasDrink) want = ['cafe', 'food']
     const c =
-      pickCompanion(cur, t, chosen, want, ask, P, limit.stay) ??
-      (want ? pickCompanion(cur, t, chosen, null, ask, P, limit.stay) : null)
+      pickCompanion(cur, t, chosen, want, rest(), P, limit.stay) ??
+      (want ? pickCompanion(cur, t, chosen, null, rest(), P, limit.stay) : null)
     if (!c || !add(c.place, c.km, Math.min(c.place.dur, limit.stay))) break
     extra.push(c.score)
   }
@@ -118,8 +125,7 @@ export function buildCity(anchor: Place, anchorScore: Scored, ask: Ask, P: Prep,
   const cost = sumCost(chosen)
   const extraMean = extra.reduce((a, b) => a + b, 0) / (extra.length || 1)
   let score = anchorScore.score + (extra.length > 0 ? (extraMean - 50) * 0.3 : -6)
-  const budget = ask.budget ?? P.q.budget
-  if (budget !== null && cost && cost[0] > budget) score -= 30
+  score += overBudget(cost, budget)
 
   return {
     id: `c:${anchor.id}`,

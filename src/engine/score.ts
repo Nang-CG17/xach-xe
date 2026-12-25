@@ -23,8 +23,6 @@ export const REVISIT_DAYS = 45
 
 const MOOD_CAT: Partial<Record<Vibe, Cat[]>> = {
   'an-uong': ['food', 'cafe'],
-  'van-dong': ['activity'],
-  'mao-hiem': ['activity'],
   'thien-nhien': ['nature'],
   'van-hoa': ['culture'],
   'nao-nhiet': ['fun'],
@@ -87,6 +85,13 @@ function moodPart(p: Place, moods: Vibe[]): Part {
   return [Math.min(34, hit.length * 16), { w: 8, text }]
 }
 
+/** Khuya mà ra công viên, bờ kè vắng thì không vui cũng không an toàn. */
+function lateNightPart(p: Place, arrive: number): Part {
+  const h = hourOf(arrive)
+  const late = h >= 23 || h < 4.5
+  return [late && p.indoor === false && p.cat !== 'food' && !p.best.includes('khuya') ? -45 : 0]
+}
+
 function budgetPart(p: Place, budget: number | null): Part {
   if (budget === null || !p.cost) return [0]
   if (p.cost[0] > budget) return [-60]
@@ -125,6 +130,7 @@ export function scorePlace(
   const qs = queryScore(p, P.q)
   const parts: Part[] = [
     slotPart(p, arrive),
+    lateNightPart(p, arrive),
     weatherPart(p, arrive, weather),
     moodPart(p, ask.moods),
     [p.who.includes(ask.who) ? 8 : -12],
@@ -161,6 +167,13 @@ function eventReason(end: string, arrive: number): string {
 export function topReasons(reasons: Reason[], n = 3): string[] {
   const sorted = [...reasons].sort((a, b) => b.w - a.w).map((r) => r.text)
   return [...new Set(sorted)].slice(0, n)
+}
+
+/** Cả kèo vượt ngân sách: giá thấp nhất đã vượt thì gần như loại, giá thường gặp vượt thì lùi xuống. */
+export function overBudget(cost: [number, number] | null, budget: number | null): number {
+  if (budget === null || !cost) return 0
+  if (cost[0] > budget) return -60
+  return (cost[0] + cost[1]) / 2 > budget ? -25 : 0
 }
 
 /** Tổng chi phí của những chỗ đã rõ giá. Null nếu không chỗ nào rõ. */

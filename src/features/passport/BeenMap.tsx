@@ -20,7 +20,7 @@ export default function BeenMap({ visits }: { visits: Visit[] }) {
         scrollWheelZoom={false}
         attributionControl={false}
         zoomControl={false}
-        className="isolate h-72 rounded-card border border-line"
+        className="isolate h-72 rounded-card lg:h-map border border-line"
       >
         <TileLayer {...TILES} />
         <ZoomControl zoomInTitle="Phóng to" zoomOutTitle="Thu nhỏ" />

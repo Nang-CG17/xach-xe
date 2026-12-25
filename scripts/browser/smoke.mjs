@@ -4,7 +4,7 @@
 import { spawn } from 'node:child_process'
 import { mkdirSync } from 'node:fs'
 import { launch } from './cdp.mjs'
-import { exploreFlow, keoFlow, offlineFlow, passPhoneFlow, passportFlow, roomFlow } from './flows.mjs'
+import { exploreFlow, keoFlow, offlineFlow, passPhoneFlow, passportFlow, roomFlow, wideFlow } from './flows.mjs'
 
 const local = process.argv[2] === '--local'
 const url = local ? 'http://localhost:4174/' : (process.argv[2] ?? 'https://nang-cg17.github.io/xach-xe/')
@@ -33,6 +33,7 @@ try {
     check(`trang ${tab}`, !wide, wide ? 'có cuộn ngang' : await page.eval('document.querySelector("h1").innerText'))
   }
   const saved = await keoFlow({ browser, page, url, check })
+  await wideFlow({ page, plan: saved.hash, check })
   await exploreFlow({ page, check })
   await roomFlow({ browser, page, url, check })
 

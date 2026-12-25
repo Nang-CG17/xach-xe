@@ -1,4 +1,4 @@
-import type { Destination, Place, PlaceEvent } from '../../src/types.ts'
+import type { Destination, NewsItem, Place, PlaceEvent } from '../../src/types.ts'
 
 /** Trường bắt đầu bằng "_" là ghi chú của người kiểm tra, không vào app. */
 export type Fields<T> = Partial<T> & { [note: `_${string}`]: unknown }
@@ -13,6 +13,8 @@ export interface Patch {
   addEvents?: (Fields<PlaceEvent> & { id: string })[]
   /** id -> lý do bỏ. Chỉ dùng cho chỗ chưa phát hành. */
   drop?: Record<string, string>
+  /** Điều đáng kể với người dùng, hiện ở mục "Mới tuần này". */
+  news?: NewsItem[]
 }
 
 export interface Catalog {

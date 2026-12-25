@@ -8,13 +8,16 @@ import type { DataFile } from '../../src/types.ts'
 import type { Boundaries } from './areas.ts'
 import { checkCatalog } from './check.ts'
 import { loadCatalog, loadPatches, ROOT, readJson } from './load.ts'
+import { checkNews, newsOf } from './news.ts'
 import { writeReport } from './report.ts'
 
 const args = process.argv.slice(2)
 const catalog = loadCatalog()
-const problems = checkCatalog(catalog, readJson<Boundaries>('data/boundaries.json'), {
-  strict: !args.includes('--loose'),
-})
+const news = newsOf(loadPatches())
+const problems = [
+  ...checkCatalog(catalog, readJson<Boundaries>('data/boundaries.json'), { strict: !args.includes('--loose') }),
+  ...checkNews(news, catalog),
+]
 if (problems.length > 0) {
   console.error(`Dữ liệu có ${problems.length} lỗi:\n- ${problems.join('\n- ')}`)
   process.exit(1)
@@ -27,6 +30,7 @@ const updatedAt =
     .at(-1) ?? '2026-12-25'
 const file = <T>(items: T[]) => {
   const data: DataFile<T> = { version: 2, updatedAt, items }
+  if (items.length === 0) return `${JSON.stringify(data)}\n`
   // Mỗi mục một dòng để git diff đọc được mà file không phình.
   const lines = items.map((x) => JSON.stringify(x)).join(',\n')
   return `${JSON.stringify({ ...data, items: [] }).slice(0, -2)}\n${lines}\n]}\n`
@@ -35,6 +39,7 @@ const outputs = {
   'public/data/places.json': file(catalog.places),
   'public/data/destinations.json': file(catalog.destinations),
   'public/data/events.json': file(catalog.events),
+  'public/data/news.json': file(news),
 }
 
 for (const [path, text] of Object.entries(outputs)) {

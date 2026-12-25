@@ -17,7 +17,7 @@ test('tìm theo tên và địa chỉ, bỏ chú thích và lời tả đường
 })
 
 test('chỉ đường xe máy, đi qua các chỗ theo thứ tự, không có toạ độ', () => {
-  const url = new URL(directionsUrl([p('A', '1 X'), p('B & C', '2 Y'), p('D', '3 Z')]) ?? '')
+  const url = new URL(directionsUrl([p('A', '1 X'), p('B & C', '2 Y'), p('D', '3 Z')], true) ?? '')
   expect(url.origin + url.pathname).toBe('https://www.google.com/maps/dir/')
   expect(Object.fromEntries(url.searchParams)).toEqual({
     api: '1',
@@ -28,7 +28,18 @@ test('chỉ đường xe máy, đi qua các chỗ theo thứ tự, không có to
 })
 
 test('quá 4 chỗ thì chỉ lấy 4 chỗ đầu, không có chỗ nào thì không có link', () => {
-  const url = new URL(directionsUrl(['A', 'B', 'C', 'D', 'E'].map((n) => p(n, 'x'))) ?? '')
+  const url = new URL(
+    directionsUrl(
+      ['A', 'B', 'C', 'D', 'E'].map((n) => p(n, 'x')),
+      true,
+    ) ?? '',
+  )
   expect(url.searchParams.get('destination')).toBe('D, x, Quận 1, TP.HCM')
-  expect(directionsUrl([])).toBeNull()
+  expect(directionsUrl([], true)).toBeNull()
+})
+
+test('máy tính không có đường xe máy thì lấy đường ô tô né cao tốc', () => {
+  const url = new URL(directionsUrl([p('A', '1 X')], false) ?? '')
+  expect(url.searchParams.get('travelmode')).toBe('driving')
+  expect(url.searchParams.get('avoid')).toBe('highways,tolls')
 })

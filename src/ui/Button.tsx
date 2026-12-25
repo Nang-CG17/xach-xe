@@ -3,7 +3,7 @@ import type { ButtonHTMLAttributes, Ref } from 'react'
 export type ButtonVariant = 'primary' | 'secondary' | 'danger'
 
 export const BUTTON_BASE =
-  'press inline-flex items-center justify-center gap-2 rounded-control px-4 text-center disabled:opacity-60'
+  'press inline-flex items-center justify-center gap-2 rounded-control px-4 text-center disabled:opacity-60 [&>svg]:shrink-0'
 
 export const BUTTON_STYLE: Record<ButtonVariant, string> = {
   primary: 'min-h-14 w-full py-2 bg-brand text-lead font-semibold text-on-brand',

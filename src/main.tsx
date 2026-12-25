@@ -6,10 +6,14 @@ import './index.css'
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import { App } from './app/App'
+import { reloadOnNewVersion } from './app/newVersion'
 import { catalogStore } from './store/catalog'
+import { catchInstall } from './store/install'
 import { restoreTheme } from './store/theme'
 import { linkTabs, userStore } from './store/user'
 
+reloadOnNewVersion()
+catchInstall()
 restoreTheme()
 void userStore.getState().load()
 linkTabs()

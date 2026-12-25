@@ -362,3 +362,31 @@ export async function passPhoneFlow({ page, check }) {
   await seesText(page, 'Chốt! Đi')
   check('mất mạng vẫn chuyền máy chơi trọn ván', true)
 }
+
+/** Khổ máy tính bảng và máy tính: không cuộn ngang, máy tính có bản đồ bên phải và chỉ đường không đòi chế độ xe máy. */
+export async function wideFlow({ page, plan, check }) {
+  for (const [width, height] of [
+    [768, 1024],
+    [1280, 800],
+  ]) {
+    await page.resize(width, height)
+    const bad = []
+    for (const hash of ['#/', '#/kham-pha', '#/choi-chung', '#/ho-chieu', '#/cai-dat', plan]) {
+      await page.eval(`location.hash = ${JSON.stringify(hash)}`)
+      await page.waitFor('document.querySelectorAll("main h1").length === 1')
+      await page.sleep(300)
+      if (await page.eval('document.documentElement.scrollWidth > innerWidth')) bad.push(hash)
+    }
+    check(`khổ ${width} không cuộn ngang`, bad.length === 0, bad.join(' '))
+  }
+  await page.waitFor('document.querySelector("main .leaflet-container")')
+  const [map, title] = await page.eval(
+    '["main .leaflet-container", "main h1"].map((s) => document.querySelector(s).getBoundingClientRect().left)',
+  )
+  check('máy tính có bản đồ bên phải lịch trình', map > title + 300)
+  const link = await page.eval('[...document.querySelectorAll("main a")].find((a) => a.href.includes("maps/dir")).href')
+  check('máy tính chỉ đường né cao tốc', link.includes('travelmode=driving') && link.includes('avoid=highways'))
+  await page.shot('.work/shots/smoke-may-tinh.png')
+  await page.resize(375, 812)
+  await page.eval('location.hash = "#/"')
+}

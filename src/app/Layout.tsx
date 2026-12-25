@@ -14,10 +14,11 @@ export function Layout() {
   useScrollMemory()
   useFocusRescue()
   return (
-    <div className="min-h-dvh pt-safe">
+    <div className="min-h-dvh pt-safe lg:pl-56">
       <OfflineBar />
       <SaveWarning />
-      <main className="mx-auto w-full max-w-app px-4 pt-6 pb-nav">
+      {/* Trang có bản đồ bên phải gắn data-wide để được rộng ra. */}
+      <main className="mx-auto w-full max-w-app px-4 pt-6 pb-nav lg:has-data-wide:max-w-6xl lg:has-data-wide:px-8">
         {/* key theo đường dẫn: một trang hỏng thì sang trang khác vẫn dùng được. */}
         <ErrorBoundary key={pathname}>
           <Suspense fallback={<PageSkeleton />}>

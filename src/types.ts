@@ -96,6 +96,21 @@ export interface DataFile<T> {
   items: T[]
 }
 
+/** Một dòng trong mục "Mới tuần này". */
+export interface NewsItem {
+  /** Mã địa điểm, sự kiện hoặc vùng. */
+  id: string
+  kind: 'new' | 'event' | 'closed' | 'changed'
+  /** Nói ngắn cho người dùng: có gì mới, đổi gì. */
+  text: string
+}
+
+/** Một lần cập nhật dữ liệu có thứ đáng kể. Nằm trong public/data/news.json, mới nhất trước. */
+export interface NewsWeek {
+  date: string
+  items: NewsItem[]
+}
+
 /** Rảnh bao lâu. */
 export type Span = 'short' | 'half' | 'day' | 'overnight'
 

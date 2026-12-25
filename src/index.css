@@ -183,12 +183,31 @@
 :root {
   --nav-height: 3.5rem;
 }
+/* Màn hình rộng: thanh điều hướng qua bên trái nên phía dưới không cần chừa. Cùng mốc với lg: và useWide. */
+@media (width >= 64rem) {
+  :root {
+    --nav-height: 0px;
+  }
+}
+/* Chữ thanh điều hướng: theo cỡ chữ của máy nhưng không lớn hơn mức năm nhãn còn vừa bề ngang. */
+@utility text-nav {
+  font-size: min(0.8125rem, 4.06vw);
+  line-height: 1.4;
+  @media (width >= 64rem) {
+    font-size: 1rem;
+  }
+}
 @utility h-nav {
   height: var(--nav-height);
 }
 /* Chừa chỗ cho thanh điều hướng dưới cộng vùng an toàn. */
 @utility pb-nav {
   padding-bottom: calc(var(--nav-height) + env(safe-area-inset-bottom, 0px) + 1.5rem);
+}
+
+/* Bản đồ cột phải: cao gần hết màn hình, chừa lề trên dưới và một hai dòng chú thích. */
+@utility h-map {
+  height: calc(100dvh - 7rem);
 }
 
 /* Dính ngay trên thanh điều hướng dưới. */

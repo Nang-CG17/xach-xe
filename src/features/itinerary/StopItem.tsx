@@ -1,4 +1,5 @@
 import { Navigation } from 'lucide-react'
+import { isPhone } from '../../lib/device'
 import { directionsUrl } from '../../lib/gmaps'
 import { hoursFor } from '../../lib/hours'
 import { fmtAbout, fmtCost, fmtDuration, HOUR } from '../../lib/time'
@@ -17,7 +18,7 @@ interface Props {
 
 /** Một chặng: ghé lúc nào, ở đâu, giá bao nhiêu, có gì cần để ý. */
 export function StopItem({ stop, spot, order, gap }: Props) {
-  const url = spot ? directionsUrl([spot]) : null
+  const url = spot ? directionsUrl([spot], isPhone(navigator)) : null
   // Sự kiện không có trường giờ nghỉ, buổi đẹp: thiếu giờ thì coi như chưa chắc.
   const sure = spot ? ('best' in spot ? hoursFor(spot).sure : spot.open !== null) : true
   return (

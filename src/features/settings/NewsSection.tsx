@@ -1,0 +1,68 @@
+import { CalendarDays, CircleX, type LucideIcon, Pencil, Sparkles } from 'lucide-react'
+import { useEffect, useState } from 'react'
+import { Link } from 'react-router-dom'
+import { loadNews } from '../../lib/catalog'
+import { useNow } from '../../lib/clock'
+import { DAY, fmtDate } from '../../lib/time'
+import { useCatalog } from '../../store/catalog'
+import type { NewsItem, NewsWeek } from '../../types'
+
+const KIND: Record<NewsItem['kind'], { icon: LucideIcon; label: string }> = {
+  new: { icon: Sparkles, label: 'Chỗ mới' },
+  event: { icon: CalendarDays, label: 'Sự kiện' },
+  closed: { icon: CircleX, label: 'Đóng cửa' },
+  changed: { icon: Pencil, label: 'Có thay đổi' },
+}
+
+const dayOf = (date: string) => new Date(`${date}T00:00`).getTime()
+
+/** Lần cập nhật dữ liệu gần nhất có gì đáng kể. */
+export function NewsSection() {
+  const now = useNow()
+  const spots = useCatalog((s) => s.spots)
+  const updatedAt = useCatalog((s) => s.catalog?.updatedAt)
+  const [weeks, setWeeks] = useState<NewsWeek[] | null>(null)
+  useEffect(() => {
+    let alive = true
+    void loadNews().then((w) => {
+      if (alive) setWeeks(w)
+    })
+    return () => {
+      alive = false
+    }
+  }, [])
+  const last = weeks?.[0]
+  const fresh = last !== undefined && now - dayOf(last.date) < 8 * DAY
+  return (
+    <section aria-labelledby="moi" className="space-y-3">
+      <h2 id="moi" className="text-title font-semibold">
+        {last && !fresh ? `Mới hôm ${fmtDate(dayOf(last.date))}` : 'Mới tuần này'}
+      </h2>
+      {last ? (
+        <ul>
+          {last.items.map(({ id, kind, text }) => {
+            const { icon: Icon, label } = KIND[kind]
+            return (
+              <li key={`${id}-${kind}`} className="border-t border-line">
+                <Link to={`/cho/${encodeURIComponent(id)}`} className="press flex min-h-12 items-start gap-3 py-3">
+                  <Icon size={20} aria-hidden="true" className="mt-0.5 shrink-0 text-ink-soft" />
+                  <span className="min-w-0">
+                    <span className="block font-semibold">{spots.get(id)?.name ?? label}</span>
+                    <span className="block text-ink-soft">
+                      {label}. {text}
+                    </span>
+                  </span>
+                </Link>
+              </li>
+            )
+          })}
+        </ul>
+      ) : (
+        <p>Tuần này chưa có gì mới.</p>
+      )}
+      {updatedAt ? (
+        <p className="text-ink-soft tabular-nums">Danh sách chỗ chơi cập nhật ngày {fmtDate(dayOf(updatedAt))}.</p>
+      ) : null}
+    </section>
+  )
+}

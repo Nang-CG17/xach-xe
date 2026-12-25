@@ -25,12 +25,17 @@ export function placeQuery(p: Target): string {
   return parts.join(', ')
 }
 
-/** Chỉ đường xe máy từ vị trí hiện tại, đi lần lượt qua các chỗ. Null khi không có chỗ nào. */
-export function directionsUrl(places: Target[]): string | null {
+/**
+ * Chỉ đường từ vị trí hiện tại, đi lần lượt qua các chỗ. Null khi không có chỗ nào.
+ * Google Maps trên máy tính không có đường xe máy ở Việt Nam, nên ở đó lấy đường ô tô né cao tốc.
+ */
+export function directionsUrl(places: Target[], phone: boolean): string | null {
   const route = places.slice(0, MAX_LEG)
   const last = route.at(-1)
   if (!last) return null
-  const q = new URLSearchParams({ api: '1', destination: placeQuery(last), travelmode: 'two-wheeler' })
+  const q = new URLSearchParams({ api: '1', destination: placeQuery(last) })
+  q.set('travelmode', phone ? 'two-wheeler' : 'driving')
+  if (!phone) q.set('avoid', 'highways,tolls')
   if (route.length > 1) q.set('waypoints', route.slice(0, -1).map(placeQuery).join('|'))
   return `https://www.google.com/maps/dir/?${q}`
 }

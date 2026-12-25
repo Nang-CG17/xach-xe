@@ -9,6 +9,8 @@ import { focusOnShow } from '../../ui/focus'
 import { HomePicker } from '../home/HomePicker'
 import { BackupSection } from '../passport/BackupSection'
 import { Credits } from './Credits'
+import { InstallSection } from './InstallSection'
+import { NewsSection } from './NewsSection'
 
 const THEMES: Choice<Theme>[] = [
   { value: 'auto', label: 'Theo máy', icon: Monitor },
@@ -71,7 +73,11 @@ export default function SettingsPage() {
         }}
       />
 
+      <InstallSection />
+
       <BackupSection />
+
+      <NewsSection />
 
       <Credits />
     </div>

@@ -250,9 +250,27 @@ Cách ghi: `[x]` xong và đã kiểm tra, `[~]` đang làm, `[ ]` chưa làm.
 - [x] 6.7 Ai xong rồi (không lộ chọn gì), kết quả, chủ phòng chốt thì cả nhóm nhận cùng lịch trình
 - [x] 6.8 Chuyền máy: chơi trọn trên một điện thoại, không cần mạng
 - [x] 6.9 Phiếu bằng link và QR khi không nối được
-- [ ] 6.10 Luồng hai người trên hai hồ sơ Chrome riêng, tải lại giữa chừng, vào muộn, chặn MQTT; soát màn hình; cổng giai đoạn 6
+- [x] 6.10 Luồng hai người trên hai hồ sơ Chrome riêng, tải lại giữa chừng, vào muộn, chặn MQTT; soát màn hình; cổng giai đoạn 6
+
+**Cổng giai đoạn 6 (26/12/2026), commit `a9af65c`:**
+- 272 test, typecheck, lint, build, dữ liệu, riêng tư đều đạt. CI xanh. Bản build đạt 47 mục, link thật đạt 46 mục (có ván hai người qua mạng và ván chuyền máy lúc mất mạng).
+- Chơi thật trên Chrome ở khổ điện thoại, mỗi người một hồ sơ riêng: ba người trọn ván, tải lại giữa chừng, vào muộn, vào sau khi đã chốt, đổi ý sau khi chốt; chặn MQTT rồi chơi bằng phiếu link và bằng chuyền máy; chỉ còn một trong hai máy chủ (mỗi bên hai lần) vẫn trọn ván.
+- Soát giao diện ra 26 lỗi, đã sửa gần hết và dựng lại từng lỗi để thử; những cái bỏ qua ghi ở mục quyết định.
+- **Chưa thử được:** quẹt bằng ngón tay trên điện thoại thật, quét QR bằng máy ảnh, bảng chia sẻ của máy, mạng di động chập chờn thật, trình đọc màn hình thật.
+
+### Giai đoạn 7: Hoàn thiện
+- [x] 7.1 Bố cục máy tính: thanh điều hướng, hai cột, bản đồ bên phải; 375 và 768 không đổi
+- [x] 7.2 Nút chỉ đường trên máy tính: Google Maps web ở vùng này không có chế độ xe máy
+- [x] 7.3 Hướng dẫn cài ra màn hình chính cho iPhone và Android, có nút cài khi trình duyệt cho phép
+- [x] 7.4 Mục "Mới tuần này" trong Cài đặt, đọc từ file thay đổi mà giai đoạn 8 sẽ ghi
+- [x] 7.5 Cỡ chữ hệ thống lớn, trạng thái rỗng và lỗi còn thiếu, bản app mới thì báo tải lại
+- [ ] 7.6 Dung lượng lần đầu dưới 400 KB nén (đo lúc bắt đầu: khoảng 300 KB, chưa tính dữ liệu), hồi quy ở 375, 768, 1280, soát, cổng giai đoạn 7
 
 ### Quyết định đã thêm hoặc đổi so với plan
+- **Máy tính (từ 1024px):** thanh điều hướng qua bên trái; Khám phá, lịch trình và Hộ chiếu có bản đồ đứng yên bên phải (trang gắn `data-wide`, `useWide()`), các trang còn lại giữ một cột giữa trang. 768px dùng bố cục điện thoại canh giữa.
+- **Chỉ đường trên máy tính** dùng `travelmode=driving` kèm `avoid=highways,tolls`, có ghi rõ, vì Google Maps web không có đường xe máy ở Việt Nam. Điện thoại vẫn `two-wheeler`. Nhận ra điện thoại bằng `isPhone` trong `src/lib/device.ts`.
+- **"Mới tuần này" sinh từ trường `news` của file vá** (`scripts/data/news.ts` → `public/data/news.json`), nằm trong Cài đặt. Không có file ghi tay nào khác.
+- **App lên bản mới lúc trang cũ còn mở:** trang chưa xem của bản cũ không còn, nên lỗi tải mã sẽ tự tải lại trang một lần (`src/app/newVersion.ts`), hỏng tiếp thì hiện trang báo lỗi.
 - **Chuyền máy giữa chừng vẫn giữ đường nối:** phòng qua mạng mà chủ phòng đưa máy cho người ngồi cạnh (`passing`) thì phiếu của người ở xa vẫn vào, và quay lại phòng chờ được. Chuyền máy từ đầu (`local`) thì không nối gì cả.
 - **Không có nút "quẹt lại từ đầu":** chỉ lùi từng thẻ, nên lỡ tay không mất cả 10 phiếu.
 - **Bỏ qua khi soát Chơi chung:** nút chính ở form có ô gõ tên nằm giữa trang để khỏi bị bàn phím che; người mất dữ liệu trên máy vào lại bằng link thành người mới (phiếu cũ còn trong danh sách, chủ phòng bấm "Khỏi chờ" là qua); phòng quá 20 người thì người thứ 21 không được tính mà chưa có lời báo; phòng cũ tự dọn sau hai ngày nên không có nút xoá.

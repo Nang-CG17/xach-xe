@@ -14,6 +14,10 @@ const CANDIDATES = [
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
 
+/** App coi máy là điện thoại hay máy tính qua dòng này, ví dụ để chọn kiểu chỉ đường. */
+const PHONE_UA =
+  'Mozilla/5.0 (Linux; Android 16; Pixel 9) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Mobile Safari/537.36'
+
 /** Mở Chrome headless với hồ sơ tạm. Luôn gọi close() khi xong. */
 export async function launch() {
   const bin = CANDIDATES.find((p) => p && existsSync(p))
@@ -83,8 +87,11 @@ export async function launch() {
       call,
       errors,
       sleep,
-      resize: (w, h) =>
-        call('Emulation.setDeviceMetricsOverride', { width: w, height: h, deviceScaleFactor: 2, mobile: w < 768 }),
+      async resize(w, h) {
+        const mobile = w < 768
+        await call('Emulation.setDeviceMetricsOverride', { width: w, height: h, deviceScaleFactor: 2, mobile })
+        await call('Emulation.setUserAgentOverride', { userAgent: mobile ? PHONE_UA : '' })
+      },
       media: (opts) =>
         call('Emulation.setEmulatedMedia', {
           features: [

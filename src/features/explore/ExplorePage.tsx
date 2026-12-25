@@ -4,6 +4,7 @@ import { Link, useNavigate } from 'react-router-dom'
 import { useNow } from '../../lib/clock'
 import { HCM_CENTER } from '../../lib/geo'
 import { useOnline } from '../../lib/useOnline'
+import { useWide } from '../../lib/useWide'
 import { useCatalog } from '../../store/catalog'
 import { useUser } from '../../store/user'
 import { Button } from '../../ui/Button'
@@ -34,6 +35,7 @@ export default function ExplorePage() {
   const view = useExplore((s) => s.view)
   const setView = useExplore((s) => s.setView)
   const online = useOnline()
+  const wide = useWide()
   const [filtering, setFiltering] = useState(false)
   // Gõ nhanh thì chữ hiện ngay, danh sách theo sau một nhịp.
   const settled = useDeferredValue(filter)
@@ -45,144 +47,150 @@ export default function ExplorePage() {
   // Nút Muốn đi ở trên đã tự nói rồi, khỏi hiện thêm một viên nữa.
   const chips = activeFilters(filter, dests).filter((c) => c.key !== 'mine' || filter.mine !== 'wish')
   const onlyWish = filter.mine === 'wish'
+  const map = (
+    <>
+      {online ? null : <p>Mất mạng thì bản đồ chỉ có những phần đã xem. Danh sách thì vẫn đủ.</p>}
+      <Suspense fallback={<div className="skeleton-delay h-[62dvh] min-h-80 rounded-card bg-line lg:h-map" />}>
+        <PlacesMap
+          items={items}
+          center={home ?? HCM_CENTER}
+          sig={JSON.stringify(settled)}
+          filtered={settled.text.trim() !== '' || countFilters(settled) > 0}
+          now={now}
+          showKm={home !== null}
+        />
+      </Suspense>
+      <p className="text-ink-soft">Vị trí là ước chừng. Muốn tới đúng chỗ thì mở nó ra rồi bấm Chỉ đường.</p>
+    </>
+  )
 
   return (
-    <div className="space-y-4">
-      <div className="flex items-center justify-between gap-2">
-        <h1 className="whitespace-nowrap text-h1 font-bold">Khám phá</h1>
-        <Button
-          variant="secondary"
-          className="whitespace-nowrap"
-          onClick={() => setView(view === 'map' ? 'list' : 'map')}
-        >
-          {view === 'map' ? (
-            <List size={20} aria-hidden="true" className="max-[359px]:hidden" />
-          ) : (
-            <MapIcon size={20} aria-hidden="true" className="max-[359px]:hidden" />
-          )}
-          {view === 'map' ? 'Danh sách' : 'Bản đồ'}
-        </Button>
-      </div>
-      <div className="relative">
-        <Search size={20} aria-hidden="true" className="pointer-events-none absolute top-3.5 left-3 text-ink-soft" />
-        <input
-          type="search"
-          aria-label="Tìm chỗ chơi"
-          value={filter.text}
-          onChange={(e) => set({ text: e.target.value })}
-          onKeyDown={(e) => {
-            if (e.key === 'Enter') e.currentTarget.blur()
-          }}
-          placeholder="cà phê yên tĩnh, quận 3"
-          enterKeyHint="search"
-          autoComplete="off"
-          maxLength={80}
-          className="h-12 w-full rounded-control border-2 border-line-strong bg-surface pr-12 pl-10 placeholder:text-ink-soft [&::-webkit-search-cancel-button]:hidden"
-        />
-        {filter.text ? (
+    <div data-wide className="lg:grid lg:grid-cols-[minmax(0,26rem)_minmax(0,1fr)] lg:gap-8">
+      <div className="space-y-4">
+        <div className="flex items-center justify-between gap-2">
+          <h1 className="whitespace-nowrap text-h1 font-bold">Khám phá</h1>
+          <Button
+            variant="secondary"
+            className="whitespace-nowrap lg:hidden"
+            onClick={() => setView(view === 'map' ? 'list' : 'map')}
+          >
+            {view === 'map' ? (
+              <List size={20} aria-hidden="true" className="max-[359px]:hidden" />
+            ) : (
+              <MapIcon size={20} aria-hidden="true" className="max-[359px]:hidden" />
+            )}
+            {view === 'map' ? 'Danh sách' : 'Bản đồ'}
+          </Button>
+        </div>
+        <div className="relative">
+          <Search size={20} aria-hidden="true" className="pointer-events-none absolute top-3.5 left-3 text-ink-soft" />
+          <input
+            type="search"
+            aria-label="Tìm chỗ chơi"
+            value={filter.text}
+            onChange={(e) => set({ text: e.target.value })}
+            onKeyDown={(e) => {
+              if (e.key === 'Enter') e.currentTarget.blur()
+            }}
+            placeholder="cà phê yên tĩnh, quận 3"
+            enterKeyHint="search"
+            autoComplete="off"
+            maxLength={80}
+            className="h-12 w-full rounded-control border-2 border-line-strong bg-surface pr-12 pl-10 placeholder:text-ink-soft [&::-webkit-search-cancel-button]:hidden"
+          />
+          {filter.text ? (
+            <button
+              type="button"
+              aria-label="Xoá chữ đang tìm"
+              onClick={() => set({ text: '' })}
+              className="press absolute top-0 right-0 flex size-12 items-center justify-center"
+            >
+              <X size={20} aria-hidden="true" />
+            </button>
+          ) : null}
+        </div>
+        <div className="grid grid-cols-2 gap-2">
+          <Button variant="secondary" onClick={() => setFiltering(true)}>
+            <SlidersHorizontal size={20} aria-hidden="true" />
+            Lọc{countFilters(filter) > 0 ? ` (${countFilters(filter)})` : ''}
+          </Button>
           <button
             type="button"
-            aria-label="Xoá chữ đang tìm"
-            onClick={() => set({ text: '' })}
-            className="press absolute top-0 right-0 flex size-12 items-center justify-center"
+            aria-pressed={onlyWish}
+            onClick={() => set({ mine: onlyWish ? 'all' : 'wish' })}
+            className={`press flex min-h-12 items-center justify-center gap-2 rounded-control border-2 px-4 font-semibold ${
+              onlyWish ? 'border-ink bg-ink text-bg' : 'border-line-strong bg-surface'
+            }`}
           >
-            <X size={20} aria-hidden="true" />
+            <Heart size={20} aria-hidden="true" />
+            Muốn đi{wishlist.length > 0 ? ` (${wishlist.length})` : ''}
           </button>
+        </div>
+        {chips.length > 0 ? (
+          <ul aria-label="Đang lọc theo" className="flex flex-wrap gap-2">
+            {chips.map(({ key, label, off }) => (
+              <li key={key}>
+                <button
+                  type="button"
+                  aria-label={`Bỏ lọc ${label}`}
+                  onClick={() => set(off)}
+                  className="press flex min-h-12 items-center gap-2 rounded-full border-2 border-ink bg-ink px-4 font-semibold text-bg"
+                >
+                  {label}
+                  <X size={20} aria-hidden="true" />
+                </button>
+              </li>
+            ))}
+          </ul>
+        ) : null}
+        {items.length > 0 ? (
+          <>
+            <div className="flex items-center justify-between gap-4">
+              <p role="status" className="text-ink-soft tabular-nums">
+                {items.length} chỗ
+                {view === 'map' && !wide
+                  ? ''
+                  : settled.text.trim()
+                    ? ', khớp nhất trước'
+                    : home
+                      ? ', gần nhất trước'
+                      : ', gần trung tâm trước'}
+              </p>
+              <Link
+                to="/them-cho"
+                className="press inline-flex min-h-12 shrink-0 items-center gap-1 font-semibold text-brand-deep"
+              >
+                <Plus size={20} aria-hidden="true" />
+                Thêm chỗ
+              </Link>
+            </div>
+            {view === 'map' && !wide ? (
+              map
+            ) : (
+              <>
+                <ul className="space-y-3">
+                  {items.slice(0, limit).map((item) => (
+                    <li key={item.place.id} data-row={item.place.id} className="lazy-row">
+                      <PlaceCard item={item} now={now} showKm={home !== null} />
+                    </li>
+                  ))}
+                </ul>
+                {items.length > limit ? (
+                  <Button ref={(el) => whenNear(el, more)} variant="secondary" className="w-full" onClick={more}>
+                    Xem thêm
+                  </Button>
+                ) : null}
+              </>
+            )}
+          </>
+        ) : (
+          <Nothing filter={settled} />
+        )}
+        {filtering ? (
+          <FilterSheet count={items.length} hasHome={home !== null} onClose={() => setFiltering(false)} />
         ) : null}
       </div>
-      <div className="grid grid-cols-2 gap-2">
-        <Button variant="secondary" onClick={() => setFiltering(true)}>
-          <SlidersHorizontal size={20} aria-hidden="true" />
-          Lọc{countFilters(filter) > 0 ? ` (${countFilters(filter)})` : ''}
-        </Button>
-        <button
-          type="button"
-          aria-pressed={onlyWish}
-          onClick={() => set({ mine: onlyWish ? 'all' : 'wish' })}
-          className={`press flex min-h-12 items-center justify-center gap-2 rounded-control border-2 px-4 font-semibold ${
-            onlyWish ? 'border-ink bg-ink text-bg' : 'border-line-strong bg-surface'
-          }`}
-        >
-          <Heart size={20} aria-hidden="true" />
-          Muốn đi{wishlist.length > 0 ? ` (${wishlist.length})` : ''}
-        </button>
-      </div>
-      {chips.length > 0 ? (
-        <ul aria-label="Đang lọc theo" className="flex flex-wrap gap-2">
-          {chips.map(({ key, label, off }) => (
-            <li key={key}>
-              <button
-                type="button"
-                aria-label={`Bỏ lọc ${label}`}
-                onClick={() => set(off)}
-                className="press flex min-h-12 items-center gap-2 rounded-full border-2 border-ink bg-ink px-4 font-semibold text-bg"
-              >
-                {label}
-                <X size={20} aria-hidden="true" />
-              </button>
-            </li>
-          ))}
-        </ul>
-      ) : null}
-      {items.length > 0 ? (
-        <>
-          <div className="flex items-center justify-between gap-4">
-            <p role="status" className="text-ink-soft tabular-nums">
-              {items.length} chỗ
-              {view === 'map'
-                ? ''
-                : settled.text.trim()
-                  ? ', khớp nhất trước'
-                  : home
-                    ? ', gần nhất trước'
-                    : ', gần trung tâm trước'}
-            </p>
-            <Link
-              to="/them-cho"
-              className="press inline-flex min-h-12 shrink-0 items-center gap-1 font-semibold text-brand-deep"
-            >
-              <Plus size={20} aria-hidden="true" />
-              Thêm chỗ
-            </Link>
-          </div>
-          {view === 'map' ? (
-            <>
-              {online ? null : <p>Mất mạng thì bản đồ chỉ có những phần đã xem. Danh sách thì vẫn đủ.</p>}
-              <Suspense fallback={<div className="skeleton-delay h-[62dvh] min-h-80 rounded-card bg-line" />}>
-                <PlacesMap
-                  items={items}
-                  center={home ?? HCM_CENTER}
-                  sig={JSON.stringify(settled)}
-                  filtered={settled.text.trim() !== '' || countFilters(settled) > 0}
-                  now={now}
-                  showKm={home !== null}
-                />
-              </Suspense>
-              <p className="text-ink-soft">Vị trí là ước chừng. Muốn tới đúng chỗ thì mở nó ra rồi bấm Chỉ đường.</p>
-            </>
-          ) : (
-            <>
-              <ul className="space-y-3">
-                {items.slice(0, limit).map((item) => (
-                  <li key={item.place.id} data-row={item.place.id} className="lazy-row">
-                    <PlaceCard item={item} now={now} showKm={home !== null} />
-                  </li>
-                ))}
-              </ul>
-              {items.length > limit ? (
-                <Button ref={(el) => whenNear(el, more)} variant="secondary" className="w-full" onClick={more}>
-                  Xem thêm
-                </Button>
-              ) : null}
-            </>
-          )}
-        </>
-      ) : (
-        <Nothing filter={settled} />
-      )}
-      {filtering ? (
-        <FilterSheet count={items.length} hasHome={home !== null} onClose={() => setFiltering(false)} />
-      ) : null}
+      {wide && items.length > 0 ? <div className="sticky top-6 space-y-2 self-start">{map}</div> : null}
     </div>
   )
 }

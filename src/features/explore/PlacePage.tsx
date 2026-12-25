@@ -18,6 +18,7 @@ import {
 import { type ReactNode, useState } from 'react'
 import { useNavigate, useParams } from 'react-router-dom'
 import { useNow } from '../../lib/clock'
+import { isPhone } from '../../lib/device'
 import { HCM_CENTER, rideMinutes, roadKm } from '../../lib/geo'
 import { directionsUrl } from '../../lib/gmaps'
 import { fmtCost, fmtDayPast, fmtDuration, fmtKm, fmtMinutes } from '../../lib/time'
@@ -73,7 +74,7 @@ export default function PlacePage() {
     .reverse()
     .find((v) => v.placeId === id)
   const isHidden = data.hidden.includes(id)
-  const route = directionsUrl([p])
+  const route = directionsUrl([p], isPhone(navigator))
   const over = p.closed !== null || (event !== null && open.tone === 'danger')
 
   if (isHidden) {

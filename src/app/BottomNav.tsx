@@ -5,16 +5,16 @@ export function BottomNav() {
   return (
     <nav
       aria-label="Điều hướng chính"
-      className="fixed inset-x-0 bottom-0 z-20 border-t border-line bg-surface pb-safe"
+      className="fixed inset-x-0 bottom-0 z-20 border-t border-line bg-surface pb-safe lg:inset-y-0 lg:right-auto lg:w-56 lg:border-t-0 lg:border-r lg:pt-6"
     >
-      <ul className="mx-auto flex h-nav max-w-app">
+      <ul className="mx-auto flex h-nav max-w-app lg:h-auto lg:flex-col lg:gap-1 lg:px-3">
         {TABS.map(({ path, label, icon: Icon }) => (
           <li key={path} className="flex-auto">
             <NavLink
               to={path}
               end={path === '/'}
               className={({ isActive }) =>
-                `press flex h-full flex-col items-center justify-center gap-1 text-caption ${
+                `press flex h-full flex-col items-center justify-center gap-1 text-nav lg:min-h-12 lg:flex-row lg:justify-start lg:gap-3 lg:px-2 ${
                   isActive ? 'font-bold text-brand-deep' : 'font-medium text-ink-soft'
                 }`
               }

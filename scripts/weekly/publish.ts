@@ -1,18 +1,18 @@
 // Đẩy lượt tuần lên link thật: node scripts/weekly/publish.ts ["Tên model đang chạy"]
 //   Chỉ commit file dữ liệu. Chờ CI, CI đỏ hai lần thì tự đảo ngược commit đó. Xanh thì thử link thật.
 import { spawnSync } from 'node:child_process'
-import { existsSync, readFileSync } from 'node:fs'
+import { readdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { setTimeout as sleep } from 'node:timers/promises'
 import { ROOT } from '../data/load.ts'
 import type { Patch } from '../data/patch.ts'
-import { summary, vnDate } from './rules.ts'
+import { summary, vnDate, weeklyFiles } from './rules.ts'
 
 const DATA = ['data/patches', 'data/BAO-CAO.md', 'public/data']
 const CI_TRIES = 60
 const today = vnDate(Date.now())
 const author = process.argv[2] ?? 'Claude'
-const patchPath = join(ROOT, `data/patches/${today}-zz-tuan.json`)
+const newest = weeklyFiles(readdirSync(join(ROOT, 'data/patches')), today).at(-1)
 
 function stop(why: string): never {
   console.error(why)
@@ -50,7 +50,9 @@ async function ci(sha: string): Promise<{ id: string; result: string } | null> {
   return null
 }
 
-if (!existsSync(patchPath)) stop('Chưa có lượt nào của hôm nay. Chạy apply.ts trước.')
+if (!newest) stop('Chưa có lượt nào của hôm nay. Chạy apply.ts trước.')
+if (!sh('git', 'status', '--porcelain', '--', `data/patches/${newest}`))
+  stop('Lượt mới nhất của hôm nay đã đẩy rồi. Chạy apply.ts trước.')
 if (sh('git', 'branch', '--show-current') !== 'main')
   stop('Đang không ở nhánh main, dừng để khỏi đụng việc của người khác.')
 const others = sh('git', 'status', '--porcelain', '-uall')
@@ -61,7 +63,7 @@ sh('git', 'fetch', '-q', 'origin', 'main')
 if (sh('git', 'rev-parse', 'HEAD') !== sh('git', 'rev-parse', 'origin/main'))
   stop('Máy và GitHub đang lệch nhau, dừng lại.')
 
-const patch: Patch = JSON.parse(readFileSync(patchPath, 'utf8'))
+const patch: Patch = JSON.parse(readFileSync(join(ROOT, 'data/patches', newest), 'utf8'))
 sh('git', 'add', ...DATA)
 const clean = spawnSync('npm', ['run', '-s', 'check:privacy'], { cwd: ROOT, encoding: 'utf8' })
 if (clean.status !== 0) {

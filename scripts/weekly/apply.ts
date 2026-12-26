@@ -1,25 +1,28 @@
 // Đưa file vá của lượt tuần vào dữ liệu: node scripts/weekly/apply.ts [file]   mặc định .work/weekly/va.json
 //   Qua hết mọi cổng thì để lại file trong data/patches/ và dữ liệu đã dựng. Hỏng cổng nào thì trả lại y như cũ.
 import { spawnSync } from 'node:child_process'
-import { existsSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
+import { readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import type { Boundaries } from '../data/areas.ts'
 import { checkCatalog } from '../data/check.ts'
 import { open } from '../data/links.ts'
 import { loadCatalog, ROOT, readJson } from '../data/load.ts'
 import { applyPatch, type Patch } from '../data/patch.ts'
-import { checkWeekly, linksIn, summary, vnDate } from './rules.ts'
+import { checkWeekly, linksIn, nextWeeklyFile, summary, vnDate } from './rules.ts'
 
 const today = vnDate(Date.now())
 const draft = process.argv[2] ?? '.work/weekly/va.json'
-const target = join(ROOT, `data/patches/${today}-zz-tuan.json`)
 
 function stop(why: string, list: string[] = []): never {
   console.error([why, ...list.map((x) => `- ${x}`)].join('\n'))
   process.exit(1)
 }
 
-if (existsSync(target)) stop('Hôm nay đã có một lượt rồi.')
+const git = spawnSync('git', ['status', '--porcelain', '--', 'data', 'public/data'], { cwd: ROOT, encoding: 'utf8' })
+if (git.status !== 0 || git.stdout.trim()) stop('Dữ liệu đang có thay đổi chưa đẩy, xử lý xong lượt đó đã.')
+const name = nextWeeklyFile(readdirSync(join(ROOT, 'data/patches')), today)
+if (!name) stop('Hôm nay chạy quá nhiều lượt rồi.')
+const target = join(ROOT, 'data/patches', name)
 const patch: Patch = JSON.parse(readFileSync(join(ROOT, draft), 'utf8'))
 const before = loadCatalog()
 const after = applyPatch(before, patch)

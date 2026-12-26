@@ -2,7 +2,17 @@ import { describe, expect, test } from 'vitest'
 import { makePlace } from '../../src/engine/testkit.ts'
 import type { PlaceEvent } from '../../src/types.ts'
 import { applyPatch, type Catalog, type Patch } from '../data/patch.ts'
-import { checkWeekly, linksIn, pickEvents, pickReview, summary, vnDate, weekends } from './rules.ts'
+import {
+  checkWeekly,
+  linksIn,
+  nextWeeklyFile,
+  pickEvents,
+  pickReview,
+  summary,
+  vnDate,
+  weekends,
+  weeklyFiles,
+} from './rules.ts'
 
 const TODAY = '2027-01-07'
 const says = (host: string, date = '2026-12') => ({ url: `https://${host}/bai`, date, says: 'còn mở' })
@@ -40,6 +50,29 @@ test('soát chỗ lâu nhất trước, cùng ngày thì quán xá trước, b�
     makePlace('dong', { cat: 'cafe', checkedAt: null, closed: at }),
   ])
   expect(got.map((p) => p.id)).toEqual(['bao-tang', 'quan', 'cong-vien'])
+})
+
+test('cùng ngày soát thì chỗ chưa qua lượt tuần nào lên trước, khác ngày thì vẫn theo ngày', () => {
+  const at = '2026-12-26'
+  const places = [
+    makePlace('quan-roi', { cat: 'cafe', checkedAt: at }),
+    makePlace('vuon-chua', { cat: 'nature', checkedAt: at }),
+    makePlace('quan-cu-roi', { cat: 'cafe', checkedAt: '2026-12-01' }),
+  ]
+  const got = pickReview(places, new Set(['quan-roi', 'quan-cu-roi']))
+  expect(got.map((p) => p.id)).toEqual(['quan-cu-roi', 'vuon-chua', 'quan-roi'])
+})
+
+test('chạy nhiều lượt một ngày thì file sau xếp sau file trước', () => {
+  const day = '2026-12-26'
+  const files = [`${day}-z-quyet-dinh.json`, '2026-12-19-zz-tuan.json']
+  for (let i = 0; i < 9; i++) files.push(nextWeeklyFile(files, day) ?? 'hết')
+  const made = files.slice(2)
+  expect(made.slice(0, 2)).toEqual([`${day}-zz-tuan.json`, `${day}-zz-tuan2.json`])
+  expect([...made].sort()).toEqual(made)
+  expect(weeklyFiles(files, day)).toEqual(made)
+  expect(weeklyFiles(files)[0]).toBe('2026-12-19-zz-tuan.json')
+  expect(nextWeeklyFile(files, day)).toBeNull()
 })
 
 test('sự kiện cần coi lại: sắp tới hoặc chưa chắc ngày', () => {

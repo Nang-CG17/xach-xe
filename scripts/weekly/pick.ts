@@ -1,13 +1,19 @@
 // Chọn việc cho lượt tuần này: node scripts/weekly/pick.ts
 //   Ghi .work/weekly/viec.json: hai cuối tuần tới, sự kiện cần coi lại, 30 chỗ cần soát kèm tình trạng link nguồn.
-import { mkdirSync, writeFileSync } from 'node:fs'
+import { mkdirSync, readdirSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { mentions, open } from '../data/links.ts'
-import { loadCatalog, ROOT } from '../data/load.ts'
-import { LIMITS, pickEvents, pickReview, vnDate, weekends } from './rules.ts'
+import { loadCatalog, ROOT, readJson } from '../data/load.ts'
+import type { Patch } from '../data/patch.ts'
+import { LIMITS, pickEvents, pickReview, vnDate, weekends, weeklyFiles } from './rules.ts'
 
 const today = vnDate(Date.now())
 const { places, events, destinations } = loadCatalog()
+const done = new Set(
+  weeklyFiles(readdirSync(join(ROOT, 'data/patches'))).flatMap((f) =>
+    Object.keys(readJson<Patch>(`data/patches/${f}`).places ?? {}),
+  ),
+)
 
 async function sourceOf({ src, name }: { src?: string | null; name: string }): Promise<string> {
   if (!src) return 'chưa có'
@@ -16,7 +22,7 @@ async function sourceOf({ src, name }: { src?: string | null; name: string }): P
 }
 
 const review = await Promise.all(
-  pickReview(places).map(async (p) => {
+  pickReview(places, done).map(async (p) => {
     const { id, name, cat, area, address, hours, open: openHours, closedDays, cost, tips, src, srcDate, checkedAt } = p
     const now = {
       id,

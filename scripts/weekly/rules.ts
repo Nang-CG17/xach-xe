@@ -35,10 +35,28 @@ export function weekends(today: string): [string, string][] {
   ]
 }
 
-/** Những chỗ lâu chưa soát nhất. Cùng ngày soát thì cơ sở kinh doanh trước, rồi tới chỗ có nguồn cũ hơn. */
-export function pickReview(places: Place[], n = REVIEW): Place[] {
+const WEEKLY = /-zz-tuan\d*\.json$/
+const MAX_A_DAY = 9
+
+/** Tên file vá của các lượt tuần, cũ trước mới sau. Có `day` thì chỉ lấy ngày đó. */
+export const weeklyFiles = (files: string[], day = ''): string[] =>
+  files.filter((f) => WEEKLY.test(f) && f.startsWith(day)).sort()
+
+/** Tên file cho lượt tiếp theo trong ngày: zz-tuan, zz-tuan2, ... để xếp sau lượt trước. null là hôm đó chạy quá nhiều. */
+export function nextWeeklyFile(files: string[], day: string): string | null {
+  const n = weeklyFiles(files, day).length + 1
+  return n > MAX_A_DAY ? null : `${day}-zz-tuan${n === 1 ? '' : n}.json`
+}
+
+/**
+ * Những chỗ lâu chưa soát nhất. Cùng ngày soát thì chỗ chưa qua lượt tuần nào (`done`) trước, rồi cơ sở kinh doanh,
+ * rồi chỗ có nguồn cũ hơn. Cả kho được soát cùng một ngày lúc dựng, thiếu `done` thì lượt sau soát lại y lượt trước.
+ */
+export function pickReview(places: Place[], done: ReadonlySet<string> = new Set(), n = REVIEW): Place[] {
   const rank = (p: Place) =>
-    [p.checkedAt ?? '0', BUSINESS.includes(p.cat) ? '0' : '1', p.srcDate ?? '0', p.id].join('|')
+    [p.checkedAt ?? '0', done.has(p.id) ? '1' : '0', BUSINESS.includes(p.cat) ? '0' : '1', p.srcDate ?? '0', p.id].join(
+      '|',
+    )
   return places
     .filter((p) => p.closed === null)
     .sort((a, b) => (rank(a) < rank(b) ? -1 : 1))

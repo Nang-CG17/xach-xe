@@ -283,6 +283,7 @@ Cách ghi: `[x]` xong và đã kiểm tra, `[~]` đang làm, `[ ]` chưa làm.
 - Lượt đầu: soát 29 chỗ (2 chỗ có sửa: giá phố Nhật, giờ Hội quán Vàm Cỏ), 9 sự kiện coi lại (3 có sửa), 5 sự kiện mới, 6 dòng tin, không chỗ nào đóng cửa. Lên link thật lúc CI xanh, bài thử link thật đạt 50 mục.
 - Tự mở lại 5 nguồn soát chỗ và nguồn của mọi sự kiện mới hay có đổi. Bỏ 1 thay đổi ngày không đọc được nguồn (Lễ hội Tết Việt), bỏ 1 khung giờ không có trong bài (Hò Dô), sửa ngày cuối của 2 buổi đếm ngược.
 - Các cổng đã chặn thật: thiếu giờ, khu vực không có ranh giới, thư mục có việc dở. Đường lùi thử trong một kho giả với CI luôn đỏ: chạy lại một lần rồi tự đảo ngược, dữ liệu về y như cũ.
+- **Sửa sau khi có lịch:** cả kho cùng một ngày soát nên lượt sau sẽ chọn lại 27 trên 30 chỗ vừa soát; giờ chỗ chưa qua lượt tuần nào lên trước. Một ngày chạy được nhiều lượt (`zz-tuan2.json`...), lượt trước chưa đẩy thì không nhận lượt mới.
 - **Chưa rõ, tuần sau coi tiếp:** quán cơm Ba Tâm (một trang ghi đã đóng), giờ cơm gà Phước Thành (trang của quán ghi chỉ bán tới trưa, ba trang khác ghi tới tối), ngày Lễ hội Tết Việt.
 - **Lịch thứ 5 lúc 20:00:** lần gọi đầu bị bộ kiểm tra của chế độ tự động từ chối; chủ dự án đồng ý rồi gọi lại thì được. App tự lệch vài phút (khoảng 20:03). Chỉ chạy khi app Claude mở và máy thức, trễ quá 7 ngày thì bỏ lượt. Thư mục có việc dở thì lượt đó dừng, nên đừng để thay đổi chưa commit qua tối thứ 5. Chạy tay vẫn theo `scripts/weekly/HUONG-DAN.md`.
 

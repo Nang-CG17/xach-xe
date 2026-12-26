@@ -277,9 +277,9 @@ Cách ghi: `[x]` xong và đã kiểm tra, `[~]` đang làm, `[ ]` chưa làm.
 - [x] 8.2 `scripts/weekly/apply.ts`: nhận file vá, chạy mọi kiểm tra, dựng lại dữ liệu, hỏng thì trả lại như cũ; `publish.ts`: đẩy, chờ CI, CI đỏ hai lần thì tự đảo ngược, xanh thì thử link thật
 - [x] 8.3 `scripts/weekly/HUONG-DAN.md`: hướng dẫn tự chứa cho lượt chạy hằng tuần
 - [x] 8.4 Chạy tay một vòng thật theo đúng hướng dẫn, ghi kết quả (commit `98c14b2`)
-- [x] 8.5 Lịch thứ 5 lúc 20:00: tác vụ `xach-xe-cap-nhat-tuan`, tạo ngày 26/12/2026 sau khi chủ dự án đồng ý. Chưa tự chạy lần nào, lượt đầu là 31/12/2026
+- [x] 8.5 Lịch thứ 5 lúc 20:00: tác vụ `xach-xe-cap-nhat-tuan`, tạo ngày 26/12/2026 sau khi chủ dự án đồng ý. Bấm chạy thử cùng ngày: chạy trọn không cần ai bấm duyệt, 9 sự kiện mới, soát 29 chỗ, link thật đạt 50 mục (commit `188d5d1`). Chưa thấy tự nổ theo giờ, lượt đầu là 31/12/2026
 
-**Cổng giai đoạn 8 (26/12/2026): vòng chạy tay qua, đã có lịch, chưa thấy lịch tự chạy.**
+**Cổng giai đoạn 8 (26/12/2026): vòng chạy tay qua, lịch bấm chạy thử qua, chưa thấy tự nổ theo giờ.**
 - Lượt đầu: soát 29 chỗ (2 chỗ có sửa: giá phố Nhật, giờ Hội quán Vàm Cỏ), 9 sự kiện coi lại (3 có sửa), 5 sự kiện mới, 6 dòng tin, không chỗ nào đóng cửa. Lên link thật lúc CI xanh, bài thử link thật đạt 50 mục.
 - Tự mở lại 5 nguồn soát chỗ và nguồn của mọi sự kiện mới hay có đổi. Bỏ 1 thay đổi ngày không đọc được nguồn (Lễ hội Tết Việt), bỏ 1 khung giờ không có trong bài (Hò Dô), sửa ngày cuối của 2 buổi đếm ngược.
 - Các cổng đã chặn thật: thiếu giờ, khu vực không có ranh giới, thư mục có việc dở. Đường lùi thử trong một kho giả với CI luôn đỏ: chạy lại một lần rồi tự đảo ngược, dữ liệu về y như cũ.

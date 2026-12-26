@@ -1,0 +1,806 @@
+{
+ "date": "2026-12-26",
+ "note": "Lượt tuần",
+ "places": {
+  "quan-com-thanh-ha-tan-lap": {
+   "_open": "Nguồn đang dùng (12/2025) vẫn ghi quốc lộ 62, xã Tân Lập, 9:00-21:00, món 20-70k. Nhưng một bài 30/09/2026 ghi quán cơm Thanh Hà ở xã Nhơn Hòa Lập, tức có thể là Tân Lập của huyện Tân Thạnh cũ chứ không phải Tân Lập của Mộc Hóa, bán cả ngày, khoảng 150k một món. Chưa rõ là một quán hay hai quán trùng tên, nên giữ nguyên."
+  },
+  "vuon-nho-ba-moi": {},
+  "hai-san-mai-trinh-la-gi": {
+   "_open": "Không có nguồn nào trong 12 tháng. Giờ 7:00-23:30 chỉ có một bài tháng 3/2025 ghi, không có trang chính chủ đọc được."
+  },
+  "acoustic-bar": {},
+  "banh-canh-long-huong": {
+   "_open": "Giờ lệch nhau: VnExpress (07/2025) ghi 6:00-20:00, ghienvungtau (01/2026) và Wanderlog ghi 5:30-20:30. Không có nguồn chính chủ nên giữ khung hẹp hơn đang ghi."
+  },
+  "bopbi-house-lam-gom": {},
+  "diy-house-workshop": {},
+  "hai-san-bien-nho-2": {
+   "_open": "Giờ mở lệch nhau: chothuenha.com.vn ghi 9:00-22:30, mytour ghi 10:00-22:30, dữ liệu đang ghi 9:30 mà không trang nào đọc được ghi đúng vậy. Giờ đóng 22:30 thì khớp. Không có nguồn chính chủ."
+  },
+  "hu-tieu-sa-dec": {},
+  "khu-am-thuc-lang-bot-sa-dec": {
+   "_open": "Giờ mỗi nơi ghi một kiểu: VnExpress (01/2026) 9-19h, cổng du lịch Đồng Tháp (không ghi ngày) 8-17h, Gody (2024) 10-22h. Địa chỉ cũng lệch: cổng tỉnh ghi Cầu Ngã Bát, xã Tân Dương; Gody ghi 91 ĐT848, phường 2. Giữ nguyên, nên gọi quán hỏi lại."
+  },
+  "bistro-song-vie": {
+   "hours": "06:30-22:00",
+   "open": [
+    6.5,
+    22
+   ],
+   "closedDays": [],
+   "src": "https://www.villasong.com/dining",
+   "srcDate": "2026-10",
+   "_evidence": [
+    {
+     "url": "https://www.villasong.com/dining",
+     "date": "2026-10",
+     "says": "Trang của khách sạn Villa Sông, nơi có nhà hàng: Sông Vie phục vụ cả ngày từ 6:30 tới 22:00, địa chỉ 197/2 Nguyễn Văn Hưởng. Trang không ghi ngày cập nhật; tháng 10/2026 suy từ thư mục chứa file thực đơn đang dùng."
+    },
+    {
+     "url": "https://wanderlog.com/place/details/1083047",
+     "says": "Trang tổng hợp ghi tới 23:30, thứ 3 tới 23:00; lệch với trang chính chủ nên theo chính chủ."
+    }
+   ]
+  },
+  "bob-rooftop-cao-lanh": {},
+  "cho-con-dao": {},
+  "cho-dem-hanh-thong-tay": {
+   "_open": "Giờ bắt đầu chợ đêm chưa chốt được: trang Hello của TP.HCM (11/2026) ghi từ khoảng 17h tới khuya, bài 03/2025 ghi 18-23h. Không có thông báo của ban quản lý chợ nên giữ nguyên."
+  },
+  "chung-cu-42-nguyen-hue": {},
+  "leo-nui-chua-chan": {},
+  "saigon-paddle-station-thanh-da": {
+   "_open": "Giờ lệch: Decathlon (02/2026) ghi 6:00-18:30 nghỉ thứ 2, LUG (08/2026) ghi 7:00-19:00 và không nói ngày nghỉ. Không mở được trang chính chủ nên giữ nguyên. Giá 160k một giờ thì hai nơi khớp nhau."
+  },
+  "trai-ran-dong-tam": {
+   "address": "Ấp Tân Thuận B, xã Kim Sơn, Đồng Tháp (xã Bình Đức, huyện Châu Thành, Tiền Giang cũ), cách Mỹ Tho khoảng 8 km",
+   "hours": "08:00-17:00 (cuối tuần, lễ Tết 07:30-17:30)",
+   "open": [
+    8,
+    17
+   ],
+   "closedDays": [],
+   "src": "https://trairandongtam.vn/",
+   "srcDate": "2026-12",
+   "_evidence": [
+    {
+     "url": "https://trairandongtam.vn/",
+     "date": "2026-12-25",
+     "says": "Trang chính chủ: ngày thường 8:00-17:00, thứ 7, Chủ nhật và lễ Tết 7:30-17:30; ở ấp Tân Thuận B, xã Kim Sơn, Đồng Tháp. Ngày là ngày của tin mới nhất trên trang."
+    },
+    {
+     "url": "https://trairandongtam.vn/bang-gia-dich-vu/",
+     "says": "Ghi cùng khung giờ; không niêm yết giá vé, bảo khách gọi hỏi."
+    }
+   ],
+   "_open": "Giá vé chưa chốt được, giữ 70k: trang chính chủ không ghi giá; VietNamNet (01/2025) ghi 70k/40k, bài 09/2026 dẫn cổng du lịch tỉnh 40-60k, bài 06/2026 nêu 30k, 60k và 80k tuỳ nguồn."
+  },
+  "aeon-mall-tan-phu-celadon": {},
+  "an-vat-ho-con-rua": {
+   "_open": "Khu ăn vặt vẫn được nhắc là đang có (bài 11/03/2026), nhưng không trang nào mở được ghi giờ bán hay giá. Khung 17-23h đang ghi chưa có nguồn xác nhận, giữ nguyên."
+  },
+  "bun-nuoc-leo-cay-nhan": {},
+  "ca-phe-vot-ba-lu": {},
+  "che-hien-khanh": {
+   "_open": "Quán còn bán, địa chỉ đúng, có nghỉ trưa. Giờ đóng buổi tối các nơi nói khác nhau (21:00, 21:30, 22:00), chưa thấy nguồn chính chủ nên giữ 22:00. Nguồn đang ghi chỉ nêu ca sáng 09:00-12:30 và giá 20-35k."
+  },
+  "cho-hai-san-hang-duong": {
+   "_open": "Chợ còn hoạt động (báo tháng 4/2026). Giờ 05:00-18:00 chỉ có trang du lịch năm 2025 ghi, kết quả tìm kiếm có nơi ghi tới 21:00, không có nguồn chính chủ nên giữ nguyên. Chưa xác nhận được giá phà Bình Khánh năm 2026."
+  },
+  "xe-dap-cong-cong-tngo": {
+   "tips": "Tải app TNGo rồi quét mã ở trạm, trả đúng trạm. Xe thường khoảng 5k/30 phút, xe điện khoảng 20k/30 phút. Có trạm từng bị rút hết xe, nên mở app xem trạm còn xe rồi hẵng tới. Sáng Chủ nhật đường vắng, đạp dễ chịu.",
+   "src": "https://news.tuoitre.vn/ho-chi-minh-city-launches-public-e-bike-service-with-free-trial-rides-103260315095350025.htm",
+   "srcDate": "2026-03",
+   "_evidence": [
+    {
+     "url": "https://znews.vn/xe-dap-cong-cong-tphcm-e-am-post1629861.html",
+     "date": "2026-02-27",
+     "says": "Xe đạp công cộng ở TP.HCM vắng khách, có trạm bị rút hết xe và tạm ngưng; đơn vị vận hành nói chỉ là tạm thời và sẽ thêm xe điện. Bài không gọi tên TNGo mà nêu công ty vận hành Trí Nam."
+    },
+    {
+     "url": "https://news.tuoitre.vn/ho-chi-minh-city-launches-public-e-bike-service-with-free-trial-rides-103260315095350025.htm",
+     "date": "2026-03",
+     "says": "Xe đạp điện công cộng chạy từ 15/3/2026, đăng ký qua app TNGo-HCM; giá dự kiến sau dùng thử 10k/15 phút, 20k/30 phút, 35k/60 phút; khu trung tâm có 52 trạm."
+    },
+    {
+     "url": "https://e.vnexpress.net/news/news/traffic/hcmc-public-bicycles-popularity-ebbs-operator-to-offer-electric-option-4963492.html",
+     "date": "2025-11-15",
+     "says": "Xe đạp thường giá 5k cho 30 phút, mở khoá bằng app."
+    }
+   ]
+  },
+  "banh-mi-huynh-hoa": {},
+  "ben-ninh-kieu": {
+   "tips": "Tối thứ 7 và Chủ nhật, đường Hai Bà Trưng sát bến thành phố đi bộ, khoảng 18:30-22:00, có ca nhạc và đông người: gửi xe ở bãi có bảng giá rồi đi bộ vào. Hôm triều cường lên cao công viên có thể ngập.",
+   "_evidence": [
+    {
+     "url": "https://vnexpress.net/can-tho-mo-lai-pho-di-bo-ben-ninh-kieu-4986345.html",
+     "date": "2025-12-15",
+     "says": "Phố đi bộ bến Ninh Kiều mở lại trên đường Hai Bà Trưng, dài khoảng 800 m, 18h30-22h thứ Bảy và Chủ nhật."
+    },
+    {
+     "url": "https://baocantho.com.vn/dinh-vi-van-hoa-co-so-o-do-thi-trung-tam-a211632.html",
+     "date": "2026-08-05",
+     "says": "Phố đi bộ Ninh Kiều vẫn có biểu diễn tối thứ Bảy và Chủ nhật hằng tuần."
+    },
+    {
+     "url": "https://tienphong.vn/ben-ninh-kieu-o-can-tho-lai-ngap-post1875880.tpo",
+     "date": "2026-09-13",
+     "says": "Triều cường vượt báo động III làm công viên bến Ninh Kiều ngập sáng 13/9; không nói đóng cửa."
+    }
+   ]
+  },
+  "boardgame-era-cafe": {},
+  "ca-phe-bet-cong-vien-30-4": {
+   "_open": "Bài 23/04/2026 vẫn tả công viên là chỗ ngồi cà phê bệt, công viên mở cả ngày và miễn phí. Không thấy nguồn trong 12 tháng ghi giờ bán hay giá ly cà phê; khung 6-22h và 25-35k giữ nguyên, chưa xác nhận."
+  }
+ },
+ "events": {
+  "ho-do-2026": {
+   "hours": "Nhạc 18h-23h tối 26/12, khu trải nghiệm từ 8h30",
+   "open": [
+    18,
+    23
+   ],
+   "_evidence": [
+    {
+     "url": "https://thanhnien.vn/tphcm-rut-ngan-1-ngay-lien-hoan-am-nhac-quoc-te-ho-do-2026-185261212104620915.htm",
+     "date": "2026-12-12",
+     "says": "Thành phố rút từ ba ngày còn hai ngày 25-26/12; tối 26/12 diễn 18h-23h ở sân khấu Lê Lợi, hoạt động bên lề 8h30-23h."
+    },
+    {
+     "url": "https://congan.com.vn/van-hoa-giai-tri/tpho-chi-minh-ron-rang-chuoi-hoat-dong-van-hoa-nghe-thuat-don-tet-2027_201601.html",
+     "date": "2026-12-25",
+     "says": "Vẫn ghi 25-26/12 ở Lê Lợi và Nguyễn Huệ."
+    }
+   ]
+  },
+  "countdown-nui-ba-den-2027": {
+   "hours": "Pháo hoa 21h-21h15 tối 31/12",
+   "tips": "Pháo hoa bắn lúc 21h chứ không phải 0h, nhớ tới sớm. Đêm 31/12 rất đông, nên ngủ lại Tây Ninh. Vé cáp treo kèm chùa Hang đang 200 nghìn đến 31/12.",
+   "_evidence": [
+    {
+     "url": "https://tuoitre.vn/don-tet-duong-lich-2027-tay-ninh-ban-phao-hoa-tam-thap-tai-3-dia-diem-100261207163449835.htm",
+     "date": "2026-12-07",
+     "says": "Tỉnh thống nhất bắn pháo hoa ở quảng trường trước nhà ga Bà Đen 21h-21h15 ngày 31/12."
+    },
+    {
+     "url": "https://sunparadiseland.com/SunParadiseLandTayNinh/tin-tuc/du-lich-tay-ninh-tet-duong-lich-2027-goi-y-lich-trinh-1-2-ngay-41016",
+     "date": "2026-12-22",
+     "says": "Lịch trình gợi ý cũng ghi pháo hoa 21h-21h15 trước nhà ga cáp treo."
+    }
+   ]
+  },
+  "le-hoi-song-nuoc-can-tho-2027": {
+   "hours": "Khai mạc 19h ngày 30/12, drone 21h; đếm ngược 20h ngày 31/12, pháo hoa 0h",
+   "_evidence": [
+    {
+     "url": "https://dantri.com.vn/du-lich/can-tho-to-chuc-le-hoi-song-nuoc-dieu-hanh-1000-nguoi-mac-ao-ba-ba-20261224101833698.htm",
+     "date": "2026-12-24",
+     "says": "Khai mạc 19h ngày 30/12 ở cầu đi bộ, bến Ninh Kiều; drone và nhạc nước 21h; đếm ngược đêm 31/12 ở Công viên Sông Hậu, pháo hoa 0h."
+    },
+    {
+     "url": "https://suckhoemoitruong.com.vn/nhieu-hoat-dong-hap-dan-tai-le-hoi-van-hoa-song-nuoc-can-tho-va-chuong-trinh-chao-nam-moi-2027-30693.html",
+     "date": "2026-12-24",
+     "says": "Cùng lịch: 19h khai mạc, 21h drone, 20h ngày 31/12 đếm ngược. Các bài cũ hơn ghi khai mạc 20h."
+    }
+   ]
+  },
+  "cho-giang-sinh-union-square-2026": {
+   "hours": "10:00-21:00",
+   "open": [
+    10,
+    21
+   ],
+   "cost": [
+    0,
+    0
+   ],
+   "_evidence": [
+    {
+     "url": "https://www.discoversaigon.vn/su-kien/christmas-square-2026-union-square",
+     "date": "2026-12-16",
+     "says": "Mở hằng ngày 10:00-21:00 đến 3/1/2027, tầng LL2, vào cửa tự do."
+    },
+    {
+     "url": "https://bnews.vn/giang-sinh-2026-nhung-dia-diem-vui-choi-check-in-tai-tp-ho-chi-minh/466933.html",
+     "date": "2026-12-15",
+     "says": "Cùng ngày 11/12-3/1 và cùng tầng, không nêu giờ."
+    }
+   ]
+  },
+  "countdown-swanbay-dong-nai-2027": {
+   "tips": "Phần hoà nhạc và drone dự kiến khoảng 22h30, pháo hoa ở cuối chương trình. Chưa thấy ban tổ chức nói chỗ gửi xe. Đi phà Cát Lái thì sang sớm, khuya về phà rất đông.",
+   "_evidence": [
+    {
+     "url": "https://thanhnien.vn/tet-duong-lich-2027-dong-nai-ban-phao-hoa-o-khu-do-thi-swanbay-18526122111371795.htm",
+     "date": "2026-12-21",
+     "says": "Hoà nhạc, ánh sáng, drone 22h30-23h30, sau đó tới pháo hoa và kết thúc 0h15."
+    },
+    {
+     "url": "https://nhandan.vn/dong-nai-don-nam-moi-2027-voi-trinh-dien-drone-phao-hoa-post1012308.html",
+     "date": "2026-12-22",
+     "says": "Cả chương trình 17h ngày 31/12 đến 0h15 ngày 1/1."
+    }
+   ]
+  },
+  "le-hoi-tet-viet-nvhtn-2027": {
+   "start": "2027-01-22",
+   "end": "2027-02-03",
+   "sure": false,
+   "src": "https://laodong.vn/van-hoa-giai-tri/tphcm-du-kien-to-chuc-le-hoi-tet-viet-2027-tai-4-dia-diem-1822090.ldo",
+   "_evidence": [
+    {
+     "url": "https://laodong.vn/van-hoa-giai-tri/tphcm-du-kien-to-chuc-le-hoi-tet-viet-2027-tai-4-dia-diem-1822090.ldo",
+     "date": "2026-12-24",
+     "says": "Dự kiến 22/1-3/2/2027 ở bốn điểm, trong đó có Nhà Văn hóa Thanh niên và Công viên Lê Văn Tám."
+    },
+    {
+     "url": "https://cdn.thuvienphapluat.vn/uploads/tvpldatanew/ban-an/ngngoctram/2026-12-09/ke-hoach-677.pdf",
+     "date": "2026-12-07",
+     "says": "Kế hoạch 677 chỉ giao Nhà Văn hóa Thanh niên làm Lễ hội Tết Việt, không ghi ngày."
+    }
+   ]
+  },
+  "hoi-xuan-nui-ba-den-2027": {
+   "start": "2027-02-06",
+   "end": "2027-03-07",
+   "sure": true,
+   "src": "https://tuoitre.vn/tay-ninh-ban-phao-hoa-13-diem-trong-dem-giao-thua-don-tet-dinh-mui-100261214144516884.htm",
+   "tips": "Khai hội có pháo hoa vào tối mùng 4 Tết (9/2). Cuối tuần và quanh rằm cực đông, nên đi ngày thường, xuất phát sớm.",
+   "_evidence": [
+    {
+     "url": "https://tuoitre.vn/tay-ninh-ban-phao-hoa-13-diem-trong-dem-giao-thua-don-tet-dinh-mui-100261214144516884.htm",
+     "date": "2026-12-14",
+     "says": "Kế hoạch UBND tỉnh Tây Ninh ban hành 14/12: hội xuân 6/2-7/3/2027 (mùng 1 đến 30 tháng Giêng), khai mạc đêm mùng 4."
+    },
+    {
+     "url": "https://voh.com.vn/doi-song/tay-ninh-du-kien-ban-phao-hoa-tai-13-diem-trong-dem-giao-thua-tet-dinh-mui-686305.html",
+     "date": "2026-12-14",
+     "says": "Ghi sẽ diễn ra 6/2-7/3/2027, chỉ pháo hoa khai mạc là dự kiến."
+    },
+    {
+     "url": "https://dantri.com.vn/thoi-su/tay-ninh-ban-phao-hoa-tai-13-diem-dem-giao-thua-tet-dinh-mui-20261214160105845.htm",
+     "date": "2026-12-14",
+     "says": "Cùng ngày nhưng dùng chữ dự kiến."
+    }
+   ]
+  }
+ },
+ "destinations": {
+  "ta-dung": {
+   "motoNote": "Đi QL13, QL14 qua Đồng Xoài tới Gia Nghĩa rồi rẽ QL28 khoảng 45 km. Đừng đi ngả Bảo Lộc - Di Linh: QL28 đoạn Phúc Thọ Lâm Hà sạt lún, cấm mọi xe từ 30/10/2026. Đang làm đường tạm, hẹn xong trước 31/12 và dự kiến cho xe máy qua, nhưng chưa có tin đã thông: xem lại trước khi chạy. Đường núi vắng, đổ đầy xăng ở Gia Nghĩa, tránh chạy tối.",
+   "motoSrc": [
+    "https://vov.vn/xa-hoi/lam-dong-quoc-lo-28-sut-lun-nguy-co-dut-gay-cam-phuong-tien-luu-thong-post1345824.vov",
+    "https://baolamdong.vn/lam-dong-du-kien-thong-xe-qua-diem-sat-truot-quoc-lo-28-dip-tet-duong-lich-479458.html",
+    "https://dantri.com.vn/thoi-su/mo-duong-tam-qua-diem-sat-lo-tren-tuyen-noi-da-lat-gia-nghia-20261219200018263.htm"
+   ]
+  }
+ },
+ "addPlaces": [],
+ "addEvents": [
+  {
+   "id": "say-hi-2027",
+   "name": "Đại nhạc hội Say Hi 2027 bên sông Sài Gòn",
+   "start": "2026-12-26",
+   "end": "2026-12-26",
+   "placeId": "cong-vien-bo-song-sai-gon-thu-thiem",
+   "sure": true,
+   "cat": "fun",
+   "tags": [
+    "âm nhạc",
+    "pháo hoa",
+    "miễn phí",
+    "ngoài trời"
+   ],
+   "area": "Thủ Đức",
+   "region": "hcm",
+   "dest": null,
+   "address": "Công viên bờ sông Sài Gòn, phường An Khánh, Thủ Đức",
+   "lat": 10.7704893,
+   "lng": 106.7120747,
+   "desc": "Đêm nhạc lớn ngoài trời bên bờ sông Thủ Thiêm, có pháo hoa lúc 22h30 và 23h.",
+   "hours": "19h-23h tối 26/12",
+   "open": [
+    19,
+    23
+   ],
+   "dur": 3,
+   "cost": [
+    0,
+    0
+   ],
+   "indoor": false,
+   "vibes": [
+    "nao-nhiet",
+    "ngam-canh"
+   ],
+   "who": [
+    "doi",
+    "ban"
+   ],
+   "tips": "Vào cửa miễn phí nên chắc chắn rất đông: tới sớm, gửi xe xa rồi đi bộ, giữ kỹ điện thoại và ví.",
+   "src": "https://tuoitre.vn/ban-phao-hoa-tai-dai-nhac-hoi-say-hi-2027-10026122519211658.htm",
+   "checkedAt": "2026-12-26",
+   "_evidence": [
+    {
+     "url": "https://tuoitre.vn/ban-phao-hoa-tai-dai-nhac-hoi-say-hi-2027-10026122519211658.htm",
+     "date": "2026-12-25",
+     "says": "Diễn 19h-23h ngày 26/12; pháo hoa 6 phút lúc 22h30, thêm 1 phút lúc 23h."
+    },
+    {
+     "url": "https://thanhnien.vn/tphcm-ban-phao-hoa-gan-10-phut-cuoi-tuan-nay-185261225181709244.htm",
+     "date": "2026-12-25",
+     "says": "Cùng giờ diễn và giờ pháo hoa."
+    },
+    {
+     "url": "https://hello.hochiminhcity.gov.vn/en/events/bd22c1a9-3140-435e-8f66-3905369dcc06",
+     "date": "2026-12",
+     "says": "Trang sự kiện của thành phố: vào cửa miễn phí, địa điểm chính là công viên bờ sông Sài Gòn. Giờ kết thúc ghi 23h hoặc 23h30, theo báo mới hơn là 23h."
+    }
+   ]
+  },
+  {
+   "id": "tan-my-dieu-ky-2027",
+   "name": "Tân Mỹ Diệu Kỳ ở Phú Mỹ Hưng",
+   "start": "2026-12-05",
+   "end": "2027-02-05",
+   "sure": true,
+   "cat": "fun",
+   "tags": [
+    "ẩm thực",
+    "làng nghề",
+    "tuyết nhân tạo",
+    "countdown",
+    "miễn phí"
+   ],
+   "area": "Quận 7",
+   "region": "hcm",
+   "dest": null,
+   "address": "Quảng trường Tân Mỹ, Phú Mỹ Hưng, Quận 7",
+   "lat": 10.7305,
+   "lng": 106.7215,
+   "desc": "Quảng trường có gian đồ ăn, làng nghề, trò chơi dân gian và tuyết nhân tạo buổi tối. Chiều 26/12 có thả diều khổng lồ, tối 31/12 có nhạc và đếm ngược.",
+   "hours": "Gian làng nghề 16h-22h tới 31/12, sau đó chưa công bố giờ",
+   "open": null,
+   "dur": 2,
+   "cost": null,
+   "indoor": false,
+   "vibes": [
+    "nao-nhiet",
+    "an-uong",
+    "song-ao"
+   ],
+   "who": [
+    "doi",
+    "ban",
+    "gia-dinh"
+   ],
+   "tips": "Vào cửa miễn phí, làm đồ thủ công khoảng 50-300 nghìn. Hồ Bán Nguyệt và cầu Ánh Sao ở ngay gần, đi chung một buổi được.",
+   "src": "https://www.sggp.org.vn/khai-mac-chuoi-chuong-trinh-tan-my-dieu-ky-post885336.html",
+   "_evidence": [
+    {
+     "url": "https://www.sggp.org.vn/khai-mac-chuoi-chuong-trinh-tan-my-dieu-ky-post885336.html",
+     "date": "2026-12-05",
+     "says": "Từ 5/12/2026 đến 5/2/2027 ở Quảng trường Tân Mỹ, có gian ẩm thực, làng nghề, trò chơi dân gian."
+    },
+    {
+     "url": "https://kenh14.vn/khoi-dong-chuoi-su-kien-tan-my-dieu-ky-diem-hen-van-hoa-le-hoi-kinh-te-tuan-hoan-moi-giua-long-do-thi-215261204174608019.chn",
+     "date": "2026-12-04",
+     "says": "Địa chỉ 7 Tân Phú; đếm ngược 29-31/12, hội hoa xuân 22/1-5/2."
+    },
+    {
+     "url": "https://www.discoversaigon.vn/su-kien/lang-nghe-tan-my-dieu-ky",
+     "date": "2026-12-24",
+     "says": "Gian làng nghề 16h-22h hằng ngày 24-31/12, vé làm đồ 50-300 nghìn, vào quảng trường miễn phí, tối 31/12 có nhạc đếm ngược."
+    }
+   ],
+   "placeId": null,
+   "checkedAt": "2026-12-26"
+  },
+  {
+   "id": "cho-noi-noel-vivocity-2026",
+   "name": "Chợ nổi Noel miền Tây ở SC VivoCity",
+   "start": "2026-11-27",
+   "end": "2027-01-03",
+   "sure": true,
+   "cat": "fun",
+   "tags": [
+    "noel",
+    "chợ nổi",
+    "chụp ảnh",
+    "trong nhà"
+   ],
+   "area": "Quận 7",
+   "region": "hcm",
+   "dest": null,
+   "address": "SC VivoCity, 1058 Nguyễn Văn Linh, Quận 7",
+   "lat": 10.7299,
+   "lng": 106.7034,
+   "desc": "Trung tâm thương mại bày ghe, cây thông và gian hàng kiểu chợ nổi miền Tây. Cuối tuần có góc làm đồ thủ công cho con nít, 1-2/1 có chương trình năm mới.",
+   "hours": "Theo giờ trung tâm, khoảng 10:00-22:00",
+   "open": [
+    10,
+    22
+   ],
+   "dur": 1.5,
+   "cost": [
+    0,
+    0
+   ],
+   "indoor": true,
+   "vibes": [
+    "song-ao",
+    "chill"
+   ],
+   "who": [
+    "doi",
+    "ban",
+    "gia-dinh"
+   ],
+   "tips": "Hợp ngày mưa hoặc trưa nắng. Workshop có thể tính tiền riêng, hỏi tại quầy trước.",
+   "src": "https://scvivocity.com.vn/dia-sc-vivocity-choi-noel-vui-toi-ben/",
+   "_evidence": [
+    {
+     "url": "https://scvivocity.com.vn/dia-sc-vivocity-choi-noel-vui-toi-ben/",
+     "date": null,
+     "says": "Trang của trung tâm, không ghi ngày đăng: chương trình 27/11/2026-3/1/2027, nhạc miền Tây 26-27/12, năm mới 1-2/1."
+    },
+    {
+     "url": "https://www.discoversaigon.vn/su-kien/mekong-christmas-experience-sc-vivocity",
+     "date": "2026-12-16",
+     "says": "Cùng ngày, mở khoảng 10:00-22:00 theo giờ trung tâm, dạo xem miễn phí."
+    }
+   ],
+   "placeId": null,
+   "checkedAt": "2026-12-26"
+  },
+  {
+   "id": "saigon-vintage-market-2026-12",
+   "name": "Sài Gòn Vintage Market ở Saigon Outcast",
+   "start": "2026-12-26",
+   "end": "2026-12-27",
+   "sure": true,
+   "cat": "fun",
+   "tags": [
+    "chợ phiên",
+    "đồ cũ",
+    "thời trang",
+    "miễn phí"
+   ],
+   "area": "Thủ Đức",
+   "region": "hcm",
+   "dest": null,
+   "address": "Saigon Outcast, 182 Nguyễn Văn Hưởng, Thảo Điền, Thủ Đức",
+   "lat": 10.817,
+   "lng": 106.73,
+   "desc": "Phiên chợ đồ vintage cuối năm ở Thảo Điền, hợp đi lục quần áo, phụ kiện cũ rồi ngồi chơi luôn tại chỗ.",
+   "hours": "10:00-21:00",
+   "open": [
+    10,
+    21
+   ],
+   "dur": 2,
+   "cost": [
+    0,
+    0
+   ],
+   "indoor": "mixed",
+   "vibes": [
+    "chill",
+    "song-ao"
+   ],
+   "who": [
+    "solo",
+    "doi",
+    "ban"
+   ],
+   "tips": "Vào cửa miễn phí. Mang ít tiền mặt phòng khi gian hàng không nhận chuyển khoản.",
+   "src": "https://www.discoversaigon.vn/su-kien/sai-gon-vintage-market-saigon-outcast-december-2026",
+   "_evidence": [
+    {
+     "url": "https://www.discoversaigon.vn/su-kien/sai-gon-vintage-market-saigon-outcast-december-2026",
+     "date": "2026-12-16",
+     "says": "26-27/12/2026, 10:00-21:00 cả hai ngày, vào tự do; thông tin lấy từ trang của ban tổ chức."
+    },
+    {
+     "url": "https://www.shenessvietnam.com/p/hen-nhau-truoc-khi-het-nam-dao-cho",
+     "date": "2026-12-21",
+     "says": "Cùng ngày, giờ, chỗ, nhưng dẫn lại trang trên nên không phải nguồn độc lập."
+    }
+   ],
+   "placeId": null,
+   "checkedAt": "2026-12-26"
+  },
+  {
+   "id": "den-noel-nha-tho-duc-ba-2026",
+   "name": "Nhà thờ Đức Bà lên đèn mùa Noel",
+   "start": "2026-12-09",
+   "end": "2027-01-02",
+   "placeId": "nha-tho-duc-ba-sai-gon",
+   "sure": true,
+   "cat": "fun",
+   "tags": [
+    "noel",
+    "đèn trang trí",
+    "chụp ảnh",
+    "miễn phí"
+   ],
+   "area": "Quận 1",
+   "region": "hcm",
+   "dest": null,
+   "address": "Công trường Công xã Paris, Quận 1",
+   "lat": 10.7798,
+   "lng": 106.699,
+   "desc": "Cả nhà thờ viền đèn LED từ tháp chuông tới mái, tối nào cũng sáng, đứng ngoài ngắm và chụp hình là đẹp.",
+   "hours": "18:30-23:45",
+   "open": [
+    18.5,
+    23.75
+   ],
+   "dur": 0.5,
+   "cost": [
+    0,
+    0
+   ],
+   "indoor": false,
+   "vibes": [
+    "lang-man",
+    "song-ao",
+    "ngam-canh"
+   ],
+   "who": [
+    "solo",
+    "doi",
+    "ban",
+    "gia-dinh"
+   ],
+   "tips": "Tối 2/1 là tối cuối. Gửi xe rồi đi bộ, ghé luôn Bưu điện và đường sách bên cạnh.",
+   "src": "https://tuoitre.vn/nha-tho-duc-ba-sai-gon-thap-sang-1-trieu-met-den-led-mo-den-xuyen-giang-sinh-100261208133240628.htm",
+   "_evidence": [
+    {
+     "url": "https://tuoitre.vn/nha-tho-duc-ba-sai-gon-thap-sang-1-trieu-met-den-led-mo-den-xuyen-giang-sinh-100261208133240628.htm",
+     "date": "2026-12-08",
+     "says": "Từ 9/12 đến 2/1 bật 18h30, tắt 23h45 mỗi ngày; 3/1 tắt hẳn, dự kiến bật lại dịp Tết."
+    },
+    {
+     "url": "https://voh.com.vn/doi-song/nha-tho-duc-ba-sai-gon-thap-sang-he-thong-den-led-xuyen-mua-giang-sinh-685163.html",
+     "date": null,
+     "says": "Cùng lịch bật tắt, dẫn lời linh mục phụ trách trùng tu. Không đọc được ngày đăng."
+    }
+   ],
+   "checkedAt": "2026-12-26"
+  },
+  {
+   "id": "countdown-phan-rang-2027",
+   "name": "Đón năm mới ở quảng trường 16 Tháng 4, Phan Rang",
+   "start": "2026-12-31",
+   "end": "2026-12-31",
+   "sure": true,
+   "cat": "fun",
+   "tags": [
+    "countdown",
+    "pháo hoa",
+    "âm nhạc"
+   ],
+   "area": "Phan Rang",
+   "region": "far",
+   "dest": "phan-rang",
+   "address": "Quảng trường 16 Tháng 4, phường Đông Hải, Phan Rang",
+   "lat": 11.565,
+   "lng": 109.01,
+   "desc": "Đêm nhạc chào năm mới ở quảng trường lớn của Phan Rang, khép lại bằng 5-6 phút pháo hoa.",
+   "hours": "Buổi tối, pháo hoa lúc 23h59",
+   "open": null,
+   "dur": 3,
+   "cost": null,
+   "indoor": false,
+   "vibes": [
+    "nao-nhiet",
+    "ngam-canh"
+   ],
+   "who": [
+    "doi",
+    "ban",
+    "gia-dinh"
+   ],
+   "tips": "Xa Sài Gòn, chạy xe máy gần trọn ngày nên đặt phòng trước và ngủ lại. Giờ mở màn đêm nhạc xem lại sát ngày.",
+   "src": "https://thanhnien.vn/xem-ban-phao-hoa-chao-nam-moi-2027-o-khanh-hoa-tai-dau-185261217150842228.htm",
+   "_evidence": [
+    {
+     "url": "https://thanhnien.vn/xem-ban-phao-hoa-chao-nam-moi-2027-o-khanh-hoa-tai-dau-185261217150842228.htm",
+     "date": "2026-12-17",
+     "says": "Pháo hoa ở quảng trường 16 Tháng 4, phường Đông Hải, từ 23h59 ngày 31/12, khoảng 5-6 phút."
+    },
+    {
+     "url": "https://tuoitre.vn/nha-trang-khanh-hoa-tung-loat-le-hoi-dem-nguoc-chao-nam-moi-2027-100261220145742973.htm",
+     "date": "2026-12-20",
+     "says": "Đêm nhạc diễn ra cùng lúc ở hai quảng trường 2 Tháng 4 và 16 Tháng 4."
+    }
+   ],
+   "placeId": null,
+   "checkedAt": "2026-12-26"
+  },
+  {
+   "id": "ngay-hoi-banh-tet-2027",
+   "name": "Ngày hội Bánh Tét Tết Đinh Mùi",
+   "start": "2027-01-29",
+   "end": "2027-01-30",
+   "placeId": "cong-vien-lich-su-van-hoa-dan-toc",
+   "sure": true,
+   "cat": "culture",
+   "tags": [
+    "bánh tét",
+    "tết",
+    "đền hùng"
+   ],
+   "area": "Thủ Đức",
+   "region": "hcm",
+   "dest": null,
+   "address": "Công viên Lịch sử - Văn hóa Dân tộc, phường Long Bình, Thủ Đức",
+   "lat": 10.8877283,
+   "lng": 106.8246692,
+   "desc": "Ngày hội bánh tét của thành phố trước Tết một tuần, làm ở công viên có đền thờ các Vua Hùng.",
+   "hours": null,
+   "open": null,
+   "dur": 2,
+   "cost": null,
+   "indoor": false,
+   "vibes": [
+    "van-hoa",
+    "an-uong"
+   ],
+   "who": [
+    "doi",
+    "ban",
+    "gia-dinh"
+   ],
+   "tips": "Chương trình từng buổi chưa công bố, xem lại sát ngày. Có ghé đền thì mặc lịch sự.",
+   "src": "https://cdn.thuvienphapluat.vn/uploads/tvpldatanew/ban-an/ngngoctram/2026-12-09/ke-hoach-677.pdf",
+   "_evidence": [
+    {
+     "url": "https://cdn.thuvienphapluat.vn/uploads/tvpldatanew/ban-an/ngngoctram/2026-12-09/ke-hoach-677.pdf",
+     "date": "2026-12-07",
+     "says": "Mục 4.9.1: Ngày hội Bánh Tét 29-30/1/2027 ở Công viên Lịch sử - Văn hóa Dân tộc."
+    }
+   ],
+   "checkedAt": "2026-12-26"
+  },
+  {
+   "id": "cho-hoa-gia-dinh-2027",
+   "name": "Chợ hoa Tết Công viên Gia Định",
+   "start": "2027-01-30",
+   "end": "2027-02-05",
+   "placeId": "cong-vien-gia-dinh",
+   "sure": true,
+   "cat": "fun",
+   "tags": [
+    "chợ hoa",
+    "tết",
+    "mua sắm"
+   ],
+   "area": "Gò Vấp",
+   "region": "hcm",
+   "dest": null,
+   "address": "Công viên Gia Định, đường Hoàng Minh Giám, Gò Vấp",
+   "lat": 10.8124661,
+   "lng": 106.674442,
+   "desc": "Chợ hoa Tết cấp thành phố dưới tán cây công viên Gia Định, tiện cho ai ở Gò Vấp, Phú Nhuận, Tân Bình.",
+   "hours": null,
+   "open": null,
+   "dur": 1,
+   "cost": [
+    0,
+    0
+   ],
+   "indoor": false,
+   "vibes": [
+    "nao-nhiet",
+    "van-hoa"
+   ],
+   "who": [
+    "doi",
+    "ban",
+    "gia-dinh"
+   ],
+   "tips": "Quanh sân bay giáp Tết hay kẹt xe, đi sáng sớm cho nhẹ. Ngày 5/2 là buổi cuối.",
+   "src": "https://cdn.thuvienphapluat.vn/uploads/tvpldatanew/ban-an/ngngoctram/2026-12-09/ke-hoach-677.pdf",
+   "_evidence": [
+    {
+     "url": "https://cdn.thuvienphapluat.vn/uploads/tvpldatanew/ban-an/ngngoctram/2026-12-09/ke-hoach-677.pdf",
+     "date": "2026-12-07",
+     "says": "Mục 4.6.2: chợ hoa Tết cấp thành phố 30/1-5/2/2027, có Công viên Gia Định."
+    }
+   ],
+   "checkedAt": "2026-12-26"
+  },
+  {
+   "id": "duong-hoa-binh-duong-2027",
+   "name": "Đường hoa Tết khu Bình Dương",
+   "start": "2027-02-02",
+   "end": "2027-02-10",
+   "sure": false,
+   "cat": "fun",
+   "tags": [
+    "đường hoa",
+    "tết",
+    "chụp ảnh"
+   ],
+   "area": "Thủ Dầu Một",
+   "region": "near",
+   "dest": "thu-dau-mot",
+   "address": "Công viên trước Trung tâm Hành chính Bình Dương cũ, phường Bình Dương",
+   "lat": 11.0535,
+   "lng": 106.682,
+   "desc": "Đường hoa Tết ở Thành phố mới Bình Dương, mở cùng đợt với đường hoa Nguyễn Huệ, đỡ phải chen vô trung tâm.",
+   "hours": null,
+   "open": null,
+   "dur": 1.5,
+   "cost": null,
+   "indoor": false,
+   "vibes": [
+    "song-ao",
+    "van-hoa"
+   ],
+   "who": [
+    "doi",
+    "ban",
+    "gia-dinh"
+   ],
+   "tips": "Phường còn đang lên kế hoạch riêng, xem lại ngày và chỗ trước khi đi.",
+   "src": "https://cdn.thuvienphapluat.vn/uploads/tvpldatanew/ban-an/ngngoctram/2026-12-09/ke-hoach-677.pdf",
+   "_evidence": [
+    {
+     "url": "https://cdn.thuvienphapluat.vn/uploads/tvpldatanew/ban-an/ngngoctram/2026-12-09/ke-hoach-677.pdf",
+     "date": "2026-12-07",
+     "says": "Mục 4.13: đường hoa Tết 2/2-10/2/2027 gồm khu công viên trước Trung tâm Hành chính tỉnh Bình Dương cũ; phường Bình Dương tự lên kế hoạch."
+    },
+    {
+     "url": "https://daibieunhandan.vn/tp-ho-chi-minh-to-chuc-duong-hoa-nguyen-hue-va-cho-hoa-xuan-tren-ben-duoi-thuyen-tet-dinh-mui-2027-10448578.html",
+     "date": null,
+     "says": "Có nhắc hoạt động đường hoa ở Bình Dương và Vũng Tàu, không nêu ngày riêng. Không đọc được ngày đăng."
+    }
+   ],
+   "placeId": null,
+   "checkedAt": "2026-12-26"
+  }
+ ],
+ "news": [
+  {
+   "id": "say-hi-2027",
+   "kind": "event",
+   "text": "Tối nay 26/12 có nhạc hội miễn phí bên sông Thủ Thiêm, pháo hoa lúc 22h30 và 23h."
+  },
+  {
+   "id": "saigon-vintage-market-2026-12",
+   "kind": "event",
+   "text": "Cuối tuần này có phiên chợ đồ vintage ở Thảo Điền, 10h-21h, vào cửa miễn phí."
+  },
+  {
+   "id": "tan-my-dieu-ky-2027",
+   "kind": "event",
+   "text": "Quảng trường Tân Mỹ ở Quận 7 có đồ ăn, làng nghề, chiều 26/12 thả diều khổng lồ."
+  },
+  {
+   "id": "den-noel-nha-tho-duc-ba-2026",
+   "kind": "event",
+   "text": "Nhà thờ Đức Bà còn lên đèn mỗi tối tới 2/1, từ 18h30 tới 23h45."
+  },
+  {
+   "id": "countdown-nui-ba-den-2027",
+   "kind": "event",
+   "text": "Pháo hoa ở núi Bà Đen tối 31/12 bắn lúc 21h chứ không phải 0h, nhớ đi sớm."
+  },
+  {
+   "id": "le-hoi-song-nuoc-can-tho-2027",
+   "kind": "event",
+   "text": "Lễ hội sông nước Cần Thơ khai mạc 19h ngày 30/12, sớm hơn một tiếng so với lịch cũ."
+  },
+  {
+   "id": "countdown-phan-rang-2027",
+   "kind": "event",
+   "text": "Phan Rang có đêm nhạc và pháo hoa đón năm mới ở quảng trường 16 Tháng 4."
+  }
+ ]
+}

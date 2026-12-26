@@ -6,7 +6,7 @@ File này do `npm run data` tự viết, đừng sửa tay. Bản dữ liệu ng
 
 - 439 địa điểm: 200 trong TP.HCM, 122 đi về trong ngày, 117 đi qua đêm.
 - 39 vùng, trong đó 33 vùng chạy xe máy tới được.
-- 23 sự kiện, 4 cái ngày còn là dự kiến.
+- 32 sự kiện, 4 cái ngày còn là dự kiến.
 
 ## Kiểm bằng cách nào
 

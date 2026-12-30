@@ -18,6 +18,17 @@ test('gom theo ngày, mới nhất trước, bỏ file vá không có tin', () =
   ])
 })
 
+test('hai lượt một ngày nói về cùng một chỗ thì giữ tin sau', () => {
+  const [week] = newsOf([
+    { date: '2027-01-14', news: [item('a', { text: 'cũ' }), item('b')] },
+    { date: '2027-01-14', news: [item('a', { text: 'mới' })] },
+  ])
+  expect(week?.items.map((x) => [x.id, x.text])).toEqual([
+    ['b', 'Quán mới'],
+    ['a', 'mới'],
+  ])
+})
+
 test('tin phải trỏ tới chỗ có thật và khớp dữ liệu', () => {
   const c = { places: [makePlace('a'), makePlace('b', { closed: '2027-01-14' })], destinations: [], events: [] }
   const check = (...items: NewsItem[]) => checkNews([{ date: '2027-01-14', items }], c)

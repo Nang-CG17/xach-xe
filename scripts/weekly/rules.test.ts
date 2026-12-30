@@ -117,6 +117,8 @@ describe('luật của lượt tuần', () => {
     expect(check({ addEvents: [{ id: 'cu', end: '2027-01-01', _evidence }] })).toHaveLength(1)
     expect(check({ places: { a: { tips: 'Coi ở https://x.vn', _evidence } } })).toHaveLength(1)
     expect(check({ date: '2027-01-01' })).toHaveLength(1)
+    expect(check({ news: [{ id: 'hoi', kind: 'event', text: 'Tối nay có pháo hoa' }] })).toHaveLength(1)
+    expect(check({ news: [{ id: 'hoi', kind: 'event', text: 'Tối 9/1 có pháo hoa' }] })).toEqual([])
   })
 })
 

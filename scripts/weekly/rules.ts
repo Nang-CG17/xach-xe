@@ -138,6 +138,11 @@ export function checkWeekly(patch: Patch, before: Catalog, after: Catalog, today
   cap('sự kiện mới', addEvents.length, LIMITS.newEvents)
   cap('tin', news.length, LIMITS.news)
 
+  for (const n of news) {
+    if (/hôm nay|tối nay|ngày mai|tối mai/i.test(n.text))
+      bad.push(`${n.id}: tin nằm lại cả tuần, ghi ngày thay cho "tối nay"`)
+  }
+
   const told = (id: string, kind: NewsItem['kind']) => news.some((n) => n.id === id && n.kind === kind)
   for (const [id, fields] of edits) {
     const keys = Object.keys(publicFields(fields))

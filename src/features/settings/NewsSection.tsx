@@ -7,6 +7,7 @@ import { DAY, fmtDate } from '../../lib/time'
 import { useCatalog } from '../../store/catalog'
 import type { NewsItem, NewsWeek } from '../../types'
 import { Button } from '../../ui/Button'
+import { currentNews } from './news'
 
 const KIND: Record<NewsItem['kind'], { icon: LucideIcon; label: string }> = {
   new: { icon: Sparkles, label: 'Chỗ mới' },
@@ -35,15 +36,16 @@ export function NewsSection() {
     }
   }, [tries])
   const last = weeks === 'loading' ? undefined : weeks?.[0]
+  const items = last ? currentNews(last.items, spots, now) : []
   const fresh = last !== undefined && now - dayOf(last.date) < 8 * DAY
   return (
     <section aria-labelledby="moi" className="space-y-3">
       <h2 id="moi" className="text-title font-semibold">
         {last && !fresh ? `Mới hôm ${fmtDate(dayOf(last.date))}` : 'Mới tuần này'}
       </h2>
-      {last ? (
+      {items.length > 0 ? (
         <ul>
-          {last.items.map(({ id, kind, text }) => {
+          {items.map(({ id, kind, text }) => {
             const { icon: Icon, label } = KIND[kind]
             return (
               <li key={`${id}-${kind}`} className="border-t border-line">

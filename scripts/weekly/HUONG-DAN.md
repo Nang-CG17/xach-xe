@@ -68,4 +68,5 @@ mỗi người ghi một file riêng trong `.work/weekly/`. Báo cáo của chú
 - Sự kiện qua nửa đêm (đếm ngược tới 0h15) thì `end` là ngày bắt đầu đêm đó, không thì app rủ người ta đi vào tối hôm sau.
 - Sự kiện bị huỷ: cho `start` và `end` về hôm qua. Sự kiện dời ngày: sửa ngày. Ngày chưa công bố chính thức: `sure: false`.
 - `news` là thứ người dùng muốn biết trước khi xách xe: sự kiện cuối tuần này, chỗ mới, chỗ đóng, giá hay giờ đổi nhiều.
+  Tin nằm lại cả tuần nên ghi ngày ("tối 26/12"), không viết "tối nay", "ngày mai".
   Viết thân mật, ngắn, như nhắn cho bạn. Giọng chữ: mục "Giọng chữ" trong `docs/DESIGN.md`.

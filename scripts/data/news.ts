@@ -10,7 +10,9 @@ export function newsOf(patches: Pick<Patch, 'date' | 'news'>[]): NewsWeek[] {
   for (const { date, news } of patches) {
     if (!news || news.length === 0) continue
     const week = byDate.get(date) ?? { date, items: [] }
-    week.items.push(...news)
+    // Chạy hai lượt một ngày thì cùng một chỗ có thể có hai tin: tin sau thay tin trước.
+    const again = new Set(news.map((n) => n.id))
+    week.items = [...week.items.filter((n) => !again.has(n.id)), ...news]
     byDate.set(date, week)
   }
   return [...byDate.values()].sort((a, b) => (a.date < b.date ? 1 : -1)).slice(0, KEEP)

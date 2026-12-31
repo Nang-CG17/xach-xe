@@ -1,12 +1,12 @@
 # Báo cáo dữ liệu
 
-File này do `npm run data` tự viết, đừng sửa tay. Bản dữ liệu ngày 2026-12-26.
+File này do `npm run data` tự viết, đừng sửa tay. Bản dữ liệu ngày 2026-12-31.
 
 ## Có gì
 
 - 439 địa điểm: 200 trong TP.HCM, 122 đi về trong ngày, 117 đi qua đêm.
 - 39 vùng, trong đó 33 vùng chạy xe máy tới được.
-- 32 sự kiện, 4 cái ngày còn là dự kiến.
+- 42 sự kiện, 4 cái ngày còn là dự kiến.
 
 ## Kiểm bằng cách nào
 
